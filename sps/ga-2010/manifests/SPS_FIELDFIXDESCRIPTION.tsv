@@ -1,0 +1,1297 @@
+FFID	LANGUAGEID	DESCRIPTION
+7	bg_BG	Моля, извършете конфигурация на ECU !
+7	cs_CZ	Nakonfigurujte prosím ECU!
+7	da_DK	Udfør ECU-konfiguration !
+7	de_DE	Bitte nehmen Sie die ECU Konfiguration vor !
+7	el_GR	Εκτελέστε διαμόρφωση ECU!
+7	en_GB	Please perform ECU Configuration !
+7	es_ES	Por favor, efectúe la configuración de la ECU
+7	fi_FI	Suorita ECU-konfiguraatio!
+7	fr_FR	Veuillez appliquer la configuration ECU !
+7	hr_HR	Provedite konfiguriranje ECU !
+7	hu_HU	Végezze el az ECU konfigurációt!
+7	it_IT	Eseguire la configurazione della centralina !
+7	ja_JP	ECUの設定を行ってください！
+7	ko_KR	ECU 구성을 실시하시기 바랍니다!
+7	nl_NL	Voer ECU-configuratie uit!
+7	no_NO	Gjennomfør ECU-konfigurering!
+7	pl_PL	Przeprowadź kalibrację ECU!
+7	pt_BR	Execute a configuração da ECU!
+7	pt_PT	Realize uma configuração da ECU.
+7	ro_RO	Vă rugăm să efectuaţi configuraţia ECU!
+7	ru_RU	Пожалуйста, выполните конфигурацию ECU!
+7	sl_SI	Prosimo, izvedite konfiguracijo ECU !
+7	sv_SE	Var god utför konfiguration av ECU
+7	th_TH	โปรดทำการกำหนดค่า ECU !
+7	tr_TR	Lütfen ECU Konfigürasyonu yapınız!
+7	zh_CN	请执行ECU配置！
+7	zh_TW	請執行ECU配置！
+5895	bg_BG	Функции за конфигурация и настройки
+5895	cs_CZ	Konfigurace a funkce nastavení
+5895	da_DK	Konfiguration & opsætningsfunktioner
+5895	de_DE	Konfiguration & Setup Funktionen
+5895	el_GR	Λειτουργίες διαμόρφωσης & εγκατάστασης
+5895	en_GB	Configuration & Setup Functions
+5895	es_ES	Funciones de configuración y preparación
+5895	fi_FI	Konfiguraatio- & asetustoiminnot
+5895	fr_FR	Configuration et réglages
+5895	hr_HR	Funkcije kalibriranja i postavke
+5895	hu_HU	Konfiguráció és telepítés funkciói
+5895	it_IT	Funzioni di configurazione e impostazione
+5895	ja_JP	設定＆セットアップ機能
+5895	ko_KR	구성 및 설정 기능
+5895	nl_NL	Configuratie en instellingsfuncties
+5895	no_NO	Konfigurering og innstilling av funksjoner
+5895	pl_PL	Funkcje konfiguracji i ustawień
+5895	pt_BR	Funções de configuração e de instalação
+5895	pt_PT	Funções de configuração e definição
+5895	ro_RO	Funcţii de configurare şi instalare
+5895	ru_RU	Функции конфигурации и установки
+5895	sl_SI	Konfiguracija in funkcije nastavitev
+5895	sv_SE	Konfiguration och inställning av funktioner
+5895	th_TH	ฟังก์ชั่นการกำหนดค่าและการตั้งค่า
+5895	tr_TR	Konfigürasyon & Kurulum İşlevleri
+5895	zh_CN	配置与设定功能
+5895	zh_TW	配置與設定功能
+10997	bg_BG	Моля, извършете: Модул за управление на каросерията - конфигурация и настройка
+10997	cs_CZ	Proveďte prosím: Modul řízení karosérie - konfigurace a nastavení
+10997	da_DK	Foretag: Karosserielektronikmodul - Konfiguration & opsætning
+10997	de_DE	Bitte durchführen: Karosserieelektronikmodul - Konfiguration & Setup
+10997	el_GR	Εκτελέστε: Μονάδα ελέγχου αμαξώματος - Διαμόρφωση και ρύθμιση
+10997	en_GB	Please perform: Body Control Module - Configuration & Setup
+10997	es_ES	Por favor, realice: Módulo de control de la carrocería - Configuración e instalación
+10997	fi_FI	Suorita: Korin ohjausmoduuli - Konfiguraatio ja asetukset
+10997	fr_FR	Effectuer la procédure : Module de commande de carrosserie - configuration et paramétrage
+10997	hr_HR	Provedite: Upravljački modul karoserije - konfiguracija i postavka
+10997	hu_HU	Hajtsa végre az alábbit: Komfortelektronikai vezérlőegység - konfiguráció és beállítás
+10997	it_IT	Eseguire: configurazione e impostazione della centralina carrozzeria
+10997	ja_JP	実行してください：ボディ コントロール モジュール - コンフィギュレーション及び設定
+10997	ko_KR	실시 사항: 차체 제어 모듈 - 구성 및 설정
+10997	nl_NL	Voer het volgende uit: Regelmodule carrosserie - Configuratie en instelling
+10997	no_NO	Gjennomfør: Karosserikontrollmodul - Konfigurasjon og innstilling
+10997	pl_PL	Proszę wykonać: Moduł sterujący nadwozia BCM - konfiguracja i ustawienie
+10997	pt_BR	Execute: Módulo de controle da carroceria - Configuração e ajuste
+10997	pt_PT	Por favor, execute: Módulo de Controlo da Carroçaria - Configuração e Definição
+10997	ro_RO	Efectuaţi: Modul comandă caroserie - Configurare şi instalare
+10997	ru_RU	Пожалуйста, выполните: Модуль управления кузовным оборудованием - конфигурация и установка
+10997	sl_SI	Prosimo, storite naslednje: Karoserijski kontrolni modul - konfiguracija in nastavitve
+10997	sv_SE	Utför: Karosstyrenhet - Konfiguration & inställning
+10997	th_TH	โปรดดำเนินการ: โมดูลควบคุมตัวถัง - การกำหนดค่าและการติดตั้ง
+10997	tr_TR	Karoseri Kontrol Modülü - Konfigürasyon & Kurulumu yapınız
+10997	zh_CN	请执行：车身控制模块 - 配置与设定
+10997	zh_TW	請執行：車身控制模組 - 配置與設定
+12279	bg_BG	Номерата на софтуера на ECU са само за справка.
+12279	cs_CZ	Čísla softwaru ECU jsou pouze informativní.
+12279	da_DK	ECU Softwarenumrene er kun til reference.
+12279	de_DE	Die ECU Softwarenummern dienen nur zu Vergleichszwecken.
+12279	el_GR	Οι αριθμοί του λογισμικού ECU είναι μόνο για αναφορά.
+12279	en_GB	The ECU Software numbers are for reference purpose only.
+12279	es_ES	Los números de software de la ECU sólo sirven como referencia.
+12279	fi_FI	ECU-ohjelman numerot ovat vain viitetarkoitukseen.
+12279	fr_FR	Les chiffres du logiciel ECU servent uniquement à des fins de référence.
+12279	hr_HR	Brojevi ECU softvera služe samo u svrhu reference.
+12279	hu_HU	Az ECU szoftver számok csak referencia célokat szolgálnak.
+12279	it_IT	I numeri software ECU servono esclusivamente di riferimento.
+12279	ja_JP	ECUソフトウェア番号は参照目的のみです。
+12279	ko_KR	ECU 소프트웨어 번호는 참조용으로만 사용됩니다.
+12279	nl_NL	De ECU-softwarenummers zijn uitsluitend bedoeld voor referentie.
+12279	no_NO	ECU-programvarenummer er kun for referanseformål.
+12279	pl_PL	Numery oprogramowania ECU służą jedynie jako odniesienie.
+12279	pt_BR	Os números do software da ECU servem somente para fins de referência.
+12279	pt_PT	Os números de Software da ECU destinam-se apenas a fins de referência.
+12279	ro_RO	Cifrele software-ul ECU sunt numai pentru referinţă.
+12279	ru_RU	Номера программного обеспечения ECU только для справки.
+12279	sl_SI	Številke programske opreme ECU so samo za sklicevanje.
+12279	sv_SE	Programvarunummer för ECU är endast avsedda som referens.
+12279	th_TH	หมายเลขซอฟต์แวร์ ECU จะให้ไว้เพื่อเป็นข้อมูลอ้างอิงเท่านั้น
+12279	tr_TR	ECU Yazılımı numaraları sadece referans amaçlıdır.
+12279	zh_CN	ECU软件号码仅用于参考。
+12279	zh_TW	ECU模組軟體號碼只用於參考目的。
+12287	bg_BG	Подгответе управляващия модул за демонтаж
+12287	cs_CZ	Příprava řídicího modulu na demontáž
+12287	da_DK	Forbered styremodul for afmontering
+12287	de_DE	Steuergerät auf Demontage vorbereiten
+12287	el_GR	Προετοιμασία μονάδας ελέγχου για αφαίρεση
+12287	en_GB	Prepare Control Module for removal
+12287	es_ES	Prepare el módulo de control para su desmontaje
+12287	fi_FI	Valmistele ohjausmoduuli irrottamista varten
+12287	fr_FR	Préparer le module de commande en vue de sa dépose
+12287	hr_HR	Priprema upravljačkog modula za skidanje
+12287	hu_HU	Vezérlőegység előkészítése az eltávolításra
+12287	it_IT	Preparazione centralina per smontaggio
+12287	ja_JP	取り外しのためにコントロールモジュールを準備
+12287	ko_KR	탈거용 제어 모듈 준비
+12287	nl_NL	Regelmodule voorbereiden voor verwijdering
+12287	no_NO	Klargjør kontrollmodul for demontering
+12287	pl_PL	Przygotowanie Modułu sterującego do demontażu
+12287	pt_BR	Preparação do módulo de controle para remoção
+12287	pt_PT	Preparar o módulo de controlo para desmontagem
+12287	ro_RO	Pregătiţi modulul de comandă pentru demontare
+12287	ru_RU	Подготовьте модуль управления для демонтажа
+12287	sl_SI	Priprava krmilnega modula na demontažo
+12287	sv_SE	Förbered styrenheten för demontering
+12287	th_TH	เตรียมโมดูลควบคุมสำหรับถอดออก
+12287	tr_TR	Sökme işlemi için Kontrol Modülünün hazırlanması
+12287	zh_CN	为拆卸控制组件做准备
+12287	zh_TW	準備好控制模組以便拆卸
+12288	bg_BG	Преди да продължите, моля уверете се, че управляващият модул съдържа най-новата софтуерна версия.
+12288	cs_CZ	Než budete pokračovat, zkontrolujte, zda je v řídicím modulu nainstalována nejnovější verze softwaru.
+12288	da_DK	Før du går videre, sørg for at styremodulet har den seneste softwareversion.
+12288	de_DE	Vor dem Fortfahren bitte sicher stellen, dass das Steuergerät die neueste Softwareversion enthält.
+12288	el_GR	Πριν από την επεξεργασία, διασφαλίστε ότι η μονάδα ελέγχου διαθέτει την νεότερη έκδοση λογισμικού.
+12288	en_GB	Before proceeding, please ensure that the Control Module contains the newest Software Version.
+12288	es_ES	Antes de continuar, asegúrese de que el módulo de control contiene la versión de software más reciente.
+12288	fi_FI	Ennen kuin jatkat, varmista, että ohjausmoduuli sisältää uusimman ohjelmistoversion.
+12288	fr_FR	Avant de continuer, veiller à ce que le module de commande contienne la toute dernière version du logiciel.
+12288	hr_HR	Prije nastavka, provjerite sadrži li upravljački modul najnoviju softversku inačicu.
+12288	hu_HU	A művelet megkezdése előtt győződjön meg arról, hogy a vezérlőegység a legfrissebb szoftververziót tartalmazza.
+12288	it_IT	Prima di procedere, controllare che la centralina disponga dell'ultima versione software disponibile.
+12288	ja_JP	作業を進める前に、コントロールモジュールが最新のソフトウェアバージョンを含んでいることを確認してください。
+12288	ko_KR	진행 전, 제어 모듈에 최신 소프트웨어 버전이 포함되어 있는지 확인하시기 바랍니다.
+12288	nl_NL	Voordat u verdergaat, dient u ervoor te zorgen dat de regelmodule de nieuwste softwareversie bevat.
+12288	no_NO	Før videre arbeid må det påses at kontrollmodulen inneholder den nyeste programvaren.
+12288	pl_PL	Zanim przejdziesz dalej, sprawdź czy Moduł sterujący posiada najnowszą Wersję oprogramowania.
+12288	pt_BR	Antes de continuar, certifique-se de que o módulo de controle contenha a versão de software mais recente.
+12288	pt_PT	Antes de continuar, assegure-se que o Módulo de Controlo contém a Versão do Software mais recente.
+12288	ro_RO	Înainte de a continua, asiguraţi-vă că modulul de comandă conţine cea mai recentă versiune de software.
+12288	ru_RU	Перед тем как начать, пожалуйста, убедитесь, что модуль управления содержит самую новую версию программного обеспечения.
+12288	sl_SI	Preden nadaljujete, zagotovite, da ima krmilni modul najnovejšo različico programske opreme.
+12288	sv_SE	Innan du fortsätter, kontrollera att styrenheten innehåller den senaste programvaruversionen.
+12288	th_TH	ก่อนดำเนินการต่อ โปรดตรวจสอบให้แน่ใจว่าโมดูลควบคุมมีซอฟต์แวร์เวอร์ชันใหม่ล่าสุด
+12288	tr_TR	Devam etmeden önce, Kontrol Modülünün en yeni Yazılım Sürümünü içerdiğinden emin olun.
+12288	zh_CN	在操作之前，确保控制组件包含最新版本的软件。
+12288	zh_TW	在操作之前，請確認此控制模組包括最新的軟體版本。
+12291	bg_BG	Информация: Модулът за управление в автомобила не е предназначен за използване с ремарке. Моля, изпълнете 'Конфигурация и настройка'
+12291	cs_CZ	Informace: Řídicí modul ve vozidle není určen k použití s přívěsem. Proveďte prosím krok 'Konfigurace a nastavení'.
+12291	da_DK	Information: Styremodulet i bilen er ikke beregnet til brug af anhænger. Udfør 'Konfiguration & Installation' (Configuration & Setup).
+12291	de_DE	Hinweis: Das Steuergerät im Fahrzeug ist nicht für Anhängerzugbetrieb geeignet. Bitte führen Sie 'Konfiguration & Setup' durch.
+12291	el_GR	Πληροφορίες: Η μονάδα ελέγχου στο όχημα δεν προορίζεται για χρήση με ρυμουλκούμενο. Πραγματοποιήστε 'Διαμόρφωση και Εγκατάσταση'
+12291	en_GB	Information: The control module in the vehicle is not intended for trailer usage. Please perform 'Configuration & Setup'
+12291	es_ES	Información: El módulo de control del vehículo no está destinado al uso con remolque. Realice la 'Configuración e instalación'.
+12291	fi_FI	Lisätietoja: Ajoneuvon ohjausmoduulia ei ole tarkoitettu käytettäväksi perävaunussa. Suorita 'Konfiguraatio ja Asetukset'.
+12291	fr_FR	Information : le module de commande du véhicule n'est pas destiné à une utilisation en remorque. Prière d'effectuer «configuration et paramétrage»
+12291	hr_HR	Informacija: Upravljački modul u vozilu nije predviđen za uporabu s prikolicom. Provedite 'Konfiguraciju i postavku'
+12291	hu_HU	Információ: A gépjárműben lévő vezérlőmodult nem tervezték utánfutó használatára. Kérjük, hajtsa végre a 'Konfiguráció és beállítás' lépéseit
+12291	it_IT	Informazioni: la centralina del veicolo non è concepita per l'uso di rimorchi. Eseguire 'Configurazione e impostazione'
+12291	ja_JP	インフォメーション:この車両のコントロールモジュールは、トレーラーの使用を意図して設計されたものではありません。「コンフィギュレーションとセットアップ」を実行してください。
+12291	ko_KR	정보: 차량에 장착된 제어 모듈은 트레일러용으로 설계되지 않았습니다. '구성 및 설정'을 실시해 주시기 바랍니다.
+12291	nl_NL	Informatie: de regelmodule in de auto is niet bedoeld voor gebruik met aanhanger. Voer de 'Configuratie & Setup' uit.
+12291	no_NO	Informasjon: Kontrollmodulen i bilen er ikke beregnet for bruk med tilhenger. Vennligst gjennomfør 'Konfigurering og oppsett'.
+12291	pl_PL	Informacja: moduł sterujący w pojeździe nie jest przeznaczony do obsługi przyczepy. Wykonać procedurę „Konfiguracja i instalacja”.
+12291	pt_BR	Informação: o módulo de controle no veículo não se destina a uso com reboque. Execute 'Configuração e instalação'
+12291	pt_PT	Informação: o módulo de controlo no veículo não se destina a utilização de atrelado. Por favor, execute 'Configuração e Instalação'
+12291	ro_RO	Informaţii: Modulul de comandă de pe vehicul nu este prevăzut pentru remorcă. Efectuaţi „Configurare şi instalare”
+12291	ru_RU	Информация: Модуль управляющего устройства в автомобиле не предназначен для использования прицепа. Пожалуйста, выполните 'Конфигурование и настройку'.
+12291	sl_SI	Informacija: krmilni modul v vozilu ni namenjen za uporabo prikolice. Izvedite 'Konfiguracijo in nastavitev'.
+12291	sv_SE	Information: Styrenheten i bilen är inte avsedd för användning tillsammans med släpvagn. Utför 'Konfiguration och inställning'
+12291	th_TH	ข้อมูล: มอดูลควบคุมในรถไม่ได้ถูกออกแบบมาเพื่อใช้กับการพ่วงลาก โปรดปฏิบัติตามขั้นตอน 'การกำหนดค่าและการตั้งค่า'
+12291	tr_TR	Bilgi: Araçtaki kontrol modülü römork kullanımı için değildir. Lütfen 'Konfigürasyon & Kurulum' yapınız.
+12291	zh_CN	注意事项：该车的控制组件，不是设计用于挂车的。请执行“配置与设定”
+12291	zh_TW	資訊：本車上的控制模組並不是用於加掛拖車時使用。請執行“配置和設定”。
+12292	bg_BG	Информация: Модулът за управление в автомобила може да се препрограмира. Моля, изпълнете 'Конфигурация и настройка'
+12292	cs_CZ	Informace: Řídicí modul ve vozidle nelze přeprogramovat. Proveďte prosím krok 'Konfigurace a nastavení'.
+12292	da_DK	Information: Styremodulet i bilen er ikke omprogrammerbart. Udfør 'Konfiguration & Installation' (Configuration & Setup)
+12292	de_DE	Hinweis: Das Steuergerät im Fahrzeug ist nicht neu programmierbar. Bitte führen Sie 'Konfiguration & Setup' durch.
+12292	el_GR	Πληροφορίες: Η μονάδα ελέγχου στο όχημα δεν είναι επαναπρογραμματιζόμενη. Πραγματοποιήστε 'Διαμόρφωση και Εγκατάσταση'
+12292	en_GB	Information: The control module in the vehicle is not reprogrammable. Please perform 'Configuration & Setup'
+12292	es_ES	Información: El módulo de control del vehículo no es reprogramable. Realice la 'Configuración e instalación'.
+12292	fi_FI	Lisätietoja: Ajoneuvon ohjausmoduuli ei ole uudelleenohjelmoitavissa. Suorita 'Konfiguraatio ja Asetukset'.
+12292	fr_FR	Information : le module de commande du véhicule n'est pas reprogrammable. Prière d'effectuer «configuration et paramétrage»
+12292	hr_HR	Informacija: Upravljački modul u vozilu ne može se ponovno programirati. Provedite 'Konfiguraciju i postavku'
+12292	hu_HU	Információ: A gépjárműben lévő vezérlőmodult újraprogramozható. Kérjük, hajtsa végre a 'Konfiguráció és beállítás' lépéseit
+12292	it_IT	Informazioni: la centralina del veicolo non è riprogrammabile. Eseguire 'Configurazione e impostazione'
+12292	ja_JP	インフォメーション:この車両のコントロールモジュールは、再プログラミングすることはできません。「コンフィギュレーションとセットアップ」を実行してください。
+12292	ko_KR	정보: 차량에 장착된 제어 모듈은 다시 프로그래밍할 수 없습니다. '구성 및 설정'을 실시해 주시기 바랍니다.
+12292	nl_NL	Informatie: de regelmodule in de auto kan niet opnieuw worden geprogrammeerd. Voer de 'Configuratie & Setup' uit.
+12292	no_NO	Informasjon: Kontrollmodulen i bilen kan ikke reprogrammeres. Vennligst gjennomfør 'Konfigurering og oppsett'.
+12292	pl_PL	Informacja: moduł sterujący w pojeździe nie umożliwia ponownego programowania. Wykonać procedurę „Konfiguracja i instalacja”.
+12292	pt_BR	Informação: o módulo de controle no veículo não é reprogramável. Execute 'Configuração e instalação'
+12292	pt_PT	Informação: o módulo de controlo no veículo não é reprogramável. Por favor, execute 'Configuração e Instalação'
+12292	ro_RO	Informaţii: Modulul de comandă de pe vehicul nu este reprogramabil. Efectuaţi „Configurare şi instalare”
+12292	ru_RU	Информация: Модуль управляющего устройства в автомобиле не рассчитан на перепрограммирование. Пожалуйста, выполните 'Конфигурирование и настройку'.
+12292	sl_SI	Informacija: krmilnega modula v vozilu ni mogoče ponovno programirati. Izvedite 'Konfiguracijo in nastavitev'.
+12292	sv_SE	Information: Styrenheten i bilen går inte att programmera om. Utför 'Konfiguration och inställning'
+12292	th_TH	ข้อมูล: มอดูลควบคุมในรถไม่ได้ถูกออกแบบมาเพื่อให้สามารถตั้งโปรแกรมใหม่ได้ โปรดปฏิบัติตามขั้นตอน 'การกำหนดค่าและการตั้งค่า'
+12292	tr_TR	Bilgi: Araçtaki kontrol modülü tekrar programlanamaz. Lütfen 'Konfigürasyon & Kurulum' yapınız.
+12292	zh_CN	注意事项：该车的控制组件，是不能再设定的。请执行“配置与设定”
+12292	zh_TW	資訊：本車上的控制模組不能重新程式設定。請執行“配置和設定”。
+12293	bg_BG	Моля, изключете от контакт, извадете ключа, отворете и затворете вратата и изчакайте 3 минути
+12293	cs_CZ	Vypněte prosím zapalování, vytáhněte klíč, otevřete a zavřete dveře a počkejte 3 minuty
+12293	da_DK	Slå tændingen fra, udtag nøglen, åbn og luk døren og vent 3 minutter
+12293	de_DE	Bitte Zündung ausschalten, Schlüssel abziehen, Tür öffnen und schließen und 3 Minuten warten
+12293	el_GR	Γυρίστε το κλειδί ανάφλεξης στη θέση OFF, βγάλτε το κλειδί, ανοίξτε και κλείστε την πόρτα και περιμένετε για 3 λεπτά
+12293	en_GB	Please turn the ignition off, remove the key, open and close the door and wait 3 minutes
+12293	es_ES	Desconecte el encendido, saque la llave, abra y cierre la puerta, y espere 3 minutos
+12293	fi_FI	Katkaise sytytys virta-avaimella, ota virta-avain pois ja sulje ovi sekä odota 3 minuuttia.
+12293	fr_FR	Couper le contact, retirer la clé, ouvrir et fermer la portière et patienter 3 minutes
+12293	hr_HR	Isključite paljenje, izvadite ključ, otvorite i zatvorite vrata i pričekajte 3 minute
+12293	hu_HU	Kapcsolja le a gyújtást, vegye ki a kulcsot, nyissa ki és csukja be az ajtót, és várjon 3 percet.
+12293	it_IT	Disinserire l'accensione, estrarre la chiave, aprire e chiudere la portiera e attendere 3 minuti
+12293	ja_JP	イグニッションをOFFにし、キーを抜き取り、ドアを開閉してから3分間お待ちください。
+12293	ko_KR	점화스위치를 끄고, 키를 빼냄, 도어를 열고 닫은 후 3분간 기다림
+12293	nl_NL	Schakel het contact uit, verwijder de sleutel, open en sluit het portier en wacht 3 minuten
+12293	no_NO	Skru av tenningen, fjern nøkkelen, åpne og lukk døren og vent i 3 minutter
+12293	pl_PL	Proszę wyłączyć zapłon, wyjąć kluczyk, otworzyć i zamknąć drzwi i poczekać 3 minuty
+12293	pt_BR	Desligue a ignição, remova a chave, abra e feche a porta e aguarde 3 minutos
+12293	pt_PT	Desligue a ignição, retire a chave, abra e feche a porta e aguarde 3 minutos
+12293	ro_RO	Dezactivaţi aprinderea, scoateţi cheia, deschideţi şi închideţi uşa şi aşteptaţi 3 minute
+12293	ru_RU	Пожалуйста, выключите зажигание, извлеките ключ, откройте и закройте дверь и подождите 3 минуты
+12293	sl_SI	Izključite vžig, izvlecite ključ, odprite in zaprite vrata ter počakajte 3 minute.
+12293	sv_SE	Stäng av tändningen, ta ut nyckeln, öppna och stäng dörren och vänta i 3 minuter
+12293	th_TH	โปรดดับเครื่อง, นำกุญแจออก, เปิดและปิดประตู และรอ 3 นาที
+12293	tr_TR	Kontağı kapatın, anahtarı çıkartın, kapıyı açıp kapatın ve 3 dakika bekleyin.
+12293	zh_CN	请将点火开关熄火，拔出车钥匙，打开并关闭车门而且等待3分钟
+12293	zh_TW	請關閉點火開關，拔掉鑰匙，打開並關閉該車門，等候3分鐘
+12294	bg_BG	Засечен е непрограмируем хаурдер 'Интерфейсен модул на ремарке'. Не е необходимо програмиране. Моля, продължете с 'Отказ'.
+12294	cs_CZ	Byl detekován hardware 'modulu rozhraní přívěsu', který se neprogramuje. Programování není nutné. Pokračujte prosím příkazem 'Storno'.
+12294	da_DK	Ikke programmerbar 'Trailer Interface Modul' hardware registreret. Programmering ikke nødvendig. Fortsæt med 'Annuller'
+12294	de_DE	Nicht programmierbare Hardware 'Anhängerschnittstellenmodul erkannt'. Programmierung nicht erfolgreich. Bitte mit 'Abbrechen' fortfahren
+12294	el_GR	Εντοπίστηκε μη προγραμματιζόμενη 'μονάδα διασύνδεσης ρυμουλκούμενου'. Δεν είναι απαραίτητος ο προγραμματισμός. Συνεχίστε με την επιλογή ακύρωσης.
+12294	en_GB	Not programmable 'Trailer Interface Module' hardware detected. Programming not necessary. Please proceed with  'Cancel'
+12294	es_ES	Se ha detectado un hardware 'Módulo de interfaz del remolque' no programable. No es necesario programarlo. Continúe el procedimiento con 'Cancelar'
+12294	fi_FI	Ei ohjelmoitava 'Perävaunun liitäntämoduuli' -laitteisto havaittu. Ohjelmointi ei ole tarpeen. Jatka painamalla painiketta 'Peruuta'.
+12294	fr_FR	Matériel 'module d'interface de remorque' détecté non programmable. Programmation non nécessaire, sélectionner 'Annuler'.
+12294	hr_HR	Otkriven je neprogramabilan hardver 'Trailer Interface Module' (modul sučelja za prikolicu). Programiranje nije potrebno. Nastavite s 'Cancel' (otkaži)
+12294	hu_HU	Nem programozható 'Utánfutó interfész modul' hardver hibás. Programozásra nincs szükség. A 'Cancel'-lel (Mégse) gombbal lépjen tovább.
+12294	it_IT	Rilevata 'Centralina rimorchio' non programmabile. Programmazione non necessaria. Selezionare 'Annulla' (Cancel).
+12294	ja_JP	プログラミング不能な「トレーラーインターフェースモジュール」ハードウェアを検知。プログラミング不要。「Cancel」で続行してください。
+12294	ko_KR	프로그래밍이 불가능한 'Trailer Interface Module(트레일러 인터페이스 모듈)' 하드웨어 감지됨. 프로그래밍 필요없음. 'Cancel(취소)'!
+12294	nl_NL	Niet-programmeerbare 'aanhangerinterfacemodule'-hardware gedetecteerd. Programmering niet nodig. Ga verder met 'Annuleren'
+12294	no_NO	Ikke-programmerbar maskinvare 'Tilhengergrensesnittmodul' oppdaget. Programmering ikke nødvendig. Fortsett med 'Cancel' (Avbryt)
+12294	pl_PL	Wykryto niemożliwy do zaprogramowania sprzęt 'Moduł interfejsu przyczepy'. Programowanie nie jest konieczne. Proszę przejść dalej naciskając 'Anuluj'
+12294	pt_BR	Detectado hardware 'Módulo de Interface de Reboque' não programável. Programação desnecessária. Continue clicando em 'Cancelar'
+12294	pt_PT	Detectado hardware não programável 'Módulo de Interface do Atrelado'. Programação não necessária. Avance com 'Cancelar'
+12294	ro_RO	Nu s-a detectat hardware programabil „Modul interfaţă remorcă”. Programarea nu este neceasară. Continuaţi cu „Revocare”
+12294	ru_RU	Обнаружена непрограммируемая аппаратная часть 'Модуль взаимодействия с прицепом'. Программирование не требуется. Пожалуйста, продолжите, выбрав 'Cancel' (Отмена)
+12294	sl_SI	Zaznana neprogramirljiva strojna oprema 'Vmesniški modul prikolice'. Programiranje ni potrebno. Nadaljujte s 'Prekliči'.
+12294	sv_SE	Ej programmerbar hårdvara 'Gränssnittsmodul för släpvagn' upptäckt. Programmering inte nödvändig, Fortsätt med 'Avbryt'
+12294	th_TH	ตรวจพบฮาร์ดแวร์ 'โมดูลอินเตอร์เฟซรถพ่วง' ที่ไม่สามารถตั้งโปรแกรมได้ ไม่จำเป็นต้องการตั้งโปรแกรม โปรดดำเนินการต่อโดยกด 'ยกเลิก'
+12294	tr_TR	Programlanamaz 'Römork Arayüzey Modülü' donanımı tespit edildi. Programlama gerekli değil. 'İptal' ile devam ediniz
+12294	zh_CN	发现不可设定的“拖车界面组件”硬件。无需编程设定。请执行“Cancel(取消)”
+12294	zh_TW	發現不能程式設定的‘尾車界面模組’硬體。程式設定沒有必要，請用‘取消’繼續操作
+12295	bg_BG	Настройка на одометър и смяна на IPC (клъстер на арматурно табло).\\nМоля, не демонтирайте съществуващия IPC, докато не бъдете изрично инструктирани за това!
+12295	cs_CZ	Výměna IPC a nastavení počítadla ujetých kilometrů.\\nNedemontujte stávající IPC, dokud nebudete k tomu vyzváni!
+12295	da_DK	Udskiftning af IPC og indstilling af kilometertæller.\\nDen eksisterende IPC må ikke afmonteres, før du bliver bedt om at udskifte den!
+12295	de_DE	IPC Ersetzen und Einstellung Kilometerzähler.\\nBitte vorhandenes IPC nicht entfernen, bis Sie aufgefordert werden, es zu ersetzen!
+12295	el_GR	Αντικατάσταση IPC και ρύθμιση οδόμετρου.\\nΜην αφαιρέσετε το υπάρχον IPC μέχρι να σας ζητηθεί να το αντικαταστήσετε!
+12295	en_GB	IPC replacement and odometer setting.\\nPlease do not remove existing IPC until you will be asked to replace it!
+12295	es_ES	Sustitución del cuadro de instrumentos y ajuste del cuentakilómetros.\\n¡No desmonte el cuadro de instrumentos existente hasta que se le pida que lo sustituya!
+12295	fi_FI	IPC:n vaihto ja matkamittarin asetus.\\nÄlä irrota käytössä olevaa IPC:tä ennen kuin sinua pyydetään vaihtamaan se!
+12295	fr_FR	Remplacement de l'IPC et paramétrage de compteur kilométrique.\\nNe pas déposer l'IPC tant que vous n'êtes pas invité à le remplacer.
+12295	hr_HR	Zamjena IPC-a i postavka mjerača prijeđenih kilometara.\\nNemojte uklanjati postojeći IPC, dok se od Vas ne zatraži da ga zamijenite!
+12295	hu_HU	IPC csere és a napi számláló beállítása.\\nKérjük, a meglevő IPC-t csak cserefelkérésre szerelje ki!
+12295	it_IT	Sostituzione cruscotto e impostazione contachilometri.\\nNon smontare il cruscotto attuale se non viene richiesta la sostituzione!
+12295	ja_JP	IPCの交換およびオドメーターの設定。\\n既存のIPCは指示があるまで交換しないこと。
+12295	ko_KR	IPC 및 오도미터 세팅.₩n교체 요청을 받을 때까지 기존의 IPC를 제거하면 안 됨!
+12295	nl_NL	IPC-vervanging en kilometertellerinstelling.\\nBestaande IPC niet verwijderen tot u gevraagd wordt hem te verwijderen!
+12295	no_NO	Utskifting av IPC og innstilling av kilometerteller.\\nEksisterende IPC må ikke fjernes før du får beskjed om å skifte den ut!
+12295	pl_PL	Wymiana IPC i ustawień hodometra.\\nNie usuwać istniejącego IPC, aż zostanie podana odpowiednia instrukcja wymiany!
+12295	pt_BR	Substituição do IPC e configuração do odômetro.\\nNão remova o IPC existente até ser solicitado a substituí-lo!
+12295	pt_PT	Substituição de IPC e configuração do velocímetro.\\nNão retire o IPC existente sem que lhe seja pedido!
+12295	ro_RO	Înlocuire IPC şi setare kilometraj.\\nNu scoateţi IPC-ul existent până când nu vi se solicită să îl înlocuiţi!
+12295	ru_RU	Замена комбинации приборов (IPC) и настройка одометра.\\nНе следует снимать имеющуюся комбинацию приборов, пока не будет выдано указание заменить ее!
+12295	sl_SI	Zamenjava IPC-ja in nastavitev števca prevožene razdalje.\\nProsimo ne odstranite obstoječi IPC, dokler se od vas ne zahteva, da ga zamenjate!
+12295	sv_SE	IPC byte och inställning av vägmätare.\\nTa inte bort befintlig IPC innan du uppmanas att byta ut den!
+12295	th_TH	การเปลี่ยน IPC และการตั้งค่ามาตรวัดระยะทาง\\nกรุณาอย่าถอด IPC ออกจนกว่าท่านจะได้รับการร้องขอให้ทำการเปลี่ยน!
+12295	tr_TR	IPC değiştirilmesi ve odometre ayarlanması.\\nDeğiştirmeniz isteninceye kadar mevcut IPC'nizi çıkartmayınız!
+12295	zh_CN	IPC更换和里程表设定。\\n请在要求这样做的时候才拆卸现有IPC}！
+12295	zh_TW	IPC更換與速度錶設定。\\n請不要拆卸現有的IPC除非要求您更換它！
+12296	bg_BG	Моля, не демонтирайте съществуващия IPC, докато не бъдете изрично инструктирани за това!
+12296	cs_CZ	Nedemontujte stávající IPC, dokud nebudete k tomu vyzváni!
+12296	da_DK	Den eksisterende IPC må ikke afmonteres, før du bliver bedt om at udskifte den!
+12296	de_DE	Bitte vorhandenes IPC nicht entfernen, bis Sie aufgefordert werden, es zu ersetzen!
+12296	el_GR	Μην αφαιρέσετε το υπάρχον IPC μέχρι να σας ζητηθεί να το αντικαταστήσετε!
+12296	en_GB	Please do not remove existing IPC until you will be asked to replace it!
+12296	es_ES	¡No desmonte el cuadro de instrumentos existente hasta que se le pida que lo sustituya!
+12296	fi_FI	Älä irrota käytössä olevaa IPC:tä ennen kuin sinua pyydetään vaihtamaan se!
+12296	fr_FR	Ne pas déposer l'IPC tant que vous n'êtes pas invité à le remplacer.
+12296	hr_HR	Nemojte uklanjati postojeći IPC, dok se od Vas ne zatraži da ga zamijenite!
+12296	hu_HU	Kérjük, a meglevő IPC-t csak cserefelkérésre szerelje ki!
+12296	it_IT	Non smontare il cruscotto attuale se non viene richiesta la sostituzione!
+12296	ja_JP	既存のIPCは、指示があるまで交換しないこと。
+12296	ko_KR	교체 요청을 받을 때까지 기존의 IPC를 제거하면 안 됨!
+12296	nl_NL	Bestaande IPC niet verwijderen tot u gevraagd wordt hem te vervangen!
+12296	no_NO	Eksisterende IPC må ikke fjernes før du får beskjed om å skifte den ut!
+12296	pl_PL	Nie usuwać istniejącego IPC, aż zostanie podana odpowiednia instrukcja wymiany!
+12296	pt_BR	Não remova o IPC existente até ser solicitado a substituí-lo!
+12296	pt_PT	Não retire o IPC existente sem que lhe seja pedido para substituí-lo!
+12296	ro_RO	Nu scoateţi IPC-ul existent până când nu vi se solicită să îl înlocuiţi!
+12296	ru_RU	Не следует снимать имеющуюся комбинацию приборов, пока не будет выдано указание заменить ее!
+12296	sl_SI	Prosimo ne odstranite obstoječi IPC, dokler se od vas ne zahteva, da ga zamenjate!
+12296	sv_SE	Ta inte bort befintlig IPC innan du uppmanas att byta ut den!
+12296	th_TH	กรุณาอย่าถอด IPC ออกจนกว่าท่านจะได้รับการร้องขอให้ทำการเปลี่ยน!
+12296	tr_TR	Değiştirmeniz isteninceye kadar mevcut IPC'nizi çıkartmayınız!
+12296	zh_CN	请在要求这样做的时候才拆卸现有IPC！
+12296	zh_TW	請不要拆卸現有的IPC除非要求您更換它！
+375799	bg_BG	ECM и TCM трябва да се препрограмират едновременно. Моля, уверете се, че TCM съдържа най-новия софтуер.
+375799	cs_CZ	ECM a TCM se musí přeprogramovat současně. Zkontrolujte, zda je v modulu TCM aktuální software.
+375799	da_DK	ECM og TCM skal omprogrammeres samtidigt. Kontrollér, at TCM indeholder den nyeste software.
+375799	de_DE	ECM und TCM müssen gleichzeitig programmiert werden. Bitte sicherstellen, dass im TCM die aktuellste Software enthalten ist.
+375799	el_GR	Οι μονάδες ECM και TCM πρέπει να επαναπρογραμματίζονται ταυτόχρονα. Βεβαιωθείτε ότι η μονάδα TCM διαθέτει το πιο πρόσφατο λογισμικό.
+375799	en_GB	ECM and TCM must be reprogrammed simultaneously. Please make sure that the TCM contains the latest software.
+375799	es_ES	ECM y TCM deben programarse simultáneamente. Asegúrese de que el TCM contiene el software más reciente.
+375799	fi_FI	ECM ja TCM pitää ohjelmoida samanaikaisesti. Varmista, että TCM sisältää uusimman ohjelmiston.
+375799	fr_FR	ECM et TCM doivent être reprogrammés en même temps. Veuillez vous assurer que le TCM contient la dernière version logicielle.
+375799	hr_HR	ECM i TCM moraju se programirati istovremeno. Pazite da TCM sadrži najnoviji softver.
+375799	hu_HU	ECM és TCM újraprogramozásának egyidejűleg kell történnie. Győződjön meg róla, hogy a TCM a legfrissebb szoftvert tartalmazza.
+375799	it_IT	ECM e TCM devono essere riprogrammate simultaneamente. Assicurarsi che la TCM sia dotata del software più aggiornato.
+375799	ja_JP	ECMとTCMは同時にプログラムしなければならない。必ずTCMに最新のソフトウェアが含まれているようにすること。
+375799	ko_KR	ECM 및 TCM는 동시에 프로그래밍되어야 합니다. TCM에 최신 소프트웨어가 포함되어 있는지 확인해 주십시오.
+375799	nl_NL	ECM en TCM dienen tegelijkertijd geherprogrammeerd te worden. Let erop dat de TCM de nieuwste software bevat.
+375799	no_NO	ECM og TCM må reprogrammeres samtidig. Sørg for at TCM inneholder siste programvareversjon.
+375799	pl_PL	ECM i TCM muszą być programowane jednocześnie. Należy upewnić się, że TCM zawiera najnowsze oprogramowanie.
+375799	pt_BR	O ECM e o TCM devem ser reprogramados simultaneamente. Certifique-se de que o TCM contenha o software mais recente.
+375799	pt_PT	Tem de reprogramar-se simultaneamente o ECM e o TCM. Por favor, certifique-se que o TCM contém o software mais recente.
+375799	ro_RO	ECM şi TCM trebuie reprogramate simultan. Asiguraţi-vă că TCM conţine cel mai recent software.
+375799	ru_RU	ECM и TCM должны перепрограммироваться одновременно. Убедитесь в том, что в TCM содержится ПО самой последней версии.
+375799	sl_SI	ECM in TCM morata biti reprogramirana istočasno. Prosimo prepričajte se, da TCM vsebuje najnovešjo programsko opremo.
+375799	sv_SE	ECM och TCM måste programmeras om samtidigt. Kontrollera att TCM innehåller den senaste programvaran.
+375799	th_TH	ต้องตั้งโปรแกรม ECM และ TCM ใหม่พร้อมๆ กัน โปรดตรวจสอบให้แน่ใจว่า TCM มีซอฟต์แวร์รุ่นล่าสุด
+375799	tr_TR	ECM ve TCM aynı anda tekrar programlanmalıdır. Lütfen TCMnin en yeni yazılımı içerdiğinden emin olunuz.
+375799	zh_CN	ECM 和 TCM必须同时重设。请确保TCM拥有最新软件。
+375799	zh_TW	ECM 與 TCM 必須同時重新程式設定。請確認 TCM 包括了最新的軟體。
+375800	bg_BG	ECM и TCM трябва да се препрограмират едновременно. Моля, уверете се, че ECM съдържа най-новия софтуер.
+375800	cs_CZ	ECM a TCM se musí přeprogramovat současně. Zkontrolujte, zda je v modulu ECM aktuální software.
+375800	da_DK	ECM og TCM skal omprogrammeres samtidigt. Kontrollér, at ECM indeholder den nyeste software.
+375800	de_DE	ECM und TCM müssen gleichzeitig programmiert werden. Bitte sicherstellen, dass im ECM die aktuellste Software enthalten ist.
+375800	el_GR	Οι μονάδες ECM και TCM πρέπει να επαναπρογραμματίζονται ταυτόχρονα. Βεβαιωθείτε ότι η μονάδα ECM διαθέτει το πιο πρόσφατο λογισμικό.
+375800	en_GB	ECM and TCM must be reprogrammed simultaneously. Please make sure that the ECM contains the latest software.
+375800	es_ES	ECM y TCM deben programarse simultáneamente. Asegúrese de que el ECM contiene el software más reciente.
+375800	fi_FI	ECM ja TCM pitää ohjelmoida samanaikaisesti. Varmista, että ECM sisältää uusimman ohjelmiston.
+375800	fr_FR	ECM et TCM doivent être reprogrammés en même temps. Veuillez vous assurer que le ECM contient la dernière version logicielle.
+375800	hr_HR	ECM i TCM moraju se programirati istovremeno. Pazite da ECM sadrži najnoviji softver.
+375800	hu_HU	ECM és TCM újraprogramozásának egyidejűleg kell történnie. Győződjön meg róla, hogy az ECM a legfrissebb szoftvert tartalmazza.
+375800	it_IT	ECM e TCM devono essere riprogrammate simultaneamente. Assicurarsi che la ECM sia dotata del software più aggiornato.
+375800	ja_JP	ECMとTCMは同時にプログラムしなければならない。必ずTCMに最新のソフトウェアが含まれているようにすること。
+375800	ko_KR	ECM 및 TCM는 동시에 프로그래밍되어야 합니다. ECM에 최신 소프트웨어가 포함되어 있는지 확인해 주십시오.
+375800	nl_NL	ECM en TCM dienen tegelijkertijd geherprogrammeerd te worden. Let erop dat de ECM de nieuwste software bevat.
+375800	no_NO	ECM og TCM må reprogrammeres samtidig. Sørg for at ECM inneholder siste programvareversjon.
+375800	pl_PL	ECM i TCM muszą być programowane jednocześnie. Należy upewnić się, że ECM zawiera najnowsze oprogramowanie.
+375800	pt_BR	O ECM e o TCM devem ser reprogramados simultaneamente. Certifique-se de que o ECM contenha o software mais recente.
+375800	pt_PT	Tem de reprogramar-se simultaneamente o ECM e o TCM. Por favor, certifique-se que o ECM contém o software mais recente.
+375800	ro_RO	ECM şi TCM trebuie reprogramate simultan. Asiguraţi-vă că ECM conţine cel mai recent software.
+375800	ru_RU	ECM и TCM должны перепрограммироваться одновременно. Убедитесь в том, что в ECM содержится ПО самой последней версии.
+375800	sl_SI	ECM in TCM morata biti reprogramirana istočasno. Prosimo prepričajte se, da ECM vsebuje najnovešjo programsko opremo.
+375800	sv_SE	ECM och TCM måste programmeras om samtidigt. Kontrollera att ECM innehåller den senaste programvaran.
+375800	th_TH	ต้องตั้งโปรแกรม ECM และ TCM ใหม่พร้อมๆ กัน โปรดตรวจสอบให้แน่ใจว่า ECM มีซอฟต์แวร์รุ่นล่าสุด
+375800	tr_TR	ECM ve TCM aynı anda tekrar programlanmalıdır. Lütfen ECMnin en yeni yazılımı içerdiğinden emin olunuz.
+375800	zh_CN	ECM 和 TCM必须同时重设。请确保ECM拥有最新软件。
+375800	zh_TW	ECM 與 TCM 必須同時重新程式設定。請確認 ECM 包括了最新的軟體。
+375801	bg_BG	Внимание! По време на процедурата на заучаване на Immobilizer трябва да са налице всички ключове на транспондера на автомобила. \r\nПроверете дали BCM (Body Control Module) и ECM (Engine Control Module) съдържа най-новия софтуер. \r\nСлед всеки цикъл на запалване изключете всички консумиращи енергия компоненти.
+375801	cs_CZ	Pozor! Během učení Immobilizer musejí být k dispozici všechny klíče s transpondérem pro dané vozidlo. \r\nZkontrolujte prosím, zda BCM (Body Control Module) a ECM (Engine Control Module) obsahuje nejnovější software. \r\nPo každém cyklu zapalování vypněte prosím všechny spotřebiče.
+375801	da_DK	OBS! Alle bilens transpondernøgler skal være tilgængelige under Immobilizer indlæringsproceduren. \r\nSørg for at BCM (Body Control Module) og ECM (Engine Control Module) indeholder den seneste software. \r\nSluk for alle strømforbrugende komponenter efter hver tændingscykel.
+375801	de_DE	Achtung ! Während des Immobilizer Einlernverfahrens müssen alle Fahrzeug-Transponderschlüssel verfügbar sein. \r\nBitte stellen Sie sicher, dass BCM (Body Control Module) und ECM (Engine Control Module) die aktuellste Software enthalten. \r\nBitte schalten Sie nach jedem Zündzyklus alle elektrischen Verbraucher aus.
+375801	el_GR	Προσοχή ! Όλα τα κλειδιά-πομποδέκτες του οχήματος πρέπει να είναι διαθέσιμα κατά τη Immobilizer διαδικασία απομνημόνευσης. \r\nΒεβαιωθείτε, ότι το BCM (Body Control Module) και το ECM (Engine Control Module) περιέχουν το νεότερο λογισμικό. \r\nΑπενεργοποιήστε όλα τα εξαρτήματα που καταναλώνουν ρεύμα μετά από κάθε κύκλο ανάφλεξης.
+375801	en_GB	Attention ! All vehicle Transponder-Keys must be available during the Immobilizer learn procedure. \r\nPlease make sure that the BCM (Body Control Module) and the ECM (Engine Control Module) contains the latest software. \r\nPlease turn off all power consuming components after each ignition cycle.
+375801	es_ES	¡Atención! Todas las llaves con transpondedor deben estar disponibles durante el procedimiento de aprendizaje del Immobilizer. \r\nAsegúrese de que el BCM (Body Control Module) y el ECM (Engine Control Module) contienen el software más reciente. \r\nDesconecte todos los componentes que consuman corriente después de cada ciclo de encendido.
+375801	fi_FI	Huomio! Kaikkien ajoneuvon transponderiavainten tulee olla saatavilla Immobilizer oppimisprosessin aikana. \r\nVarmista, että BCM (Body Control Module) ja ECM (Engine Control Module) sisältävät uusimman ohjelmiston. \r\nKytke päältä kaikki virtaa kuluttavat osat jokaisen sytytyskierroksen jälkeen.
+375801	fr_FR	Attention ! Toutes les clés avec transpondeur du véhicule doivent être disponibles pendant la Immobilizer procédure d'apprentissage. \r\nVérifier que le BCM (Body Control Module) et le ECM (Engine Control Module) utilisent la dernière version de logiciel. \r\nPrière d'arrêter tous les composants consommateurs d'énergie après chaque cycle d'allumage.
+375801	hr_HR	Pozor ! Svi transponderski ključevi vozila moraju biti raspoloživi tijekom Immobilizer postupka programiranja. \r\nProvjerite da BCM (Body Control Module) i ECM (Engine Control Module) sadrže najnoviji softver. \r\nNakon svakog ciklusa paljenja isključite sve komponente koje troše struju.
+375801	hu_HU	Figyelem ! A jármű minden transzponderkulcsának rendelkezésre kell állnia a Immobilizer betanítási folyamathoz. \r\nKérjük, ellenőrizze, hogy BCM (Body Control Module) és ECM (Engine Control Module) a legfrissebb szoftvert tartalmazza-e. \r\nKérjük, minden gyújtási ciklus után kapcsolja le az összes fogyasztót.
+375801	it_IT	Attenzione ! Tutte le chiavi Transponder del veicolo devono essere disponibili durante la Immobilizer procedura di programmazione. \r\nAssicurarsi che BCM (Body Control Module) e ECM (Engine Control Module) contengano il software più aggiornato. \r\nSpegnere tutti i componenti che consumano energia elettrica dopo ogni ciclo di accensione.
+375801	ja_JP	注意！Immobilizer学習作業中は、全車両のトランスポンダーキーが利用可能でなければなりません。\r\nBCM (Body Control Module)とECM (Engine Control Module)に最新のソフトウェアが含まれているか確認してください。\r\n各イグニッションサイクルの後に、電力を消費する全てのコンポーネントの電源を切ってください。
+375801	ko_KR	주! 모든 차량 트랜스폰더 키는 Immobilizer 학습 절차 중 이용 가능해야 합니다. \r\n최신 소프트웨어가 BCM (Body Control Module) 및 ECM (Engine Control Module)에 들어 있는지 확인하십시오. \r\n각 점화 주기 후 항상 전원을 소비하는 모든 구성부품의 전원을 꺼 주시기 바랍니다.
+375801	nl_NL	Let op! Alle transpondersleutels van de auto moeten beschikbaar zijn tijdens de Immobilizer leerprocedure. \r\nZorg ervoor dat de BCM (Body Control Module) en de ECM (Engine Control Module) de nieuwste software bevatten. \r\nSchakel alle stroomverbruikers uit na elk uit- en inschakelen van het contact.
+375801	no_NO	Merk! Alle bilens transpondernøkler må være tilstede ved Immobilizer innlæringsprosedyren. \r\nSørg for at BCM (Body Control Module) og ECM (Engine Control Module) inneholder den nyeste programvaren. \r\nSkru av alle effektkrevende komponenter etter hver tenningssyklus.
+375801	pl_PL	Uwaga! Podczas procedury uczenia Immobilizer dostępne muszą być wszystkie kluczyki transpondera. \r\nUpewnić się, że BCM (Body Control Module) i ECM (Engine Control Module) zawierają najnowsze oprogramowanie. \r\nWyłączyć wszystkie składniki pobierające moc po każdym cyklu zapłonu.
+375801	pt_BR	Atenção! Todas as chaves-transponders do veículo devem estar disponíveis durante o procedimento de aquisição de Immobilizer. \r\nCertifique-se de que BCM (Body Control Module) e ECM (Engine Control Module) contenham o software mais recente. \r\nDesligue todos os componentes que consomem energia depois de cada ciclo de ignição.
+375801	pt_PT	Atenção! Todas as Chaves Emissoras-receptoras do veículo têm de estar disponíveis durante o Immobilizer processo de aprendizagem. \r\nPor favor, certifique-se de que BCM (Body Control Module) e ECM (Engine Control Module) contêm o software mais recente. \r\nDesligue todos os componentes consumidores de energia após cada ciclo de ignição.
+375801	ro_RO	Atenţie! Toate cheile cu transponder ale vehiculului trebuie să fie disponibile în timpul procedurii de memorare Immobilizer. \r\nAsiguraţi-vă că BCM (Body Control Module) şi ECM (Engine Control Module) conţin cel mai recent software. \r\nDezactivaţi toţi consumatorii după fiecare ciclu de aprindere.
+375801	ru_RU	Внимание! Должен иметься доступ к ключам транспондера во время Immobilizer операций самообучения. \r\nПожалуйста, убедитесь в том, что BCM (Body Control Module) и ECM (Engine Control Module) содержат новейшее программное обеспечение. \r\nПожалуйста, отключайте все компоненты, потребляющие энергию, после каждого цикла зажигания.
+375801	sl_SI	Pozor! Vsi transponderski ključi vozil morajo biti na voljo med Immobilizer postopkom učenja. \r\nZagotovite, da BCM (Body Control Module) in ECM (Engine Control Module) vsebujeta najnovejšo programsko opremo. \r\nPo vsakem ciklu vžiga izklopite komponente, ki porabljajo energijo.
+375801	sv_SE	OBS! Bilens alla transpondernycklar måste finnas tillgängliga under Immobilizer programmeringsproceduren. \r\nKontrollera att BCM (Body Control Module) och ECM (Engine Control Module) innehåller den senaste programvaran. \r\nSlå ifrån alla strömkonsumerande komponenter efter varje tändningscykel.
+375801	th_TH	ข้อควรระวัง ! จะต้องเตรียมกุญแจทรานสปอนเดอร์ทั้งหมดให้พร้อมในระหว่างขั้นตอนการเรียนรู้ Immobilizer \r\nโปรดตรวจสอบให้แน่ใจว่า BCM (Body Control Module) และ ECM (Engine Control Module) มีซอฟท์แวร์ล่าสุด \r\nโปรดปิดการทำงานของส่วนประกอบที่ใช้พลังงานไฟฟ้าทั้งหมดหลังจากสิ้นสุดรอบการจุดระเบิดแต่ละรอบ
+375801	tr_TR	Dikkat! Immobilizer öğrenme prosedürü esnasında, bütün araç Transponder-Anahtarları kullanıma hazır olmalıdır. \r\nLütfen, BCM (Body Control Module) ve ECM (Engine Control Module)'in en yeni yazılımı içerdiğinden emin olunuz. \r\nHer bir ateşleme çevriminden sonra bütün güç tüketen komponentleri kapatınız.
+375801	zh_CN	请注意！在Immobilizer学习过程中，车辆所有应答器-钥匙必须在手。\r\n请确保BCM (Body Control Module)和ECM (Engine Control Module)包含最新软件。\r\n每次点火周期后，请关闭所有用电设备。
+375801	zh_TW	注意！在Immobilizer學習程序中所有車輛訊號應答器鑰匙都必須在手邊可用。\r\n請確認BCM (Body Control Module)和ECM (Engine Control Module)都包括最新軟體。\r\n請在各個點火周期之後關閉所有耗電元件。
+375802	bg_BG	Внимание! Всички ключове на транспондера трябва да се изтрият. Всички налични от тях трябва да се заучат отново. \r\nПроверете дали BCM (Body Control Module) и ECM (Engine Control Module) съдържа най-новия софтуер.\r\nСлед всеки цикъл на запалване изключете всички консумиращи енергия компоненти.
+375802	cs_CZ	Pozor! Musejí se vymazat všechny klíče s transpondérem. Všechny dostupné klíče s transpondérem se musejí znovu naučit. \r\nZkontrolujte prosím, zda BCM (Body Control Module) a ECM (Engine Control Module) obsahuje nejnovější software.\r\nPo každém cyklu zapalování vypněte prosím všechny spotřebiče.
+375802	da_DK	OBS! Alle transpondernøgler bliver slettet. Alle tilgængelige transpondernøgler skal indlæres igen. \r\nSørg for at BCM (Body Control Module) og ECM (Engine Control Module) indeholder den seneste software.\r\nSluk for alle strømforbrugende komponenter efter hver tændingscykel.
+375802	de_DE	Achtung ! Alle Transponderschlüssel werden gelöscht. Alle verfügbaren Transponderschlüssel müssen neu eingelernt werden. \r\nBitte stellen Sie sicher, dass BCM (Body Control Module) und ECM (Engine Control Module) die aktuellste Software enthalten.\r\nBitte schalten Sie nach jedem Zündzyklus alle elektrischen Verbraucher aus.
+375802	el_GR	Προσοχή ! Όλα τα κλειδιά-πομποδέκτες του οχήματος θα διαγραφούν. Όλα τα διαθέσιμα κλειδιά-πομποδέκτες πρέπει να απομνημονευθούν ξανά. \r\nΒεβαιωθείτε, ότι το BCM (Body Control Module) και το ECM (Engine Control Module) περιέχουν το νεότερο λογισμικό.\r\nΑπενεργοποιήστε όλα τα εξαρτήματα που καταναλώνουν ρεύμα μετά από κάθε κύκλο ανάφλεξης.
+375802	en_GB	Attention ! All Transponder-Keys will be erased. All available Transponder-Keys must be relearned. \r\nPlease make sure that the BCM (Body Control Module) and the ECM (Engine Control Module) contains the latest software.\r\nPlease turn off all power consuming components after each ignition cycle.
+375802	es_ES	¡Atención! Se borrarán todas las llaves con transpondedor. Debe realizarse un reaprendizaje de todas las llaves con transpondedor disponibles. \r\nAsegúrese de que el BCM (Body Control Module) y el ECM (Engine Control Module) contienen el software más reciente.\r\nDesconecte todos los componentes que consuman corriente después de cada ciclo de encendido.
+375802	fi_FI	Huomio! Kaikki transponderiavaimet poistetaan. Kaikki saatavilla olevat transponderiavaimet tulee opettaa uudelleen. \r\nVarmista, että BCM (Body Control Module) ja ECM (Engine Control Module) sisältävät uusimman ohjelmiston.\r\nKytke päältä kaikki virtaa kuluttavat osat jokaisen sytytyskierroksen jälkeen.
+375802	fr_FR	Attention ! Toutes les clés avec transpondeur doivent être effacées. Toutes les clés avec transpondeur doivent être ré-apprises. \r\nVérifier que le BCM (Body Control Module) et le ECM (Engine Control Module) utilisent la dernière version de logiciel.\r\nPrière d'arrêter tous les composants consommateurs d'énergie après chaque cycle d'allumage.
+375802	hr_HR	Pozor ! Svi transponderski ključevi bit će obrisani. Svi raspoloživi transponderski ključevi moraju se ponovno programirati. \r\nProvjerite da BCM (Body Control Module) i ECM (Engine Control Module) sadrže najnoviji softver.\r\nNakon svakog ciklusa paljenja isključite sve komponente koje troše struju.
+375802	hu_HU	Figyelem ! Minden transzponderkulcs törlődik. Minden rendelkezésre álló transzponderkulcsot újra be kell tanítani. \r\nKérjük, ellenőrizze, hogy BCM (Body Control Module) és ECM (Engine Control Module) a legfrissebb szoftvert tartalmazza-e.\r\nKérjük, minden gyújtási ciklus után kapcsolja le az összes fogyasztót.
+375802	it_IT	Attenzione ! Tutte le chiavi Transponder saranno cancellate. Tutte le chiavi Trasponder disponibili devono essere riprogrammate. \r\nAssicurarsi che BCM (Body Control Module) e ECM (Engine Control Module) contengano il software più aggiornato.\r\nSpegnere tutti i componenti che consumano energia elettrica dopo ogni ciclo di accensione.
+375802	ja_JP	注意！全てのトランスポンダーキーがメモリから消去されます。全ての利用可能なトランスポンダーキーを再学習させる必要があります。\r\nBCM (Body Control Module)とECM (Engine Control Module)に最新のソフトウェアが含まれているか確認してください。\r\n各イグニッションサイクルの後に、電力を消費する全てのコンポーネントの電源を切ってください。
+375802	ko_KR	주! 모든 차량 트랜스폰더 키는 삭제됩니다. 이용 가능한 모든 트랜스폰더 키는 다시 학습되어야 합니다. \r\n최신 소프트웨어가 BCM (Body Control Module) 및 ECM (Engine Control Module)에 들어 있는지 확인하십시오. \r\n각 점화 주기 후 항상 전원을 소비하는 모든 구성부품의 전원을 꺼 주시기 바랍니다.
+375802	nl_NL	Let op! Alle transpondersleutels worden gewist. Alle beschikbare transpondersleutels moeten opnieuw worden ingeleerd. \r\nZorg ervoor dat de BCM (Body Control Module) en de ECM (Engine Control Module) de nieuwste software bevatten.\r\nSchakel alle stroomverbruikers uit na elk uit- en inschakelen van het contact.
+375802	no_NO	Merk! Alle transpondernøkler vil bli slettet. Alle tilgjengelige transpondernøkler må programmereres på nytt. \r\nSørg for at BCM (Body Control Module) og ECM (Engine Control Module) inneholder den nyeste programvaren.\r\nSkru av alle effektkrevende komponenter etter hver tenningssyklus.
+375802	pl_PL	Uwaga! Wszystkie kluczyki transpondera zostaną wykasowane. Wszystkie dostępne kluczyki transpondera muszą zostać ponownie wuczone. \r\nUpewnić się, że BCM (Body Control Module) i ECM (Engine Control Module) zawierają najnowsze oprogramowanie.\r\nWyłączyć wszystkie składniki pobierające moc po każdym cyklu zapłonu.
+375802	pt_BR	Atenção! Todas as chaves-transponders serão apagadas. Todas as chaves-transponders disponíveis deverão sofrer o procedimento de aquisição. \r\nCertifique-se de que BCM (Body Control Module) e ECM (Engine Control Module) contenham o software mais recente.\r\nDesligue todos os componentes que consomem energia depois de cada ciclo de ignição.
+375802	pt_PT	Atenção! Todas as Chaves Emissoras-receptoras do veículo serão apagadas. As Chaves Emissoras-receptoras têm de ser reprogramadas. \r\nPor favor, certifique-se de que BCM (Body Control Module) e ECM (Engine Control Module) contêm o software mais recente.\r\nDesligue todos os componentes consumidores de energia após cada ciclo de ignição.
+375802	ro_RO	Atenţie! Se vor şterge toate cheile cu transponder ale vehiculului. Toate cheile cu transponder disponibile trebuie rememorate. \r\nAsiguraţi-vă că BCM (Body Control Module) şi ECM (Engine Control Module) conţin cel mai recent software.\r\nDezactivaţi toţi consumatorii după fiecare ciclu de aprindere.
+375802	ru_RU	Внимание! Все ключи транспондера будут удалены. Необходимо провести самообучение по всем имеющимся ключам транспондера. \r\nПожалуйста, убедитесь в том, что BCM (Body Control Module) и ECM (Engine Control Module) содержат новейшее программное обеспечение.\r\nПожалуйста, отключайте все компоненты, потребляющие энергию, после каждого цикла зажигания.
+375802	sl_SI	Pozor! Vsi transponderski ključi se bodo izbrisali. Vse transponderske ključe je treba ponovno naučiti. \r\nZagotovite, da BCM (Body Control Module) in ECM (Engine Control Module) vsebujeta najnovejšo programsko opremo.\r\nPo vsakem ciklu vžiga izklopite komponente, ki porabljajo energijo.
+375802	sv_SE	OBS! Alla transpondernycklar kommer att raderas. Alla tillgängliga transpondernycklar måste programmeras om. \r\nKontrollera att BCM (Body Control Module) och ECM (Engine Control Module) innehåller den senaste programvaran.\r\nSlå ifrån alla strömkonsumerande komponenter efter varje tändningscykel.
+375802	th_TH	ข้อควรระวัง ! กุญแจทรานสปอนเดอร์ทั้งหมดจะถูกลบ จะต้องเรียนู้กุญแจทรานสปอนเดอร์ที่มีอยู่ทั้งหมด  \r\nโปรดตรวจสอบให้แน่ใจว่า BCM (Body Control Module) และ ECM (Engine Control Module) มีซอฟท์แวร์ล่าสุด \r\nโปรดปิดการทำงานของส่วนประกอบที่ใช้พลังงานไฟฟ้าทั้งหมดหลังจากสิ้นสุดรอบการจุดระเบิดแต่ละรอบ
+375802	tr_TR	Dikkat! Bütün araç Transponder-Anahtarları silinecektir. Mevcut olan tüm Transponder-Anahtarları tekrar öğrenilmelidir. \r\nLütfen, BCM (Body Control Module) ve ECM (Engine Control Module)'nin en yeni yazılımı içerdiğinden emin olunuz.\r\nHer bir ateşleme çevriminden sonra bütün güç tüketen komponentleri kapatınız.
+375802	zh_CN	请注意！将删除所有应答器-钥匙。所有存在的应答器-钥匙必须重新学习。\r\n请确保BCM (Body Control Module)和ECM (Engine Control Module)包含最新软件。\r\n每次点火周期后，请关闭所有用电设备。
+375802	zh_TW	注意！所有訊號應答器鑰匙都會刪除。所有可用的訊號應答器鑰匙都必須重新學習。\r\n請確認BCM (Body Control Module)和ECM (Engine Control Module)都包括最新軟體。\r\n請在各個點火周期之後關閉所有耗電元件。
+375803	bg_BG	За Insignia MY09 целият управляващ модул на двигателя трябва да се актуализира. Софтуерно подобрение ако електрическата багажна врата не се отваря от първия опит
+375803	cs_CZ	Pro Insignia MY09 se musí aktualizovat řídicí modul motoru. Úprava softwaru pro případ, že se elektricky ovládané zadní výklopné dveře neotevřou na první pokus
+375803	da_DK	For Insignia MY09 skal motorstyremodulet opdateres. Softwareforbedring, hvis den elektriske bagklap ikke åbner ved første anmodning
+375803	de_DE	Für Insignia MY09 muss das Motorsteuergerät aktualisiert werden. Softwareverbesserung falls die elektr. betätigte Heckklappe nicht bei der ersten Anforderung öffnet
+375803	el_GR	Για Insignia MY09 πρέπει να αναβαθμιστεί η μονάδα ελέγχου κινητήρα. Βελτίωση λογισμικού αν η λεκτρική πέμπτη πόρτα δεν ανοίγει με το πρώτο αίτημα
+375803	en_GB	For Insignia MY09 the engine control module must be updated. Software improvement if the power liftgate would not open with first request
+375803	es_ES	En el Insignia MY09 debe actualizarse el módulo de control del motor. Mejora del software si el portón trasero eléctrico no se abre a la primera solicitud
+375803	fi_FI	Insignia MY09:n moottorinohjausyksikkö on päivitettävä. Ohjelmiston parannus, jos sähkötoiminen takaluukku ei avaudu ensimmäisellä pyynnöllä
+375803	fr_FR	Il faut mettre à jour le module de commande du moteur pour Insignia MY09. Amélioration du logiciel si le hayon électrique ne s'ouvre pas à la première demande.
+375803	hr_HR	Za Insignia MY09 mora se ažurirati upravljački modul motora. Poboljšanje softvera, ako se električna zaklopna vrata ne bi otvorila na prvi zahtjev
+375803	hu_HU	Insignia MY09 használatához a motorvezérlő modult frissíteni kell. Szoftverjavítás, ha a motoros hátsó csapófedél nem nyílik az első felszólításra
+375803	it_IT	Per Insignia MY09 la centralina del motore deve essere aggiornata. Miglioramento del software se il portellone elettrico non si apre alla prima richiesta
+375803	ja_JP	Insignia MY09では、エンジンコントロールモジュールのアップデートが必要である。パワーリフトゲートが初回のリクエストで開かない場合には、ソフトウェア改善
+375803	ko_KR	Insignia MY09의 경우 엔진 제어 모듈은 업데이트되어야 한다. 파워 리프트게이트가 첫 요청 시 열리지 않는 경우 소프트웨어 개선
+375803	nl_NL	Voor Insignia MY09 moet de motorregelmodule worden geüpdate. Softwareverbetering wanneer de elektrische achterklep niet bij het eerste verzoek opent
+375803	no_NO	I Insignia MY09 må motorstyreenheten oppdateres. Programvareforbedring dersom den elektriske bakluken ikke åpnes på første forespørsel
+375803	pl_PL	W przypadku Insignia MY09 należy uaktualnić elektroniczny moduł sterowania. Poprawa oprogramowania, jeżeli klapa elektryczna nie otwiera się przy pierwszym żądaniu
+375803	pt_BR	Para o Insignia MY09, é necessário atualizar o módulo de controle eletrônico. Melhoria do software caso a comporta traseira elétrica não abra com a primeira solicitação.
+375803	pt_PT	Para Insignia MY09 o módulo de controlo do motor deve ser actualizado. Melhoria do Software se a porta eléctrica não abrir com o primeiro pedido
+375803	ro_RO	Trebuie actualizat modulul de comandă electronică pentru Insignia MY09. Îmbunătăţire de software dacă haionul acţionat electric nu se deschide la prima solicitare
+375803	ru_RU	Для Insignia MY09 необходимо обновить блок управления двигателем. Исправление программного обеспечения, если электропривод задней откидной двери не открывает ее по первой команде
+375803	sl_SI	Za Insignia MY09 je treba posodobiti krmilno enoto motorja. Izboljšanje programske opreme, če se električna vrata ne odprejo ob prvi zahtevi.
+375803	sv_SE	För Insignia MY09 måste motorns styrenhet uppdateras. Programvaruförbättring om den motordrivna bakluckan inte öppnas vid första begäran
+375803	th_TH	สำหรับ Insignia MY09 ต้องอัพเดตมอดูลควบคุมเครื่องยนต์ การปรับปรุงซอฟต์แวร์หากฝายกไฟฟ้าไม่เปิดออกเมื่อสั่งงานเป็นครั้งแรก
+375803	tr_TR	Insignia MY09 için motor kontrol modülü güncellenmelidir. Elektrikli yukarıya açılır kapı ilk talepte açılmıyorsa, yazılım iyileştirmesi yapılmalıdır
+375803	zh_CN	因为Insignia MY09发动机控制组件必须升级。软件改进，若首次请求时电动提升门不开启
+375803	zh_TW	引擎控制模組必須針對Insignia MY09更新。如果動力提昇門戶在首次要求時不打開則軟體需改進
+375804	bg_BG	В случай, че контролния модул за взаимодействие с ремарке TIM е бил добавен допълнително като аксесоар, моля, преконфигурирайте съществуващия контролен модул на паркинг асистент PAM.
+375804	cs_CZ	V případě, že jako příslušenství byla dodatečně namontována řídicí jednotka rozhraní přívěsu TIM, nakonfigurujte prosím stávající řídicí jednotku parkovacího asistenta PAM.
+375804	da_DK	Hvis styremodulet Trailer Interface TIM er blevet eftermonteret, skal et eksisterende styremodul Parking Assist PAM rekonfigureres.
+375804	de_DE	Wurde ein Anhänger-Schnittstellenmodul TIM als Zubehörteil nachgerüstet, so ist ein vorhandenes Einparkhilfemodul PAM neu zu konfigurieren.
+375804	el_GR	Σε περίπτωση που η ηλεκτρονική μονάδα ελέγχου αμφίδρομης επικοινωνίας τρέιλερ TIM τοποθετήθηκε εκ των υστέρων ως αξεσουάρ, η ηλεκτρονική μονάδα ελέγχου υπάρχουσα υποβοήθησης στάθμευσης PAM πρέπει να παραμετροποιηθεί ξανά.
+375804	en_GB	In case of the Trailer Interface Control Module TIM was retrofitted as an accessory part, please reconfigure an existing Parking Assist Control Module PAM.
+375804	es_ES	Si el módulo de control de interfaz del remolque TIM se instaló posteriormente como accesorio, reconfigure el módulo de control del asistente de aparcamiento PAM existente.
+375804	fi_FI	Jos Trailer Interface Control Module TIM asennettiin uudelleen paikalleen välttämättömänä osana konfiguroi se uudelleen Parking Assist Control Module PAM -moduulina.
+375804	fr_FR	Au cas où le module de commande d'interface remorque TIM a été monté en rattrapage comme une pièce accessoire, veuillez reconfigurer le module de commande d'aide au stationnement PAM existant.
+375804	hr_HR	U slučaju da je upravljački modul sučelja za prikolicu TIM bio naknadno ugrađen kao dio dodatne opreme, ponovno konfigurirajte postojeći upravljački modul pomoći pri parkiranju PAM.
+375804	hu_HU	Ha az utánfutó interfész vezérlőmodul TIM kiegészítő alkatrészként lett átszerelve, konfigurálja újra a meglévő parkolóradar vezérlőmodult PAM.
+375804	it_IT	Nel caso che la Centralina interfaccia rimorchio TIM sia presente nella parte posteriore come componente accessorio, riconfigurare una centralina di assistenza al parcheggio PAM esistente.
+375804	ja_JP	トレーラーインターフェースコントロールモジュールTIMがアクセサリー部品として後から取り付けられた場合には、既存のパーキングアシストコントロールモジュールPAMのコンフィギュレーションを設定し直すこと。
+375804	ko_KR	트레일러 인터페이스 제어 모듈 TIM이 부속품으로 개장된 경우, 기존의 주차 보조 제어 모듈 PAM을 재구성해야 합니다.
+375804	nl_NL	Als de aanhangerregelmodule TIM bij wijze van accessoire werd ingebouwd, dient u een aanwezige parkeerhulpmodule PAM opnieuw te configureren.
+375804	no_NO	Dersom kontrollmodulen for tilhengerfestet TIM er ettermontert som en tilbehørsdel, må en eksisterende kontrollmodul for parkeringshjelp PAM rekonfigureres.
+375804	pl_PL	W przypadku zamontowania Modułu Sterowania Interfejsem Przyczepy TIM jako akcesorium należy przeprowadzić ponowną konfigurację istniejącego Modułu sterowania układem wspomagania parkowania PAM.
+375804	pt_BR	Caso o módulo de controle da interface do reboque TIM tenha sido atualizado como uma peça acessória, reconfigure o módulo de controle de auxílio ao estacionamento PAM existente.
+375804	pt_PT	No caso do Módulo de Comando da Interface do Atrelado TIM ter tido uma montagem posterior como uma peça acessória, por favor, reconfigure um Módulo de Comando de Assistência ao Estacionamento PAM.
+375804	ro_RO	În cazul în care modulul de comandă a interfeţei de remorcă TIM a fost ataşat ca accesoriu, reconfiguraţi modulul existent de comandă la parcare asistată PAM.
+375804	ru_RU	В случае, если модуль управления интерфейсом прицепа TIM был установлен после продажи автомобиля как дополнительное оборудование, необходимо заново настроить конфигурацию модуля управления системой помощи при парковке PAM.
+375804	sl_SI	V primeru, da je bil krmilni modul vmesnika prikolice TIM vgrajen v servisni delavnici kot dodatni del, prosimo ponovno konfigurirajte obstoječi krmilni modul parkirnega pomočnika PAM.
+375804	sv_SE	Om släpvagnsstyrenheten TIM monterades som ett tillbehör måste du konfigurera om en existerande styrenhet för parkeringshjälp PAM.
+375804	th_TH	ในกรณีที่มีการติดตั้งมอดูลเชื่อมต่อรถพ่วง TIM เพิ่มเติมเป็นอุปกรณ์เสริม โปรดกำหนดค่ามอดูลควบคุมการช่วยจอดรถ PAM ใหม่
+375804	tr_TR	Römork Arayüzey Kontrol Modülünün TIM bir aksesuar parça olarak geri takılmış olması durumunda, mevcut bir Park Yardım Kontrol Modülünü PAM tekrar konfigüre ediniz.
+375804	zh_CN	如果将拖车界面控制组件TIM作为一个附件零件加装，请重新配置现有的驻车辅助控制组件PAM。
+375804	zh_TW	在拖車界面控制模組 TIM 作為配件重新安裝的情況下，請重新配置一個現有的駐車輔助控制模組 PAM。
+375805	bg_BG	Моля, изпълнете 'Конфигурация и настройка'
+375805	cs_CZ	Proveďte prosím krok 'Konfigurace a nastavení'.
+375805	da_DK	Udfør 'Konfiguration & Installation' (Configuration & Setup)
+375805	de_DE	Bitte führen Sie 'Konfiguration & Setup' durch.
+375805	el_GR	Πραγματοποιήστε 'Διαμόρφωση και Εγκατάσταση'
+375805	en_GB	Please perform 'Configuration & Setup'
+375805	es_ES	Realice la 'Configuración e instalación'.
+375805	fi_FI	Suorita 'Konfiguraatio ja Asetukset'.
+375805	fr_FR	Prière d'effectuer «configuration et paramétrage»
+375805	hr_HR	Provedite 'Konfiguraciju i postavku'
+375805	hu_HU	Kérjük, hajtsa végre a 'Konfiguráció és beállítás' lépéseit
+375805	it_IT	Eseguire 'Configurazione e impostazione'
+375805	ja_JP	「コンフィギュレーションとセットアップ」を実行してください。
+375805	ko_KR	'구성 및 설정'을 실시해 주시기 바랍니다.
+375805	nl_NL	Voer de 'Configuratie & Setup' uit.
+375805	no_NO	Vennligst gjennomfør 'Konfigurering og oppsett'.
+375805	pl_PL	Wykonać procedurę „Konfiguracja i instalacja”.
+375805	pt_BR	Execute 'Configuração e instalação'
+375805	pt_PT	Por favor, execute 'Configuração e Instalação'
+375805	ro_RO	Efectuaţi „Configurare şi instalare”
+375805	ru_RU	Пожалуйста, выполните 'Конфигурование и настройку'.
+375805	sl_SI	Izvedite 'Konfiguracijo in nastavitev'.
+375805	sv_SE	Utför 'Konfiguration och inställning'
+375805	th_TH	โปรดปฏิบัติตามขั้นตอน 'การกำหนดค่าและการตั้งค่า'
+375805	tr_TR	Lütfen 'Konfigürasyon & Kurulum' yapınız
+375805	zh_CN	请执行“配置与设定”
+375805	zh_TW	請執行“配置和設定”
+375806	bg_BG	ВНИМАНИЕ: Да не се сменят контролерите на двигателя от 2009 година на производство на модела
+375806	cs_CZ	POZOR: Nezaměňte řídicí jednotky motoru z modelového roku 2009
+375806	da_DK	ADVARSEL: Byt ikke motorstyreenheder fra modelår 2009
+375806	de_DE	VORSICHT: Motorsteuergeräte ab 2009 Modelljahr nicht gegeneinander austauschen
+375806	el_GR	ΠΡΟΣΟΧΗ: Μην εναλλάσσετε τους ελεγκτές κινητήρων από το έτος μοντέλου 2009
+375806	en_GB	CAUTION: Do not swap engine controllers from model year 2009
+375806	es_ES	PRECAUCIÓN: No intercambie los controladores del motor del año modelo 2009
+375806	fi_FI	MUISTUTUS: Älä vaihda moottorinohjaimia mallivuodelta 2009
+375806	fr_FR	ATTENTION : Ne pas permuter les contrôleurs de moteur pour l'année-modèle2009
+375806	hr_HR	OPREZ: Nemojte zamijeniti regulatore motora onima iz godine modela 2009
+375806	hu_HU	VIGYÁZAT: Ne csináljon a 2009es modellévtől keresztcserét a motorvezérlőkkel
+375806	it_IT	ATTENZIONE: Non scambiare i controller del motore dall'anno di produzione 2009
+375806	ja_JP	注意：2009年式以降のエンジンコントローラを交換してはいけません。
+375806	ko_KR	주의: 2009년 연식부터 엔진 컨트롤러를 바꾸면 안 됩니다.
+375806	nl_NL	WAARSCHUWING: motorstuurapparaten van modeljaar 2009 niet uitwisselen
+375806	no_NO	FORSIKTIG: Motorkontrollere fra modellår 2009 må ikke forbyttes.
+375806	pl_PL	PRZESTROGA: Nie należy zamieniać kontrolerów silnika z roku modelowego 2009
+375806	pt_BR	CUIDADO: não troque os controladores do motor para o modelo ano 2009
+375806	pt_PT	CUIDADO: Não troque os controladores do motor do ano de modelo 2009
+375806	ro_RO	ATENŢIE: Nu schimbaţi unul cu altul controlerele motorului pentru anul modelar 2009
+375806	ru_RU	ОСТОРОЖНО: Не заменяйте блоки управления двигателями года модели 2009
+375806	sl_SI	POZOR: Ne zamenjajte krmilnikov motorja za tiste iz modelskega leta 2009.
+375806	sv_SE	OBSERVERA: Byt inte ut motorstyrenheter från MY 2009
+375806	th_TH	ข้อควรระวัง: อย่าเปลี่ยนตัวควบคุมเครื่องยนต์สำหรับรุ่นปี 2009
+375806	tr_TR	DİKKAT: Model yılı 2009dan sonra motor kontrol cihazlarını karşılıklı değiştirmeyin
+375806	zh_CN	小心：请勿将发动机控制器的年型2009混淆
+375806	zh_TW	注意事項：不要從車型年2009上換掉引擎控制器
+375807	bg_BG	Актуализация на софтуера, за да се коригира проблемът с белия екран на дисплея
+375807	cs_CZ	Aktualizace softwaru řešící problém se zobrazením bílé obrazovky
+375807	da_DK	Softwareopdatering for korrigering af problem med hvidt skærmdisplay
+375807	de_DE	Softwareupdate zur Korrektur des Problems weißer Bildschirm
+375807	el_GR	Αναβάθμιση λογισμικού για τη διόρθωση του προβλήματος λευκής οθόνης
+375807	en_GB	Software update to correct white screen display issue
+375807	es_ES	Actualización de software para corregir el problema de la pantalla en blanco.
+375807	fi_FI	Ohjelmiston päivitys valkoisen näytön ongelman korjaamiseksi
+375807	fr_FR	Mise à niveau de logiciel pour corriger le problème d'affichage d'écran blanc
+375807	hr_HR	Nadopuna softvera za ispravljanje problema prikaza bijelog zaslona
+375807	hu_HU	Szoftverfrissítés a fehérképernyő-probléma kijavítására
+375807	it_IT	Aggiornamento software per rimediare a problemi di schermata bianca
+375807	ja_JP	白い画面表示の問題を修正するためのソフトウェアアップデート
+375807	ko_KR	흰 색 화면 표시 문제를 해결해주는 소프트웨어 업데이트
+375807	nl_NL	Software-update om probleem met weergave van wit scherm op te lossen
+375807	no_NO	Programvareoppdatering for å korrigere problem med hvitt skjermdisplay.
+375807	pl_PL	Aktualizacja oprogramowania w celu naprawienia problemu z białym wyświetlaczem
+375807	pt_BR	Atualização de software para corrigir problema de exibição de tela branca
+375807	pt_PT	Actualização de Software para corrigir o problema do visor do ecrã branco
+375807	ro_RO	Actualizare de software pentru a corecta problema afişării ecranului alb
+375807	ru_RU	Обновление программного обеспечения для решения проблемы дисплея с белым экраном
+375807	sl_SI	Posodobitev programske opreme za odpravitev težave s prikazom belega zaslona.
+375807	sv_SE	Programvaruuppdatering för att åtgärda problemet med vit skärmbild
+375807	th_TH	การอัพเดตซอฟท์แวร์เพื่อแก้ไขกรณีที่หน้าจอแสดงเป็นสีขาว
+375807	tr_TR	Beyaz ekran görüntü hususunu düzeltmek için yazılım güncellemesi
+375807	zh_CN	软件升级以便解决白屏幕显示问题
+375807	zh_TW	軟體昇級更新可糾正白色顯示幕顯示問題
+375808	bg_BG	Подобрение в пътните знаци на LED. Проверка на приемливостта на пътните знаци за излизане и за минимална скорост. Класификация по пътните знаци за ограничение на скоростта в страната.
+375808	cs_CZ	Úprava značek LED. Kontrola realizovatelnosti u značek výjezdu a značek minimální rychlosti. Klasifikace podle národních značek pro omezení rychlosti
+375808	da_DK	Forbedring af LED-skilte. Plausibilitetskontrol på frakørselsskilte og skilte om minimumhastighed. Klassificering af skilte med nationale hastighedsbegrænsninger
+375808	de_DE	Verbesserung an LED Schildern. Plausibilitätsprüfung an Ausfahrt- und Mindestgeschwindigkeitsschildern. Klassifizierung auf national gültige Schilder zur Geschwindigkeitsbegrenzung
+375808	el_GR	Βελτίωση στα σήματα LED. Έλεγχος εγκυρότητας στα σήματα εξόδου και στα σήματα ελάχιστης ταχύτητας. Κατηγοριοποίηση στα κρατικά σήματα ορίων ταχύτητας
+375808	en_GB	Improvement on LED signs. Plausibility check on exit signs and minimum speed signs. Classification on National Speed Limit signs
+375808	es_ES	Mejora relacionada con las señales LED. Comprobación de verosimilitud en señales de salida y señales de velocidad mínima. Clasificación según señales de límites de velocidad nacionales.
+375808	fi_FI	Parannus LED-merkkeihin. Poistumistie- ja miniminopeusmerkkien uskottavuustarkistus. Luokittelu maakohtaisten nopeusrajoitusmerkkien mukaisesti
+375808	fr_FR	Amélioration de la reconnaissance des panneaux LED. Vérification de plausibilité sur les panneaux de sortie et les panneaux de vitesse minimale. Classification sur les panneaux de limite de vitesse nationale
+375808	hr_HR	Poboljšanje LED oznaka. Provjera prihvatljivosti na oznakama za izlaz i oznakama za minimalnu brzinu. Znakovi za klasifikaciju prema nacionalnom ograničenju brzine
+375808	hu_HU	Fejlesztések a LED táblákon. Kijárati jelek és minimális sebességre vonatkozó táblák hihetőségi ellenőrzése. Besorolás az országos sebességhatár-jelző táblákra
+375808	it_IT	Miglioramento riconoscimento segnali LED. Controllo di plausibilità su segnali di uscita e segnali di velocità minima. Classifica su segnali di limite velocità nazionale
+375808	ja_JP	LED標識の改善。出口標識と最低速度標識の妥当性チェック。法定速度制限標識の分類
+375808	ko_KR	LED 표지 개선. 출구 표지 및 최소 속도 표지에 대한 타당성 확인. 국가 제한 속도 표지 분류
+375808	nl_NL	Verbetering van LED-tekens. Waarschijnlijkheidscontrole afritborden en minimumsnelheidsborden. Rangschikking op landelijke maximumsnelheidsborden
+375808	no_NO	Forbedring for LED-skilt. Sannsynlighetskontroll for avkjøringsskilt og skilt for minste hastighet. Klassifisering for nasjonale skilt med hastighetsgrenser.
+375808	pl_PL	Usprawnienie w zakresie znaków LED. Kontrola wiarygotności znaków wyjazdu i minimalnej prędkości. Klasyfikacja krajowych znaków ograniczenia prędkości.
+375808	pt_BR	Melhoria nos sinais de LED. Verificação de plausibilidade dos sinais de saída e sinais de velocidade mínima. Classificação dos sinais de limite de velocidade nacionais
+375808	pt_PT	Melhoria nos sinais LED. Verificação de plausibilidade nos sinais de saída e nos sinais de velocidade mínima. Classificação sobre sinais de Limite de Velocidade Nacionais
+375808	ro_RO	Îmbunătăţire la indicatoarele cu LED. Posibilă verificare a indicatoarelor rutiere de direcţie şi a indicatoarelor de viteză minimă. Clasificare în indicatoarele de limitare a vitezei la nivel naţional
+375808	ru_RU	Усовершенствование по знакам LED. Проверка достоверности по знакам выхода и минимальной скорости. Классификация по знакам национального ограничения скорости
+375808	sl_SI	Izboljšanje na prometnih znakih LED. Preverjanje plavzibilnosti na znakih za izvoze in znakih minimalne hitrosti. Klasifikacija na prometnih znakih za nacionalne omejitve hitrosti.
+375808	sv_SE	Förbättring av LED-skyltar. Rimlighetskontroll på avfartsskyltar och minimihastighetsskyltar. Klassificering av skyltar för nationella hastighetsbegränsningar
+375808	th_TH	การปรับปรุงเครื่องหมายจราจร LED การตรวจสอบความสมเหตุสมผลของเครื่องหมายจราจรที่มีอยู่และเครื่องหมายจราจรจำกัดความเร็วต่ำสุด การจัดประเภทเครื่องหมายจราจรจำกัดความเร็วของแต่ละประเทศ
+375808	tr_TR	LED işaretlerinde iyileştirme. Çıkış ve minimum hız sinyallerinde uyumluluk kontrolu. Ulusal Hız Sınırı işaretlerinde sınıflandırma
+375808	zh_CN	改进LED信号。检查现有信号和最低速信号的合理性。国家限速信号分类。
+375808	zh_TW	對於LED訊號的改進。在出口訊號上以及最低速度訊號上的兼容性檢查。在“國家速度限制”訊號上的分級
+375809	bg_BG	Подобрение в пътните знаци на LED. Проверка на приемливостта на пътните знаци за излизане и за минимална скорост. Край на липсата на застъпване на знака с жълт фон
+375809	cs_CZ	Úprava značek LED. Kontrola realizovatelnosti u značek výjezdu a značek minimální rychlosti. Konec zákazu předjíždění se žlutým pozadím
+375809	da_DK	Forbedring af LED-skilte. Plausibilitetskontrol på frakørselsskilte og skilte om minimumhastighed. Overhalingsforbud ophører med gul baggrund
+375809	de_DE	Verbesserung an LED Schildern. Plausibilitätsprüfung an Ausfahrt- und Mindestgeschwindigkeitsschildern. Ende von Überholverbot mit gelbem Hintergrund
+375809	el_GR	Βελτίωση στα σήματα LED. Έλεγχος εγκυρότητας στα σήματα εξόδου και στα σήματα ελάχιστης ταχύτητας. Τέλος της μη προσπέρασης με κίτρινο φόντο
+375809	en_GB	Improvement on LED signs. Plausibility check on exit signs and minimum speed signs. End of no overtaking with yellow background
+375809	es_ES	Mejora relacionada con las señales LED. Comprobación de verosimilitud en señales de salida y señales de velocidad mínima. Fin de prohibido adelantar con fondo amarillos.
+375809	fi_FI	Parannus LED-merkkeihin. Poistumistie- ja miniminopeusmerkkien uskottavuustarkistus. Ohituskielto päättyy -merkki keltaisella taustalla
+375809	fr_FR	Amélioration de la reconnaissance des panneaux LED. Vérification de plausibilité sur les panneaux de sortie et les panneaux de vitesse minimale. Fin d'interdiction de dépassement avec fond jaune
+375809	hr_HR	Poboljšanje LED oznaka. Provjera prihvatljivosti na oznakama za izlaz i oznakama za minimalnu brzinu. Kraj zabrane pretjecanja sa žutom pozadinom
+375809	hu_HU	Fejlesztések a LED táblákon. Kijárati jelek és minimális sebességre vonatkozó táblák hihetőségi ellenőrzése. Sárga hátterű 'Előzni tilos' feloldótábla
+375809	it_IT	Miglioramento riconoscimento segnali LED. Controllo di plausibilità su segnali di uscita e segnali di velocità minima. Fine del divieto di sorpasso con sfondo giallo
+375809	ja_JP	LED標識の認識を改善。出口標識と最低速度標識の妥当性チェック。追い越し禁止区間の終了（黄色いバックグラウンド）
+375809	ko_KR	LED 표지 개선. 출구 표지 및 최소 속도 표지에 대한 타당성 확인. 노란색 배경으로 추월 금지 끝부분 표시
+375809	nl_NL	Verbetering van LED-tekens. Waarschijnlijkheidscontrole bij afritborden en minimumsnelheidsborden. Einde inhaalverbod met gele achtergrond
+375809	no_NO	Forbedring for LED-skilt. Sannsynlighetskontroll for avkjøringsskilt og skilt for minste hastighet. Slutt på forbikjøringsforbud med gul bakgrunn.
+375809	pl_PL	Usprawnienie w zakresie znaków LED. Kontrola wiarygotności znaków wyjazdu i minimalnej prędkości. Zakończenie zakazu wyprzedzania z żółtym tłem
+375809	pt_BR	Melhoria nos sinais de LED. Verificação de plausibilidade dos sinais de saída e sinais de velocidade mínima. Término de falta de ultrapassagem com fundo amarelo.
+375809	pt_PT	Melhoria nos sinais LED. Verificação de plausibilidade nos sinais de saída e nos sinais de velocidade mínima. Fim de não ultrpassagem com fundo amarelo
+375809	ro_RO	Îmbunătăţire la indicatoarele cu LED. Posibilă verificare a indicatoarelor rutiere de direcţie şi a indicatoarelor de viteză minimă. Terminarea restricţiei de depăşire pe fundal galben
+375809	ru_RU	Усовершенствование по знакам LED. Проверка достоверности по знакам выхода и минимальной скорости. Окончание запрета на обгон на желтом фоне
+375809	sl_SI	Izboljšanje na prometnih znakih LED. Preverjanje plavzibilnosti na znakih za izvoze in znakih minimalne hitrosti. Konec prepovedi prehitevanja z rumenim ozadjem.
+375809	sv_SE	Förbättring av LED-skyltar. Rimlighetskontroll på avfartsskyltar och minimihastighetsskyltar. Slut på omkörning förbjuden med gul bakgrund
+375809	th_TH	การปรับปรุงเครื่องหมายจราจร LED การตรวจสอบความสมเหตุสมผลของเครื่องหมายจราจรที่มีอยู่และเครื่องหมายจราจรจำกัดความเร็วต่ำสุด การสิ้นสุดการแซงโดยมีพื้นหลังสีเหลือง
+375809	tr_TR	LED işaretlerinde iyileştirme. Çıkış ve minimum hız sinyallerinde uyumluluk kontrolu. Sarı fonlu araç sollama yasağının sonu
+375809	zh_CN	改进LED信号。检查现有信号和最低速信号的合理性。黄背景不能超车结束
+375809	zh_TW	對於LED訊號的改進。在出口訊號上以及最低速度訊號上的兼容性檢查。黃色背景的禁止超車段結束
+375810	bg_BG	Подобрение в пътните знаци на LED. Проверка на приемливостта на пътните знаци за излизане и за минимална скорост.
+375810	cs_CZ	Úprava značek LED. Kontrola realizovatelnosti u značek výjezdu a značek minimální rychlosti.
+375810	da_DK	Forbedring af LED-skilte. Plausibilitetskontrol på frakørselsskilte og skilte om minimumhastighed.
+375810	de_DE	Verbesserung an LED Schildern. Plausibilitätsprüfung an Ausfahrt- und Mindestgeschwindigkeitsschildern.
+375810	el_GR	Βελτίωση στα σήματα LED. Έλεγχος εγκυρότητας στα σήματα εξόδου και στα σήματα ελάχιστης ταχύτητας.
+375810	en_GB	Improvement on LED signs. Plausibility check on exit signs and minimum speed signs.
+375810	es_ES	Mejora relacionada con las señales LED. Comprobación de verosimilitud en señales de salida y señales de velocidad mínima.
+375810	fi_FI	Parannus LED-merkkeihin. Poistumistie- ja miniminopeusmerkkien uskottavuustarkistus.
+375810	fr_FR	Amélioration de la reconnaissance des panneaux LED. Vérification de plausibilité sur les panneaux de sortie et les panneaux de vitesse minimale.
+375810	hr_HR	Poboljšanje LED oznaka. Provjera prihvatljivosti na oznakama za izlaz i oznakama za minimalnu brzinu.
+375810	hu_HU	]Fejlesztések a LED táblákon. Kijárati jelek és minimális sebességre vonatkozó táblák hihetőségi ellenőrzése.
+375810	it_IT	Miglioramento riconoscimento segnali LED. Controllo di plausibilità su segnali di uscita e segnali di velocità minima.
+375810	ja_JP	LED標識の改善。出口標識と最低速度標識の妥当性チェック。
+375810	ko_KR	LED 표지 개선. 출구 표지 및 최소 속도 표지에 대한 타당성 확인
+375810	nl_NL	Verbetering van LED-tekens. Waarschijnlijkheidscontrole bij afritborden en minimumsnelheidsborden.
+375810	no_NO	Forbedring for LED-skilt. Sannsynlighetskontroll for avkjøringsskilt og skilt for minste hastighet.
+375810	pl_PL	Usprawnienie w zakresie znaków LED. Kontrola wiarygotności znaków wyjazdu i minimalnej prędkości.
+375810	pt_BR	Melhoria nos sinais de LED. Verificação de plausibilidade dos sinais de saída e sinais de velocidade mínima.
+375810	pt_PT	Melhoria nos sinais LED. Verificação de plausibilidade nos sinais de saída e nos sinais de velocidade mínima.
+375810	ro_RO	Îmbunătăţire la indicatoarele cu LED. Posibilă verificare a indicatoarelor rutiere de direcţie şi a indicatoarelor de viteză minimă.
+375810	ru_RU	Усовершенствование по знакам LED. Проверка достоверности по знакам выхода и минимальной скорости.
+375810	sl_SI	Izboljšanje na prometnih znakih LED. Preverjanje plavzibilnosti na znakih za izvoze in znakih minimalne hitrosti.
+375810	sv_SE	Förbättring av LED-skyltar. Rimlighetskontroll på avfartsskyltar och minimihastighetsskyltar.
+375810	th_TH	การปรับปรุงเครื่องหมายจราจร LED การตรวจสอบความสมเหตุสมผลของเครื่องหมายจราจรที่มีอยู่และเครื่องหมายจราจรจำกัดความเร็วต่ำสุด
+375810	tr_TR	LED işaretlerinde iyileştirme. Çıkış ve minimum hız sinyallerinde uyumluluk kontrolu.
+375810	zh_CN	改进LED信号。检查现有信号和最低速信号的合理性。
+375810	zh_TW	對於LED訊號的改進。在出口訊號上以及最低速度訊號上的兼容性檢查。
+375811	bg_BG	Софтуерът съхранява позициите, за да избягва промяна на позицията на огледалата. В допълнение, огледалата се наклоняват от страната на пътника при вкарване на задна предавка, само ако накланянето на огледалата е активирано в менюто.
+375811	cs_CZ	Polohy jsou ukládány do softwaru, aby se zabránilo posunutí polohy zrcátka. Dále se zrcátka na straně spolujezdce sklápějí pří zařazení zpětného chodu pouze v případě, že je sklápění zrcátka v nabídce aktivováno
+375811	da_DK	Softwaren gemmer positioner for at undgå krybning af spejlpositionen. Derudover vipper spejlene kun i passagersiden, når der sættes i bakgear, hvis spejlvipning er aktiveret i menuen
+375811	de_DE	Die Software speichert Positionen zur Vermeidung des Kriechens der Spiegelposition. Zusätzlich neigen sich die Spiegel an der Beifahrerseite nur wenn der Rückwärtsgang eingelegt wird während die Neigungsfunktion der Spiegel im Menü aktiviert ist.
+375811	el_GR	To λογισμικό αποθηκεύει θέσεις για την αποφυγή μετακίνησης της θέσης του καθρέπτη. Επιπλέον, οι καθρέπτες παίρνουν κλίση στην πλευρά συνοδηγού μόνο, όταν επιλεχθεί η όπισθεν, αν είναι ενεργοποιημένη η κλίση καθρεπτών στο μενού
+375811	en_GB	The software stores positions to avoid creeping of the mirror position. Additionally, the mirrors tilt on passenger side only when reverse gear is shifted if mirror tilt is activated in menu
+375811	es_ES	El software almacena las posiciones para evitar el desplazamiento de la posición del espejo. Además. los espejos sólo se inclinan en el lado del acompañante cuando se engrana la marcha atrás si está activada la opción “inclinación del espejo” en el menú.
+375811	fi_FI	Ohjelmisto tallentaa asennot peilin asennon liukumisen välttämiseksi. Lisäksi peili kallistuu matkustajan puolella vain peruutusvaihteen ollessa kytkettynä, jos peilin kallistus on aktivoituna valikossa.
+375811	fr_FR	Le logiciel mémorise la position du rétroviseur pour éviter qu'il ne se déplace trop lentement. En outre, le rétroviseur ne bascule côté passager que si la marche arrière est passée et si le pivotement du rétroviseur est activé dans le menu.
+375811	hr_HR	Softver pohranjuje položaje za izbjegavanje pogrešnog položaja zrcala. Osim toga, na suvozačevoj strani zrcala se nakreću samo kada se ukopča stupanj prijenosa za vožnju unatrag, a u izborniku je aktivirano nakretanje zrcala
+375811	hu_HU	A szoftver tárolja a pozíciókat, így elkerülhető a tükörpozíció elcsúszása. Az utasoldali tükrök csak hátramenetben hajlanak be, akkor, ha a tükörbehajlítást a menüben aktiválták
+375811	it_IT	Il software memorizza le posizioni per evitare spostamenti lenti degli specchietti. Inoltre, gli specchietti si inclinano sul lato passeggero solo in retromarcia se nel menu è attivata l'opzione di inclinazione
+375811	ja_JP	ミラー位置のクリープ（ずれ）を防止するため、ソフトウェアが各位置を保存。さらに、ミラーチルトがメニュー内でアクティブとなっている場合は、助手席側のミラーはリバースギアをシフトしたときのみチルトする。
+375811	ko_KR	소프트웨어는 미러 위치가 변형되지 않도록 위치를 저장합니다. 또한, 메뉴에서 미러 틸트 기능을 작동시킨 경우 후진 기어를 변속했을 때에 조수석 쪽만 미러 틸트 기능이 작동합니다.
+375811	nl_NL	De software slaat posities op om het kruipen van de spiegelpositie te voorkomen. Daarnaast kantelt de spiegel aan passagierszijde alleen bij het inschakelen van de achteruitversnelling wanneer de spiegelkanteling in het menu geactiveerd is
+375811	no_NO	Programvaren lagrer posisjoner for å unngå siging av speilposisjonen. Dessuten vippes speilene på passasjersiden kun når reversgiret er innkoblet, dersom speilvipping er aktivert i menyen.
+375811	pl_PL	Oprogramowanie zapisuje położenie, aby uniknąć przesuwania się lusterka. Ponadto lusterka pochylają się po stronie pasażera wyłącznie wtedy, gdy wybrany jest wsteczny bieg, jeśli w menu włączone jest pochylanie lusterka.
+375811	pt_BR	O software armazena posições para evitar o desvio gradual da posição do espelho. Além disso, os espelhos oscilam do lado do passageiro somente quando a marcha à ré é engatada e se a oscilação do espelho estiver ativada no menu
+375811	pt_PT	O software armazena posições para evitar o movimento da posição do espelho. Adicionalmente, os espelhos inclinam-se no lado do passageiro apenas quando é engatada a marcha atrás e a inclinação do espelho estiver activada no menu.
+375811	ro_RO	Software-ul stochează poziţiile pentru a evita pierderea poziţiei oglinzii. În plus, oglinzile se rabatează pe partea pasagerului numai la cuplarea marşarierului dacă s-a activat rabatarea oglinzii în meniu
+375811	ru_RU	Программа запоминает положения во избежание ухода положения зеркала. В дополнение к этому зеркало на стороне пассажира наклоняется, только когда включается задняя передача, если в меню активизирован наклон зеркала.
+375811	sl_SI	Programska oprema shrani položaje, da prepreči spreminjanje položaja ogledala. Poleg tega se ogledalo na sovoznikovi strani nagiba, samo kadar je menjalnik v vzvratni prestavi in v meniju vklopite nagib.
+375811	sv_SE	Programvaran lagrar positioner för att undvika att spegelns läge ändras gradvis. Dessutom vinklas speglarna på passagerarsidan när backväxeln läggs i endast om vinkling av spegeln är aktiverad i menyn.
+375811	th_TH	ซอฟต์แวร์จะจัดเก็บข้อมูลตำแหน่ง เพื่อหลีกเลี่ยงไม่ให้ตำแหน่งกระจกเลื่อน นอกจากนี้ หากเปิดใช้งานการปรับเอียงกระจกในเมนู เมื่อเข้าเกียร์ถอยหลัง จะมีการปรับเอียงกระจกด้านผู้โดยสารที่ด้านเดียวเท่านั้น
+375811	tr_TR	Yazılım, ayna pozisyonunun kaymasını önlemek için, pozisyonları bellekte saklar. İlaveten, ayna eğimi menüde aktive edilmişse, aynalar geri vitese geçildiğinde sadece ön yolcu tarafında eğilirler.
+375811	zh_CN	该软件储存位置，防止后视镜位置蠕动。另外，只有当后视镜倾折在菜单中启用、排入倒档时，乘客侧后视镜才倾折
+375811	zh_TW	此軟體儲存這些位置，避免後視鏡位置的蠕動。此外，乘客側後視鏡的傾斜只有在換入倒檔而選單也啟用了後視鏡傾斜的時候才會作動。
+375812	bg_BG	Софтуерна актуализация за автоматично съхранение на позиция на седалката и накланяне на огледалата
+375812	cs_CZ	Aktualizace softwaru pro automatické uložení polohy sedadla a sklápění zrcátka
+375812	da_DK	Softwareopdatering for automatisk lagring af sædeposition og spejlvipning
+375812	de_DE	Softwareupdate für automatische Speicherung der Sitzposition und Neigung der Spiegel
+375812	el_GR	Αναβάθμιση λογισμικού για αυτόματη αποθήκευση θέσης καθίσματος και κλίσης καθρεπτών
+375812	en_GB	Software update for seat position autostore and mirror tilt
+375812	es_ES	Actualización de software para memorización automática de posición de asiento e inclinación del espejo
+375812	fi_FI	Ohjelmiston päivitys koskien istuimen asennon automaattitallennusta ja peilin kallistusta
+375812	fr_FR	Mise à jour logicielle pour la mémorisation automatique de la position des sièges et le pivotement du rétroviseur
+375812	hr_HR	Nadopuna softvera za samopohranjivanje položaja sjedala i nakretanje zrcala
+375812	hu_HU	Szoftverfrissítés az üléspozíció és tükördöntés automatikus mentéséhez
+375812	it_IT	Aggiornamento software per la memorizzazione automatica della posizione dei sedili e l'inclinazione degli specchietti
+375812	ja_JP	シート位置自動保存ならびにミラーチルト用の、ソフトウェアのアップデート。
+375812	ko_KR	시트 위치 자동저장 및 미러 틸트에 대한 소프트웨어 업데이트
+375812	nl_NL	Software-update voor automatische opslag van stoelpositie en spiegelkanteling
+375812	no_NO	Programvareoppdatering for autolagring av seteposisjon speilvipping
+375812	pl_PL	Aktualizacja oprogramowania dotycząca automatycznego zapisywania położenia siedzenia i pochylenia lusterka
+375812	pt_BR	Atualização de software para armazenamento automático da posição do assento e oscilação do espelho
+375812	pt_PT	Actualização de software para autoarmazenamento da posição do banco e da inclinação do espelho.
+375812	ro_RO	Actualizare de software pentru stocarea automată a poziţiei scaunului şi rabatarea oglinzii
+375812	ru_RU	Обновление программного обеспечения для автоматического запоминания положения сиденья и наклона зеркала
+375812	sl_SI	Posodobitev programske opreme za samodejno shranjevanje položaja sedeža in nagiba ogledala
+375812	sv_SE	Programvaruuppdatering för automatisk lagring av stolslägen och spegelvinkling
+375812	th_TH	การอัพเดตซอฟต์แวร์สำหรับระบบบันทึกตำแหน่งที่นั่งอัตโนมัติและการปรับเอียงกระจก
+375812	tr_TR	Koltuk pozisyonunun ve ayna eğiminin otomatik olarak bellekte saklanması için yazılım güncellenmesi
+375812	zh_CN	座椅位置自动储存和后视镜倾折软件更新
+375812	zh_TW	針對座椅位置自動儲存及後視鏡傾斜的軟體更新
+375813	bg_BG	UPA Заден (UD7) като аксесоар за Astra J HB5
+375813	cs_CZ	UPA vzadu (UD7) jako příslušenství pro Astra J HB5
+375813	da_DK	UPA Bag (UD7) som tilbehør til Astra J HB5
+375813	de_DE	UPA (UD7) hinten als Zubehör für Astra J HB5
+375813	el_GR	UPA Πίσω (UD7) ως αξεσουάρ για Astra J HB5
+375813	en_GB	UPA Rear (UD7) as accessory for Astra J HB5
+375813	es_ES	UPA - (UD7) trasero como accesorio para Astra J HB5
+375813	fi_FI	UPA Taka (UD7) lisävarusteena malliin Astra J HB5
+375813	fr_FR	UPA (UD7) arrière servant d'accessoire pour Astra J HB5
+375813	hr_HR	UPA Straga (UD7) kao pribor za Astra J HB5
+375813	hu_HU	UPA Hátsó (UD7) tartozékként a következőhöz: Astra J HB5
+375813	it_IT	UPA Posteriore (UD7) come accessorio per Astra J HB5
+375813	ja_JP	UPA リア (UD7) （Astra J HB5用アクセサリ）
+375813	ko_KR	Astra J HB5용 액세서리로서의 UPA 리어 (UD7)
+375813	nl_NL	UPA Achter (UD7) als accessoire voor Astra J HB5
+375813	no_NO	UPA bak (UD7) som tilbehør for Astra J HB5
+375813	pl_PL	UPA Tylne (UD7) jak element dodatkowy do Astra J HB5
+375813	pt_BR	UPA - (UD7) traseiro como acessório para Astra J HB5
+375813	pt_PT	UPA Traseiro (UD7) como acessório para Astra J HB5
+375813	ro_RO	UPA spate (UD7) ca accesoriu pentru Astra J HB5
+375813	ru_RU	UPA Задний (UD7) как вспомогательное оборудование для Astra J HB5
+375813	sl_SI	UPA Zadnji (UD7) kot dodatek za Astra J HB5
+375813	sv_SE	UPA Bakre (UD7) som tillbehör för Astra J HB5
+375813	th_TH	UPA ด้านหลัง (UD7) เป็นอุปกรณ์เสริมสำหรับ Astra J HB5
+375813	tr_TR	UPA Arka (UD7), Astra J HB5 için aksesuar olarak
+375813	zh_CN	UPA 后 (UD7) 作为附件用于 Astra J HB5
+375813	zh_TW	UPA 後部 (UD7) 作為配件用於 Astra J HB5
+375814	bg_BG	Софтуерно подобрение за вентилация на седалки
+375814	cs_CZ	Úprava softwaru pro odvětrání sedadla
+375814	da_DK	Softwareforbedring for sædeventilation
+375814	de_DE	Softwareverbesserung für Sitzbelüftung
+375814	el_GR	Βελτίωση λογισμικού για αερισμό καθίσματος
+375814	en_GB	Software improvement for seat ventilation
+375814	es_ES	Mejora del software para la ventilación del asiento
+375814	fi_FI	Istuintuuletuksen ohjelmiston parannus
+375814	fr_FR	Amélioration logicielle pour la ventilation des sièges
+375814	hr_HR	Poboljšanje softvera za provjetravanje sjedala
+375814	hu_HU	Szoftver továbbfejlesztése ülésszellőztetéshez
+375814	it_IT	Miglioramento software per ventilazione sedili
+375814	ja_JP	シートベンチレーション用ソフトウェアを改善
+375814	ko_KR	시트 환풍구에 대한 소프트웨어 개선
+375814	nl_NL	Softwareverbetering voor stoelventilatie
+375814	no_NO	Programvareforbedring for seteventilasjon
+375814	pl_PL	Usprawnienie oprogramowania wentylacji siedzenia
+375814	pt_BR	Melhoria de software para ventilação do banco
+375814	pt_PT	Melhoria do software para ventilação do banco
+375814	ro_RO	Îmbunătăţire software pentru ventilarea scaunului
+375814	ru_RU	Усовершенствование программного обеспечения для вентиляции сиденья
+375814	sl_SI	Izboljšava programske opreme za prezračevanje sedeža
+375814	sv_SE	Programvaruförbättring för sätesventilation
+375814	th_TH	การปรับปรุงซอฟต์แวร์สำหรับการระบายอากาศเบาะนั่ง
+375814	tr_TR	Koltuk havalandırması için yazılımın iyileştirilmesi
+375814	zh_CN	座椅通风软件改进
+375814	zh_TW	針對座椅通風的軟體改進
+375815	bg_BG	Моля, извършете след подготовката на сменения контролен модул нормално програмиране на радиото.
+375815	cs_CZ	Po přípravě prohozeného řídicího modulu proveďte běžné naprogramování rádia.
+375815	da_DK	Efter denne forberedelse af det udskiftede styremodul udføres en normal radioprogrammering.
+375815	de_DE	Bitte nach dieser Vorbereitung des ausgetauschten Steuergeräts eine normale Radioprogrammierung durchführen.
+375815	el_GR	Πραγματοποιήστε, μετά από αυτήν την προετοιμασία της μονάδας ελέγχου που αντικαταστάθηκε, κανονικό προγραμματισμό του ραδιοφώνου.
+375815	en_GB	Please perform after this preparation of the swapped control modul a normal Radio programming.
+375815	es_ES	Después de esta preparación del módulo de control, realice una programación normal de la radio.
+375815	fi_FI	Suorita tämän vaihdetun ohjausyksikön korjauksen jälkeen normaali radion ohjelmointi.
+375815	fr_FR	Effectuer une programmation radio normale après la préparation du module de commande échangé.
+375815	hr_HR	Nakon ove pripreme zamijenjenog upravljačkog modula, provedite normalno programiranje radija.
+375815	hu_HU	Kérjük, a kicserélt vezérlőmodul jelen előkészítése után hajtson végre normál rádióprogramozást.
+375815	it_IT	Dopo questa preparazione della centralina scambiata si prega di effettuare una normale programmazione Radio.
+375815	ja_JP	交換済コントロールモジュールの準備後、通常のラジオプログラミングを実行してください。
+375815	ko_KR	교체했던 제어 모듈을 준비한 후 정상적인 라디오 프로그래밍을 실시해 주십시오.
+375815	nl_NL	Voer na deze voorbereiding van de omgewisselde regelmodule een normale radioprogrammering uit.
+375815	no_NO	Vennligst gjennomfør en normal radioprogrammering etter denne klargjøringen av den utskiftede kontrollmodulen.
+375815	pl_PL	Wykonać po tym przygotowaniu przełożonego modułu sterującego normalne programowanie radia.
+375815	pt_BR	Execute, depois desta preparação do módulo de controle trocado, uma programação normal do rádio.
+375815	pt_PT	Por favor, após esta preparação do módulo de controlo trocado, efectue uma programação do Rádio normal.
+375815	ro_RO	Efectuaţi o programare normală a radioului după această pregătire a modulului de comandă comutată.
+375815	ru_RU	После этой подготовки переставленного модуля управления необходимо выполнить обычное программирование радиосистемы.
+375815	sl_SI	Prosimo, da po pripravi zamenjane krmilne enote nastavite običajne programe na enoti radia.
+375815	sv_SE	Utför efter bytet av styrenhet en normal programmering av radion.
+375815	th_TH	โปรดดำเนินการหลังจากเตรียมมอดูลควบคุมสำหรับสลับการตั้งโปรแกรมวิทยุปกตินี้แล้ว
+375815	tr_TR	Bu değiştirilmiş kontrol modülü hazırlanmasını takiben normal bir radyo programlaması yapınız.
+375815	zh_CN	在完成此替换控制组件准备之后，请执行正常的无线电设定。
+375815	zh_TW	請在這個打包的控制模組的準備操作之後執行一次收音機程式設定。
+375816	bg_BG	Поправка на проблем с блокиране на радио/празен дисплей при възпроизвеждане на файлове с информация в ID3 таг над 80 bytes и настройка на корейски език.
+375816	cs_CZ	Řešení problému se zablokováním rádia/prázdným displejem při přehrávání souborů s tagem ID3 na 80 bytes při nastavení na korejštinu
+375816	da_DK	Afhjælpning radiolåsning/sort skærm ved afspilning af filer med ID3-tag-information over 80 bytes og ved indstilling på koreansk sprog.
+375816	de_DE	Problembehebung bei blockiertem Radio/leerem Display durch Abpielen von ID3 Tag-Dateien mit mehr als 80 bytes und gleichzeitiger Spracheinstellung Koreanisch.
+375816	el_GR	Αποκαταστήστε το πρόβλημα κλειδώματος ραδιοφώνου/κενής οθόνης με την αναπαραγωγή αρχείων με ετικέτα πληροφοριών ID3 80 bytes και όταν έχει ρυθμιστεί η Κορεατική γλώσσα.
+375816	en_GB	Fix Radio Lock-up/Blank Display issue with playing files with ID3 tag information over 80 bytes and when set to Korean Lanuguage.
+375816	es_ES	Solución al problema de bloqueo / pantalla en blanco de la radio cuando se reproducen archivos con información de etiquetas ID3 con más de 80 bytes y cuando se selecciona el idioma coreano.
+375816	fi_FI	Korjaa radion lukitun/tyhjän näytön ongelma toistamalla tiedostoja, joissa on ID3 tag -tiedot, yli 80 bytes, ja asetuksen ollessa korean kieli.
+375816	fr_FR	Résoudre le problème d'écran vide/de verrouillage de radio lors de la lecture de fichiers lorsque les informations d'étiquette ID3 dépassent 80 bytes et que vous avez sélectionné le coréen comme langue.
+375816	hr_HR	Popravite problem blokiranja radija/praznog zaslona s datotekama za reprodukciju s informacijom ID3 oznake preko 80 bytes i kada je podešeno na korejski jezik.
+375816	hu_HU	Rádió lefagyási/üres kijelzős probléma megszüntetése ID3 fájlonformációs (80 bytes) fájlok lejátszásakor, koreai nyelvbeállítással.
+375816	it_IT	Risolvere il problema d blocco radio/display vuoto utilizzando i file con ID3 informazioni su 80 bytes e quando impostato su lingua coreana.
+375816	ja_JP	ラジオの問題（ID3タグ付きのファイル演奏中に80 bytesに関する情報のディスプレイがロックアップする/表示が消えるという問題、韓国語設定のときに発生）のフィックス。
+375816	ko_KR	ID3 태그 정보가 있는 파일을 재생할 때, 80 bytes그리고 한국어로 설정했을 때 라디오 고정/검게 표시되는 디스플레이 문제를 해결합니다.
+375816	nl_NL	Oplossing voor probleem met radioblokkering/leeg display tijdens het afspelen van bestanden met ID3-tag-informatie over 80 bytes en wanneer ingesteld op Koreaanse taal.
+375816	no_NO	Reparer problem med radiolåsing/blank skjerm med ID3 etikettinformasjon over 80 bytes og når den er innstilt på koreansk språk.
+375816	pl_PL	Naprawia problem zablokowanego/pustego wyświetlacza przy odtwarzaniu plików z tagami ID3 przez 80 bytes i przy wybraniu języka koreańskiego.
+375816	pt_BR	Reparo de problema de exibição em branco/travamento do rádio ao reproduzir arquivos com informações adicionais ID3 no 80 bytes e ao definir o idioma coreano.
+375816	pt_PT	Resolva o problema de Visor do Rádio Bloqueado/em Branco com os ficheiros em reprodução com informação da etiqueta ID3 sobre 80 bytes e quando definidos para o idioma coreano.
+375816	ro_RO	Remediaţi blocarea radioului/Problema afişajului gol redând fişiere cu eticheta informativă ID3 pentru 80 bytes atunci când este setat pentru limba coreeană.
+375816	ru_RU	Устранение проблемы блокировки/черного экрана радиосистемы при проигрывании файлов с информацией тега ID3 свыше 80 bytes при выбранном корейском языке.
+375816	sl_SI	Težavo zamrznitve/praznega zaslona radia odpravite s predvajanjem datotek z oznakami ID3 80 bytes in ko je nastavljeni jezik korejščina.
+375816	sv_SE	Åtgärda problemet med låsning av radion/tom display vid spelning av filer med ID3-taggsinformation över 80 bytes vid inställning på koreanska.
+375816	th_TH	แก้ไขกรณีส่วนแสดงผลของวิทยุล็อกค้าง/ว่างเปล่าเมื่อเล่นไฟล์ที่มีข้อมูลแท็ก ID3 ที่มีขนาดสูงกว่า 80 bytes และเมื่อตั้งค่าเป็นภาษาเกาหลี
+375816	tr_TR	Radyo Kilitlenmesi/Boş Ekran hususunu ID3 tag bilgileri içeren dosyaları 80 bytes oynayarak ve Korece'ye ayarlanınca düzeltin.
+375816	zh_CN	解决了Radio Lock-up/Blank Display问题，即播放带ID3标签信息结束80 bytes文件和当设定至朝鲜语时。
+375816	zh_TW	播放帶有ID3標籤資訊 80 bytes 的文檔，並在設定到韓國語言時，以解決收音機的鎖定/空白顯示問題。
+375817	bg_BG	Софтуерът съхранява позициите, за да избягва промяна на позицията на огледалата. И двете огледала ще се накланят при задна скорост.
+375817	cs_CZ	Polohy jsou ukládány do softwaru, aby se zabránilo posunutí polohy zrcátka. Při zařazení zpětného chodu se obě zrcátka sklopí.
+375817	da_DK	Softwaren gemmer positioner for at undgå krybning af spejlpositionen. Begge spejle bliver vippet i bakgear.
+375817	de_DE	Die Software speichert Positionen zur Vermeidung des Kriechens der Spiegelposition. Im Rückwärtsgang werden beide Spiegel geneigt.
+375817	el_GR	To λογισμικό αποθηκεύει θέσεις για την αποφυγή μετακίνησης της θέσης του καθρέπτη. Και οι δύο καθρέπτες έχουν κλίση στην όπισθεν.
+375817	en_GB	The software stores positions to avoid creeping of the mirror position. Both mirrors will be tilted in reverse gear.
+375817	es_ES	El software almacena las posiciones para evitar el desplazamiento de la posición del espejo. Ambos retrovisores se inclinarán al engranar la marcha atrás.
+375817	fi_FI	Ohjelmisto tallentaa asennot peilin asennon liukumisen välttämiseksi. Molemmat peilit kääntyvät peruutusvaihdetta käytettäessä.
+375817	fr_FR	Le logiciel mémorise la position du rétroviseur pour éviter qu'il ne se déplace trop lentement. Les deux rétroviseurs pivotent si vous roulez en marche arrière.
+375817	hr_HR	Softver pohranjuje položaje za izbjegavanje pogrešnog položaja zrcala. Oba zrcala će se nakrenuti u stupnju prijenosa za vožnju unatrag.
+375817	hu_HU	A szoftver tárolja a pozíciókat, így elkerülhető a tükörpozíció elcsúszása. Hátrameneti sebességfokozatban mindkét tükör behajtódik.
+375817	it_IT	Il software memorizza le posizioni per evitare spostamenti lenti degli specchietti. Entrambi gli specchietti verranno inclinati durante la retromarcia.
+375817	ja_JP	ミラー位置のクリープ（ずれ）を防止するため、ソフトウェアが各位置を保存。 リバースギアのときは、両方のミラーが下向きにチルトする。
+375817	ko_KR	소프트웨어는 미러 위치가 변형되지 않도록 위치를 저장합니다. 두 미러 모두 후진 기어 결합 시 기울어집니다.
+375817	nl_NL	De software slaat posities op om het kruipen van de spiegelpositie te voorkomen. Beide spiegels worden gekanteld in de achteruitversnelling.
+375817	no_NO	Programvaren lagrer posisjoner for å unngå siging av speilposisjonen. Begge speil vil bli dreiet i reversgir.
+375817	pl_PL	Oprogramowanie zapisuje położenie, aby uniknąć przesuwania się lusterka. Na biegu wstecznym obydwa lusterka będą odchylone.
+375817	pt_BR	O software armazena posições para evitar o desvio gradual da posição do espelho. Ambos os espelhos se inclinarão em marcha à ré.
+375817	pt_PT	O software armazena posições para evitar o movimento da posição do espelho. Ambos os retrovisores têm de ser inclinados em marcha atrás.
+375817	ro_RO	Software-ul stochează poziţiile pentru a evita pierderea poziţiei oglinzii. În marşarier se vor înclina ambele oglinzi.
+375817	ru_RU	Программа запоминает положения во избежание ухода положения зеркала. Оба зеркала наклоняются при включении заднего хода.
+375817	sl_SI	Programska oprema shrani položaje, da prepreči spreminjanje položaja ogledala. V vzvratni prestavi se nagneta obe ogledali.
+375817	sv_SE	Programvaran lagrar positioner för att undvika att spegelns läge ändras gradvis. Båda speglarna lutas när backväxeln läggs i.
+375817	th_TH	ซอฟต์แวร์จะจัดเก็บข้อมูลตำแหน่ง เพื่อหลีกเลี่ยงไม่ให้ตำแหน่งกระจกเลื่อน นอกจากนี้ หากเปิดใช้งานการปรับเอียงกระจกในเมนู เมื่อเข้าเกียร์ถอยหลัง จะมีการปรับเอียงกระจกด้านผู้โดยสารที่ด้านเดียวเท่านั้น กระจกทั้งสองจะเอียงเมื่อเข้าเกียร์ถอยหลัง
+375817	tr_TR	Yazılım, ayna pozisyonunun kaymasını önlemek için, pozisyonları bellekte saklar. Her iki dikiz aynası geri viteste eğilecektir.
+375817	zh_CN	该软件储存位置，防止后视镜位置蠕动。 在倒档时两边后视镜将折收。
+375817	zh_TW	此軟體儲存這些位置，避免後視鏡位置的蠕動。 兩後視鏡都要在倒檔時傾斜
+375818	bg_BG	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	cs_CZ	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	da_DK	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	de_DE	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	el_GR	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	en_GB	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	es_ES	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	fi_FI	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	fr_FR	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	hr_HR	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	hu_HU	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	it_IT	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	ja_JP	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	ko_KR	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	nl_NL	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	no_NO	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	pl_PL	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	pt_BR	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	pt_PT	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	ro_RO	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	ru_RU	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	sl_SI	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	sv_SE	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	th_TH	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	tr_TR	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	zh_CN	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375818	zh_TW	Due to the delay of GME 1.6T Calibration development the prior SW and cals are used. Acc. to E2 1196320
+375820	bg_BG	Подобрен шум от компресора
+375820	cs_CZ	Úprava hluku kompresoru
+375820	da_DK	Forbedret kompressorstøj
+375820	de_DE	Verbesserung Kompressorgeräusch
+375820	el_GR	Βελτίωση θορύβων συμπιεστή
+375820	en_GB	Improved compressor noise
+375820	es_ES	Mejorado el ruido del compresor
+375820	fi_FI	parannettu kompressorin melu
+375820	fr_FR	Réduction du bruit de compresseur
+375820	hr_HR	Smanjena buka kompresora
+375820	hu_HU	Csökkentett kompresszorzaj
+375820	it_IT	Miglioramento del rumore del compressore
+375820	ja_JP	コンプレッサノイズの改善
+375820	ko_KR	컴프레서 소음 개선
+375820	nl_NL	Verbeterd compressorgeluid
+375820	no_NO	Forbedret kompressorstøy
+375820	pl_PL	Poprawienie hałasu sprężarki
+375820	pt_BR	Melhoria de ruído do compressor
+375820	pt_PT	Melhoria no ruído do compressor
+375820	ro_RO	Zgomot redus compresor
+375820	ru_RU	Снижение шума компрессора
+375820	sl_SI	Zmanjšan hrup kompresorja
+375820	sv_SE	Förbättrat kompressorljud
+375820	th_TH	มีการปรับปรุงเสียงของคอมเพรสเซอร์
+375820	tr_TR	İyileştirilmiş kompresör gürültüsü
+375820	zh_CN	改进了压缩机噪音
+375820	zh_TW	改進了壓縮機噪音問題
+375821	bg_BG	Не натискайте педала на спирачката по време на тази процедура!
+375821	cs_CZ	Nesešlapujte brzdový pedál během tohoto postupu!
+375821	da_DK	Tryk ikke på bremsepedalen under denne procedure!
+375821	de_DE	Das Bremspedal während dieses Verfahrens nicht drücken!
+375821	el_GR	Δεν πρέπει να πατήσετε το πεντάλ του φρένου κατά τη διαδικασία!
+375821	en_GB	Do not press brake pedal during procedure!
+375821	es_ES	¡No presione el pedal del freno durante el procedimiento!
+375821	fi_FI	Älä paina jarrupoljinta prosessin aikana!
+375821	fr_FR	N'appuyez pas sur la pédale de frein pendant cette procédure!
+375821	hr_HR	Nemojte pritiskati papučicu kočnice tijekom postupka!
+375821	hu_HU	Az eljárás közben ne nyomja a fékpedált!
+375821	it_IT	Non premere il pedale del freno durante la procedura!
+375821	ja_JP	手順実行中にﾌﾞﾚｰｷ ﾍﾟﾀﾞﾙを踏まないでください！
+375821	ko_KR	절차 진행 중에 브레이크 페달을 누르지 마십시오!
+375821	nl_NL	Trap tijdens procedure niet op rempedaal!
+375821	no_NO	Ikke trå på bremsepedalen under denne prosedyren!
+375821	pl_PL	Nie wolno wciskać pedału hamulca w trakcie procedury!
+375821	pt_BR	Não pressione o pedal de freio durante o procedimento!
+375821	pt_PT	Não pressione o pedal do travão durante o procedimento!
+375821	ro_RO	Nu apăsaţi pe pedala de frână în timpul procedurii!
+375821	ru_RU	Не нажимайте педаль тормоза во время процедуры!
+375821	sl_SI	Med postopkom ne pritisnite stopalke zavore!
+375821	sv_SE	Trampa inte på bromspedalen under detta förfarande!
+375821	th_TH	อย่าเหยียบแป้นเบรกในระหว่างดำเนินการ!
+375821	tr_TR	Prosedür esnasında fren pedalına basmayın!
+375821	zh_CN	本过程中请勿踩下制动踏板！
+375821	zh_TW	此過程中不要踩煞車踏板！
+375824	bg_BG	Деактивиране на диагноза за достоверност на температурата за избягване на погрешно задаване на FC след прилагане на нагревател на блок / допълнителен нагревател.
+375824	cs_CZ	Deaktivace diagnostiky tepelné hodnověrnosti, aby nedošlo k chybnému nastavení FC při použití blokového topení/nezávislého topení
+375824	da_DK	Deaktivering af termisk sandsynlighedsdiagnose for at undgå falsk FC indstilling, når blokvarmeapparat / ekstra varmeapparat anvendes
+375824	de_DE	Deaktivierung der thermischen Plausibilitätsdiagnose zur Vermeidung falscher FC Einstellung wenn Blockheizer / Zuheizer eingebaut wurde
+375824	el_GR	Απενεργοποίηση του διαγνωστικού ελέγχου εγκυρότητας θερμικών τιμών για να αποτραπεί η ψευδής FC ρύθμιση όταν έχει ενεργοποιηθεί ο θερμαντήρας μπλοκ / ανεξάρτητος θερμαντήρας
+375824	en_GB	Deactivation of thermal plausibility diagnose to avoid false FC setting when block heater / auxiliary heater had been applied
+375824	es_ES	Desactivación de la diagnosis de verosimilitud térmica para evitar códigos de avería (FC) erróneos cuando se aplica el calentador del bloque motor / calefactor auxiliar.
+375824	fi_FI	Lämmön kohtuullisuusdiagnoosin passivointi väärien FC asetusten välttämiseksi, kun lohkolämmitintä/lisälämmitintä on käytetty
+375824	fr_FR	Désactivation du diagnostic de plausibilité thermique pour éviter les faux réglages de FC lorsque le chauffe-bloc ou le chauffage auxiliaire a été appliqué.
+375824	hr_HR	Deaktiviranje dijagnoze termičke prihvatljivosti za izbjegavanje pogrešne FC postavke, kada je blok grijač / pomoćni grijač bio primijenjen
+375824	hu_HU	Termálvalószínűségi diagnózis kiiktatása, a hibás FC beállítás elkerülése érdekében, ha blokkfűtés/kiegészítő fűtés lett beszerelve
+375824	it_IT	Disattivazione diagnosi plausibilità termica per evitare errata impostazione FC in caso di applicazione di riscaldatore monoblocco/riscaldatore supplementare
+375824	ja_JP	FCの誤設定を避けるため、ブロックヒーター/補助ヒーターが使用されていたときは熱的妥当性の診断を解除。
+375824	ko_KR	블록 히터/보조 히터가 사용되었을 때 거짓 FC 설정을 방지하기 위해 열 신뢰성 진단 비활성화
+375824	nl_NL	Uitschakeling van thermische waarschijnlijkheidsdiagnose om verkeerde FC-instelling te vermijden wanneer blokverwarming/extra verwarming is toegepast.
+375824	no_NO	Deaktivering av termisk sannsynlighetsdiagnose for å unngå feil FC-innstilling når motorvarmer / tilleggsvarmer er aktiv
+375824	pl_PL	Dezaktywacja diagnostyki wiarygodności wskazań temperatury w celu zapobieżenia ustawieniu fałszywej wartości FC, gdy została włączona nagrzewnica blokowa / nagrzewnica dodatkowa
+375824	pt_BR	Desativação do diagnóstico de probabilidade térmica para evitar configuração falsa de FC depois de aplicar aquecedor do bloco/aquecedor auxiliar
+375824	pt_PT	Desactivação do diagnóstico da plausibilidade térmica para evitar definições FC falsas quando o aquecedor de calços/aquecedor auxiliar não forem aplicados
+375824	ro_RO	Dezactivarea diagnozei de plauzibilitate termică pentru a evita setarea falsă pentru FC când s-a aplicat radiatorul de încălzire în bloc/radiatorul de încălzire auxiliar
+375824	ru_RU	Деактивация диагностики температурного правдоподобия во избежание ложной установки FC, когда применялся нагреватель блока цилиндров / вспомогательный обогреватель
+375824	sl_SI	Izklop diagnoze termalne plavzibilnosti, da se ne prikaže napačen FC ob vklopu grelnika / dodatnega grelnika.
+375824	sv_SE	Inaktivering av diagnos av temperaturöverensstämmelse för att undvika att felaktig FC genereras när motorblocksvärmaren/extravärmaren användes
+375824	th_TH	การหยุดการทำงานของระบบตรวจหาข้อบกพร่องในส่วนที่เกี่ยวกับความสมเหตุสมผลของความร้อนเพื่อหลีกเลี่ยงการตั้งค่า FC ผิดพลาด เมื่อใช้ฮีตเตอร์เสื้อสูบ/ฮีตเตอร์เสริม
+375824	tr_TR	Blok ısıtıcı / ek ısıtıcı uygulandığında yanlış FC oluşmasını önlemek için ısıl uyumluluk diyagnozunun etkisizleştirilmesi
+375824	zh_CN	停用热拟真诊断以避免在应用机体加热器/辅助加热器时出现错误FC设定
+375824	zh_TW	在使用了引擎體加熱器 / 輔助加熱器時，關閉恆溫匹配性故障診斷以免虛假的FC設定。
+975300	bg_BG	Актуализация за калибрация
+975300	cs_CZ	Aktualizace pro kalibraci
+975300	da_DK	Opdatering til kalibrering
+975300	de_DE	Aktualisierung für Kalibrierung
+975300	el_GR	Ενημέρωση για καλιμπράρισμα
+975300	en_GB	Update for Calibaration
+975300	es_ES	Actualización para calibración
+975300	fi_FI	Kalibroinnin päivitys
+975300	fr_FR	Mise à jour pour étalonnage
+975300	hr_HR	Nadopuna za kalibriranje
+975300	hu_HU	Frissítés kalibráláshoz
+975300	it_IT	Aggiornamento per taratura
+975300	ja_JP	キャリブレーションのアップデート
+975300	ko_KR	보정 업데이트
+975300	nl_NL	Update voor kalibratie
+975300	no_NO	Oppdatering for kalibrering
+975300	pl_PL	Aktualizacja dotycząca kalibracji
+975300	pt_BR	Atualização para calibragem
+975300	pt_PT	Actualizar para Calibração
+975300	ro_RO	Actualizare pentru calibrare
+975300	ru_RU	Обновление для калибровки
+975300	sl_SI	Posodobitev za umerjanje
+975300	sv_SE	Uppdatering för kalibrering
+975300	th_TH	การอัพเดตสำหรับการปรับเทียบ
+975300	tr_TR	Kalibrasyon için güncelleme
+975300	zh_CN	校准的更新
+975300	zh_TW	校準更新
+975301	bg_BG	Подобрено прочистване на горивната релса, за да се избягва код на проблемз P2635 и заявката за MIL P069E от управляващия модул на шасито
+975301	cs_CZ	Upravené čištění rozdělovacího potrubí, aby řídicí modul podvozku nenastavil chybový kód P2635 a požadavek na MIL - P069E
+975301	da_DK	Forbedret brændstoffordelerrørsudluftning for at undgå fejlkode P2635 og MIL anmodningen P069E fra chassisstyreenheden.
+975301	de_DE	Verbesserung Spülung des Kraftstoffverteilerrohrs zum Vermeiden von Fehlercioe P2635 und der MIL Anforderung P069E vom Chassissteuergerät
+975301	el_GR	Βελτιωμένη εξαέρωση συλλέκτη καυσίμου για την αποφυγή κωδικού βλάβης P2635 και το αίτημα MIL P069E από τη μονάδα ελέγχου πλαισίου
+975301	en_GB	Improved fuel rail purge to avoid trouble code P2635 and the MIL request P069E from Chassis Control Modul
+975301	es_ES	Mejorada la purga del tubo de distribución del combustible para evitar el código de avería P2635 y la solicitud de MIL P069E del módulo de control del chasis
+975301	fi_FI	Parannettu polttoainekiskon poisto, jotta vältetään vikakoodi P2635 ja MIL-pyyntö P069E alustan ohjausyksiköltä
+975301	fr_FR	Amélioration de la purge de la rampe d'alimentation pour éviter le déclenchement du code défaut P2635 et la requête MIL P069E par le module de commande du châssis
+975301	hr_HR	Poboljšano pražnjenje razvodnika goriva, kako bi se izbjegao kod P2635 i MIL zahtjev P069E od upravljačkog modula šasije
+975301	hu_HU	Javított üzemanyag-nyomócső öblítés a P2635 hibakód és a MIL P069E kérelem elkerülésére az alvázvezérlő modulból
+975301	it_IT	Miglioramento dello spurgo del rail per evitare il codice P2635 e la richiesta MIL P069E dalla centralina della carrozzeria
+975301	ja_JP	トラブルコードP2635とMILによるシャシーコントロールモジュールからのP069Eリクエストを避けるためにフューエルレールパージが改善
+975301	ko_KR	고장 코드 P2635 및 섀시 제어 모듈에서 MIL 요청 P069E 방지를 위해 연료 레일 퍼지 개선
+975301	nl_NL	Verbeterde spoeling van de brandstofverdeelbuis om storingscode P2635 en MIL-verzoek P069E van de chassisregelmodule te vermijden
+975301	no_NO	Forbedret drivstoffgalleritømming for å unngå feilkode P2635 og MIL-forespørsel P069E fra karosserikontrollmodulen
+975301	pl_PL	Poprawione czyszczenie szyny paliwowej w celu uniknięcia kodu usterki P2635 i żądania MIL P069E z modułu sterowania podwozia.
+975301	pt_BR	Galeria de combustível melhorada para evitar o código de falha P2635 e a solicitação de MIL P069E do módulo de controle do chassi.
+975301	pt_PT	Melhoria na purga da calha de injecção de combustível para evitar o código de erro P2635 e o pedido MIL P069E no módulo de controlo do chassi
+975301	ro_RO	Purjare îmbunătăţită a conductei de combustibil pentru a evita codul de eroare P2635 şi solicitarea MIL P069E de la modulul de comandă a maşinii
+975301	ru_RU	Улучшение продувки топливной магистрали во избежание выдачи кода неисправности P2635 и команды MIL P069E от блока управления шасси
+975301	sl_SI	Izboljšan odtok voda za gorivo, da se ne prikaže koda napake P2635 na MIL ob zahtevi P069E krmilnega modula karoserije.
+975301	sv_SE	Förbättrad urluftning av bränslefördelningsröret för att undvika felkod P2635 och MIL-begäran P069E från chassistyrenheten
+975301	th_TH	มีการปรับปรุงการล้างรางน้ำมันเชื้อเพลิงเพื่อหลีกเลี่ยงไม่ให้เกิดรหัสปัญหา P2635 และ MIL ร้องขอ P069E จากมอดูลควบคุมแชสซี
+975301	tr_TR	Hata kodu P2635 ve Şasi Kontrol Modülünden MIL talebi P069E olmaması için iyileştirilmiş yakıt rayı tasfiyesi
+975301	zh_CN	改进了燃油轨净化，以避免故障代码P2635和来自底盘控制组件的MIL请求P069E
+975301	zh_TW	已改進燃油軌清理以避免故障代碼P2635而MIL要求來自底盤控制模組的P069E
+1041187	bg_BG	Алгоритъмът OAT е променен, за да реагира по-бързо на температурни промени
+1041187	cs_CZ	Algoritmus OAT se změnil, aby rychleji reagoval na změny teploty
+1041187	da_DK	OAT algoritmen er ændret for at få hurtigere respons ved temperaturændringer.
+1041187	de_DE	Der OAT Algorithmus wird geändert, um bei Temperaturänderungen eine raschere Reaktion zu erfahren
+1041187	el_GR	Ο αλγόριθμος OAT άλλαξε για να έχει ταχύτερη απόκριση όταν αλλάζει η θερμοκρασία
+1041187	en_GB	The OAT algorthm is changed to have a quicker responce when temp changes
+1041187	es_ES	El algoritmo OAT se ha cambiado para obtener una respuesta más rápida cuando cambie la temperatura
+1041187	fi_FI	OAT algoritmia on muutettu vasteen nopeuttamiseksi lämpötilan muuttuessa
+1041187	fr_FR	L'algorithme OAT a été modifié pour accélérer la réponse en cas de changement de température.
+1041187	hr_HR	OAT algoritam je promijenjen, kako bi se dobio brži odziv na promjene temperature
+1041187	hu_HU	Az OAT algoritmus módosult, így a hőmérséklet változásával a reakcióidő gyorsabb
+1041187	it_IT	L'algoritmo OAT viene modificato per avere una risposta più rapida alle variazioni della temperatura
+1041187	ja_JP	OATアルゴリズムが変更され、温度変更へのレスポンスが速くなった
+1041187	ko_KR	온도 변화 시 OAT 알고리즘이 변경되어 반응이 더욱 빨라진다.
+1041187	nl_NL	De OAT-algoritme wordt veranderd voor een snellere reactie op temperatuursveranderingen
+1041187	no_NO	OAT-algoritmen er endret for å få en raskere respons når temperaturen endres
+1041187	pl_PL	Zmieniono algorytm OAT w celu uzyskania szybszej reakcji na zmianę temperatury
+1041187	pt_BR	O algoritmo OAT foi alterado para proporcionar uma resposta mais rápida às mudanças de temperatura.
+1041187	pt_PT	O algoritmo OAT é alterado para responder mais rapidamente quando existirem alterações de temperatura
+1041187	ro_RO	Algoritmul OAT este modificat pentru a obţine un răspuns mai rapid la modificările de temperatură
+1041187	ru_RU	Изменен алгоритм OAT, чтобы обеспечить более быструю реакцию на изменение температуры
+1041187	sl_SI	Algoritem OAT je spremenjen, kar omogoča hitrejši odziv pri spremembi temperature.
+1041187	sv_SE	OAT-algoritmen har ändrats för att åstadkomma snabbare respons när temperaturen ändras
+1041187	th_TH	มีการเปลี่ยนแปลงอัลกอริธึม OAT เพื่อให้ได้รับการตอบสนองที่เร็วขึ้นเมื่ออุณหภูมิเปลี่ยนแปลงไป
+1041187	tr_TR	OAT algoritması, sıcaklık değişince daha hızlı bir yanıt alabilmek için değiştirildi.
+1041187	zh_CN	OAT算法改变即当温度变化时更快反应
+1041187	zh_TW	OAT算法做了改變以便在溫度改變時有更快反應
+1041188	bg_BG	Модификация на круиз контрол. Натиснете съединителя, за да стартирате двигателя.
+1041188	cs_CZ	Ãprava tempomatu. Pro nastartovÃ¡nÃ­ motoru seÅ¡lÃ¡pnÄte spojku.
+1041188	da_DK	Cruise control-modificering. Tryk pÃ¥ koblingen for at starte motoren.
+1041188	de_DE	Ãnderung des Geschwindigkeitsreglers. Kupplung betÃ¤tigen, um den Motor zu starten.
+1041188	el_GR	Τροποποίηση ρυθμιστή ταχύτητας κίνησης οχήματος. Πατήστε το συμπλέκτη για να εκκινήσετε τον κινητήρα.
+1041188	en_GB	Cruise control modification. Press clutch in order to start engine.
+1041188	es_ES	ModificaciÃ³n del regulador de velocidad. Pise el embrague para arrancar el motor.
+1041188	fi_FI	VakionopeussÃ¤Ã¤timen muunnos. Paina kytkintÃ¤ moottorin kÃ¤ynnistÃ¤miseksi.
+1041188	fr_FR	Modification du rÃ©gulateur de vitesse. Enfoncer l'embrayage de maniÃ¨re Ã  dÃ©marrer le moteur.
+1041188	hr_HR	Modifikacija tempomata. Za pokretanje motora, pritisnite spojku.
+1041188	hu_HU	SebessÃ©gszabÃ¡lyozÃ³ mÃ³dosÃ­tÃ¡s. A motor indÃ­tÃ¡sÃ¡hoz nyomja le a kuplungot.
+1041188	it_IT	Modifica del Cruise control. Premere la frizione per avviare il motore.
+1041188	ja_JP	クルーズ コントロールの変更。クラッチを踏み込んでエンジンをスタートする。
+1041188	ko_KR	정속 주행장치 개조. 클러치를 누르면 엔진이 시동됩니다.
+1041188	nl_NL	Cruise control-aanpassing. Druk de koppeling in om de motor te starten.
+1041188	no_NO	Endring av automatisk hastighetskontroll. Trykk pÃ¥ clutchen for Ã¥ starte motoren.
+1041188	pl_PL	Modyfikacja regulatora prÄdkoÅci pojazdu. Aby uruchomiÄ silnik, wcisnÄÄ sprzÄgÅo.
+1041188	pt_BR	ModificaÃ§Ã£o do Cruise Control. Pressione a embreagem para dar partida no motor.
+1041188	pt_PT	ModificaÃ§Ã£o do regulador da velocidade. Carregar no pedal da embraiagem para ligar o motor.
+1041188	ro_RO	Modificare pilot automat. ApÄsaÅ£i pe ambreiaj pentru a porni motorul.
+1041188	ru_RU	Модификация автоматического поддержания скорости. Выжмите сцепление, чтобы запустить двигатель.
+1041188	sl_SI	Sprememba regulatorja hitrosti. Pritisnite sklopko za zagon motorja.
+1041188	sv_SE	FarthÃ¥llarÃ¤ndring. Trampa ned kopplingen fÃ¶r att starta motorn.
+1041188	th_TH	การปรับปรุงตัวตั้งความเร็วคงที่ เหยียบคลัตช์เพื่อสตาร์ทเครื่องยนต์
+1041188	tr_TR	HÄ±z DÃ¼zenleyicisi modifikasyonu. Motoru Ã§alÄ±ÅtÄ±rmak iÃ§in debriyaja basÄ±n.
+1041188	zh_CN	恒速控制改进。压下离合器以便启动发动机。
+1041188	zh_TW	定速控制校正。踩離合器一邊起動引擎。
+1041189	bg_BG	промяна на SW за оправяне на проблем 'натиснете съединителя, за да стартирате',\\\\n
+1041189	cs_CZ	změna SW řešící problém 'sešlápnutí spojky k nastartování',\\\\n
+1041189	da_DK	SW skift for at fastlægge 'træd på kobling for at starte',\\\\n
+1041189	de_DE	SW Änderung zur Problembehebung 'Kupplung für Start herunterdrücken',\\\\n
+1041189	el_GR	Αλλαγή SW για αποκατάσταση του προβλήματος 'πατήστε το συμπλέκτη για την εκκίνηση',\\\\n
+1041189	en_GB	SW change to fix "press clutch to start" issue,\\n
+1041189	es_ES	Cambio del SW para solucionar el problema de 'accione el embrague para arrancar',\\\\n
+1041189	fi_FI	SW-muutos 'paina kytkintä käynnistääksesi' -kysymyksen ratkaisemiseksi,\\\\n
+1041189	fr_FR	SW modifier pour résoudre le problème d'«appuyer sur la pédale d'embrayage pour démarrer», \\\\n
+1041189	hr_HR	Izmjena SW za otklanjanje problema 'pritiskanja spojke za pokretanje',\\\\n
+1041189	hu_HU	SW módosítás a 'nyomja le a tengelykapcsolót az indításhoz' probléma javítására,\\\\n
+1041189	it_IT	SW modifica per risolvere il problema relativo a 'premere frizione per avviare,\\\\n
+1041189	ja_JP	「始動するにはクラッチを踏んでください」を解決するためのSW変更、\\\\n
+1041189	ko_KR	'시동시 클러치 누름' 문제를 해결하기 위해 SW 교체,₩n
+1041189	nl_NL	SW-wijziging om probleem 'koppeling indrukken om te starten' op te lossen,\\\\n
+1041189	no_NO	SW-endring for å behandle problem med 'trykk clutch for å starte',\\\\n
+1041189	pl_PL	zmiana SW w celu naprawienia problemu „naciskania sprzęgła w celu uruchomienia”,\\\\n
+1041189	pt_BR	Alteração de SW para resolver problema 'pressionar embreagem para partida',\\\\n
+1041189	pt_PT	Alteração de SW para resolver problema 'carregar no pedal da embraiagem para arrancar',\\\\n
+1041189	ro_RO	Modificare SW pentru a rezolva problema „apăsaţi ambreiajul pentru pornire”,\\\\n
+1041189	ru_RU	SW изменение для устранения проблемы 'нажать сцепление для пуска',\\\\n
+1041189	sl_SI	Sprememba SW za rešitev težave 'pritisnite sklopko za zagon',\\\\n
+1041189	sv_SE	SW-ändring för att åtgärda problemet 'trampa ned kopplingen för att starta',\\\\n
+1041189	th_TH	เปลี่ยนแปลง SW เพื่อแก้ไขกรณี 'เหยียบคลัตช์เพื่อสตาร์ท'\\\\n
+1041189	tr_TR	'start için debriyaja bas' konusunun düzeltilmesi için SW değişimi,\\\\n
+1041189	zh_CN	SW改变以便纠正“压下离合器启动”问题，\\\\n
+1041189	zh_TW	SW改變以解決「踩離合器以起動」問題，\\\\n
+1041191	bg_BG	Подобрена управляемост за намаляване на заклащане. Поправка на P0234 DTC в ECM
+1041191	cs_CZ	Úprava jízdních vlastností snižující problémy se škubáním. Řeší P0234 DTC uvnitř ECM
+1041191	da_DK	Forbedring Køreegenskaber for at reducere rykproblemer. Reparation af P0234 DTC inde i ECM
+1041191	de_DE	Verbesserung Betriebsverhalten zur Reduzierung von Ruckeln. Problembehebung P0234 DTC innen im ECM
+1041191	el_GR	Βελτίωση οδηγικής συμπεριφοράς για τη μείωση προβλημάτων σκορτσαρίσματος. Διορθωτική ενέργεια P0234 DTC εντός της ECM
+1041191	en_GB	Improvement Driveability to reduce Jerking issues. Fix of P0234 DTC inside the ECM
+1041191	es_ES	Mejora de la respuesta del motor para reducir problemas de tirones. Solución del código P0234 DTC dentro del ECM
+1041191	fi_FI	Parannettu ajettavuus nykivyysongelmien vähentämiseksi. Korjaus P0234 DTC ECM:ssä
+1041191	fr_FR	Amélioration de la motricité pour réduire les secousses. Correction du P0234 DTC dans l'ECM
+1041191	hr_HR	Poboljšana vozna svojstva radi smanjenja problema trzanja. Popravak P0234 DTC unutar ECM
+1041191	hu_HU	Vezethetőség javítása a rángatási problémák csökkentésére. P0234 DTC javítása az ECM-en belül
+1041191	it_IT	Miglioramento della guidabilità per ridurre problemi di movimento a strappi. Riparazione di P0234 DTC all'interno della ECM
+1041191	ja_JP	ジャーキングの低減により運転性を改善。P0234 DTCのフィックス（ECM内）
+1041191	ko_KR	덜컹거리는 문제를 줄여 주행성 개선. ECM 내부 P0234 DTC 수리
+1041191	nl_NL	Verbetering rijeigenschappen om problemen met schokken te verminderen. Oplossing voor P0234 DTC binnen de ECM
+1041191	no_NO	Forbedret kjørbarhet for å redusere problemer med rykking. Fiks for P0234 DTC inne i ECM
+1041191	pl_PL	Usprawnienie jazdy przez zmniejszenie problemów z szarpaniem. Poprawka P0234 DTC w module ECM
+1041191	pt_BR	Melhoria de dirigibilidade para reduzir problemas de solavancos. Correção de P0234 DTC dentro do ECM
+1041191	pt_PT	Melhoria da Condução para reduzir problemas de Vibração. Solução para P0234 DTC dentro do ECM
+1041191	ro_RO	Manevrabilitate îmbunătăţită pentru a reduce şocurile sau vibraţiile. Rezolvare pentru P0234 DTC din ECM
+1041191	ru_RU	Улучшение ходовых параметров для устранения проблемы рывков. Исправление P0234 DTC внутри ECM
+1041191	sl_SI	Izboljšana voznost za zmanjšanje cukanja. Popravek P0234 DTC znotraj ECM
+1041191	sv_SE	Förbättring av köregenskaperna för att minska problem med ryckig gång. Fix för P0234 DTC i ECM
+1041191	th_TH	การปรับปรุงประสิทธิภาพในการขับขี่เพื่อลดปัญหาเครื่องกระตุก การแก้ไข P0234 DTC ใน ECM
+1041191	tr_TR	Sarsılma sorunlarını azaltmak için Sürülebilirliğin İyileştirilmesi. ECM içinde P0234 DTC onarımı
+1041191	zh_CN	改进可驾驶性来降低急跳问题。修正ECM中的P0234 DTC
+1041191	zh_TW	改善驅動性以減少晃動問題。將P0234 DTC固定於ECM內
+1041192	bg_BG	Подобряване на скоростта на зацепване на задна предавка
+1041192	cs_CZ	Úprava otáček při řazení zpátečky
+1041192	da_DK	Forbedring af hastighed for bakgearstilkobling
+1041192	de_DE	Verbesserung Geschwindigkeit Einrücken Rückwärtsgang
+1041192	el_GR	Βελτίωση ταχύτητας σύμπλεξης όπισθεν
+1041192	en_GB	Improve speed of reverse engagement
+1041192	es_ES	Mejora de la velocidad de selección de la marcha atrás
+1041192	fi_FI	Parannettu peruutusvaihteen kytkeytymisnopeus
+1041192	fr_FR	Améliorer la vitesse de passage de marche arrière
+1041192	hr_HR	Povećana brzina ukapčanja stupnja prijenosa unatrag
+1041192	hu_HU	Hátrameneti fokozat kapcsolási sebességének javítása
+1041192	it_IT	Aumentare la velocità della retromarcia
+1041192	ja_JP	リバースギアに入れる速度の改善
+1041192	ko_KR	후진 기어 결합 속도 개선
+1041192	nl_NL	Verbeterde snelheid van achteruitinschakeling
+1041192	no_NO	Forbedre hastigheten ved aktivering av revers
+1041192	pl_PL	Poprawienie prędkości włączania wstecznego biegu
+1041192	pt_BR	Aumentar a velocidade de engate da marcha à ré
+1041192	pt_PT	Melhorar a velocidade do engate da marcha atrás
+1041192	ro_RO	Îmbunătăţire turaţie la cuplarea marşarierului
+1041192	ru_RU	Ускорение включения заднего хода
+1041192	sl_SI	Izboljšanje hitrosti ali vklop vzvratne prestave
+1041192	sv_SE	Förbättra hastigheten för inkoppling av backväxeln
+1041192	th_TH	เพิ่มความเร็วในการเข้าเกียร์ถอยหลัง
+1041192	tr_TR	Geri vitese geçme hızının iyileştirilmesi
+1041192	zh_CN	改进倒档速度
+1041192	zh_TW	改善倒檔掛入速度
+1041193	bg_BG	Подобрение на работата на 2. предавка
+1041193	cs_CZ	Úprava funkčnosti 2. převodového stupně
+1041193	da_DK	2. gear forbedring af ydelse
+1041193	de_DE	Betriebseigenschaften 2. Gang verbessert
+1041193	el_GR	Βελτίωση απόδοσης 2ης ταχύτητας
+1041193	en_GB	2. gear performance improvement
+1041193	es_ES	Mejora del rendimiento de la 2ª marcha
+1041193	fi_FI	2. vaihteen suorituskykyä parannettu
+1041193	fr_FR	Amélioration des performances de 2e vitesse
+1041193	hr_HR	2. poboljšanje rada opreme
+1041193	hu_HU	2. fokozat, teljesítmény-növelés
+1041193	it_IT	Miglioramento delle prestazioni della seconda marcia
+1041193	ja_JP	2. ギアパフォーマンスの改善
+1041193	ko_KR	2. 기어 성능 향상
+1041193	nl_NL	Prestatieverbetering 2e versnelling
+1041193	no_NO	2. gir forbedring av ytelse
+1041193	pl_PL	Poprawa działania 2. biegu
+1041193	pt_BR	Melhoria de desempenho da 2.ª marcha
+1041193	pt_PT	Melhoria de desempenho da 2.ª velocidade
+1041193	ro_RO	2. îmbunătăţire a performenţei cutiei de viteze
+1041193	ru_RU	Улучшение характеристик 2-й передачи
+1041193	sl_SI	Izboljšava delovanja 2. prestave
+1041193	sv_SE	Prestandaförbättring 2:ans växel
+1041193	th_TH	2. การปรับปรุงประสิทธิภาพของเกียร์
+1041193	tr_TR	2. vites performansının iyileştirilmesi
+1041193	zh_CN	2. 齿轮性能的改进
+1041193	zh_TW	2. 排檔性能改進
+1041194	bg_BG	Нова калибрация за подобрение на охлаждане на EGR
+1041194	cs_CZ	Nová kalibrace ke zlepšení chlazení EGR
+1041194	da_DK	Ny kalibrering til forbedring af EGR-afkøling
+1041194	de_DE	Neue Kalibrierung zur Verbesserung der EGR Kühlung
+1041194	el_GR	Νέα βαθμονόμηση για τη βελτίωση της ψύξης EGR
+1041194	en_GB	New Calibration to improve EGR cooling
+1041194	es_ES	Nueva calibración para mejorar la refrigeración de la EGR
+1041194	fi_FI	Uusi kalibrointi EGR-jäähdytyksen parantamiseksi
+1041194	fr_FR	Nouvel étalonnage pour améliorer le refroidissement du EGR
+1041194	hr_HR	Novo kalibriranje za poboljšanje hlađenja EGR
+1041194	hu_HU	Új kalibráció az EGR hűtésének javítására
+1041194	it_IT	Nuova taratura per migliorare il EGR raffreddamento
+1041194	ja_JP	EGRクーリングを改善するための新しいキャリブレーション
+1041194	ko_KR	EGR 냉각 성능 개선을 위한 새로운 보정
+1041194	nl_NL	Nieuwe ijking voor verbetering van de EGR-koeling
+1041194	no_NO	Ny kalibrering for å forbedre EGR-kjøling
+1041194	pl_PL	Nowa kalibracja w celu poprawienia chłodzenia EGR
+1041194	pt_BR	Nova calibragem para melhorar a EGR refrigeração
+1041194	pt_PT	Nova calibragem para melhorar o arrefecimento EGR
+1041194	ro_RO	Calibrarea nouă pentru a îmbunătăţi răcirea EGR
+1041194	ru_RU	Новая калибровка для улучшения охлаждения EGR
+1041194	sl_SI	Novo umerjanje za boljše hlajenje EGR.
+1041194	sv_SE	Ny kalibrering för att förbättra EGR-kylning
+1041194	th_TH	การปรับเทียบใหม่เพื่อปรับปรุงการหล่อเย็น EGR
+1041194	tr_TR	EGR soğutmasını iyileştirmek için yeni Kalibrasyon
+1041194	zh_CN	新校准改进EGR冷却
+1041194	zh_TW	新校準以便改進EGR冷卻
+1041195	bg_BG	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	cs_CZ	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	da_DK	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	de_DE	UHP kann mit der neuen Software aktualisiert werden, inklusive alle Modelljahr 2009 Fahrzeuge. Danach erfolgt die Sortierung des Telefonbuchs nach Nachnamen und die Lautstärke des Klingeltons ist reduziert. \\n\\nDie verzögerte Rufannahme (~ 5 Sek.) mit der UHP embedded (UPJ) wird mit diesem Update behoben.
+1041195	el_GR	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	en_GB	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	es_ES	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	fi_FI	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	fr_FR	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	hr_HR	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	hu_HU	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	it_IT	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	ja_JP	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	ko_KR	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	nl_NL	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	no_NO	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	pl_PL	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	pt_BR	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	pt_PT	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	ro_RO	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	ru_RU	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	sl_SI	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	sv_SE	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	th_TH	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	tr_TR	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	zh_CN	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041195	zh_TW	UHP can be updated with the new Software, including MY09 vehicles. Phone book sorting done by second name and ring tone volume is reduced.\\n\\nRefer UPJ (UHP embedded) 5 sec. delay of received calls is fixed with that SW Update also.
+1041196	bg_BG	Please note that Software-Update will take ~2 hours!
+1041196	cs_CZ	Please note that Software-Update will take ~2 hours!
+1041196	da_DK	Please note that Software-Update will take ~2 hours!
+1041196	de_DE	Das Software-Update dauert ungefähr 2 Stunden!
+1041196	el_GR	Please note that Software-Update will take ~2 hours!
+1041196	en_GB	Please note that Software-Update will take ~2 hours!
+1041196	es_ES	Please note that Software-Update will take ~2 hours!
+1041196	fi_FI	Please note that Software-Update will take ~2 hours!
+1041196	fr_FR	Please note that Software-Update will take ~2 hours!
+1041196	hr_HR	Please note that Software-Update will take ~2 hours!
+1041196	hu_HU	Please note that Software-Update will take ~2 hours!
+1041196	it_IT	Please note that Software-Update will take ~2 hours!
+1041196	ja_JP	Please note that Software-Update will take ~2 hours!
+1041196	ko_KR	Please note that Software-Update will take ~2 hours!
+1041196	nl_NL	Please note that Software-Update will take ~2 hours!
+1041196	no_NO	Please note that Software-Update will take ~2 hours!
+1041196	pl_PL	Please note that Software-Update will take ~2 hours!
+1041196	pt_BR	Please note that Software-Update will take ~2 hours!
+1041196	pt_PT	Please note that Software-Update will take ~2 hours!
+1041196	ro_RO	Please note that Software-Update will take ~2 hours!
+1041196	ru_RU	Please note that Software-Update will take ~2 hours!
+1041196	sl_SI	Please note that Software-Update will take ~2 hours!
+1041196	sv_SE	Please note that Software-Update will take ~2 hours!
+1041196	th_TH	Please note that Software-Update will take ~2 hours!
+1041196	tr_TR	Please note that Software-Update will take ~2 hours!
+1041196	zh_CN	Please note that Software-Update will take ~2 hours!
+1041196	zh_TW	Please note that Software-Update will take ~2 hours!
+1041197	bg_BG	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	cs_CZ	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	da_DK	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	de_DE	UHP kann mit der neuen Software aktualisiert werden, inklusive alle Modelljahr 2009 Fahrzeuge. \\n\\nDanach erfolgt die Sortierung des Telefonbuchs nach Nachnamen und die Lautstärke des Klingeltons ist reduziert.
+1041197	el_GR	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	en_GB	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	es_ES	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	fi_FI	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	fr_FR	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	hr_HR	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	hu_HU	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	it_IT	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	ja_JP	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	ko_KR	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	nl_NL	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	no_NO	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	pl_PL	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	pt_BR	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	pt_PT	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	ro_RO	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	ru_RU	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	sl_SI	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	sv_SE	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	th_TH	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	tr_TR	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	zh_CN	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041197	zh_TW	UHP can be updated with the new Software, including MY09 vehicles. \\n\\nPhone book sorting done by second name and ring tone volume is reduced.
+1041198	bg_BG	CO emission improvements
+1041198	cs_CZ	CO emission improvements
+1041198	da_DK	CO emission improvements
+1041198	de_DE	CO emission improvements
+1041198	el_GR	CO emission improvements
+1041198	en_GB	CO emission improvements
+1041198	es_ES	CO emission improvements
+1041198	fi_FI	CO emission improvements
+1041198	fr_FR	CO emission improvements
+1041198	hr_HR	CO emission improvements
+1041198	hu_HU	CO emission improvements
+1041198	it_IT	CO emission improvements
+1041198	ja_JP	CO emission improvements
+1041198	ko_KR	CO emission improvements
+1041198	nl_NL	CO emission improvements
+1041198	no_NO	CO emission improvements
+1041198	pl_PL	CO emission improvements
+1041198	pt_BR	CO emission improvements
+1041198	pt_PT	CO emission improvements
+1041198	ro_RO	CO emission improvements
+1041198	ru_RU	CO emission improvements
+1041198	sl_SI	CO emission improvements
+1041198	sv_SE	CO emission improvements
+1041198	th_TH	CO emission improvements
+1041198	tr_TR	CO emission improvements
+1041198	zh_CN	CO emission improvements
+1041198	zh_TW	CO emission improvements

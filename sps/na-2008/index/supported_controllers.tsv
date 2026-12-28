@@ -1,0 +1,1565 @@
+MODEL_YEAR	VIN3_MAKE	VIN4_LINE	VIN5_SERIES	VIN8_ENGINE	RPO	CONTROLLER	VCI
+1996	G	S	~	4		PCM/VCM | Powertrain/Vehicle Control Module	0
+1996	G	S	~	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+1996	G	T	~	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+1996	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	27125
+1996	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	27126
+1997	G	S	~	4		PCM/VCM | Powertrain/Vehicle Control Module	0
+1997	G	S	~	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+1997	G	T	~	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+1997	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	32171
+1997	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	32172
+1998	G	S	~	4		PCM/VCM | Powertrain/Vehicle Control Module	0
+1998	G	S	~	4		PIN | Read Immobilizer PIN (Europe)	184199
+1998	G	S	~	4		TBC | Truck Body Control Module	0
+1998	G	S	~	4		V.T.D. | Vehicle Theft Deterrent Learn	308169
+1998	G	S	~	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+1998	G	S	~	X		PIN | Read Immobilizer PIN (Europe)	184199
+1998	G	S	~	X		TBC | Truck Body Control Module	0
+1998	G	S	~	X		V.T.D. | Vehicle Theft Deterrent Learn	308167
+1998	G	T	~	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+1998	G	T	~	X		PIN | Read Immobilizer PIN (Europe)	184199
+1998	G	T	~	X		TBC | Truck Body Control Module	0
+1998	G	T	~	X		V.T.D. | Vehicle Theft Deterrent Learn	308167
+1998	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	65413
+1998	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	65414
+1998	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	65415
+1999	G	S	~	4		PCM/VCM | Powertrain/Vehicle Control Module	0
+1999	G	S	~	4		PIN | Read Immobilizer PIN (Europe)	184199
+1999	G	S	~	4		TBC | Truck Body Control Module	0
+1999	G	S	~	4		V.T.D. | Vehicle Theft Deterrent Learn	308169
+1999	G	S	~	W		PCM/VCM | Powertrain/Vehicle Control Module	96199
+1999	G	S	~	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+1999	G	S	~	X		PIN | Read Immobilizer PIN (Europe)	184199
+1999	G	S	~	X		TBC | Truck Body Control Module	0
+1999	G	S	~	X		V.T.D. | Vehicle Theft Deterrent Learn	308167
+1999	G	T	~	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+1999	G	T	~	X		PIN | Read Immobilizer PIN (Europe)	184199
+1999	G	T	~	X		TBC | Truck Body Control Module	0
+1999	G	T	~	X		V.T.D. | Vehicle Theft Deterrent Learn	308167
+1999	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	87867
+1999	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	87868
+1999	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	87869
+2000	G	S	1	W		PCM/VCM | Powertrain/Vehicle Control Module	0
+2000	G	S	1	W		PIN | Read Immobilizer PIN (Europe)	184199
+2000	G	S	1	W		TBC | Truck Body Control Module	0
+2000	G	S	1	W		V.T.D. | Vehicle Theft Deterrent Learn	170111
+2000	G	S	5	W		PCM/VCM | Powertrain/Vehicle Control Module	0
+2000	G	S	~	4		PCM/VCM | Powertrain/Vehicle Control Module	0
+2000	G	S	~	4		PIN | Read Immobilizer PIN (Europe)	184199
+2000	G	S	~	4		TBC | Truck Body Control Module	0
+2000	G	S	~	4		V.T.D. | Vehicle Theft Deterrent Learn	170110
+2000	G	S	~	5		PCM/VCM | Powertrain/Vehicle Control Module	0
+2000	G	S	~	5		PIN | Read Immobilizer PIN (Europe)	184199
+2000	G	S	~	5		TBC | Truck Body Control Module	0
+2000	G	S	~	5		V.T.D. | Vehicle Theft Deterrent Learn	170110
+2000	G	S	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2000	G	T	1	W		PCM/VCM | Powertrain/Vehicle Control Module	0
+2000	G	T	1	W		PIN | Read Immobilizer PIN (Europe)	184199
+2000	G	T	1	W		TBC | Truck Body Control Module	0
+2000	G	T	1	W		V.T.D. | Vehicle Theft Deterrent Learn	170111
+2000	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	146217
+2000	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	146219
+2000	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	146220
+2001	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	382499
+2001	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	382500
+2001	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	382501
+2002	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	411594
+2002	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	411594
+2002	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	411595
+2002	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	411596
+2003	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	411594
+2003	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	411594
+2003	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	411595
+2003	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	411596
+2003	L	4	~	U		PCM/VCM | Powertrain/Vehicle Control Module	431228
+2003	L	4	~	U		PCM/VCM | Powertrain/Vehicle Control Module	431238
+2003	L	4	~	U		PCM/VCM | Powertrain/Vehicle Control Module	432723
+2003	T	4	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2003	T	4	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2003	T	4	~	E		SPEED | Speed Calibration	396660
+2003	T	4	~	~		IPC | Instrument Panel Cluster	0
+2003	T	4	~	~		TCM | Transmission Control Module	0
+2003	T	5	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2003	T	5	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2003	T	5	~	E		SPEED | Speed Calibration	396660
+2003	T	5	~	~		IPC | Instrument Panel Cluster	0
+2003	T	5	~	~		TCM | Transmission Control Module	0
+2003	T	6	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2003	T	6	~	3		PCM/VCM | Powertrain/Vehicle Control Module	0
+2003	T	6	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2003	T	6	~	E		SPEED | Speed Calibration	396660
+2003	T	6	~	~		IPC | Instrument Panel Cluster	0
+2003	T	6	~	~		SDG | Serial Data Gateway Module	0
+2003	T	6	~	~		TCM | Transmission Control Module	0
+2003	T	7	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2003	T	7	~	3		PCM/VCM | Powertrain/Vehicle Control Module	0
+2003	T	7	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2003	T	7	~	E		SPEED | Speed Calibration	396660
+2003	T	7	~	~		IPC | Instrument Panel Cluster	0
+2003	T	7	~	~		SDG | Serial Data Gateway Module	0
+2003	T	7	~	~		TCM | Transmission Control Module	0
+2003	T	8	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2003	T	8	~	3		PCM/VCM | Powertrain/Vehicle Control Module	0
+2003	T	8	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2003	T	8	~	E		SPEED | Speed Calibration	396660
+2003	T	8	~	~		IPC | Instrument Panel Cluster	0
+2003	T	8	~	~		SDG | Serial Data Gateway Module	0
+2003	T	8	~	~		TCM | Transmission Control Module	0
+2003	U	S	~	P		DDM | Driver Door Module	0
+2003	U	S	~	P		FHVAC | Front HVAC Module	430291
+2003	U	S	~	P		FHVAC | Front HVAC Module	430292
+2003	U	S	~	P		IPC | Instrument Panel Cluster	0
+2003	U	S	~	P		LGM | Lift Gate Module	0
+2003	U	S	~	P		ONS | OnStar Module	429715
+2003	U	S	~	P		ONS | OnStar Module	490888
+2003	U	S	~	P		ONSA | OnStar Activation	551078
+2003	U	S	~	P		ONSA | OnStar Activation	551078
+2003	U	S	~	P		PCM/VCM | Powertrain/Vehicle Control Module	0
+2003	U	S	~	P		PDM | Passenger Door Module	0
+2003	U	S	~	P		TBC | Truck Body Control Module	0
+2003	U	S	~	P		V.T.D. | Vehicle Theft Deterrent Learn	308168
+2003	U	S	~	P	+J25	IPC | IPC Setup (J2534)	1011302
+2003	U	S	~	P	-J25	IPC | IPC Setup	1011280
+2003	U	S	~	S		DDM | Driver Door Module	0
+2003	U	S	~	S		FHVAC | Front HVAC Module	430291
+2003	U	S	~	S		FHVAC | Front HVAC Module	430292
+2003	U	S	~	S		IPC | Instrument Panel Cluster	0
+2003	U	S	~	S		LGM | Lift Gate Module	0
+2003	U	S	~	S		ONS | OnStar Module	429715
+2003	U	S	~	S		ONS | OnStar Module	490888
+2003	U	S	~	S		ONSA | OnStar Activation	551078
+2003	U	S	~	S		ONSA | OnStar Activation	551078
+2003	U	S	~	S		PCM/VCM | Powertrain/Vehicle Control Module	0
+2003	U	S	~	S		PDM | Passenger Door Module	0
+2003	U	S	~	S		TBC | Truck Body Control Module	0
+2003	U	S	~	S		V.T.D. | Vehicle Theft Deterrent Learn	382502
+2003	U	S	~	S	+J25	IPC | IPC Setup (J2534)	1011302
+2003	U	S	~	S	-J25	IPC | IPC Setup	1011280
+2003	U	T	~	P		ATC | Active Transfer Case Module	429649
+2003	U	T	~	P		DDM | Driver Door Module	0
+2003	U	T	~	P		FHVAC | Front HVAC Module	430291
+2003	U	T	~	P		FHVAC | Front HVAC Module	430292
+2003	U	T	~	P		IPC | Instrument Panel Cluster	0
+2003	U	T	~	P		LGM | Lift Gate Module	0
+2003	U	T	~	P		ONS | OnStar Module	429715
+2003	U	T	~	P		ONS | OnStar Module	490888
+2003	U	T	~	P		ONSA | OnStar Activation	551078
+2003	U	T	~	P		ONSA | OnStar Activation	551078
+2003	U	T	~	P		PCM/VCM | Powertrain/Vehicle Control Module	0
+2003	U	T	~	P		PDM | Passenger Door Module	0
+2003	U	T	~	P		TBC | Truck Body Control Module	0
+2003	U	T	~	P		V.T.D. | Vehicle Theft Deterrent Learn	308168
+2003	U	T	~	P	+J25	IPC | IPC Setup (J2534)	1011302
+2003	U	T	~	P	-J25	IPC | IPC Setup	1011280
+2003	U	T	~	S		ATC | Active Transfer Case Module	429649
+2003	U	T	~	S		DDM | Driver Door Module	0
+2003	U	T	~	S		FHVAC | Front HVAC Module	430291
+2003	U	T	~	S		FHVAC | Front HVAC Module	430292
+2003	U	T	~	S		IPC | Instrument Panel Cluster	0
+2003	U	T	~	S		LGM | Lift Gate Module	0
+2003	U	T	~	S		ONS | OnStar Module	429715
+2003	U	T	~	S		ONS | OnStar Module	490888
+2003	U	T	~	S		ONSA | OnStar Activation	551078
+2003	U	T	~	S		ONSA | OnStar Activation	551078
+2003	U	T	~	S		PCM/VCM | Powertrain/Vehicle Control Module	0
+2003	U	T	~	S		PDM | Passenger Door Module	0
+2003	U	T	~	S		TBC | Truck Body Control Module	0
+2003	U	T	~	S		V.T.D. | Vehicle Theft Deterrent Learn	382502
+2003	U	T	~	S	+J25	IPC | IPC Setup (J2534)	1011302
+2003	U	T	~	S	-J25	IPC | IPC Setup	1011280
+2004	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	411594
+2004	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	411594
+2004	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	411595
+2004	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	411596
+2004	L	4	~	U		PCM/VCM | Powertrain/Vehicle Control Module	468212
+2004	L	4	~	U		PCM/VCM | Powertrain/Vehicle Control Module	468213
+2004	L	4	~	U		PCM/VCM | Powertrain/Vehicle Control Module	468214
+2004	T	4	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	T	4	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	T	4	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	T	4	~	E		SPEED | Speed Calibration	396660
+2004	T	4	~	~		IPC | Instrument Panel Cluster	0
+2004	T	4	~	~		TCM | Transmission Control Module	0
+2004	T	5	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	T	5	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	T	5	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	T	5	~	E		SPEED | Speed Calibration	396660
+2004	T	5	~	~		IPC | Instrument Panel Cluster	0
+2004	T	5	~	~		TCM | Transmission Control Module	0
+2004	T	6	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	T	6	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	T	6	~	3		ITP | Injector Trim Programming	0
+2004	T	6	~	3		ITP | Injector Trim Programming	10
+2004	T	6	~	3		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	T	6	~	3	+J25	ACC | Accessory Programming (J2534)	10
+2004	T	6	~	3	+J25	ACC | Accessory Programming (J2534)	527476
+2004	T	6	~	3	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	10
+2004	T	6	~	3	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2004	T	6	~	3	-J25	ACC | Accessory Programming	10
+2004	T	6	~	3	-J25	ACC | Accessory Programming	468766
+2004	T	6	~	3	-J25	INJ | Fuel Injector Flow Rate Programming	10
+2004	T	6	~	3	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2004	T	6	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	T	6	~	E		SPEED | Speed Calibration	396660
+2004	T	6	~	~		IPC | Instrument Panel Cluster	0
+2004	T	6	~	~		SDG | Serial Data Gateway Module	0
+2004	T	6	~	~		TCM | Transmission Control Module	0
+2004	T	7	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	T	7	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	T	7	~	3		ITP | Injector Trim Programming	0
+2004	T	7	~	3		ITP | Injector Trim Programming	10
+2004	T	7	~	3		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	T	7	~	3	+J25	ACC | Accessory Programming (J2534)	10
+2004	T	7	~	3	+J25	ACC | Accessory Programming (J2534)	527476
+2004	T	7	~	3	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	10
+2004	T	7	~	3	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2004	T	7	~	3	-J25	ACC | Accessory Programming	10
+2004	T	7	~	3	-J25	ACC | Accessory Programming	468766
+2004	T	7	~	3	-J25	INJ | Fuel Injector Flow Rate Programming	10
+2004	T	7	~	3	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2004	T	7	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	T	7	~	E		SPEED | Speed Calibration	396660
+2004	T	7	~	~		IPC | Instrument Panel Cluster	0
+2004	T	7	~	~		SDG | Serial Data Gateway Module	0
+2004	T	7	~	~		TCM | Transmission Control Module	0
+2004	T	8	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	T	8	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	T	8	~	3		ITP | Injector Trim Programming	0
+2004	T	8	~	3		ITP | Injector Trim Programming	10
+2004	T	8	~	3		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	T	8	~	3	+J25	ACC | Accessory Programming (J2534)	10
+2004	T	8	~	3	+J25	ACC | Accessory Programming (J2534)	527476
+2004	T	8	~	3	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	10
+2004	T	8	~	3	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2004	T	8	~	3	-J25	ACC | Accessory Programming	10
+2004	T	8	~	3	-J25	ACC | Accessory Programming	468766
+2004	T	8	~	3	-J25	INJ | Fuel Injector Flow Rate Programming	10
+2004	T	8	~	3	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2004	T	8	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	T	8	~	E		SPEED | Speed Calibration	396660
+2004	T	8	~	~		IPC | Instrument Panel Cluster	0
+2004	T	8	~	~		SDG | Serial Data Gateway Module	0
+2004	T	8	~	~		TCM | Transmission Control Module	0
+2004	U	S	~	P		DDM | Driver Door Module	0
+2004	U	S	~	P		DSM | Driver Seat Module	467346
+2004	U	S	~	P		DSM | Driver Seat Module	551069
+2004	U	S	~	P		FHVAC | Front HVAC Module	430291
+2004	U	S	~	P		FHVAC | Front HVAC Module	430292
+2004	U	S	~	P		IPC | Instrument Panel Cluster	0
+2004	U	S	~	P		LGM | Lift Gate Module	0
+2004	U	S	~	P		LGM | Lift Gate Module	0
+2004	U	S	~	P		ONSA | OnStar Activation	551078
+2004	U	S	~	P		ONSA | OnStar Activation	551078
+2004	U	S	~	P		ONSL | OnStar Module Language Configuration	429715
+2004	U	S	~	P		ONSL | OnStar Module Language Configuration	468215
+2004	U	S	~	P		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	U	S	~	P		PDM | Passenger Door Module	0
+2004	U	S	~	P		RAD | Radio	10
+2004	U	S	~	P		RAD | Radio	464635
+2004	U	S	~	P		RAD | Radio	464636
+2004	U	S	~	P		TBC | Truck Body Control Module	0
+2004	U	S	~	P		V.T.D. | Vehicle Theft Deterrent Learn	308168
+2004	U	S	~	P	+J25	IPC | IPC Setup (J2534)	1011302
+2004	U	S	~	P	-J25	IPC | IPC Setup	1011280
+2004	U	S	~	S		DDM | Driver Door Module	0
+2004	U	S	~	S		DSM | Driver Seat Module	467346
+2004	U	S	~	S		DSM | Driver Seat Module	551069
+2004	U	S	~	S		FHVAC | Front HVAC Module	430291
+2004	U	S	~	S		FHVAC | Front HVAC Module	430292
+2004	U	S	~	S		IPC | Instrument Panel Cluster	0
+2004	U	S	~	S		LGM | Lift Gate Module	0
+2004	U	S	~	S		LGM | Lift Gate Module	0
+2004	U	S	~	S		ONSA | OnStar Activation	551078
+2004	U	S	~	S		ONSA | OnStar Activation	551078
+2004	U	S	~	S		ONSL | OnStar Module Language Configuration	429715
+2004	U	S	~	S		ONSL | OnStar Module Language Configuration	468215
+2004	U	S	~	S		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	U	S	~	S		PDM | Passenger Door Module	0
+2004	U	S	~	S		RAD | Radio	10
+2004	U	S	~	S		RAD | Radio	464635
+2004	U	S	~	S		RAD | Radio	464636
+2004	U	S	~	S		TBC | Truck Body Control Module	0
+2004	U	S	~	S		V.T.D. | Vehicle Theft Deterrent Learn	382502
+2004	U	S	~	S	+J25	IPC | IPC Setup (J2534)	1011302
+2004	U	S	~	S	-J25	IPC | IPC Setup	1011280
+2004	U	S	~	~		ONS | OnStar Module (Per Service Bulletin ONLY)	0
+2004	U	T	~	P		ATC | Active Transfer Case Module	429649
+2004	U	T	~	P		DDM | Driver Door Module	0
+2004	U	T	~	P		DSM | Driver Seat Module	467346
+2004	U	T	~	P		DSM | Driver Seat Module	551069
+2004	U	T	~	P		FHVAC | Front HVAC Module	430291
+2004	U	T	~	P		FHVAC | Front HVAC Module	430292
+2004	U	T	~	P		IPC | Instrument Panel Cluster	0
+2004	U	T	~	P		LGM | Lift Gate Module	0
+2004	U	T	~	P		LGM | Lift Gate Module	0
+2004	U	T	~	P		ONSA | OnStar Activation	551078
+2004	U	T	~	P		ONSA | OnStar Activation	551078
+2004	U	T	~	P		ONSL | OnStar Module Language Configuration	429715
+2004	U	T	~	P		ONSL | OnStar Module Language Configuration	468215
+2004	U	T	~	P		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	U	T	~	P		PDM | Passenger Door Module	0
+2004	U	T	~	P		RAD | Radio	10
+2004	U	T	~	P		RAD | Radio	464635
+2004	U	T	~	P		RAD | Radio	464636
+2004	U	T	~	P		TBC | Truck Body Control Module	0
+2004	U	T	~	P	+J25	IPC | IPC Setup (J2534)	1011302
+2004	U	T	~	P	-J25	IPC | IPC Setup	1011280
+2004	U	T	~	S		ATC | Active Transfer Case Module	429649
+2004	U	T	~	S		DDM | Driver Door Module	0
+2004	U	T	~	S		DSM | Driver Seat Module	467346
+2004	U	T	~	S		DSM | Driver Seat Module	551069
+2004	U	T	~	S		FHVAC | Front HVAC Module	430291
+2004	U	T	~	S		FHVAC | Front HVAC Module	430292
+2004	U	T	~	S		IPC | Instrument Panel Cluster	0
+2004	U	T	~	S		LGM | Lift Gate Module	0
+2004	U	T	~	S		LGM | Lift Gate Module	0
+2004	U	T	~	S		ONSA | OnStar Activation	551078
+2004	U	T	~	S		ONSA | OnStar Activation	551078
+2004	U	T	~	S		ONSL | OnStar Module Language Configuration	429715
+2004	U	T	~	S		ONSL | OnStar Module Language Configuration	468215
+2004	U	T	~	S		PCM/VCM | Powertrain/Vehicle Control Module	0
+2004	U	T	~	S		PDM | Passenger Door Module	0
+2004	U	T	~	S		RAD | Radio	10
+2004	U	T	~	S		RAD | Radio	464635
+2004	U	T	~	S		RAD | Radio	464636
+2004	U	T	~	S		TBC | Truck Body Control Module	0
+2004	U	T	~	S		V.T.D. | Vehicle Theft Deterrent Learn	382502
+2004	U	T	~	S	+J25	IPC | IPC Setup (J2534)	1011302
+2004	U	T	~	S	-J25	IPC | IPC Setup	1011280
+2004	U	T	~	~		ONS | OnStar Module (Per Service Bulletin ONLY)	0
+2005	L	4	~	6		PCM/VCM | Powertrain/Vehicle Control Module	469027
+2005	L	4	~	6		PCM/VCM | Powertrain/Vehicle Control Module	469028
+2005	L	4	~	6	+J25	ACC | Accessory Programming (J2534)	527475
+2005	L	4	~	6	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2005	L	4	~	6	-J25	ACC | Accessory Programming	469029
+2005	L	4	~	6	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2005	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	L	4	~	U		PCM/VCM | Powertrain/Vehicle Control Module	488362
+2005	L	4	~	U		PCM/VCM | Powertrain/Vehicle Control Module	488363
+2005	L	4	~	U		PCM/VCM | Powertrain/Vehicle Control Module	488364
+2005	L	5	~	6		PCM/VCM | Powertrain/Vehicle Control Module	469027
+2005	L	5	~	6		PCM/VCM | Powertrain/Vehicle Control Module	469028
+2005	L	5	~	6	+J25	ACC | Accessory Programming (J2534)	527475
+2005	L	5	~	6	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2005	L	5	~	6	-J25	ACC | Accessory Programming	469029
+2005	L	5	~	6	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2005	T	4	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	T	4	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	T	4	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	T	4	~	E		SPEED | Speed Calibration	396660
+2005	T	4	~	G		SPEED | Speed Calibration	396660
+2005	T	4	~	~		IPC | Instrument Panel Cluster	0
+2005	T	4	~	~		TCM | Transmission Control Module	0
+2005	T	5	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	T	5	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	T	5	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	T	5	~	E		SPEED | Speed Calibration	396660
+2005	T	5	~	G		SPEED | Speed Calibration	396660
+2005	T	5	~	~		IPC | Instrument Panel Cluster	0
+2005	T	5	~	~		TCM | Transmission Control Module	0
+2005	T	6	C	3		RAD | Radio	464675
+2005	T	6	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	T	6	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	T	6	~	3		ITP | Injector Trim Programming	0
+2005	T	6	~	3		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	T	6	~	3	+J25	ACC | Accessory Programming (J2534)	527476
+2005	T	6	~	3	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2005	T	6	~	3	-J25	ACC | Accessory Programming	468766
+2005	T	6	~	3	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2005	T	6	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	T	6	~	E		SPEED | Speed Calibration	396660
+2005	T	6	~	G		SPEED | Speed Calibration	396660
+2005	T	6	~	~		IPC | Instrument Panel Cluster	0
+2005	T	6	~	~		SDG | Serial Data Gateway Module	0
+2005	T	6	~	~		TCM | Transmission Control Module	0
+2005	T	7	C	3		RAD | Radio	464675
+2005	T	7	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	T	7	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	T	7	~	3		ITP | Injector Trim Programming	0
+2005	T	7	~	3		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	T	7	~	3	+J25	ACC | Accessory Programming (J2534)	527476
+2005	T	7	~	3	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2005	T	7	~	3	-J25	ACC | Accessory Programming	468766
+2005	T	7	~	3	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2005	T	7	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	T	7	~	E		SPEED | Speed Calibration	396660
+2005	T	7	~	G		SPEED | Speed Calibration	396660
+2005	T	7	~	~		IPC | Instrument Panel Cluster	0
+2005	T	7	~	~		SDG | Serial Data Gateway Module	0
+2005	T	7	~	~		TCM | Transmission Control Module	0
+2005	T	8	C	3		RAD | Radio	464675
+2005	T	8	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	T	8	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	T	8	~	3		ITP | Injector Trim Programming	0
+2005	T	8	~	3		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	T	8	~	3	+J25	ACC | Accessory Programming (J2534)	527476
+2005	T	8	~	3	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2005	T	8	~	3	-J25	ACC | Accessory Programming	468766
+2005	T	8	~	3	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2005	T	8	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	T	8	~	E		SPEED | Speed Calibration	396660
+2005	T	8	~	G		SPEED | Speed Calibration	396660
+2005	T	8	~	~		IPC | Instrument Panel Cluster	0
+2005	T	8	~	~		SDG | Serial Data Gateway Module	0
+2005	T	8	~	~		TCM | Transmission Control Module	0
+2005	U	S	~	M		DDM | Driver Door Module	0
+2005	U	S	~	M		FHVAC | Front HVAC Module	430291
+2005	U	S	~	M		FHVAC | Front HVAC Module	430292
+2005	U	S	~	M		IPC | Instrument Panel Cluster	0
+2005	U	S	~	M		LGM | Lift Gate Module	0
+2005	U	S	~	M		LGM | Lift Gate Module	0
+2005	U	S	~	M		ONSA | OnStar Activation	551078
+2005	U	S	~	M		ONSL | OnStar Module Language Configuration	468215
+2005	U	S	~	M		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	U	S	~	M		PDM | Passenger Door Module	0
+2005	U	S	~	M		RAD | Radio	10
+2005	U	S	~	M		RAD | Radio	464635
+2005	U	S	~	M		RAD | Radio	464636
+2005	U	S	~	M		TBC | Truck Body Control Module	0
+2005	U	S	~	M		TCM | Transmission Control Module	0
+2005	U	S	~	M		V.T.D. | Vehicle Theft Deterrent Learn	505082
+2005	U	S	~	M	+J25	IPC | IPC Setup (J2534)	1011302
+2005	U	S	~	M	-J25	IPC | IPC Setup	1011280
+2005	U	S	~	P		DDM | Driver Door Module	0
+2005	U	S	~	P		FHVAC | Front HVAC Module	430291
+2005	U	S	~	P		FHVAC | Front HVAC Module	430292
+2005	U	S	~	P		IPC | Instrument Panel Cluster	0
+2005	U	S	~	P		LGM | Lift Gate Module	0
+2005	U	S	~	P		LGM | Lift Gate Module	0
+2005	U	S	~	P		ONSA | OnStar Activation	551078
+2005	U	S	~	P		ONSA | OnStar Activation	551078
+2005	U	S	~	P		ONSL | OnStar Module Language Configuration	468215
+2005	U	S	~	P		PDM | Passenger Door Module	0
+2005	U	S	~	P		RAD | Radio	10
+2005	U	S	~	P		RAD | Radio	464635
+2005	U	S	~	P		RAD | Radio	464636
+2005	U	S	~	P		TBC | Truck Body Control Module	0
+2005	U	S	~	P		V.T.D. | Vehicle Theft Deterrent Learn	308168
+2005	U	S	~	S		DDM | Driver Door Module	0
+2005	U	S	~	S		FHVAC | Front HVAC Module	430291
+2005	U	S	~	S		FHVAC | Front HVAC Module	430292
+2005	U	S	~	S		IPC | Instrument Panel Cluster	0
+2005	U	S	~	S		LGM | Lift Gate Module	0
+2005	U	S	~	S		LGM | Lift Gate Module	0
+2005	U	S	~	S		ONSA | OnStar Activation	551078
+2005	U	S	~	S		ONSA | OnStar Activation	551078
+2005	U	S	~	S		ONSL | OnStar Module Language Configuration	468215
+2005	U	S	~	S		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	U	S	~	S		PDM | Passenger Door Module	0
+2005	U	S	~	S		RAD | Radio	10
+2005	U	S	~	S		RAD | Radio	464635
+2005	U	S	~	S		RAD | Radio	464636
+2005	U	S	~	S		TBC | Truck Body Control Module	0
+2005	U	S	~	S		V.T.D. | Vehicle Theft Deterrent Learn	382502
+2005	U	S	~	S	+J25	IPC | IPC Setup (J2534)	1011302
+2005	U	S	~	S	-J25	IPC | IPC Setup	1011280
+2005	U	S	~	~		ONS | OnStar Module (Per Service Bulletin ONLY)	0
+2005	U	T	~	M		ATC | Active Transfer Case Module	429649
+2005	U	T	~	M		DDM | Driver Door Module	0
+2005	U	T	~	M		FHVAC | Front HVAC Module	430291
+2005	U	T	~	M		FHVAC | Front HVAC Module	430292
+2005	U	T	~	M		IPC | Instrument Panel Cluster	0
+2005	U	T	~	M		LGM | Lift Gate Module	0
+2005	U	T	~	M		LGM | Lift Gate Module	0
+2005	U	T	~	M		ONSA | OnStar Activation	551078
+2005	U	T	~	M		ONSL | OnStar Module Language Configuration	468215
+2005	U	T	~	M		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	U	T	~	M		PDM | Passenger Door Module	0
+2005	U	T	~	M		RAD | Radio	10
+2005	U	T	~	M		RAD | Radio	464635
+2005	U	T	~	M		RAD | Radio	464636
+2005	U	T	~	M		TBC | Truck Body Control Module	0
+2005	U	T	~	M		TCM | Transmission Control Module	0
+2005	U	T	~	M		V.T.D. | Vehicle Theft Deterrent Learn	505082
+2005	U	T	~	M	+J25	IPC | IPC Setup (J2534)	1011302
+2005	U	T	~	M	-J25	IPC | IPC Setup	1011280
+2005	U	T	~	P		ATC | Active Transfer Case Module	429649
+2005	U	T	~	P		DDM | Driver Door Module	0
+2005	U	T	~	P		FHVAC | Front HVAC Module	430291
+2005	U	T	~	P		FHVAC | Front HVAC Module	430292
+2005	U	T	~	P		IPC | Instrument Panel Cluster	0
+2005	U	T	~	P		LGM | Lift Gate Module	0
+2005	U	T	~	P		LGM | Lift Gate Module	0
+2005	U	T	~	P		ONSA | OnStar Activation	551078
+2005	U	T	~	P		ONSA | OnStar Activation	551078
+2005	U	T	~	P		ONSL | OnStar Module Language Configuration	468215
+2005	U	T	~	P		PDM | Passenger Door Module	0
+2005	U	T	~	P		RAD | Radio	10
+2005	U	T	~	P		RAD | Radio	464635
+2005	U	T	~	P		RAD | Radio	464636
+2005	U	T	~	P		TBC | Truck Body Control Module	0
+2005	U	T	~	S		ATC | Active Transfer Case Module	429649
+2005	U	T	~	S		DDM | Driver Door Module	0
+2005	U	T	~	S		FHVAC | Front HVAC Module	430291
+2005	U	T	~	S		FHVAC | Front HVAC Module	430292
+2005	U	T	~	S		IPC | Instrument Panel Cluster	0
+2005	U	T	~	S		LGM | Lift Gate Module	0
+2005	U	T	~	S		LGM | Lift Gate Module	0
+2005	U	T	~	S		ONSA | OnStar Activation	551078
+2005	U	T	~	S		ONSA | OnStar Activation	551078
+2005	U	T	~	S		ONSL | OnStar Module Language Configuration	468215
+2005	U	T	~	S		PCM/VCM | Powertrain/Vehicle Control Module	0
+2005	U	T	~	S		PDM | Passenger Door Module	0
+2005	U	T	~	S		RAD | Radio	10
+2005	U	T	~	S		RAD | Radio	464635
+2005	U	T	~	S		RAD | Radio	464636
+2005	U	T	~	S		TBC | Truck Body Control Module	0
+2005	U	T	~	S		V.T.D. | Vehicle Theft Deterrent Learn	382502
+2005	U	T	~	S	+J25	IPC | IPC Setup (J2534)	1011302
+2005	U	T	~	S	-J25	IPC | IPC Setup	1011280
+2005	U	T	~	~		ONS | OnStar Module (Per Service Bulletin ONLY)	0
+2006	G	S	1	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	G	S	1	X		TBC | Truck Body Control Module	0
+2006	G	S	1	X		V.T.D. | Vehicle Theft Deterrent Learn	0
+2006	G	S	5	C		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	G	S	~	6		ONSA | OnStar Activation	551078
+2006	G	S	~	6		ONSA | OnStar Activation	551078
+2006	G	S	~	6		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	G	S	~	6		RAD | Radio	465739
+2006	G	S	~	6		RAD | Radio	465740
+2006	G	S	~	6		TBC | Truck Body Control Module	0
+2006	G	S	~	6		V.T.D. | Vehicle Theft Deterrent Learn	467988
+2006	G	S	~	6		VCIM | Vehicle Communication Interface Module	10
+2006	G	S	~	6		VCIM | Vehicle Communication Interface Module	468215
+2006	G	S	~	8		ONSA | OnStar Activation	551078
+2006	G	S	~	8		ONSA | OnStar Activation	551078
+2006	G	S	~	8		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	G	S	~	8		RAD | Radio	465739
+2006	G	S	~	8		RAD | Radio	465740
+2006	G	S	~	8		TBC | Truck Body Control Module	0
+2006	G	S	~	8		V.T.D. | Vehicle Theft Deterrent Learn	467988
+2006	G	S	~	8		VCIM | Vehicle Communication Interface Module	10
+2006	G	S	~	8		VCIM | Vehicle Communication Interface Module	468215
+2006	G	S	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	G	S	~	X		HVAC | Heating, Ventilation, and Air Conditioning	1013492
+2006	G	S	~	X		HVAC | Heating, Ventilation, and Air Conditioning	1013519
+2006	G	S	~	X		HVAC | Heating, Ventilation, and Air Conditioning	1013537
+2006	G	S	~	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	G	S	~	X		TCM | Transmission Control Module	0
+2006	G	S	~	X	+J25	RSE | Remote Start Enable/Disable	0
+2006	G	S	~	X	-J25	RSE | Remote Start Enable/Disable	469220
+2006	G	T	1	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	G	T	1	X		TBC | Truck Body Control Module	0
+2006	G	T	1	X		V.T.D. | Vehicle Theft Deterrent Learn	0
+2006	G	T	~	6		ONSA | OnStar Activation	551078
+2006	G	T	~	6		ONSA | OnStar Activation	551078
+2006	G	T	~	6		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	G	T	~	6		RAD | Radio	465739
+2006	G	T	~	6		RAD | Radio	465740
+2006	G	T	~	6		TBC | Truck Body Control Module	0
+2006	G	T	~	6		V.T.D. | Vehicle Theft Deterrent Learn	467988
+2006	G	T	~	6		VCIM | Vehicle Communication Interface Module	10
+2006	G	T	~	6		VCIM | Vehicle Communication Interface Module	468215
+2006	G	T	~	8		ONSA | OnStar Activation	551078
+2006	G	T	~	8		ONSA | OnStar Activation	551078
+2006	G	T	~	8		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	G	T	~	8		RAD | Radio	465739
+2006	G	T	~	8		RAD | Radio	465740
+2006	G	T	~	8		TBC | Truck Body Control Module	0
+2006	G	T	~	8		V.T.D. | Vehicle Theft Deterrent Learn	467988
+2006	G	T	~	8		VCIM | Vehicle Communication Interface Module	10
+2006	G	T	~	8		VCIM | Vehicle Communication Interface Module	468215
+2006	G	T	~	X		HVAC | Heating, Ventilation, and Air Conditioning	1013492
+2006	G	T	~	X		HVAC | Heating, Ventilation, and Air Conditioning	1013519
+2006	G	T	~	X		HVAC | Heating, Ventilation, and Air Conditioning	1013537
+2006	G	T	~	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	G	T	~	X		TCM | Transmission Control Module	0
+2006	G	T	~	X	+J25	RSE | Remote Start Enable/Disable	0
+2006	G	T	~	X	-J25	RSE | Remote Start Enable/Disable	469220
+2006	L	4	~	6		PCM/VCM | Powertrain/Vehicle Control Module	513747
+2006	L	4	~	6		PCM/VCM | Powertrain/Vehicle Control Module	513748
+2006	L	4	~	6		PCM/VCM | Powertrain/Vehicle Control Module	513749
+2006	L	4	~	6		PCM/VCM | Powertrain/Vehicle Control Module	513750
+2006	L	4	~	6		TCM | Transmission Control Module	10
+2006	L	4	~	6		TCM | Transmission Control Module	513751
+2006	L	4	~	6	+J25	ACC | Accessory Programming (J2534)	527475
+2006	L	4	~	6	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2006	L	4	~	6	-J25	ACC | Accessory Programming	469029
+2006	L	4	~	6	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2006	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	L	4	~	U		PCM/VCM | Powertrain/Vehicle Control Module	529051
+2006	L	4	~	U		PCM/VCM | Powertrain/Vehicle Control Module	529052
+2006	L	5	~	6		PCM/VCM | Powertrain/Vehicle Control Module	513747
+2006	L	5	~	6		PCM/VCM | Powertrain/Vehicle Control Module	513748
+2006	L	5	~	6		PCM/VCM | Powertrain/Vehicle Control Module	513749
+2006	L	5	~	6		PCM/VCM | Powertrain/Vehicle Control Module	513750
+2006	L	5	~	6		TCM | Transmission Control Module	10
+2006	L	5	~	6		TCM | Transmission Control Module	513751
+2006	L	5	~	6	+J25	ACC | Accessory Programming (J2534)	527475
+2006	L	5	~	6	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2006	L	5	~	6	-J25	ACC | Accessory Programming	469029
+2006	L	5	~	6	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2006	T	4	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	4	~	2		GPCM | Glow Plug Control Module	551041
+2006	T	4	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	4	~	D		GPCM | Glow Plug Control Module	551041
+2006	T	4	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	4	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	4	~	E		SPEED | Speed Calibration	396660
+2006	T	4	~	G		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	4	~	G		SPEED | Speed Calibration	396660
+2006	T	4	~	~		IPC | Instrument Panel Cluster	0
+2006	T	4	~	~		TCM | Transmission Control Module	0
+2006	T	5	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	5	~	2		GPCM | Glow Plug Control Module	551041
+2006	T	5	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	5	~	D		GPCM | Glow Plug Control Module	551041
+2006	T	5	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	5	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	5	~	E		SPEED | Speed Calibration	396660
+2006	T	5	~	G		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	5	~	G		SPEED | Speed Calibration	396660
+2006	T	5	~	~		IPC | Instrument Panel Cluster	0
+2006	T	5	~	~		TCM | Transmission Control Module	0
+2006	T	6	C	3		RAD | Radio	464675
+2006	T	6	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	6	~	2		GPCM | Glow Plug Control Module	551041
+2006	T	6	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	6	~	3		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	6	~	3	+J25	ACC | Accessory Programming (J2534)	527476
+2006	T	6	~	3	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2006	T	6	~	3	-J25	ACC | Accessory Programming	469029
+2006	T	6	~	3	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2006	T	6	~	D		GPCM | Glow Plug Control Module	551041
+2006	T	6	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	6	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	6	~	E		SPEED | Speed Calibration	396660
+2006	T	6	~	G		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	6	~	G		SPEED | Speed Calibration	396660
+2006	T	6	~	~		IPC | Instrument Panel Cluster	0
+2006	T	6	~	~		SDG | Serial Data Gateway Module	0
+2006	T	6	~	~		TCM | Transmission Control Module	0
+2006	T	7	C	3		RAD | Radio	464675
+2006	T	7	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	7	~	2		GPCM | Glow Plug Control Module	551041
+2006	T	7	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	7	~	3		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	7	~	3	+J25	ACC | Accessory Programming (J2534)	527476
+2006	T	7	~	3	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2006	T	7	~	3	-J25	ACC | Accessory Programming	469029
+2006	T	7	~	3	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2006	T	7	~	D		GPCM | Glow Plug Control Module	551041
+2006	T	7	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	7	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	7	~	E		SPEED | Speed Calibration	396660
+2006	T	7	~	G		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	7	~	G		SPEED | Speed Calibration	396660
+2006	T	7	~	~		IPC | Instrument Panel Cluster	0
+2006	T	7	~	~		SDG | Serial Data Gateway Module	0
+2006	T	7	~	~		TCM | Transmission Control Module	0
+2006	T	8	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	8	~	2		GPCM | Glow Plug Control Module	551041
+2006	T	8	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	8	~	3		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	8	~	3	+J25	ACC | Accessory Programming (J2534)	527476
+2006	T	8	~	3	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2006	T	8	~	3	-J25	ACC | Accessory Programming	469029
+2006	T	8	~	3	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2006	T	8	~	D		GPCM | Glow Plug Control Module	551041
+2006	T	8	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	8	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	8	~	E		SPEED | Speed Calibration	396660
+2006	T	8	~	G		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	T	8	~	G		SPEED | Speed Calibration	396660
+2006	T	8	~	~		IPC | Instrument Panel Cluster	0
+2006	T	8	~	~		SDG | Serial Data Gateway Module	0
+2006	T	8	~	~		TCM | Transmission Control Module	0
+2006	U	S	~	H		DSM | Driver Seat Module	467346
+2006	U	S	~	H		DSM | Driver Seat Module	551070
+2006	U	S	~	H		VSES | Vehicle Stability Enhancement System Control Module	0
+2006	U	S	~	H	+J25	IPC | IPC Setup (J2534)	1011302
+2006	U	S	~	H	-J25	IPC | IPC Setup	1011280
+2006	U	S	~	M		DDM | Driver Door Module	0
+2006	U	S	~	M		DSM | Driver Seat Module	467346
+2006	U	S	~	M		DSM | Driver Seat Module	551070
+2006	U	S	~	M		FHVAC | Front HVAC Module	10
+2006	U	S	~	M		FHVAC | Front HVAC Module	430292
+2006	U	S	~	M		IPC | Instrument Panel Cluster	0
+2006	U	S	~	M		LGM | Lift Gate Module	0
+2006	U	S	~	M		LGM | Lift Gate Module	0
+2006	U	S	~	M		ONSA | OnStar Activation	551078
+2006	U	S	~	M		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	U	S	~	M		PDM | Passenger Door Module	0
+2006	U	S	~	M		RAD | Radio	10
+2006	U	S	~	M		RAD | Radio	464635
+2006	U	S	~	M		RAD | Radio	464636
+2006	U	S	~	M		TBC | Truck Body Control Module	0
+2006	U	S	~	M		TCM | Transmission Control Module	0
+2006	U	S	~	M		VCIM | Vehicle Communication Interface Module	10
+2006	U	S	~	M		VCIM | Vehicle Communication Interface Module	468215
+2006	U	S	~	M		VSES | Vehicle Stability Enhancement System Control Module	0
+2006	U	S	~	M	+J25	IPC | IPC Setup (J2534)	1011302
+2006	U	S	~	M	-J25	IPC | IPC Setup	1011280
+2006	U	S	~	P		DDM | Driver Door Module	0
+2006	U	S	~	P		FHVAC | Front HVAC Module	10
+2006	U	S	~	P		FHVAC | Front HVAC Module	430292
+2006	U	S	~	P		IPC | Instrument Panel Cluster	0
+2006	U	S	~	P		LGM | Lift Gate Module	0
+2006	U	S	~	P		LGM | Lift Gate Module	0
+2006	U	S	~	P		ONSA | OnStar Activation	551078
+2006	U	S	~	P		PDM | Passenger Door Module	0
+2006	U	S	~	P		RAD | Radio	10
+2006	U	S	~	P		RAD | Radio	464635
+2006	U	S	~	P		RAD | Radio	464636
+2006	U	S	~	P		TBC | Truck Body Control Module	0
+2006	U	S	~	P		V.T.D. | Vehicle Theft Deterrent Learn	308168
+2006	U	S	~	P		VCIM | Vehicle Communication Interface Module	10
+2006	U	S	~	P		VCIM | Vehicle Communication Interface Module	468215
+2006	U	S	~	P		VSES | Vehicle Stability Enhancement System Control Module	0
+2006	U	S	~	P	+J25	IPC | IPC Setup (J2534)	1011302
+2006	U	S	~	P	-J25	IPC | IPC Setup	1011280
+2006	U	S	~	S		DDM | Driver Door Module	0
+2006	U	S	~	S		DSM | Driver Seat Module	467346
+2006	U	S	~	S		DSM | Driver Seat Module	551070
+2006	U	S	~	S		FHVAC | Front HVAC Module	10
+2006	U	S	~	S		FHVAC | Front HVAC Module	430292
+2006	U	S	~	S		IPC | Instrument Panel Cluster	0
+2006	U	S	~	S		LGM | Lift Gate Module	0
+2006	U	S	~	S		LGM | Lift Gate Module	0
+2006	U	S	~	S		ONSA | OnStar Activation	551078
+2006	U	S	~	S		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	U	S	~	S		PDM | Passenger Door Module	0
+2006	U	S	~	S		RAD | Radio	10
+2006	U	S	~	S		RAD | Radio	464635
+2006	U	S	~	S		RAD | Radio	464636
+2006	U	S	~	S		TBC | Truck Body Control Module	0
+2006	U	S	~	S		V.T.D. | Vehicle Theft Deterrent Learn	467988
+2006	U	S	~	S		VCIM | Vehicle Communication Interface Module	10
+2006	U	S	~	S		VCIM | Vehicle Communication Interface Module	468215
+2006	U	S	~	S		VSES | Vehicle Stability Enhancement System Control Module	0
+2006	U	S	~	S	+J25	IPC | IPC Setup (J2534)	1011302
+2006	U	S	~	S	-J25	IPC | IPC Setup	1011280
+2006	U	T	~	H		DSM | Driver Seat Module	467346
+2006	U	T	~	H		DSM | Driver Seat Module	551070
+2006	U	T	~	H		VSES | Vehicle Stability Enhancement System Control Module	0
+2006	U	T	~	H	+J25	IPC | IPC Setup (J2534)	1011302
+2006	U	T	~	H	-J25	IPC | IPC Setup	1011280
+2006	U	T	~	M		ATC | Active Transfer Case Module	0
+2006	U	T	~	M		DDM | Driver Door Module	0
+2006	U	T	~	M		DSM | Driver Seat Module	467346
+2006	U	T	~	M		DSM | Driver Seat Module	551070
+2006	U	T	~	M		FHVAC | Front HVAC Module	10
+2006	U	T	~	M		FHVAC | Front HVAC Module	430292
+2006	U	T	~	M		IPC | Instrument Panel Cluster	0
+2006	U	T	~	M		LGM | Lift Gate Module	0
+2006	U	T	~	M		LGM | Lift Gate Module	0
+2006	U	T	~	M		ONSA | OnStar Activation	551078
+2006	U	T	~	M		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	U	T	~	M		PDM | Passenger Door Module	0
+2006	U	T	~	M		RAD | Radio	10
+2006	U	T	~	M		RAD | Radio	464635
+2006	U	T	~	M		RAD | Radio	464636
+2006	U	T	~	M		TBC | Truck Body Control Module	0
+2006	U	T	~	M		TCM | Transmission Control Module	0
+2006	U	T	~	M		VCIM | Vehicle Communication Interface Module	10
+2006	U	T	~	M		VCIM | Vehicle Communication Interface Module	468215
+2006	U	T	~	M		VSES | Vehicle Stability Enhancement System Control Module	0
+2006	U	T	~	M	+J25	IPC | IPC Setup (J2534)	1011302
+2006	U	T	~	M	-J25	IPC | IPC Setup	1011280
+2006	U	T	~	P		ATC | Active Transfer Case Module	0
+2006	U	T	~	P		DDM | Driver Door Module	0
+2006	U	T	~	P		FHVAC | Front HVAC Module	10
+2006	U	T	~	P		FHVAC | Front HVAC Module	430292
+2006	U	T	~	P		IPC | Instrument Panel Cluster	0
+2006	U	T	~	P		LGM | Lift Gate Module	0
+2006	U	T	~	P		LGM | Lift Gate Module	0
+2006	U	T	~	P		ONSA | OnStar Activation	551078
+2006	U	T	~	P		PDM | Passenger Door Module	0
+2006	U	T	~	P		RAD | Radio	10
+2006	U	T	~	P		RAD | Radio	464635
+2006	U	T	~	P		RAD | Radio	464636
+2006	U	T	~	P		TBC | Truck Body Control Module	0
+2006	U	T	~	P		VCIM | Vehicle Communication Interface Module	10
+2006	U	T	~	P		VCIM | Vehicle Communication Interface Module	468215
+2006	U	T	~	P		VSES | Vehicle Stability Enhancement System Control Module	0
+2006	U	T	~	P	+J25	IPC | IPC Setup (J2534)	1011302
+2006	U	T	~	P	-J25	IPC | IPC Setup	1011280
+2006	U	T	~	S		ATC | Active Transfer Case Module	0
+2006	U	T	~	S		DDM | Driver Door Module	0
+2006	U	T	~	S		DSM | Driver Seat Module	467346
+2006	U	T	~	S		DSM | Driver Seat Module	551070
+2006	U	T	~	S		FHVAC | Front HVAC Module	10
+2006	U	T	~	S		FHVAC | Front HVAC Module	430292
+2006	U	T	~	S		IPC | Instrument Panel Cluster	0
+2006	U	T	~	S		LGM | Lift Gate Module	0
+2006	U	T	~	S		LGM | Lift Gate Module	0
+2006	U	T	~	S		ONSA | OnStar Activation	551078
+2006	U	T	~	S		PCM/VCM | Powertrain/Vehicle Control Module	0
+2006	U	T	~	S		PDM | Passenger Door Module	0
+2006	U	T	~	S		RAD | Radio	10
+2006	U	T	~	S		RAD | Radio	464635
+2006	U	T	~	S		RAD | Radio	464636
+2006	U	T	~	S		TBC | Truck Body Control Module	0
+2006	U	T	~	S		V.T.D. | Vehicle Theft Deterrent Learn	467988
+2006	U	T	~	S		VCIM | Vehicle Communication Interface Module	10
+2006	U	T	~	S		VCIM | Vehicle Communication Interface Module	468215
+2006	U	T	~	S		VSES | Vehicle Stability Enhancement System Control Module	0
+2006	U	T	~	S	+J25	IPC | IPC Setup (J2534)	1011302
+2006	U	T	~	S	-J25	IPC | IPC Setup	1011280
+2007	0	M	~	X		PCM/VCM | Powertrain/Vehicle Control Module	906581
+2007	0	M	~	~		ABS | Anti-Lock Braking System Control Module	0
+2007	0	M	~	~		RAD | Radio	1011121
+2007	0	M	~	~		RAD | Radio	1011122
+2007	0	M	~	~		V.T.D. | Vehicle Theft Deterrent Learn	541549
+2007	G	S	1	X		BCM | Body Control Module	0
+2007	G	S	1	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	G	S	1	X		V.T.D. | Vehicle Theft Deterrent Learn	0
+2007	G	S	5	C		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	G	S	~	6		BCM | Body Control Module	0
+2007	G	S	~	6		RAD | Radio	0
+2007	G	S	~	6		RAD | Radio	0
+2007	G	S	~	6		VCIM | Vehicle Communication Interface Module	0
+2007	G	S	~	6		VCIM | Vehicle Communication Interface Module	0
+2007	G	S	~	8		BCM | Body Control Module	0
+2007	G	S	~	8		RAD | Radio	0
+2007	G	S	~	8		RAD | Radio	0
+2007	G	S	~	8		VCIM | Vehicle Communication Interface Module	0
+2007	G	S	~	8		VCIM | Vehicle Communication Interface Module	0
+2007	G	S	~	9		BCM | Body Control Module	0
+2007	G	S	~	9		GBCM | Generator Battery Control Module	869081
+2007	G	S	~	9		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	G	S	~	9		RAD | Radio	465739
+2007	G	S	~	9		RAD | Radio	465740
+2007	G	S	~	9		V.T.D. | Vehicle Theft Deterrent Learn	467988
+2007	G	S	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	G	S	~	E		BCM | Body Control Module	0
+2007	G	S	~	E		GBCM | Generator Battery Control Module	869081
+2007	G	S	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	G	S	~	E		RAD | Radio	465739
+2007	G	S	~	E		RAD | Radio	465740
+2007	G	S	~	E		V.T.D. | Vehicle Theft Deterrent Learn	467988
+2007	G	S	~	X		HVAC | Heating, Ventilation, and Air Conditioning	1013492
+2007	G	S	~	X		HVAC | Heating, Ventilation, and Air Conditioning	1013519
+2007	G	S	~	X		HVAC | Heating, Ventilation, and Air Conditioning	1013537
+2007	G	S	~	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	G	S	~	X		TCM | Transmission Control Module	0
+2007	G	S	~	X	+J25	RSE | Remote Start Enable/Disable	0
+2007	G	S	~	X	-J25	RSE | Remote Start Enable/Disable	469220
+2007	G	T	1	X		BCM | Body Control Module	0
+2007	G	T	1	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	G	T	1	X		V.T.D. | Vehicle Theft Deterrent Learn	0
+2007	G	T	~	6		BCM | Body Control Module	0
+2007	G	T	~	6		RAD | Radio	0
+2007	G	T	~	6		RAD | Radio	0
+2007	G	T	~	6		VCIM | Vehicle Communication Interface Module	0
+2007	G	T	~	6		VCIM | Vehicle Communication Interface Module	0
+2007	G	T	~	8		BCM | Body Control Module	0
+2007	G	T	~	8		RAD | Radio	0
+2007	G	T	~	8		RAD | Radio	0
+2007	G	T	~	8		VCIM | Vehicle Communication Interface Module	0
+2007	G	T	~	8		VCIM | Vehicle Communication Interface Module	0
+2007	G	T	~	9		BCM | Body Control Module	0
+2007	G	T	~	9		GBCM | Generator Battery Control Module	869081
+2007	G	T	~	9		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	G	T	~	9		RAD | Radio	465739
+2007	G	T	~	9		RAD | Radio	465740
+2007	G	T	~	9		V.T.D. | Vehicle Theft Deterrent Learn	467988
+2007	G	T	~	E		BCM | Body Control Module	0
+2007	G	T	~	E		GBCM | Generator Battery Control Module	869081
+2007	G	T	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	G	T	~	E		RAD | Radio	465739
+2007	G	T	~	E		RAD | Radio	465740
+2007	G	T	~	E		V.T.D. | Vehicle Theft Deterrent Learn	467988
+2007	G	T	~	X		HVAC | Heating, Ventilation, and Air Conditioning	1013492
+2007	G	T	~	X		HVAC | Heating, Ventilation, and Air Conditioning	1013519
+2007	G	T	~	X		HVAC | Heating, Ventilation, and Air Conditioning	1013537
+2007	G	T	~	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	G	T	~	X		TCM | Transmission Control Module	0
+2007	G	T	~	X	+J25	RSE | Remote Start Enable/Disable	0
+2007	G	T	~	X	-J25	RSE | Remote Start Enable/Disable	469220
+2007	L	4	~	6		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	L	4	~	6		PCM/VCM | Powertrain/Vehicle Control Module	1008427
+2007	L	4	~	6		PCM/VCM | Powertrain/Vehicle Control Module	513747
+2007	L	4	~	6		PCM/VCM | Powertrain/Vehicle Control Module	513749
+2007	L	4	~	6		TCM | Transmission Control Module	0
+2007	L	4	~	6		TCM | Transmission Control Module	0
+2007	L	4	~	6		TCM | Transmission Control Module	10
+2007	L	4	~	6		TCM | Transmission Control Module	1008418
+2007	L	4	~	6	+J25	ACC | Accessory Programming (J2534)	1008546
+2007	L	4	~	6	+J25	ACC | Accessory Programming (J2534)	527475
+2007	L	4	~	6	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2007	L	4	~	6	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	907999
+2007	L	4	~	6	-J25	ACC | Accessory Programming	1008545
+2007	L	4	~	6	-J25	ACC | Accessory Programming	469029
+2007	L	4	~	6	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2007	L	4	~	6	-J25	INJ | Fuel Injector Flow Rate Programming	908000
+2007	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	L	4	~	U		PCM/VCM | Powertrain/Vehicle Control Module	905050
+2007	L	5	~	6		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	L	5	~	6		PCM/VCM | Powertrain/Vehicle Control Module	1008427
+2007	L	5	~	6		PCM/VCM | Powertrain/Vehicle Control Module	513747
+2007	L	5	~	6		PCM/VCM | Powertrain/Vehicle Control Module	513749
+2007	L	5	~	6		TCM | Transmission Control Module	0
+2007	L	5	~	6		TCM | Transmission Control Module	0
+2007	L	5	~	6		TCM | Transmission Control Module	10
+2007	L	5	~	6		TCM | Transmission Control Module	1008418
+2007	L	5	~	6	+J25	ACC | Accessory Programming (J2534)	1008546
+2007	L	5	~	6	+J25	ACC | Accessory Programming (J2534)	527475
+2007	L	5	~	6	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2007	L	5	~	6	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	907999
+2007	L	5	~	6	-J25	ACC | Accessory Programming	1008545
+2007	L	5	~	6	-J25	ACC | Accessory Programming	469029
+2007	L	5	~	6	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2007	L	5	~	6	-J25	INJ | Fuel Injector Flow Rate Programming	908000
+2007	T	4	~	1		GPCM | Glow Plug Control Module	0
+2007	T	4	~	1		IPC | Instrument Panel Cluster	0
+2007	T	4	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	4	~	2		GPCM | Glow Plug Control Module	551041
+2007	T	4	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	4	~	9		GPCM | Glow Plug Control Module	0
+2007	T	4	~	9		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	4	~	B		IPC | Instrument Panel Cluster	0
+2007	T	4	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	4	~	G		IPC | Instrument Panel Cluster	0
+2007	T	4	~	G		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	4	~	G		SPEED | Speed Calibration	396660
+2007	T	4	~	V		IPC | Instrument Panel Cluster	0
+2007	T	4	~	~		TCM | Transmission Control Module	0
+2007	T	5	~	1		GPCM | Glow Plug Control Module	0
+2007	T	5	~	1		IPC | Instrument Panel Cluster	0
+2007	T	5	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	5	~	2		GPCM | Glow Plug Control Module	551041
+2007	T	5	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	5	~	9		GPCM | Glow Plug Control Module	0
+2007	T	5	~	9		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	5	~	B		IPC | Instrument Panel Cluster	0
+2007	T	5	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	5	~	G		IPC | Instrument Panel Cluster	0
+2007	T	5	~	G		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	5	~	G		SPEED | Speed Calibration	396660
+2007	T	5	~	V		IPC | Instrument Panel Cluster	0
+2007	T	5	~	~		TCM | Transmission Control Module	0
+2007	T	6	C	3		RAD | Radio	464675
+2007	T	6	C	B		RAD | Radio	464675
+2007	T	6	~	1		GPCM | Glow Plug Control Module	0
+2007	T	6	~	1		IPC | Instrument Panel Cluster	0
+2007	T	6	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	6	~	1		SDG | Serial Data Gateway Module	0
+2007	T	6	~	2		GPCM | Glow Plug Control Module	551041
+2007	T	6	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	6	~	3		IPC | Instrument Panel Cluster	0
+2007	T	6	~	3		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	6	~	3	+J25	ACC | Accessory Programming (J2534)	527476
+2007	T	6	~	3	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2007	T	6	~	3	-J25	ACC | Accessory Programming	469029
+2007	T	6	~	3	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2007	T	6	~	9		GPCM | Glow Plug Control Module	0
+2007	T	6	~	9		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	6	~	B		IPC | Instrument Panel Cluster	0
+2007	T	6	~	B		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	6	~	B		SDG | Serial Data Gateway Module	0
+2007	T	6	~	B	+J25	ACC | Accessory Programming (J2534)	1008548
+2007	T	6	~	B	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	1008036
+2007	T	6	~	B	-J25	ACC | Accessory Programming	1008547
+2007	T	6	~	B	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2007	T	6	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	6	~	G		IPC | Instrument Panel Cluster	0
+2007	T	6	~	G		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	6	~	G		SDG | Serial Data Gateway Module	0
+2007	T	6	~	G		SPEED | Speed Calibration	396660
+2007	T	6	~	V		IPC | Instrument Panel Cluster	0
+2007	T	6	~	V		SDG | Serial Data Gateway Module	0
+2007	T	6	~	~		TCM | Transmission Control Module	0
+2007	T	7	C	3		RAD | Radio	464675
+2007	T	7	C	B		RAD | Radio	464675
+2007	T	7	~	1		GPCM | Glow Plug Control Module	0
+2007	T	7	~	1		IPC | Instrument Panel Cluster	0
+2007	T	7	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	7	~	1		SDG | Serial Data Gateway Module	0
+2007	T	7	~	2		GPCM | Glow Plug Control Module	551041
+2007	T	7	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	7	~	3		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	7	~	3	+J25	ACC | Accessory Programming (J2534)	527476
+2007	T	7	~	3	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2007	T	7	~	3	-J25	ACC | Accessory Programming	469029
+2007	T	7	~	3	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2007	T	7	~	9		GPCM | Glow Plug Control Module	0
+2007	T	7	~	9		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	7	~	B		IPC | Instrument Panel Cluster	0
+2007	T	7	~	B		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	7	~	B		SDG | Serial Data Gateway Module	0
+2007	T	7	~	B	+J25	ACC | Accessory Programming (J2534)	1008548
+2007	T	7	~	B	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	1008036
+2007	T	7	~	B	-J25	ACC | Accessory Programming	1008547
+2007	T	7	~	B	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2007	T	7	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	7	~	G		IPC | Instrument Panel Cluster	0
+2007	T	7	~	G		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	7	~	G		SDG | Serial Data Gateway Module	0
+2007	T	7	~	G		SPEED | Speed Calibration	396660
+2007	T	7	~	V		IPC | Instrument Panel Cluster	0
+2007	T	7	~	V		SDG | Serial Data Gateway Module	0
+2007	T	7	~	~		TCM | Transmission Control Module	0
+2007	T	8	C	3		RAD | Radio	464675
+2007	T	8	C	B		RAD | Radio	464675
+2007	T	8	~	1		GPCM | Glow Plug Control Module	0
+2007	T	8	~	1		IPC | Instrument Panel Cluster	0
+2007	T	8	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	8	~	1		SDG | Serial Data Gateway Module	0
+2007	T	8	~	2		GPCM | Glow Plug Control Module	551041
+2007	T	8	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	8	~	3		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	8	~	3	+J25	ACC | Accessory Programming (J2534)	527476
+2007	T	8	~	3	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2007	T	8	~	3	-J25	ACC | Accessory Programming	469029
+2007	T	8	~	3	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2007	T	8	~	9		GPCM | Glow Plug Control Module	0
+2007	T	8	~	9		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	8	~	B		IPC | Instrument Panel Cluster	0
+2007	T	8	~	B		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	8	~	B		SDG | Serial Data Gateway Module	0
+2007	T	8	~	B	+J25	ACC | Accessory Programming (J2534)	1008548
+2007	T	8	~	B	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	1008036
+2007	T	8	~	B	-J25	ACC | Accessory Programming	1008547
+2007	T	8	~	B	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2007	T	8	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	8	~	G		IPC | Instrument Panel Cluster	0
+2007	T	8	~	G		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	T	8	~	G		SDG | Serial Data Gateway Module	0
+2007	T	8	~	G		SPEED | Speed Calibration	396660
+2007	T	8	~	V		IPC | Instrument Panel Cluster	0
+2007	T	8	~	V		SDG | Serial Data Gateway Module	0
+2007	T	8	~	~		TCM | Transmission Control Module	0
+2007	U	S	~	H		GBCM | Generator Battery Control Module	869078
+2007	U	S	~	H		ONSA | OnStar Activation	551078
+2007	U	S	~	H		RAD | Radio	464635
+2007	U	S	~	H		RAD | Radio	464636
+2007	U	S	~	M		BCM | Body Control Module	0
+2007	U	S	~	M		DDM | Driver Door Module	0
+2007	U	S	~	M		FHVAC | Front HVAC Module	0
+2007	U	S	~	M		FHVAC | Front HVAC Module	0
+2007	U	S	~	M		GBCM | Generator Battery Control Module	869078
+2007	U	S	~	M		IPC | Instrument Panel Cluster	0
+2007	U	S	~	M		LGM | Lift Gate Module	0
+2007	U	S	~	M		LGM | Lift Gate Module	0
+2007	U	S	~	M		ONSA | OnStar Activation	551078
+2007	U	S	~	M		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	U	S	~	M		PDM | Passenger Door Module	0
+2007	U	S	~	M		RAD | Radio	464635
+2007	U	S	~	M		RAD | Radio	464636
+2007	U	S	~	M		TCM | Transmission Control Module	0
+2007	U	S	~	M		V.T.D. | Vehicle Theft Deterrent Learn	905060
+2007	U	S	~	M		VCIM | Vehicle Communication Interface Module	0
+2007	U	S	~	M		VCIM | Vehicle Communication Interface Module	0
+2007	U	S	~	M	+J25	IPC | IPC Setup (J2534)	1011302
+2007	U	S	~	M	-J25	IPC | IPC Setup	1011280
+2007	U	S	~	P		BCM | Body Control Module	0
+2007	U	S	~	P		DDM | Driver Door Module	0
+2007	U	S	~	P		FHVAC | Front HVAC Module	0
+2007	U	S	~	P		FHVAC | Front HVAC Module	0
+2007	U	S	~	P		IPC | Instrument Panel Cluster	0
+2007	U	S	~	P		LGM | Lift Gate Module	0
+2007	U	S	~	P		LGM | Lift Gate Module	0
+2007	U	S	~	P		PDM | Passenger Door Module	0
+2007	U	S	~	P		V.T.D. | Vehicle Theft Deterrent Learn	0
+2007	U	S	~	P		VCIM | Vehicle Communication Interface Module	0
+2007	U	S	~	P		VCIM | Vehicle Communication Interface Module	0
+2007	U	S	~	P	+J25	IPC | IPC Setup (J2534)	1011302
+2007	U	S	~	P	-J25	IPC | IPC Setup	1011280
+2007	U	S	~	S		BCM | Body Control Module	0
+2007	U	S	~	S		DDM | Driver Door Module	0
+2007	U	S	~	S		FHVAC | Front HVAC Module	0
+2007	U	S	~	S		FHVAC | Front HVAC Module	0
+2007	U	S	~	S		GBCM | Generator Battery Control Module	869079
+2007	U	S	~	S		IPC | Instrument Panel Cluster	0
+2007	U	S	~	S		LGM | Lift Gate Module	0
+2007	U	S	~	S		LGM | Lift Gate Module	0
+2007	U	S	~	S		ONSA | OnStar Activation	551078
+2007	U	S	~	S		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	U	S	~	S		PDM | Passenger Door Module	0
+2007	U	S	~	S		RAD | Radio	464635
+2007	U	S	~	S		RAD | Radio	464636
+2007	U	S	~	S		V.T.D. | Vehicle Theft Deterrent Learn	467988
+2007	U	S	~	S		VCIM | Vehicle Communication Interface Module	0
+2007	U	S	~	S		VCIM | Vehicle Communication Interface Module	0
+2007	U	S	~	S	+J25	IPC | IPC Setup (J2534)	1011302
+2007	U	S	~	S	-J25	IPC | IPC Setup	1011280
+2007	U	S	~	~		VSES | Vehicle Stability Enhancement System Control Module	0
+2007	U	T	~	H		BCM | Body Control Module	0
+2007	U	T	~	H		DDM | Driver Door Module	0
+2007	U	T	~	H		FHVAC | Front HVAC Module	0
+2007	U	T	~	H		FHVAC | Front HVAC Module	0
+2007	U	T	~	H		GBCM | Generator Battery Control Module	869078
+2007	U	T	~	H		IPC | Instrument Panel Cluster	0
+2007	U	T	~	H		LGM | Lift Gate Module	0
+2007	U	T	~	H		LGM | Lift Gate Module	0
+2007	U	T	~	H		ONSA | OnStar Activation	551078
+2007	U	T	~	H		PDM | Passenger Door Module	0
+2007	U	T	~	H		RAD | Radio	464635
+2007	U	T	~	H		RAD | Radio	464636
+2007	U	T	~	H		TCM | Transmission Control Module	905610
+2007	U	T	~	H		V.T.D. | Vehicle Theft Deterrent Learn	905060
+2007	U	T	~	H		VCIM | Vehicle Communication Interface Module	0
+2007	U	T	~	H		VCIM | Vehicle Communication Interface Module	0
+2007	U	T	~	M		ATC | Active Transfer Case Module	0
+2007	U	T	~	M		BCM | Body Control Module	0
+2007	U	T	~	M		DDM | Driver Door Module	0
+2007	U	T	~	M		FHVAC | Front HVAC Module	0
+2007	U	T	~	M		FHVAC | Front HVAC Module	0
+2007	U	T	~	M		GBCM | Generator Battery Control Module	869078
+2007	U	T	~	M		IPC | Instrument Panel Cluster	0
+2007	U	T	~	M		LGM | Lift Gate Module	0
+2007	U	T	~	M		LGM | Lift Gate Module	0
+2007	U	T	~	M		ONSA | OnStar Activation	551078
+2007	U	T	~	M		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	U	T	~	M		PDM | Passenger Door Module	0
+2007	U	T	~	M		RAD | Radio	464635
+2007	U	T	~	M		RAD | Radio	464636
+2007	U	T	~	M		TCM | Transmission Control Module	905145
+2007	U	T	~	M		TCM | Transmission Control Module	905146
+2007	U	T	~	M		V.T.D. | Vehicle Theft Deterrent Learn	905060
+2007	U	T	~	M		VCIM | Vehicle Communication Interface Module	0
+2007	U	T	~	M		VCIM | Vehicle Communication Interface Module	0
+2007	U	T	~	M	+J25	IPC | IPC Setup (J2534)	1011302
+2007	U	T	~	M	-J25	IPC | IPC Setup	1011280
+2007	U	T	~	P		BCM | Body Control Module	0
+2007	U	T	~	P		DDM | Driver Door Module	0
+2007	U	T	~	P		FHVAC | Front HVAC Module	0
+2007	U	T	~	P		FHVAC | Front HVAC Module	0
+2007	U	T	~	P		IPC | Instrument Panel Cluster	0
+2007	U	T	~	P		LGM | Lift Gate Module	0
+2007	U	T	~	P		LGM | Lift Gate Module	0
+2007	U	T	~	P		PDM | Passenger Door Module	0
+2007	U	T	~	P		VCIM | Vehicle Communication Interface Module	0
+2007	U	T	~	P		VCIM | Vehicle Communication Interface Module	0
+2007	U	T	~	P	+J25	IPC | IPC Setup (J2534)	1011302
+2007	U	T	~	P	-J25	IPC | IPC Setup	1011280
+2007	U	T	~	S		BCM | Body Control Module	0
+2007	U	T	~	S		DDM | Driver Door Module	0
+2007	U	T	~	S		FHVAC | Front HVAC Module	0
+2007	U	T	~	S		FHVAC | Front HVAC Module	0
+2007	U	T	~	S		GBCM | Generator Battery Control Module	869079
+2007	U	T	~	S		IPC | Instrument Panel Cluster	0
+2007	U	T	~	S		LGM | Lift Gate Module	0
+2007	U	T	~	S		LGM | Lift Gate Module	0
+2007	U	T	~	S		ONSA | OnStar Activation	551078
+2007	U	T	~	S		PCM/VCM | Powertrain/Vehicle Control Module	0
+2007	U	T	~	S		PDM | Passenger Door Module	0
+2007	U	T	~	S		RAD | Radio	464635
+2007	U	T	~	S		RAD | Radio	464636
+2007	U	T	~	S		V.T.D. | Vehicle Theft Deterrent Learn	467988
+2007	U	T	~	S		VCIM | Vehicle Communication Interface Module	0
+2007	U	T	~	S		VCIM | Vehicle Communication Interface Module	0
+2007	U	T	~	S	+J25	IPC | IPC Setup (J2534)	1011302
+2007	U	T	~	S	-J25	IPC | IPC Setup	1011280
+2007	U	T	~	~		VSES | Vehicle Stability Enhancement System Control Module	0
+2008	0	M	~	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	0	M	~	~		ABS | Anti-Lock Braking System Control Module	0
+2008	0	M	~	~		BCM | Body Control Module	1011411
+2008	0	M	~	~		RAD | Radio	0
+2008	0	M	~	~		RAD | Radio	0
+2008	0	M	~	~		RAD | Radio	0
+2008	0	M	~	~		RSE | Remote Start Enable/Disable	1014552
+2008	0	M	~	~		V.T.D. | Vehicle Theft Deterrent Learn	541549
+2008	G	S	1	X		BCM | Body Control Module	0
+2008	G	S	1	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	G	S	1	X		V.T.D. | Vehicle Theft Deterrent Learn	0
+2008	G	S	1	X		V.T.D. | Vehicle Theft Deterrent Learn (Export Only)	0
+2008	G	S	5	C		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	G	S	~	6		BCM | Body Control Module	0
+2008	G	S	~	6		RAD | Radio	0
+2008	G	S	~	6		RAD | Radio	0
+2008	G	S	~	8		BCM | Body Control Module	0
+2008	G	S	~	8		RAD | Radio	0
+2008	G	S	~	8		RAD | Radio	0
+2008	G	S	~	9		BCM | Body Control Module	0
+2008	G	S	~	9		GBCM | Generator Battery Control Module	1010606
+2008	G	S	~	9		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	G	S	~	9		RAD | Radio	465739
+2008	G	S	~	9		RAD | Radio	465740
+2008	G	S	~	9		TCM | Transmission Control Module	0
+2008	G	S	~	9		V.T.D. | Vehicle Theft Deterrent Learn	905060
+2008	G	S	~	9		V.T.D. | Vehicle Theft Deterrent Learn (Export Only)	1011369
+2008	G	S	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	G	S	~	E		BCM | Body Control Module	0
+2008	G	S	~	E		GBCM | Generator Battery Control Module	1010606
+2008	G	S	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	G	S	~	E		RAD | Radio	465739
+2008	G	S	~	E		RAD | Radio	465740
+2008	G	S	~	E		TCM | Transmission Control Module	0
+2008	G	S	~	E		V.T.D. | Vehicle Theft Deterrent Learn	905060
+2008	G	S	~	E		V.T.D. | Vehicle Theft Deterrent Learn (Export Only)	1011369
+2008	G	S	~	X		HVAC | Heating, Ventilation, and Air Conditioning	1008656
+2008	G	S	~	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	G	S	~	X		TCM | Transmission Control Module	0
+2008	G	S	~	X	+J25	RSE | Remote Start Enable/Disable	0
+2008	G	S	~	X	-J25	RSE | Remote Start Enable/Disable	0
+2008	G	T	1	X		BCM | Body Control Module	0
+2008	G	T	1	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	G	T	1	X		V.T.D. | Vehicle Theft Deterrent Learn	0
+2008	G	T	1	X		V.T.D. | Vehicle Theft Deterrent Learn (Export Only)	0
+2008	G	T	~	6		BCM | Body Control Module	0
+2008	G	T	~	6		RAD | Radio	0
+2008	G	T	~	6		RAD | Radio	0
+2008	G	T	~	8		BCM | Body Control Module	0
+2008	G	T	~	8		RAD | Radio	0
+2008	G	T	~	8		RAD | Radio	0
+2008	G	T	~	9		BCM | Body Control Module	0
+2008	G	T	~	9		GBCM | Generator Battery Control Module	1010606
+2008	G	T	~	9		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	G	T	~	9		RAD | Radio	465739
+2008	G	T	~	9		RAD | Radio	465740
+2008	G	T	~	9		TCM | Transmission Control Module	0
+2008	G	T	~	9		V.T.D. | Vehicle Theft Deterrent Learn	905060
+2008	G	T	~	9		V.T.D. | Vehicle Theft Deterrent Learn (Export Only)	1011369
+2008	G	T	~	E		BCM | Body Control Module	0
+2008	G	T	~	E		GBCM | Generator Battery Control Module	1010606
+2008	G	T	~	E		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	G	T	~	E		RAD | Radio	465739
+2008	G	T	~	E		RAD | Radio	465740
+2008	G	T	~	E		TCM | Transmission Control Module	0
+2008	G	T	~	E		V.T.D. | Vehicle Theft Deterrent Learn	905060
+2008	G	T	~	E		V.T.D. | Vehicle Theft Deterrent Learn (Export Only)	1011369
+2008	G	T	~	X		HVAC | Heating, Ventilation, and Air Conditioning	1008656
+2008	G	T	~	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	G	T	~	X		TCM | Transmission Control Module	0
+2008	G	T	~	X	+J25	RSE | Remote Start Enable/Disable	0
+2008	G	T	~	X	-J25	RSE | Remote Start Enable/Disable	0
+2008	L	4	~	6		PCM/VCM | Powertrain/Vehicle Control Module	1008425
+2008	L	4	~	6		PCM/VCM | Powertrain/Vehicle Control Module	1008426
+2008	L	4	~	6		PCM/VCM | Powertrain/Vehicle Control Module	1008427
+2008	L	4	~	6		PCM/VCM | Powertrain/Vehicle Control Module	1013707
+2008	L	4	~	6		PCM/VCM | Powertrain/Vehicle Control Module	513747
+2008	L	4	~	6		PCM/VCM | Powertrain/Vehicle Control Module	513749
+2008	L	4	~	6		TCM | Transmission Control Module	0
+2008	L	4	~	6		TCM | Transmission Control Module	0
+2008	L	4	~	6		TCM | Transmission Control Module	0
+2008	L	4	~	6		TCM | Transmission Control Module	0
+2008	L	4	~	6		TCM | Transmission Control Module	10
+2008	L	4	~	6		TCM | Transmission Control Module	10
+2008	L	4	~	6		TCM | Transmission Control Module	1008418
+2008	L	4	~	6		TCM | Transmission Control Module	1008419
+2008	L	4	~	6	+J25	ACC | Accessory Programming (J2534)	1008546
+2008	L	4	~	6	+J25	ACC | Accessory Programming (J2534)	1008546
+2008	L	4	~	6	+J25	ACC | Accessory Programming (J2534)	527475
+2008	L	4	~	6	+J25	ACC | Accessory Programming (J2534)	527475
+2008	L	4	~	6	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2008	L	4	~	6	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2008	L	4	~	6	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	907999
+2008	L	4	~	6	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	907999
+2008	L	4	~	6	-J25	ACC | Accessory Programming	1008545
+2008	L	4	~	6	-J25	ACC | Accessory Programming	1008545
+2008	L	4	~	6	-J25	ACC | Accessory Programming	469029
+2008	L	4	~	6	-J25	ACC | Accessory Programming	469029
+2008	L	4	~	6	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2008	L	4	~	6	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2008	L	4	~	6	-J25	INJ | Fuel Injector Flow Rate Programming	908000
+2008	L	4	~	6	-J25	INJ | Fuel Injector Flow Rate Programming	908000
+2008	L	4	~	K		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	L	4	~	K		TCM | Transmission Control Module	0
+2008	L	4	~	N		PCM/VCM | Powertrain/Vehicle Control Module	1013069
+2008	L	4	~	N		PCM/VCM | Powertrain/Vehicle Control Module	1013245
+2008	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	L	4	~	R		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	L	4	~	U		PCM/VCM | Powertrain/Vehicle Control Module	1013069
+2008	L	4	~	U		PCM/VCM | Powertrain/Vehicle Control Module	1013245
+2008	L	5	~	6		PCM/VCM | Powertrain/Vehicle Control Module	1008425
+2008	L	5	~	6		PCM/VCM | Powertrain/Vehicle Control Module	1008426
+2008	L	5	~	6		PCM/VCM | Powertrain/Vehicle Control Module	1008427
+2008	L	5	~	6		PCM/VCM | Powertrain/Vehicle Control Module	1013707
+2008	L	5	~	6		PCM/VCM | Powertrain/Vehicle Control Module	513747
+2008	L	5	~	6		TCM | Transmission Control Module	0
+2008	L	5	~	6		TCM | Transmission Control Module	0
+2008	L	5	~	6		TCM | Transmission Control Module	0
+2008	L	5	~	6		TCM | Transmission Control Module	0
+2008	L	5	~	6		TCM | Transmission Control Module	10
+2008	L	5	~	6		TCM | Transmission Control Module	10
+2008	L	5	~	6		TCM | Transmission Control Module	1008418
+2008	L	5	~	6		TCM | Transmission Control Module	1008419
+2008	L	5	~	6	+J25	ACC | Accessory Programming (J2534)	1008546
+2008	L	5	~	6	+J25	ACC | Accessory Programming (J2534)	1008546
+2008	L	5	~	6	+J25	ACC | Accessory Programming (J2534)	527475
+2008	L	5	~	6	+J25	ACC | Accessory Programming (J2534)	527475
+2008	L	5	~	6	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2008	L	5	~	6	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	527474
+2008	L	5	~	6	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	907999
+2008	L	5	~	6	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	907999
+2008	L	5	~	6	-J25	ACC | Accessory Programming	1008545
+2008	L	5	~	6	-J25	ACC | Accessory Programming	1008545
+2008	L	5	~	6	-J25	ACC | Accessory Programming	469029
+2008	L	5	~	6	-J25	ACC | Accessory Programming	469029
+2008	L	5	~	6	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2008	L	5	~	6	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2008	L	5	~	6	-J25	INJ | Fuel Injector Flow Rate Programming	908000
+2008	L	5	~	6	-J25	INJ | Fuel Injector Flow Rate Programming	908000
+2008	N	A	~	D		PCM/VCM | Powertrain/Vehicle Control Module	1011124
+2008	N	A	~	D		PCM/VCM | Powertrain/Vehicle Control Module	1012941
+2008	N	A	~	D		V.T.D. | Vehicle Theft Deterrent Learn	905852
+2008	N	A	~	P		PCM/VCM | Powertrain/Vehicle Control Module	1011125
+2008	N	A	~	P		PCM/VCM | Powertrain/Vehicle Control Module	1012983
+2008	N	A	~	P		V.T.D. | Vehicle Theft Deterrent Learn	1013274
+2008	N	A	~	P		V.T.D. | Vehicle Theft Deterrent Learn	1013275
+2008	N	A	~	P		V.T.D. | Vehicle Theft Deterrent Learn	1013276
+2008	N	A	~	X		EPS | Electronic Power Steering	0
+2008	N	A	~	X		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	N	A	~	X		V.T.D. | Vehicle Theft Deterrent Learn	0
+2008	N	A	~	~		ABS | Anti-Lock Braking System Control Module	0
+2008	N	A	~	~		BCM | Body Control Module	1013446
+2008	N	A	~	~		IPC | Instrument Panel Cluster	0
+2008	N	A	~	~		ONSA | OnStar Activation	551079
+2008	N	A	~	~		RAD | Radio	1010843
+2008	N	A	~	~		RAD | Radio	1010844
+2008	N	A	~	~		RAD | Radio	1011151
+2008	N	A	~	~		RSE | Remote Start Enable/Disable	1013129
+2008	N	A	~	~		RSE | Remote Start Enable/Disable	1013290
+2008	N	A	~	~		RSE | Remote Start Enable/Disable	1014552
+2008	N	A	~	~		TCM | Transmission Control Module	0
+2008	N	A	~	~		VCIM | Vehicle Communication Interface Module	0
+2008	T	4	~	1		GPCM | Glow Plug Control Module	0
+2008	T	4	~	1		IPC | Instrument Panel Cluster	0
+2008	T	4	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	4	~	2		GPCM | Glow Plug Control Module	0
+2008	T	4	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	4	~	B		IPC | Instrument Panel Cluster	0
+2008	T	4	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	4	~	G		IPC | Instrument Panel Cluster	0
+2008	T	4	~	G		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	4	~	G		SPEED | Speed Calibration	396660
+2008	T	4	~	V		IPC | Instrument Panel Cluster	0
+2008	T	4	~	~		ATC | Active Transfer Case Module	905973
+2008	T	4	~	~		TCM | Transmission Control Module	0
+2008	T	5	~	1		GPCM | Glow Plug Control Module	0
+2008	T	5	~	1		IPC | Instrument Panel Cluster	0
+2008	T	5	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	5	~	2		GPCM | Glow Plug Control Module	0
+2008	T	5	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	5	~	B		IPC | Instrument Panel Cluster	0
+2008	T	5	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	5	~	G		IPC | Instrument Panel Cluster	0
+2008	T	5	~	G		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	5	~	G		SPEED | Speed Calibration	396660
+2008	T	5	~	V		IPC | Instrument Panel Cluster	0
+2008	T	5	~	~		ATC | Active Transfer Case Module	905973
+2008	T	5	~	~		TCM | Transmission Control Module	0
+2008	T	6	C	3		RAD | Radio	464675
+2008	T	6	C	B		RAD | Radio	464675
+2008	T	6	~	1		GPCM | Glow Plug Control Module	0
+2008	T	6	~	1		IPC | Instrument Panel Cluster	0
+2008	T	6	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	6	~	1		SDG | Serial Data Gateway Module	0
+2008	T	6	~	2		GPCM | Glow Plug Control Module	0
+2008	T	6	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	6	~	3		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	6	~	3	+J25	ACC | Accessory Programming (J2534)	0
+2008	T	6	~	3	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	0
+2008	T	6	~	3	-J25	ACC | Accessory Programming	0
+2008	T	6	~	3	-J25	INJ | Fuel Injector Flow Rate Programming	0
+2008	T	6	~	B		IPC | Instrument Panel Cluster	0
+2008	T	6	~	B		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	6	~	B		SDG | Serial Data Gateway Module	0
+2008	T	6	~	B	+J25	ACC | Accessory Programming (J2534)	1008548
+2008	T	6	~	B	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	1008036
+2008	T	6	~	B	-J25	ACC | Accessory Programming	1008547
+2008	T	6	~	B	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2008	T	6	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	6	~	G		IPC | Instrument Panel Cluster	0
+2008	T	6	~	G		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	6	~	G		SDG | Serial Data Gateway Module	0
+2008	T	6	~	G		SPEED | Speed Calibration	396660
+2008	T	6	~	V		IPC | Instrument Panel Cluster	0
+2008	T	6	~	V		SDG | Serial Data Gateway Module	0
+2008	T	6	~	~		ATC | Active Transfer Case Module	905973
+2008	T	6	~	~		TCM | Transmission Control Module	0
+2008	T	7	C	3		RAD | Radio	464675
+2008	T	7	C	B		RAD | Radio	464675
+2008	T	7	~	1		GPCM | Glow Plug Control Module	0
+2008	T	7	~	1		IPC | Instrument Panel Cluster	0
+2008	T	7	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	7	~	1		SDG | Serial Data Gateway Module	0
+2008	T	7	~	2		GPCM | Glow Plug Control Module	0
+2008	T	7	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	7	~	3		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	7	~	3	+J25	ACC | Accessory Programming (J2534)	0
+2008	T	7	~	3	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	0
+2008	T	7	~	3	-J25	ACC | Accessory Programming	0
+2008	T	7	~	3	-J25	INJ | Fuel Injector Flow Rate Programming	0
+2008	T	7	~	B		IPC | Instrument Panel Cluster	0
+2008	T	7	~	B		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	7	~	B		SDG | Serial Data Gateway Module	0
+2008	T	7	~	B	+J25	ACC | Accessory Programming (J2534)	1008548
+2008	T	7	~	B	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	1008036
+2008	T	7	~	B	-J25	ACC | Accessory Programming	1008547
+2008	T	7	~	B	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2008	T	7	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	7	~	G		IPC | Instrument Panel Cluster	0
+2008	T	7	~	G		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	7	~	G		SDG | Serial Data Gateway Module	0
+2008	T	7	~	G		SPEED | Speed Calibration	396660
+2008	T	7	~	V		IPC | Instrument Panel Cluster	0
+2008	T	7	~	V		SDG | Serial Data Gateway Module	0
+2008	T	7	~	~		ATC | Active Transfer Case Module	905973
+2008	T	7	~	~		TCM | Transmission Control Module	0
+2008	T	8	C	3		RAD | Radio	464675
+2008	T	8	C	B		RAD | Radio	464675
+2008	T	8	~	1		GPCM | Glow Plug Control Module	0
+2008	T	8	~	1		IPC | Instrument Panel Cluster	0
+2008	T	8	~	1		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	8	~	1		SDG | Serial Data Gateway Module	0
+2008	T	8	~	2		GPCM | Glow Plug Control Module	0
+2008	T	8	~	2		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	8	~	3		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	8	~	3	+J25	ACC | Accessory Programming (J2534)	0
+2008	T	8	~	3	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	0
+2008	T	8	~	3	-J25	ACC | Accessory Programming	0
+2008	T	8	~	3	-J25	INJ | Fuel Injector Flow Rate Programming	0
+2008	T	8	~	B		IPC | Instrument Panel Cluster	0
+2008	T	8	~	B		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	8	~	B		SDG | Serial Data Gateway Module	0
+2008	T	8	~	B	+J25	ACC | Accessory Programming (J2534)	1008548
+2008	T	8	~	B	+J25	INJ | Fuel Injector Flow Rate Programming (J2534)	1008036
+2008	T	8	~	B	-J25	ACC | Accessory Programming	1008547
+2008	T	8	~	B	-J25	INJ | Fuel Injector Flow Rate Programming	468613
+2008	T	8	~	D		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	8	~	G		IPC | Instrument Panel Cluster	0
+2008	T	8	~	G		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	T	8	~	G		SDG | Serial Data Gateway Module	0
+2008	T	8	~	G		SPEED | Speed Calibration	396660
+2008	T	8	~	V		IPC | Instrument Panel Cluster	0
+2008	T	8	~	V		SDG | Serial Data Gateway Module	0
+2008	T	8	~	~		ATC | Active Transfer Case Module	905973
+2008	T	8	~	~		TCM | Transmission Control Module	0
+2008	U	S	~	H		BCM | Body Control Module	0
+2008	U	S	~	H		DDM | Driver Door Module	0
+2008	U	S	~	H		GBCM | Generator Battery Control Module	0
+2008	U	S	~	H		IPC | Instrument Panel Cluster	0
+2008	U	S	~	H		LGM | Lift Gate Module	0
+2008	U	S	~	H		LGM | Lift Gate Module	0
+2008	U	S	~	H		ONSA | OnStar Activation	551078
+2008	U	S	~	H		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	U	S	~	H		PDM | Passenger Door Module	0
+2008	U	S	~	H		RAD | Radio	464635
+2008	U	S	~	H		RAD | Radio	464636
+2008	U	S	~	H		TCM | Transmission Control Module	0
+2008	U	S	~	H		V.T.D. | Vehicle Theft Deterrent Learn	1011369
+2008	U	S	~	H		V.T.D. | Vehicle Theft Deterrent Learn	905060
+2008	U	S	~	M		ABS | Anti-Lock Braking System Control Module	1011203
+2008	U	S	~	M		ABS | Anti-Lock Braking System Control Module	1011204
+2008	U	S	~	M		ABS | Anti-Lock Braking System Control Module	1011205
+2008	U	S	~	M		ABS | Anti-Lock Braking System Control Module	1011206
+2008	U	S	~	M		BCM | Body Control Module	0
+2008	U	S	~	M		DDM | Driver Door Module	0
+2008	U	S	~	M		GBCM | Generator Battery Control Module	0
+2008	U	S	~	M		IPC | Instrument Panel Cluster	0
+2008	U	S	~	M		LGM | Lift Gate Module	0
+2008	U	S	~	M		LGM | Lift Gate Module	0
+2008	U	S	~	M		ONSA | OnStar Activation	551078
+2008	U	S	~	M		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	U	S	~	M		PDM | Passenger Door Module	0
+2008	U	S	~	M		RAD | Radio	464635
+2008	U	S	~	M		RAD | Radio	464636
+2008	U	S	~	M		TCM | Transmission Control Module	0
+2008	U	S	~	M		V.T.D. | Vehicle Theft Deterrent Learn	0
+2008	U	S	~	M		V.T.D. | Vehicle Theft Deterrent Learn	905060
+2008	U	S	~	M	+J25	IPC | IPC Setup (J2534)	1011302
+2008	U	S	~	M	-J25	IPC | IPC Setup	1011280
+2008	U	S	~	P		BCM | Body Control Module	0
+2008	U	S	~	P		DDM | Driver Door Module	0
+2008	U	S	~	P		IPC | Instrument Panel Cluster	0
+2008	U	S	~	P		LGM | Lift Gate Module	0
+2008	U	S	~	P		LGM | Lift Gate Module	0
+2008	U	S	~	P		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	U	S	~	P		PDM | Passenger Door Module	0
+2008	U	S	~	P		V.T.D. | Vehicle Theft Deterrent Learn	0
+2008	U	S	~	P		V.T.D. | Vehicle Theft Deterrent Learn	0
+2008	U	S	~	P		V.T.D. | Vehicle Theft Deterrent Learn (Export Only)	0
+2008	U	S	~	P	+J25	IPC | IPC Setup (J2534)	1011302
+2008	U	S	~	P	-J25	IPC | IPC Setup	1011280
+2008	U	S	~	S		ABS | Anti-Lock Braking System Control Module	1011199
+2008	U	S	~	S		ABS | Anti-Lock Braking System Control Module	1011200
+2008	U	S	~	S		ABS | Anti-Lock Braking System Control Module	1011201
+2008	U	S	~	S		ABS | Anti-Lock Braking System Control Module	1011202
+2008	U	S	~	S		BCM | Body Control Module	0
+2008	U	S	~	S		DDM | Driver Door Module	0
+2008	U	S	~	S		GBCM | Generator Battery Control Module	0
+2008	U	S	~	S		IPC | Instrument Panel Cluster	0
+2008	U	S	~	S		LGM | Lift Gate Module	0
+2008	U	S	~	S		LGM | Lift Gate Module	0
+2008	U	S	~	S		ONSA | OnStar Activation	551078
+2008	U	S	~	S		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	U	S	~	S		PDM | Passenger Door Module	0
+2008	U	S	~	S		RAD | Radio	464635
+2008	U	S	~	S		RAD | Radio	464636
+2008	U	S	~	S		TCM | Transmission Control Module	0
+2008	U	S	~	S		V.T.D. | Vehicle Theft Deterrent Learn	1011369
+2008	U	S	~	S		V.T.D. | Vehicle Theft Deterrent Learn	905060
+2008	U	S	~	S	+J25	IPC | IPC Setup (J2534)	1011302
+2008	U	S	~	S	-J25	IPC | IPC Setup	1011280
+2008	U	T	~	H		ATC | Active Transfer Case Module	0
+2008	U	T	~	H		BCM | Body Control Module	0
+2008	U	T	~	H		DDM | Driver Door Module	0
+2008	U	T	~	H		GBCM | Generator Battery Control Module	0
+2008	U	T	~	H		IPC | Instrument Panel Cluster	0
+2008	U	T	~	H		LGM | Lift Gate Module	0
+2008	U	T	~	H		LGM | Lift Gate Module	0
+2008	U	T	~	H		ONSA | OnStar Activation	551078
+2008	U	T	~	H		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	U	T	~	H		PDM | Passenger Door Module	0
+2008	U	T	~	H		RAD | Radio	464635
+2008	U	T	~	H		RAD | Radio	464636
+2008	U	T	~	H		TCM | Transmission Control Module	0
+2008	U	T	~	H		V.T.D. | Vehicle Theft Deterrent Learn	1011369
+2008	U	T	~	H		V.T.D. | Vehicle Theft Deterrent Learn	905060
+2008	U	T	~	M		ABS | Anti-Lock Braking System Control Module	1011212
+2008	U	T	~	M		ABS | Anti-Lock Braking System Control Module	1011213
+2008	U	T	~	M		ABS | Anti-Lock Braking System Control Module	1011214
+2008	U	T	~	M		ABS | Anti-Lock Braking System Control Module	1011215
+2008	U	T	~	M		ATC | Active Transfer Case Module	0
+2008	U	T	~	M		BCM | Body Control Module	0
+2008	U	T	~	M		DDM | Driver Door Module	0
+2008	U	T	~	M		GBCM | Generator Battery Control Module	0
+2008	U	T	~	M		IPC | Instrument Panel Cluster	0
+2008	U	T	~	M		LGM | Lift Gate Module	0
+2008	U	T	~	M		LGM | Lift Gate Module	0
+2008	U	T	~	M		ONSA | OnStar Activation	551078
+2008	U	T	~	M		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	U	T	~	M		PDM | Passenger Door Module	0
+2008	U	T	~	M		RAD | Radio	464635
+2008	U	T	~	M		RAD | Radio	464636
+2008	U	T	~	M		TCM | Transmission Control Module	0
+2008	U	T	~	M		TCM | Transmission Control Module	0
+2008	U	T	~	M		V.T.D. | Vehicle Theft Deterrent Learn	0
+2008	U	T	~	M		V.T.D. | Vehicle Theft Deterrent Learn	905060
+2008	U	T	~	M	+J25	IPC | IPC Setup (J2534)	1011302
+2008	U	T	~	M	-J25	IPC | IPC Setup	1011280
+2008	U	T	~	P		BCM | Body Control Module	0
+2008	U	T	~	P		DDM | Driver Door Module	0
+2008	U	T	~	P		IPC | Instrument Panel Cluster	0
+2008	U	T	~	P		LGM | Lift Gate Module	0
+2008	U	T	~	P		LGM | Lift Gate Module	0
+2008	U	T	~	P		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	U	T	~	P		PDM | Passenger Door Module	0
+2008	U	T	~	P	+J25	IPC | IPC Setup (J2534)	1011302
+2008	U	T	~	P	-J25	IPC | IPC Setup	1011280
+2008	U	T	~	S		ABS | Anti-Lock Braking System Control Module	1011208
+2008	U	T	~	S		ABS | Anti-Lock Braking System Control Module	1011209
+2008	U	T	~	S		ABS | Anti-Lock Braking System Control Module	1011210
+2008	U	T	~	S		ABS | Anti-Lock Braking System Control Module	1011211
+2008	U	T	~	S		ATC | Active Transfer Case Module	0
+2008	U	T	~	S		BCM | Body Control Module	0
+2008	U	T	~	S		DDM | Driver Door Module	0
+2008	U	T	~	S		GBCM | Generator Battery Control Module	0
+2008	U	T	~	S		IPC | Instrument Panel Cluster	0
+2008	U	T	~	S		LGM | Lift Gate Module	0
+2008	U	T	~	S		LGM | Lift Gate Module	0
+2008	U	T	~	S		ONSA | OnStar Activation	551078
+2008	U	T	~	S		PCM/VCM | Powertrain/Vehicle Control Module	0
+2008	U	T	~	S		PDM | Passenger Door Module	0
+2008	U	T	~	S		RAD | Radio	464635
+2008	U	T	~	S		RAD | Radio	464636
+2008	U	T	~	S		TCM | Transmission Control Module	0
+2008	U	T	~	S		V.T.D. | Vehicle Theft Deterrent Learn	1011369
+2008	U	T	~	S		V.T.D. | Vehicle Theft Deterrent Learn	905060
+2008	U	T	~	S	+J25	IPC | IPC Setup (J2534)	1011302
+2008	U	T	~	S	-J25	IPC | IPC Setup	1011280

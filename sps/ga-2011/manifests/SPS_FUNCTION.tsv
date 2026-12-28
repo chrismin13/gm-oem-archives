@@ -1,0 +1,2577 @@
+FUNCTIONID	LANGUAGEID	DESCRIPTION	CONTROLLERID	SHORTDESCR
+11	bg_BG	Програмиране	13	HCM - Prog
+11	cs_CZ	Programování	13	HCM - Prog
+11	da_DK	Programmering	13	HCM - Prog
+11	de_DE	Programmierung	13	HCM - Prog
+11	el_GR	Προγραμματισμός	13	HCM - Prog
+11	en_GB	Programming	13	HCM - Prog
+11	es_ES	Programación	13	HCM - Prog
+11	fi_FI	Ohjelmointi	13	HCM - Prog
+11	fr_FR	Programmation	13	HCM - Prog
+11	hr_HR	Programiranje	13	HCM - Prog
+11	hu_HU	Programozás	13	HCM - Prog
+11	it_IT	Programmazione	13	HCM - Prog
+11	ja_JP	プログラミング	13	HCM - Prog
+11	ko_KR	프로그래밍	13	HCM - Prog
+11	nl_NL	Programmeren	13	HCM - Prog
+11	no_NO	Programmering	13	HCM - Prog
+11	pl_PL	Programowanie	13	HCM - Prog
+11	pt_BR	Programação	13	HCM - Prog
+11	pt_PT	Programação	13	HCM - Prog
+11	ro_RO	Programare	13	HCM - Prog
+11	ru_RU	программирование	13	HCM - Prog
+11	sl_SI	Programiranje	13	HCM - Prog
+11	sv_SE	Programmering	13	HCM - Prog
+11	th_TH	การตั้งโปรแกรม	13	HCM - Prog
+11	tr_TR	Programlama	13	HCM - Prog
+11	vi_VN	Programming	13	HCM - Prog
+11	zh_CN	编程	13	HCM - Prog
+11	zh_TW	程式設定	13	HCM - Prog
+12	bg_BG	Програмиране	26	UPA - Prog
+12	cs_CZ	Programování	26	UPA - Prog
+12	da_DK	Programmering	26	UPA - Prog
+12	de_DE	Programmierung	26	UPA - Prog
+12	el_GR	Προγραμματισμός	26	UPA - Prog
+12	en_GB	Programming	26	UPA - Prog
+12	es_ES	Programación	26	UPA - Prog
+12	fi_FI	Ohjelmointi	26	UPA - Prog
+12	fr_FR	Programmation	26	UPA - Prog
+12	hr_HR	Programiranje	26	UPA - Prog
+12	hu_HU	Programozás	26	UPA - Prog
+12	it_IT	Programmazione	26	UPA - Prog
+12	ja_JP	プログラミング	26	UPA - Prog
+12	ko_KR	프로그래밍	26	UPA - Prog
+12	nl_NL	Programmeren	26	UPA - Prog
+12	no_NO	Programmering	26	UPA - Prog
+12	pl_PL	Programowanie	26	UPA - Prog
+12	pt_BR	Programação	26	UPA - Prog
+12	pt_PT	Programação	26	UPA - Prog
+12	ro_RO	Programare	26	UPA - Prog
+12	ru_RU	программирование	26	UPA - Prog
+12	sl_SI	Programiranje	26	UPA - Prog
+12	sv_SE	Programmering	26	UPA - Prog
+12	th_TH	การตั้งโปรแกรม	26	UPA - Prog
+12	tr_TR	Programlama	26	UPA - Prog
+12	vi_VN	Programming	26	UPA - Prog
+12	zh_CN	编程	26	UPA - Prog
+12	zh_TW	程式設定	26	UPA - Prog
+13	bg_BG	Програмиране	2	BCM - Prog
+13	cs_CZ	Programování	2	BCM - Prog
+13	da_DK	Programmering	2	BCM - Prog
+13	de_DE	Programmierung	2	BCM - Prog
+13	el_GR	Προγραμματισμός	2	BCM - Prog
+13	en_GB	Programming	2	BCM - Prog
+13	es_ES	Programación	2	BCM - Prog
+13	fi_FI	Ohjelmointi	2	BCM - Prog
+13	fr_FR	Programmation	2	BCM - Prog
+13	hr_HR	Programiranje	2	BCM - Prog
+13	hu_HU	Programozás	2	BCM - Prog
+13	it_IT	Programmazione	2	BCM - Prog
+13	ja_JP	プログラミング	2	BCM - Prog
+13	ko_KR	프로그래밍	2	BCM - Prog
+13	nl_NL	Programmeren	2	BCM - Prog
+13	no_NO	Programmering	2	BCM - Prog
+13	pl_PL	Programowanie	2	BCM - Prog
+13	pt_BR	Programação	2	BCM - Prog
+13	pt_PT	Programação	2	BCM - Prog
+13	ro_RO	Programare	2	BCM - Prog
+13	ru_RU	программирование	2	BCM - Prog
+13	sl_SI	Programiranje	2	BCM - Prog
+13	sv_SE	Programmering	2	BCM - Prog
+13	th_TH	การตั้งโปรแกรม	2	BCM - Prog
+13	tr_TR	Programlama	2	BCM - Prog
+13	vi_VN	Programming	2	BCM - Prog
+13	zh_CN	编程	2	BCM - Prog
+13	zh_TW	程式設定	2	BCM - Prog
+14	bg_BG	Програмиране	4	DAB - Prog
+14	cs_CZ	Programování	4	DAB - Prog
+14	da_DK	Programmering	4	DAB - Prog
+14	de_DE	Programmierung	4	DAB - Prog
+14	el_GR	Προγραμματισμός	4	DAB - Prog
+14	en_GB	Programming	4	DAB - Prog
+14	es_ES	Programación	4	DAB - Prog
+14	fi_FI	Ohjelmointi	4	DAB - Prog
+14	fr_FR	Programmation	4	DAB - Prog
+14	hr_HR	Programiranje	4	DAB - Prog
+14	hu_HU	Programozás	4	DAB - Prog
+14	it_IT	Programmazione	4	DAB - Prog
+14	ja_JP	プログラミング	4	DAB - Prog
+14	ko_KR	프로그래밍	4	DAB - Prog
+14	nl_NL	Programmeren	4	DAB - Prog
+14	no_NO	Programmering	4	DAB - Prog
+14	pl_PL	Programowanie	4	DAB - Prog
+14	pt_BR	Programação	4	DAB - Prog
+14	pt_PT	Programação	4	DAB - Prog
+14	ro_RO	Programare	4	DAB - Prog
+14	ru_RU	программирование	4	DAB - Prog
+14	sl_SI	Programiranje	4	DAB - Prog
+14	sv_SE	Programmering	4	DAB - Prog
+14	th_TH	การตั้งโปรแกรม	4	DAB - Prog
+14	tr_TR	Programlama	4	DAB - Prog
+14	vi_VN	Programming	4	DAB - Prog
+14	zh_CN	编程	4	DAB - Prog
+14	zh_TW	程式設定	4	DAB - Prog
+15	bg_BG	Програмиране	8	EBCM - Prog
+15	cs_CZ	Programování	8	EBCM - Prog
+15	da_DK	Programmering	8	EBCM - Prog
+15	de_DE	Programmierung	8	EBCM - Prog
+15	el_GR	Προγραμματισμός	8	EBCM - Prog
+15	en_GB	Programming	8	EBCM - Prog
+15	es_ES	Programación	8	EBCM - Prog
+15	fi_FI	Ohjelmointi	8	EBCM - Prog
+15	fr_FR	Programmation	8	EBCM - Prog
+15	hr_HR	Programiranje	8	EBCM - Prog
+15	hu_HU	Programozás	8	EBCM - Prog
+15	it_IT	Programmazione	8	EBCM - Prog
+15	ja_JP	プログラミング	8	EBCM - Prog
+15	ko_KR	프로그래밍	8	EBCM - Prog
+15	nl_NL	Programmeren	8	EBCM - Prog
+15	no_NO	Programmering	8	EBCM - Prog
+15	pl_PL	Programowanie	8	EBCM - Prog
+15	pt_BR	Programação	8	EBCM - Prog
+15	pt_PT	Programação	8	EBCM - Prog
+15	ro_RO	Programare	8	EBCM - Prog
+15	ru_RU	программирование	8	EBCM - Prog
+15	sl_SI	Programiranje	8	EBCM - Prog
+15	sv_SE	Programmering	8	EBCM - Prog
+15	th_TH	การตั้งโปรแกรม	8	EBCM - Prog
+15	tr_TR	Programlama	8	EBCM - Prog
+15	vi_VN	Programming	8	EBCM - Prog
+15	zh_CN	编程	8	EBCM - Prog
+15	zh_TW	程式設定	8	EBCM - Prog
+16	bg_BG	Програмиране	32	ECC - Prog
+16	cs_CZ	Programování	32	ECC - Prog
+16	da_DK	Programmering	32	ECC - Prog
+16	de_DE	Programmierung	32	ECC - Prog
+16	el_GR	Προγραμματισμός	32	ECC - Prog
+16	en_GB	Programming	32	ECC - Prog
+16	es_ES	Programación	32	ECC - Prog
+16	fi_FI	Ohjelmointi	32	ECC - Prog
+16	fr_FR	Programmation	32	ECC - Prog
+16	hr_HR	Programiranje	32	ECC - Prog
+16	hu_HU	Programozás	32	ECC - Prog
+16	it_IT	Programmazione	32	ECC - Prog
+16	ja_JP	プログラミング	32	ECC - Prog
+16	ko_KR	프로그래밍	32	ECC - Prog
+16	nl_NL	Programmeren	32	ECC - Prog
+16	no_NO	Programmering	32	ECC - Prog
+16	pl_PL	Programowanie	32	ECC - Prog
+16	pt_BR	Programação	32	ECC - Prog
+16	pt_PT	Programação	32	ECC - Prog
+16	ro_RO	Programare	32	ECC - Prog
+16	ru_RU	программирование	32	ECC - Prog
+16	sl_SI	Programiranje	32	ECC - Prog
+16	sv_SE	Programmering	32	ECC - Prog
+16	th_TH	การตั้งโปรแกรม	32	ECC - Prog
+16	tr_TR	Programlama	32	ECC - Prog
+16	vi_VN	Programming	32	ECC - Prog
+16	zh_CN	编程	32	ECC - Prog
+16	zh_TW	程式設定	32	ECC - Prog
+17	bg_BG	Програмиране	27	EPB - Prog
+17	cs_CZ	Programování	27	EPB - Prog
+17	da_DK	Programmering	27	EPB - Prog
+17	de_DE	Programmierung	27	EPB - Prog
+17	el_GR	Προγραμματισμός	27	EPB - Prog
+17	en_GB	Programming	27	EPB - Prog
+17	es_ES	Programación	27	EPB - Prog
+17	fi_FI	Ohjelmointi	27	EPB - Prog
+17	fr_FR	Programmation	27	EPB - Prog
+17	hr_HR	Programiranje	27	EPB - Prog
+17	hu_HU	Programozás	27	EPB - Prog
+17	it_IT	Programmazione	27	EPB - Prog
+17	ja_JP	プログラミング	27	EPB - Prog
+17	ko_KR	프로그래밍	27	EPB - Prog
+17	nl_NL	Programmeren	27	EPB - Prog
+17	no_NO	Programmering	27	EPB - Prog
+17	pl_PL	Programowanie	27	EPB - Prog
+17	pt_BR	Programação	27	EPB - Prog
+17	pt_PT	Programação	27	EPB - Prog
+17	ro_RO	Programare	27	EPB - Prog
+17	ru_RU	программирование	27	EPB - Prog
+17	sl_SI	Programiranje	27	EPB - Prog
+17	sv_SE	Programmering	27	EPB - Prog
+17	th_TH	การตั้งโปรแกรม	27	EPB - Prog
+17	tr_TR	Programlama	27	EPB - Prog
+17	vi_VN	Programming	27	EPB - Prog
+17	zh_CN	编程	27	EPB - Prog
+17	zh_TW	程式設定	27	EPB - Prog
+18	bg_BG	Програмиране	9	ECM - Prog
+18	cs_CZ	Programování	9	ECM - Prog
+18	da_DK	Programmering	9	ECM - Prog
+18	de_DE	Programmierung	9	ECM - Prog
+18	el_GR	Προγραμματισμός	9	ECM - Prog
+18	en_GB	Programming	9	ECM - Prog
+18	es_ES	Programación	9	ECM - Prog
+18	fi_FI	Ohjelmointi	9	ECM - Prog
+18	fr_FR	Programmation	9	ECM - Prog
+18	hr_HR	Programiranje	9	ECM - Prog
+18	hu_HU	Programozás	9	ECM - Prog
+18	it_IT	Programmazione	9	ECM - Prog
+18	ja_JP	プログラミング	9	ECM - Prog
+18	ko_KR	프로그래밍	9	ECM - Prog
+18	nl_NL	Programmeren	9	ECM - Prog
+18	no_NO	Programmering	9	ECM - Prog
+18	pl_PL	Programowanie	9	ECM - Prog
+18	pt_BR	Programação	9	ECM - Prog
+18	pt_PT	Programação	9	ECM - Prog
+18	ro_RO	Programare	9	ECM - Prog
+18	ru_RU	программирование	9	ECM - Prog
+18	sl_SI	Programiranje	9	ECM - Prog
+18	sv_SE	Programmering	9	ECM - Prog
+18	th_TH	การตั้งโปรแกรม	9	ECM - Prog
+18	tr_TR	Programlama	9	ECM - Prog
+18	vi_VN	Programming	9	ECM - Prog
+18	zh_CN	编程	9	ECM - Prog
+18	zh_TW	程式設定	9	ECM - Prog
+19	bg_BG	Програмиране	11	FSCM - Prog
+19	cs_CZ	Programování	11	FSCM - Prog
+19	da_DK	Programmering	11	FSCM - Prog
+19	de_DE	Programmierung	11	FSCM - Prog
+19	el_GR	Προγραμματισμός	11	FSCM - Prog
+19	en_GB	Programming	11	FSCM - Prog
+19	es_ES	Programación	11	FSCM - Prog
+19	fi_FI	Ohjelmointi	11	FSCM - Prog
+19	fr_FR	Programmation	11	FSCM - Prog
+19	hr_HR	Programiranje	11	FSCM - Prog
+19	hu_HU	Programozás	11	FSCM - Prog
+19	it_IT	Programmazione	11	FSCM - Prog
+19	ja_JP	プログラミング	11	FSCM - Prog
+19	ko_KR	프로그래밍	11	FSCM - Prog
+19	nl_NL	Programmeren	11	FSCM - Prog
+19	no_NO	Programmering	11	FSCM - Prog
+19	pl_PL	Programowanie	11	FSCM - Prog
+19	pt_BR	Programação	11	FSCM - Prog
+19	pt_PT	Programação	11	FSCM - Prog
+19	ro_RO	Programare	11	FSCM - Prog
+19	ru_RU	программирование	11	FSCM - Prog
+19	sl_SI	Programiranje	11	FSCM - Prog
+19	sv_SE	Programmering	11	FSCM - Prog
+19	th_TH	การตั้งโปรแกรม	11	FSCM - Prog
+19	tr_TR	Programlama	11	FSCM - Prog
+19	vi_VN	Programming	11	FSCM - Prog
+19	zh_CN	编程	11	FSCM - Prog
+19	zh_TW	程式設定	11	FSCM - Prog
+20	bg_BG	Програмиране	10	HVSM_F - Prog
+20	cs_CZ	Programování	10	HVSM_F - Prog
+20	da_DK	Programmering	10	HVSM_F - Prog
+20	de_DE	Programmierung	10	HVSM_F - Prog
+20	el_GR	Προγραμματισμός	10	HVSM_F - Prog
+20	en_GB	Programming	10	HVSM_F - Prog
+20	es_ES	Programación	10	HVSM_F - Prog
+20	fi_FI	Ohjelmointi	10	HVSM_F - Prog
+20	fr_FR	Programmation	10	HVSM_F - Prog
+20	hr_HR	Programiranje	10	HVSM_F - Prog
+20	hu_HU	Programozás	10	HVSM_F - Prog
+20	it_IT	Programmazione	10	HVSM_F - Prog
+20	ja_JP	プログラミング	10	HVSM_F - Prog
+20	ko_KR	프로그래밍	10	HVSM_F - Prog
+20	nl_NL	Programmeren	10	HVSM_F - Prog
+20	no_NO	Programmering	10	HVSM_F - Prog
+20	pl_PL	Programowanie	10	HVSM_F - Prog
+20	pt_BR	Programação	10	HVSM_F - Prog
+20	pt_PT	Programação	10	HVSM_F - Prog
+20	ro_RO	Programare	10	HVSM_F - Prog
+20	ru_RU	программирование	10	HVSM_F - Prog
+20	sl_SI	Programiranje	10	HVSM_F - Prog
+20	sv_SE	Programmering	10	HVSM_F - Prog
+20	th_TH	การตั้งโปรแกรม	10	HVSM_F - Prog
+20	tr_TR	Programlama	10	HVSM_F - Prog
+20	vi_VN	Programming	10	HVSM_F - Prog
+20	zh_CN	编程	10	HVSM_F - Prog
+20	zh_TW	程式設定	10	HVSM_F - Prog
+21	bg_BG	Програмиране	14	HBSM - Prog
+21	cs_CZ	Programování	14	HBSM - Prog
+21	da_DK	Programmering	14	HBSM - Prog
+21	de_DE	Programmierung	14	HBSM - Prog
+21	el_GR	Προγραμματισμός	14	HBSM - Prog
+21	en_GB	Programming	14	HBSM - Prog
+21	es_ES	Programación	14	HBSM - Prog
+21	fi_FI	Ohjelmointi	14	HBSM - Prog
+21	fr_FR	Programmation	14	HBSM - Prog
+21	hr_HR	Programiranje	14	HBSM - Prog
+21	hu_HU	Programozás	14	HBSM - Prog
+21	it_IT	Programmazione	14	HBSM - Prog
+21	ja_JP	プログラミング	14	HBSM - Prog
+21	ko_KR	프로그래밍	14	HBSM - Prog
+21	nl_NL	Programmeren	14	HBSM - Prog
+21	no_NO	Programmering	14	HBSM - Prog
+21	pl_PL	Programowanie	14	HBSM - Prog
+21	pt_BR	Programação	14	HBSM - Prog
+21	pt_PT	Programação	14	HBSM - Prog
+21	ro_RO	Programare	14	HBSM - Prog
+21	ru_RU	программирование	14	HBSM - Prog
+21	sl_SI	Programiranje	14	HBSM - Prog
+21	sv_SE	Programmering	14	HBSM - Prog
+21	th_TH	การตั้งโปรแกรม	14	HBSM - Prog
+21	tr_TR	Programlama	14	HBSM - Prog
+21	vi_VN	Programming	14	HBSM - Prog
+21	zh_CN	编程	14	HBSM - Prog
+21	zh_TW	程式設定	14	HBSM - Prog
+22	bg_BG	Програмиране	18	IPC - Prog
+22	cs_CZ	Programování	18	IPC - Prog
+22	da_DK	Programmering	18	IPC - Prog
+22	de_DE	Programmierung	18	IPC - Prog
+22	el_GR	Προγραμματισμός	18	IPC - Prog
+22	en_GB	Programming	18	IPC - Prog
+22	es_ES	Programación	18	IPC - Prog
+22	fi_FI	Ohjelmointi	18	IPC - Prog
+22	fr_FR	Programmation	18	IPC - Prog
+22	hr_HR	Programiranje	18	IPC - Prog
+22	hu_HU	Programozás	18	IPC - Prog
+22	it_IT	Programmazione	18	IPC - Prog
+22	ja_JP	プログラミング	18	IPC - Prog
+22	ko_KR	프로그래밍	18	IPC - Prog
+22	nl_NL	Programmeren	18	IPC - Prog
+22	no_NO	Programmering	18	IPC - Prog
+22	pl_PL	Programowanie	18	IPC - Prog
+22	pt_BR	Programação	18	IPC - Prog
+22	pt_PT	Programação	18	IPC - Prog
+22	ro_RO	Programare	18	IPC - Prog
+22	ru_RU	программирование	18	IPC - Prog
+22	sl_SI	Programiranje	18	IPC - Prog
+22	sv_SE	Programmering	18	IPC - Prog
+22	th_TH	การตั้งโปรแกรม	18	IPC - Prog
+22	tr_TR	Programlama	18	IPC - Prog
+22	vi_VN	Programming	18	IPC - Prog
+22	zh_CN	编程	18	IPC - Prog
+22	zh_TW	程式設定	18	IPC - Prog
+23	bg_BG	Програмиране	40	LDW - Prog
+23	cs_CZ	Programování	40	LDW - Prog
+23	da_DK	Programmering	40	LDW - Prog
+23	de_DE	Programmierung	40	LDW - Prog
+23	el_GR	Προγραμματισμός	40	LDW - Prog
+23	en_GB	Programming	40	LDW - Prog
+23	es_ES	Programación	40	LDW - Prog
+23	fi_FI	Ohjelmointi	40	LDW - Prog
+23	fr_FR	Programmation	40	LDW - Prog
+23	hr_HR	Programiranje	40	LDW - Prog
+23	hu_HU	Programozás	40	LDW - Prog
+23	it_IT	Programmazione	40	LDW - Prog
+23	ja_JP	プログラミング	40	LDW - Prog
+23	ko_KR	프로그래밍	40	LDW - Prog
+23	nl_NL	Programmeren	40	LDW - Prog
+23	no_NO	Programmering	40	LDW - Prog
+23	pl_PL	Programowanie	40	LDW - Prog
+23	pt_BR	Programação	40	LDW - Prog
+23	pt_PT	Programação	40	LDW - Prog
+23	ro_RO	Programare	40	LDW - Prog
+23	ru_RU	программирование	40	LDW - Prog
+23	sl_SI	Programiranje	40	LDW - Prog
+23	sv_SE	Programmering	40	LDW - Prog
+23	th_TH	การตั้งโปรแกรม	40	LDW - Prog
+23	tr_TR	Programlama	40	LDW - Prog
+23	vi_VN	Programming	40	LDW - Prog
+23	zh_CN	编程	40	LDW - Prog
+23	zh_TW	程式設定	40	LDW - Prog
+24	bg_BG	Програмиране	21	MSM - Prog
+24	cs_CZ	Programování	21	MSM - Prog
+24	da_DK	Programmering	21	MSM - Prog
+24	de_DE	Programmierung	21	MSM - Prog
+24	el_GR	Προγραμματισμός	21	MSM - Prog
+24	en_GB	Programming	21	MSM - Prog
+24	es_ES	Programación	21	MSM - Prog
+24	fi_FI	Ohjelmointi	21	MSM - Prog
+24	fr_FR	Programmation	21	MSM - Prog
+24	hr_HR	Programiranje	21	MSM - Prog
+24	hu_HU	Programozás	21	MSM - Prog
+24	it_IT	Programmazione	21	MSM - Prog
+24	ja_JP	プログラミング	21	MSM - Prog
+24	ko_KR	프로그래밍	21	MSM - Prog
+24	nl_NL	Programmeren	21	MSM - Prog
+24	no_NO	Programmering	21	MSM - Prog
+24	pl_PL	Programowanie	21	MSM - Prog
+24	pt_BR	Programação	21	MSM - Prog
+24	pt_PT	Programação	21	MSM - Prog
+24	ro_RO	Programare	21	MSM - Prog
+24	ru_RU	программирование	21	MSM - Prog
+24	sl_SI	Programiranje	21	MSM - Prog
+24	sv_SE	Programmering	21	MSM - Prog
+24	th_TH	การตั้งโปรแกรม	21	MSM - Prog
+24	tr_TR	Programlama	21	MSM - Prog
+24	vi_VN	Programming	21	MSM - Prog
+24	zh_CN	编程	21	MSM - Prog
+24	zh_TW	程式設定	21	MSM - Prog
+25	bg_BG	Програмиране	19	PEPS - Prog
+25	cs_CZ	Programování	19	PEPS - Prog
+25	da_DK	Programmering	19	PEPS - Prog
+25	de_DE	Programmierung	19	PEPS - Prog
+25	el_GR	Προγραμματισμός	19	PEPS - Prog
+25	en_GB	Programming	19	PEPS - Prog
+25	es_ES	Programación	19	PEPS - Prog
+25	fi_FI	Ohjelmointi	19	PEPS - Prog
+25	fr_FR	Programmation	19	PEPS - Prog
+25	hr_HR	Programiranje	19	PEPS - Prog
+25	hu_HU	Programozás	19	PEPS - Prog
+25	it_IT	Programmazione	19	PEPS - Prog
+25	ja_JP	プログラミング	19	PEPS - Prog
+25	ko_KR	프로그래밍	19	PEPS - Prog
+25	nl_NL	Programmeren	19	PEPS - Prog
+25	no_NO	Programmering	19	PEPS - Prog
+25	pl_PL	Programowanie	19	PEPS - Prog
+25	pt_BR	Programação	19	PEPS - Prog
+25	pt_PT	Programação	19	PEPS - Prog
+25	ro_RO	Programare	19	PEPS - Prog
+25	ru_RU	программирование	19	PEPS - Prog
+25	sl_SI	Programiranje	19	PEPS - Prog
+25	sv_SE	Programmering	19	PEPS - Prog
+25	th_TH	การตั้งโปรแกรม	19	PEPS - Prog
+25	tr_TR	Programlama	19	PEPS - Prog
+25	vi_VN	Programming	19	PEPS - Prog
+25	zh_CN	编程	19	PEPS - Prog
+25	zh_TW	程式設定	19	PEPS - Prog
+26	bg_BG	Програмиране	25	PDIM - Prog
+26	cs_CZ	Programování	25	PDIM - Prog
+26	da_DK	Programmering	25	PDIM - Prog
+26	de_DE	Programmierung	25	PDIM - Prog
+26	el_GR	Προγραμματισμός	25	PDIM - Prog
+26	en_GB	Programming	25	PDIM - Prog
+26	es_ES	Programación	25	PDIM - Prog
+26	fi_FI	Ohjelmointi	25	PDIM - Prog
+26	fr_FR	Programmation	25	PDIM - Prog
+26	hr_HR	Programiranje	25	PDIM - Prog
+26	hu_HU	Programozás	25	PDIM - Prog
+26	it_IT	Programmazione	25	PDIM - Prog
+26	ja_JP	プログラミング	25	PDIM - Prog
+26	ko_KR	프로그래밍	25	PDIM - Prog
+26	nl_NL	Programmeren	25	PDIM - Prog
+26	no_NO	Programmering	25	PDIM - Prog
+26	pl_PL	Programowanie	25	PDIM - Prog
+26	pt_BR	Programação	25	PDIM - Prog
+26	pt_PT	Programação	25	PDIM - Prog
+26	ro_RO	Programare	25	PDIM - Prog
+26	ru_RU	программирование	25	PDIM - Prog
+26	sl_SI	Programiranje	25	PDIM - Prog
+26	sv_SE	Programmering	25	PDIM - Prog
+26	th_TH	การตั้งโปรแกรม	25	PDIM - Prog
+26	tr_TR	Programlama	25	PDIM - Prog
+26	vi_VN	Programming	25	PDIM - Prog
+26	zh_CN	编程	25	PDIM - Prog
+26	zh_TW	程式設定	25	PDIM - Prog
+27	bg_BG	Програмиране	30	RDCM - Prog
+27	cs_CZ	Programování	30	RDCM - Prog
+27	da_DK	Programmering	30	RDCM - Prog
+27	de_DE	Programmierung	30	RDCM - Prog
+27	el_GR	Προγραμματισμός	30	RDCM - Prog
+27	en_GB	Programming	30	RDCM - Prog
+27	es_ES	Programación	30	RDCM - Prog
+27	fi_FI	Ohjelmointi	30	RDCM - Prog
+27	fr_FR	Programmation	30	RDCM - Prog
+27	hr_HR	Programiranje	30	RDCM - Prog
+27	hu_HU	Programozás	30	RDCM - Prog
+27	it_IT	Programmazione	30	RDCM - Prog
+27	ja_JP	プログラミング	30	RDCM - Prog
+27	ko_KR	프로그래밍	30	RDCM - Prog
+27	nl_NL	Programmeren	30	RDCM - Prog
+27	no_NO	Programmering	30	RDCM - Prog
+27	pl_PL	Programowanie	30	RDCM - Prog
+27	pt_BR	Programação	30	RDCM - Prog
+27	pt_PT	Programação	30	RDCM - Prog
+27	ro_RO	Programare	30	RDCM - Prog
+27	ru_RU	программирование	30	RDCM - Prog
+27	sl_SI	Programiranje	30	RDCM - Prog
+27	sv_SE	Programmering	30	RDCM - Prog
+27	th_TH	การตั้งโปรแกรม	30	RDCM - Prog
+27	tr_TR	Programlama	30	RDCM - Prog
+27	vi_VN	Programming	30	RDCM - Prog
+27	zh_CN	编程	30	RDCM - Prog
+27	zh_TW	程式設定	30	RDCM - Prog
+28	bg_BG	Програмиране	36	SADS - Prog
+28	cs_CZ	Programování	36	SADS - Prog
+28	da_DK	Programmering	36	SADS - Prog
+28	de_DE	Programmierung	36	SADS - Prog
+28	el_GR	Προγραμματισμός	36	SADS - Prog
+28	en_GB	Programming	36	SADS - Prog
+28	es_ES	Programación	36	SADS - Prog
+28	fi_FI	Ohjelmointi	36	SADS - Prog
+28	fr_FR	Programmation	36	SADS - Prog
+28	hr_HR	Programiranje	36	SADS - Prog
+28	hu_HU	Programozás	36	SADS - Prog
+28	it_IT	Programmazione	36	SADS - Prog
+28	ja_JP	プログラミング	36	SADS - Prog
+28	ko_KR	프로그래밍	36	SADS - Prog
+28	nl_NL	Programmeren	36	SADS - Prog
+28	no_NO	Programmering	36	SADS - Prog
+28	pl_PL	Programowanie	36	SADS - Prog
+28	pt_BR	Programação	36	SADS - Prog
+28	pt_PT	Programação	36	SADS - Prog
+28	ro_RO	Programare	36	SADS - Prog
+28	ru_RU	программирование	36	SADS - Prog
+28	sl_SI	Programiranje	36	SADS - Prog
+28	sv_SE	Programmering	36	SADS - Prog
+28	th_TH	การตั้งโปรแกรม	36	SADS - Prog
+28	tr_TR	Programlama	36	SADS - Prog
+28	vi_VN	Programming	36	SADS - Prog
+28	zh_CN	编程	36	SADS - Prog
+28	zh_TW	程式設定	36	SADS - Prog
+29	bg_BG	Програмиране	17	SDM - Prog
+29	cs_CZ	Programování	17	SDM - Prog
+29	da_DK	Programmering	17	SDM - Prog
+29	de_DE	Programmierung	17	SDM - Prog
+29	el_GR	Προγραμματισμός	17	SDM - Prog
+29	en_GB	Programming	17	SDM - Prog
+29	es_ES	Programación	17	SDM - Prog
+29	fi_FI	Ohjelmointi	17	SDM - Prog
+29	fr_FR	Programmation	17	SDM - Prog
+29	hr_HR	Programiranje	17	SDM - Prog
+29	hu_HU	Programozás	17	SDM - Prog
+29	it_IT	Programmazione	17	SDM - Prog
+29	ja_JP	プログラミング	17	SDM - Prog
+29	ko_KR	프로그래밍	17	SDM - Prog
+29	nl_NL	Programmeren	17	SDM - Prog
+29	no_NO	Programmering	17	SDM - Prog
+29	pl_PL	Programowanie	17	SDM - Prog
+29	pt_BR	Programação	17	SDM - Prog
+29	pt_PT	Programação	17	SDM - Prog
+29	ro_RO	Programare	17	SDM - Prog
+29	ru_RU	программирование	17	SDM - Prog
+29	sl_SI	Programiranje	17	SDM - Prog
+29	sv_SE	Programmering	17	SDM - Prog
+29	th_TH	การตั้งโปรแกรม	17	SDM - Prog
+29	tr_TR	Programlama	17	SDM - Prog
+29	vi_VN	Programming	17	SDM - Prog
+29	zh_CN	编程	17	SDM - Prog
+29	zh_TW	程式設定	17	SDM - Prog
+30	bg_BG	Програмиране	28	RADIO - Prog
+30	cs_CZ	Programování	28	RADIO - Prog
+30	da_DK	Programmering	28	RADIO - Prog
+30	de_DE	Programmierung	28	RADIO - Prog
+30	el_GR	Προγραμματισμός	28	RADIO - Prog
+30	en_GB	Programming	28	RADIO - Prog
+30	es_ES	Programación	28	RADIO - Prog
+30	fi_FI	Ohjelmointi	28	RADIO - Prog
+30	fr_FR	Programmation	28	RADIO - Prog
+30	hr_HR	Programiranje	28	RADIO - Prog
+30	hu_HU	Programozás	28	RADIO - Prog
+30	it_IT	Programmazione	28	RADIO - Prog
+30	ja_JP	プログラミング	28	RADIO - Prog
+30	ko_KR	프로그래밍	28	RADIO - Prog
+30	nl_NL	Programmeren	28	RADIO - Prog
+30	no_NO	Programmering	28	RADIO - Prog
+30	pl_PL	Programowanie	28	RADIO - Prog
+30	pt_BR	Programação	28	RADIO - Prog
+30	pt_PT	Programação	28	RADIO - Prog
+30	ro_RO	Programare	28	RADIO - Prog
+30	ru_RU	программирование	28	RADIO - Prog
+30	sl_SI	Programiranje	28	RADIO - Prog
+30	sv_SE	Programmering	28	RADIO - Prog
+30	th_TH	การตั้งโปรแกรม	28	RADIO - Prog
+30	tr_TR	Programlama	28	RADIO - Prog
+30	vi_VN	Programming	28	RADIO - Prog
+30	zh_CN	编程	28	RADIO - Prog
+30	zh_TW	程式設定	28	RADIO - Prog
+31	bg_BG	Програмиране	35	SCL - Prog
+31	cs_CZ	Programování	35	SCL - Prog
+31	da_DK	Programmering	35	SCL - Prog
+31	de_DE	Programmierung	35	SCL - Prog
+31	el_GR	Προγραμματισμός	35	SCL - Prog
+31	en_GB	Programming	35	SCL - Prog
+31	es_ES	Programación	35	SCL - Prog
+31	fi_FI	Ohjelmointi	35	SCL - Prog
+31	fr_FR	Programmation	35	SCL - Prog
+31	hr_HR	Programiranje	35	SCL - Prog
+31	hu_HU	Programozás	35	SCL - Prog
+31	it_IT	Programmazione	35	SCL - Prog
+31	ja_JP	プログラミング	35	SCL - Prog
+31	ko_KR	프로그래밍	35	SCL - Prog
+31	nl_NL	Programmeren	35	SCL - Prog
+31	no_NO	Programmering	35	SCL - Prog
+31	pl_PL	Programowanie	35	SCL - Prog
+31	pt_BR	Programação	35	SCL - Prog
+31	pt_PT	Programação	35	SCL - Prog
+31	ro_RO	Programare	35	SCL - Prog
+31	ru_RU	программирование	35	SCL - Prog
+31	sl_SI	Programiranje	35	SCL - Prog
+31	sv_SE	Programmering	35	SCL - Prog
+31	th_TH	การตั้งโปรแกรม	35	SCL - Prog
+31	tr_TR	Programlama	35	SCL - Prog
+31	vi_VN	Programming	35	SCL - Prog
+31	zh_CN	编程	35	SCL - Prog
+31	zh_TW	程式設定	35	SCL - Prog
+32	bg_BG	Програмиране	38	TCM - Prog
+32	cs_CZ	Programování	38	TCM - Prog
+32	da_DK	Programmering	38	TCM - Prog
+32	de_DE	Programmierung	38	TCM - Prog
+32	el_GR	Προγραμματισμός	38	TCM - Prog
+32	en_GB	Programming	38	TCM - Prog
+32	es_ES	Programación	38	TCM - Prog
+32	fi_FI	Ohjelmointi	38	TCM - Prog
+32	fr_FR	Programmation	38	TCM - Prog
+32	hr_HR	Programiranje	38	TCM - Prog
+32	hu_HU	Programozás	38	TCM - Prog
+32	it_IT	Programmazione	38	TCM - Prog
+32	ja_JP	プログラミング	38	TCM - Prog
+32	ko_KR	프로그래밍	38	TCM - Prog
+32	nl_NL	Programmeren	38	TCM - Prog
+32	no_NO	Programmering	38	TCM - Prog
+32	pl_PL	Programowanie	38	TCM - Prog
+32	pt_BR	Programação	38	TCM - Prog
+32	pt_PT	Programação	38	TCM - Prog
+32	ro_RO	Programare	38	TCM - Prog
+32	ru_RU	программирование	38	TCM - Prog
+32	sl_SI	Programiranje	38	TCM - Prog
+32	sv_SE	Programmering	38	TCM - Prog
+32	th_TH	การตั้งโปรแกรม	38	TCM - Prog
+32	tr_TR	Programlama	38	TCM - Prog
+32	vi_VN	Programming	38	TCM - Prog
+32	zh_CN	编程	38	TCM - Prog
+32	zh_TW	程式設定	38	TCM - Prog
+33	bg_BG	Програмиране	23	UHP - Prog
+33	cs_CZ	Programování	23	UHP - Prog
+33	da_DK	Programmering	23	UHP - Prog
+33	de_DE	Programmierung	23	UHP - Prog
+33	el_GR	Προγραμματισμός	23	UHP - Prog
+33	en_GB	Programming	23	UHP - Prog
+33	es_ES	Programación	23	UHP - Prog
+33	fi_FI	Ohjelmointi	23	UHP - Prog
+33	fr_FR	Programmation	23	UHP - Prog
+33	hr_HR	Programiranje	23	UHP - Prog
+33	hu_HU	Programozás	23	UHP - Prog
+33	it_IT	Programmazione	23	UHP - Prog
+33	ja_JP	プログラミング	23	UHP - Prog
+33	ko_KR	프로그래밍	23	UHP - Prog
+33	nl_NL	Programmeren	23	UHP - Prog
+33	no_NO	Programmering	23	UHP - Prog
+33	pl_PL	Programowanie	23	UHP - Prog
+33	pt_BR	Programação	23	UHP - Prog
+33	pt_PT	Programação	23	UHP - Prog
+33	ro_RO	Programare	23	UHP - Prog
+33	ru_RU	программирование	23	UHP - Prog
+33	sl_SI	Programiranje	23	UHP - Prog
+33	sv_SE	Programmering	23	UHP - Prog
+33	th_TH	การตั้งโปรแกรม	23	UHP - Prog
+33	tr_TR	Programlama	23	UHP - Prog
+33	vi_VN	Programming	23	UHP - Prog
+33	zh_CN	编程	23	UHP - Prog
+33	zh_TW	程式設定	23	UHP - Prog
+35	bg_BG	Програмиране	39	VES - Prog
+35	cs_CZ	Programování	39	VES - Prog
+35	da_DK	Programmering	39	VES - Prog
+35	de_DE	Programmierung	39	VES - Prog
+35	el_GR	Προγραμματισμός	39	VES - Prog
+35	en_GB	Programming	39	VES - Prog
+35	es_ES	Programación	39	VES - Prog
+35	fi_FI	Ohjelmointi	39	VES - Prog
+35	fr_FR	Programmation	39	VES - Prog
+35	hr_HR	Programiranje	39	VES - Prog
+35	hu_HU	Programozás	39	VES - Prog
+35	it_IT	Programmazione	39	VES - Prog
+35	ja_JP	プログラミング	39	VES - Prog
+35	ko_KR	프로그래밍	39	VES - Prog
+35	nl_NL	Programmeren	39	VES - Prog
+35	no_NO	Programmering	39	VES - Prog
+35	pl_PL	Programowanie	39	VES - Prog
+35	pt_BR	Programação	39	VES - Prog
+35	pt_PT	Programação	39	VES - Prog
+35	ro_RO	Programare	39	VES - Prog
+35	ru_RU	программирование	39	VES - Prog
+35	sl_SI	Programiranje	39	VES - Prog
+35	sv_SE	Programmering	39	VES - Prog
+35	th_TH	การตั้งโปรแกรม	39	VES - Prog
+35	tr_TR	Programlama	39	VES - Prog
+35	vi_VN	Programming	39	VES - Prog
+35	zh_CN	编程	39	VES - Prog
+35	zh_TW	程式設定	39	VES - Prog
+116	bg_BG	Програмиране	37	TIM - Prog
+116	cs_CZ	Programování	37	TIM - Prog
+116	da_DK	Programmering	37	TIM - Prog
+116	de_DE	Programmierung	37	TIM - Prog
+116	el_GR	Προγραμματισμός	37	TIM - Prog
+116	en_GB	Programming	37	TIM - Prog
+116	es_ES	Programación	37	TIM - Prog
+116	fi_FI	Ohjelmointi	37	TIM - Prog
+116	fr_FR	Programmation	37	TIM - Prog
+116	hr_HR	Programiranje	37	TIM - Prog
+116	hu_HU	Programozás	37	TIM - Prog
+116	it_IT	Programmazione	37	TIM - Prog
+116	ja_JP	プログラミング	37	TIM - Prog
+116	ko_KR	프로그래밍	37	TIM - Prog
+116	nl_NL	Programmeren	37	TIM - Prog
+116	no_NO	Programmering	37	TIM - Prog
+116	pl_PL	Programowanie	37	TIM - Prog
+116	pt_BR	Programação	37	TIM - Prog
+116	pt_PT	Programação	37	TIM - Prog
+116	ro_RO	Programare	37	TIM - Prog
+116	ru_RU	программирование	37	TIM - Prog
+116	sl_SI	Programiranje	37	TIM - Prog
+116	sv_SE	Programmering	37	TIM - Prog
+116	th_TH	การตั้งโปรแกรม	37	TIM - Prog
+116	tr_TR	Programlama	37	TIM - Prog
+116	vi_VN	Programming	37	TIM - Prog
+116	zh_CN	编程	37	TIM - Prog
+116	zh_TW	程式設定	37	TIM - Prog
+230	bg_BG	Конфигуриране и настройка	26	UPA - Config
+230	cs_CZ	Konfigurace a setup	26	UPA - Config
+230	da_DK	Konfiguration & opsætning	26	UPA - Config
+230	de_DE	Konfiguration & Setup	26	UPA - Config
+230	el_GR	Διαμόρφωση & Ρύθμιση	26	UPA - Config
+230	en_GB	Configuration & Setup	26	UPA - Config
+230	es_ES	Configuración e instalación	26	UPA - Config
+230	fi_FI	Konfigurointi & Asetukset	26	UPA - Config
+230	fr_FR	Configuration et paramétrage	26	UPA - Config
+230	hr_HR	Konfiguracija i postavka	26	UPA - Config
+230	hu_HU	Konfiguráció és beállítás	26	UPA - Config
+230	it_IT	Configurazione e impostazione	26	UPA - Config
+230	ja_JP	コンフィギュレーション及びセットアップ	26	UPA - Config
+230	ko_KR	구성 및 설정	26	UPA - Config
+230	nl_NL	Configuratie en instelling	26	UPA - Config
+230	no_NO	Konfigurasjon og innstilling	26	UPA - Config
+230	pl_PL	Konfiguracja i ustawienie	26	UPA - Config
+230	pt_BR	Configuração e ajuste	26	UPA - Config
+230	pt_PT	Configuração e instalação	26	UPA - Config
+230	ro_RO	Configurare şi instalare	26	UPA - Config
+230	ru_RU	конфигурация и установка	26	UPA - Config
+230	sl_SI	Konfiguracija in nastavitev	26	UPA - Config
+230	sv_SE	Konfiguration och inställning	26	UPA - Config
+230	th_TH	การกำหนดค่าและการติดตั้ง	26	UPA - Config
+230	tr_TR	Konfigürasyon & Kurulum	26	UPA - Config
+230	vi_VN	Configuration & Setup	26	UPA - Config
+230	zh_CN	配置与设定	26	UPA - Config
+230	zh_TW	配置與設定	26	UPA - Config
+613	bg_BG	Програмиране	20	PTM - Prog
+613	cs_CZ	Programování	20	PTM - Prog
+613	da_DK	Programmering	20	PTM - Prog
+613	de_DE	Programmierung	20	PTM - Prog
+613	el_GR	Προγραμματισμός	20	PTM - Prog
+613	en_GB	Programming	20	PTM - Prog
+613	es_ES	Programación	20	PTM - Prog
+613	fi_FI	Ohjelmointi	20	PTM - Prog
+613	fr_FR	Programmation	20	PTM - Prog
+613	hr_HR	Programiranje	20	PTM - Prog
+613	hu_HU	Programozás	20	PTM - Prog
+613	it_IT	Programmazione	20	PTM - Prog
+613	ja_JP	プログラミング	20	PTM - Prog
+613	ko_KR	프로그래밍	20	PTM - Prog
+613	nl_NL	Programmeren	20	PTM - Prog
+613	no_NO	Programmering	20	PTM - Prog
+613	pl_PL	Programowanie	20	PTM - Prog
+613	pt_BR	Programação	20	PTM - Prog
+613	pt_PT	Programação	20	PTM - Prog
+613	ro_RO	Programare	20	PTM - Prog
+613	ru_RU	программирование	20	PTM - Prog
+613	sl_SI	Programiranje	20	PTM - Prog
+613	sv_SE	Programmering	20	PTM - Prog
+613	th_TH	การตั้งโปรแกรม	20	PTM - Prog
+613	tr_TR	Programlama	20	PTM - Prog
+613	vi_VN	Programming	20	PTM - Prog
+613	zh_CN	编程	20	PTM - Prog
+613	zh_TW	程式設定	20	PTM - Prog
+676	bg_BG	Конфигуриране и настройка	9	ECM - Config
+676	cs_CZ	Konfigurace a setup	9	ECM - Config
+676	da_DK	Konfiguration & opsætning	9	ECM - Config
+676	de_DE	Konfiguration & Setup	9	ECM - Config
+676	el_GR	Διαμόρφωση & Ρύθμιση	9	ECM - Config
+676	en_GB	Configuration & Setup	9	ECM - Config
+676	es_ES	Configuración e instalación	9	ECM - Config
+676	fi_FI	Konfigurointi & Asetukset	9	ECM - Config
+676	fr_FR	Configuration et paramétrage	9	ECM - Config
+676	hr_HR	Konfiguracija i postavka	9	ECM - Config
+676	hu_HU	Konfiguráció és beállítás	9	ECM - Config
+676	it_IT	Configurazione e impostazione	9	ECM - Config
+676	ja_JP	コンフィギュレーション及びセットアップ	9	ECM - Config
+676	ko_KR	구성 및 설정	9	ECM - Config
+676	nl_NL	Configuratie en instelling	9	ECM - Config
+676	no_NO	Konfigurasjon og innstilling	9	ECM - Config
+676	pl_PL	Konfiguracja i ustawienie	9	ECM - Config
+676	pt_BR	Configuração e ajuste	9	ECM - Config
+676	pt_PT	Configuração e instalação	9	ECM - Config
+676	ro_RO	Configurare şi instalare	9	ECM - Config
+676	ru_RU	конфигурация и установка	9	ECM - Config
+676	sl_SI	Konfiguracija in nastavitev	9	ECM - Config
+676	sv_SE	Konfiguration och inställning	9	ECM - Config
+676	th_TH	การกำหนดค่าและการติดตั้ง	9	ECM - Config
+676	tr_TR	Konfigürasyon & Kurulum	9	ECM - Config
+676	vi_VN	Configuration & Setup	9	ECM - Config
+676	zh_CN	配置与设定	9	ECM - Config
+676	zh_TW	配置與設定	9	ECM - Config
+953	bg_BG	Конфигуриране и настройка	18	IPC - Config
+953	cs_CZ	Konfigurace a setup	18	IPC - Config
+953	da_DK	Konfiguration & opsætning	18	IPC - Config
+953	de_DE	Konfiguration & Setup	18	IPC - Config
+953	el_GR	Διαμόρφωση & Ρύθμιση	18	IPC - Config
+953	en_GB	Configuration & Setup	18	IPC - Config
+953	es_ES	Configuración e instalación	18	IPC - Config
+953	fi_FI	Konfigurointi & Asetukset	18	IPC - Config
+953	fr_FR	Configuration et paramétrage	18	IPC - Config
+953	hr_HR	Konfiguracija i postavka	18	IPC - Config
+953	hu_HU	Konfiguráció és beállítás	18	IPC - Config
+953	it_IT	Configurazione e impostazione	18	IPC - Config
+953	ja_JP	コンフィギュレーション及びセットアップ	18	IPC - Config
+953	ko_KR	구성 및 설정	18	IPC - Config
+953	nl_NL	Configuratie en instelling	18	IPC - Config
+953	no_NO	Konfigurasjon og innstilling	18	IPC - Config
+953	pl_PL	Konfiguracja i ustawienie	18	IPC - Config
+953	pt_BR	Configuração e ajuste	18	IPC - Config
+953	pt_PT	Configuração e instalação	18	IPC - Config
+953	ro_RO	Configurare şi instalare	18	IPC - Config
+953	ru_RU	конфигурация и установка	18	IPC - Config
+953	sl_SI	Konfiguracija in nastavitev	18	IPC - Config
+953	sv_SE	Konfiguration och inställning	18	IPC - Config
+953	th_TH	การกำหนดค่าและการติดตั้ง	18	IPC - Config
+953	tr_TR	Konfigürasyon & Kurulum	18	IPC - Config
+953	vi_VN	Configuration & Setup	18	IPC - Config
+953	zh_CN	配置与设定	18	IPC - Config
+953	zh_TW	配置與設定	18	IPC - Config
+954	bg_BG	Конфигуриране и настройка	14	HBSM - Config
+954	cs_CZ	Konfigurace a setup	14	HBSM - Config
+954	da_DK	Konfiguration & opsætning	14	HBSM - Config
+954	de_DE	Konfiguration & Setup	14	HBSM - Config
+954	el_GR	Διαμόρφωση & Ρύθμιση	14	HBSM - Config
+954	en_GB	Configuration & Setup	14	HBSM - Config
+954	es_ES	Configuración e instalación	14	HBSM - Config
+954	fi_FI	Konfigurointi & Asetukset	14	HBSM - Config
+954	fr_FR	Configuration et paramétrage	14	HBSM - Config
+954	hr_HR	Konfiguracija i postavka	14	HBSM - Config
+954	hu_HU	Konfiguráció és beállítás	14	HBSM - Config
+954	it_IT	Configurazione e impostazione	14	HBSM - Config
+954	ja_JP	コンフィギュレーション及びセットアップ	14	HBSM - Config
+954	ko_KR	구성 및 설정	14	HBSM - Config
+954	nl_NL	Configuratie en instelling	14	HBSM - Config
+954	no_NO	Konfigurasjon og innstilling	14	HBSM - Config
+954	pl_PL	Konfiguracja i ustawienie	14	HBSM - Config
+954	pt_BR	Configuração e ajuste	14	HBSM - Config
+954	pt_PT	Configuração e instalação	14	HBSM - Config
+954	ro_RO	Configurare şi instalare	14	HBSM - Config
+954	ru_RU	конфигурация и установка	14	HBSM - Config
+954	sl_SI	Konfiguracija in nastavitev	14	HBSM - Config
+954	sv_SE	Konfiguration och inställning	14	HBSM - Config
+954	th_TH	การกำหนดค่าและการติดตั้ง	14	HBSM - Config
+954	tr_TR	Konfigürasyon & Kurulum	14	HBSM - Config
+954	vi_VN	Configuration & Setup	14	HBSM - Config
+954	zh_CN	配置与设定	14	HBSM - Config
+954	zh_TW	配置與設定	14	HBSM - Config
+955	bg_BG	Конфигуриране и настройка	30	RDCM - Config
+955	cs_CZ	Konfigurace a setup	30	RDCM - Config
+955	da_DK	Konfiguration & opsætning	30	RDCM - Config
+955	de_DE	Konfiguration & Setup	30	RDCM - Config
+955	el_GR	Διαμόρφωση & Ρύθμιση	30	RDCM - Config
+955	en_GB	Configuration & Setup	30	RDCM - Config
+955	es_ES	Configuración e instalación	30	RDCM - Config
+955	fi_FI	Konfigurointi & Asetukset	30	RDCM - Config
+955	fr_FR	Configuration et paramétrage	30	RDCM - Config
+955	hr_HR	Konfiguracija i postavka	30	RDCM - Config
+955	hu_HU	Konfiguráció és beállítás	30	RDCM - Config
+955	it_IT	Configurazione e impostazione	30	RDCM - Config
+955	ja_JP	コンフィギュレーション及びセットアップ	30	RDCM - Config
+955	ko_KR	구성 및 설정	30	RDCM - Config
+955	nl_NL	Configuratie en instelling	30	RDCM - Config
+955	no_NO	Konfigurasjon og innstilling	30	RDCM - Config
+955	pl_PL	Konfiguracja i ustawienie	30	RDCM - Config
+955	pt_BR	Configuração e ajuste	30	RDCM - Config
+955	pt_PT	Configuração e instalação	30	RDCM - Config
+955	ro_RO	Configurare şi instalare	30	RDCM - Config
+955	ru_RU	конфигурация и установка	30	RDCM - Config
+955	sl_SI	Konfiguracija in nastavitev	30	RDCM - Config
+955	sv_SE	Konfiguration och inställning	30	RDCM - Config
+955	th_TH	การกำหนดค่าและการติดตั้ง	30	RDCM - Config
+955	tr_TR	Konfigürasyon & Kurulum	30	RDCM - Config
+955	vi_VN	Configuration & Setup	30	RDCM - Config
+955	zh_CN	配置与设定	30	RDCM - Config
+955	zh_TW	配置與設定	30	RDCM - Config
+956	bg_BG	Конфигуриране и настройка	37	TIM - Config
+956	cs_CZ	Konfigurace a setup	37	TIM - Config
+956	da_DK	Konfiguration & opsætning	37	TIM - Config
+956	de_DE	Konfiguration & Setup	37	TIM - Config
+956	el_GR	Διαμόρφωση & Ρύθμιση	37	TIM - Config
+956	en_GB	Configuration & Setup	37	TIM - Config
+956	es_ES	Configuración e instalación	37	TIM - Config
+956	fi_FI	Konfigurointi & Asetukset	37	TIM - Config
+956	fr_FR	Configuration et paramétrage	37	TIM - Config
+956	hr_HR	Konfiguracija i postavka	37	TIM - Config
+956	hu_HU	Konfiguráció és beállítás	37	TIM - Config
+956	it_IT	Configurazione e impostazione	37	TIM - Config
+956	ja_JP	コンフィギュレーション及びセットアップ	37	TIM - Config
+956	ko_KR	구성 및 설정	37	TIM - Config
+956	nl_NL	Configuratie en instelling	37	TIM - Config
+956	no_NO	Konfigurasjon og innstilling	37	TIM - Config
+956	pl_PL	Konfiguracja i ustawienie	37	TIM - Config
+956	pt_BR	Configuração e ajuste	37	TIM - Config
+956	pt_PT	Configuração e instalação	37	TIM - Config
+956	ro_RO	Configurare şi instalare	37	TIM - Config
+956	ru_RU	конфигурация и установка	37	TIM - Config
+956	sl_SI	Konfiguracija in nastavitev	37	TIM - Config
+956	sv_SE	Konfiguration och inställning	37	TIM - Config
+956	th_TH	การกำหนดค่าและการติดตั้ง	37	TIM - Config
+956	tr_TR	Konfigürasyon & Kurulum	37	TIM - Config
+956	vi_VN	Configuration & Setup	37	TIM - Config
+956	zh_CN	配置与设定	37	TIM - Config
+956	zh_TW	配置與設定	37	TIM - Config
+983	bg_BG	Конфигуриране и настройка	8	EBCM - Config
+983	cs_CZ	Konfigurace a setup	8	EBCM - Config
+983	da_DK	Konfiguration & opsætning	8	EBCM - Config
+983	de_DE	Konfiguration & Setup	8	EBCM - Config
+983	el_GR	Διαμόρφωση & Ρύθμιση	8	EBCM - Config
+983	en_GB	Configuration & Setup	8	EBCM - Config
+983	es_ES	Configuración e instalación	8	EBCM - Config
+983	fi_FI	Konfigurointi & Asetukset	8	EBCM - Config
+983	fr_FR	Configuration et paramétrage	8	EBCM - Config
+983	hr_HR	Konfiguracija i postavka	8	EBCM - Config
+983	hu_HU	Konfiguráció és beállítás	8	EBCM - Config
+983	it_IT	Configurazione e impostazione	8	EBCM - Config
+983	ja_JP	コンフィギュレーション及びセットアップ	8	EBCM - Config
+983	ko_KR	구성 및 설정	8	EBCM - Config
+983	nl_NL	Configuratie en instelling	8	EBCM - Config
+983	no_NO	Konfigurasjon og innstilling	8	EBCM - Config
+983	pl_PL	Konfiguracja i ustawienie	8	EBCM - Config
+983	pt_BR	Configuração e ajuste	8	EBCM - Config
+983	pt_PT	Configuração e instalação	8	EBCM - Config
+983	ro_RO	Configurare şi instalare	8	EBCM - Config
+983	ru_RU	конфигурация и установка	8	EBCM - Config
+983	sl_SI	Konfiguracija in nastavitev	8	EBCM - Config
+983	sv_SE	Konfiguration och inställning	8	EBCM - Config
+983	th_TH	การกำหนดค่าและการติดตั้ง	8	EBCM - Config
+983	tr_TR	Konfigürasyon & Kurulum	8	EBCM - Config
+983	vi_VN	Configuration & Setup	8	EBCM - Config
+983	zh_CN	配置与设定	8	EBCM - Config
+983	zh_TW	配置與設定	8	EBCM - Config
+994	bg_BG	Конфигуриране и настройка	2	BCM - Config
+994	cs_CZ	Konfigurace a setup	2	BCM - Config
+994	da_DK	Konfiguration & opsætning	2	BCM - Config
+994	de_DE	Konfiguration & Setup	2	BCM - Config
+994	el_GR	Διαμόρφωση & Ρύθμιση	2	BCM - Config
+994	en_GB	Configuration & Setup	2	BCM - Config
+994	es_ES	Configuración e instalación	2	BCM - Config
+994	fi_FI	Konfigurointi & Asetukset	2	BCM - Config
+994	fr_FR	Configuration et paramétrage	2	BCM - Config
+994	hr_HR	Konfiguracija i postavka	2	BCM - Config
+994	hu_HU	Konfiguráció és beállítás	2	BCM - Config
+994	it_IT	Configurazione e impostazione	2	BCM - Config
+994	ja_JP	コンフィギュレーション及びセットアップ	2	BCM - Config
+994	ko_KR	구성 및 설정	2	BCM - Config
+994	nl_NL	Configuratie en instelling	2	BCM - Config
+994	no_NO	Konfigurasjon og innstilling	2	BCM - Config
+994	pl_PL	Konfiguracja i ustawienie	2	BCM - Config
+994	pt_BR	Configuração e ajuste	2	BCM - Config
+994	pt_PT	Configuração e instalação	2	BCM - Config
+994	ro_RO	Configurare şi instalare	2	BCM - Config
+994	ru_RU	конфигурация и установка	2	BCM - Config
+994	sl_SI	Konfiguracija in nastavitev	2	BCM - Config
+994	sv_SE	Konfiguration och inställning	2	BCM - Config
+994	th_TH	การกำหนดค่าและการติดตั้ง	2	BCM - Config
+994	tr_TR	Konfigürasyon & Kurulum	2	BCM - Config
+994	vi_VN	Configuration & Setup	2	BCM - Config
+994	zh_CN	配置与设定	2	BCM - Config
+994	zh_TW	配置與設定	2	BCM - Config
+5129	bg_BG	Конфигуриране и настройка	13	HCM - Config
+5129	cs_CZ	Konfigurace a setup	13	HCM - Config
+5129	da_DK	Konfiguration & opsætning	13	HCM - Config
+5129	de_DE	Konfiguration & Setup	13	HCM - Config
+5129	el_GR	Διαμόρφωση & Ρύθμιση	13	HCM - Config
+5129	en_GB	Configuration & Setup	13	HCM - Config
+5129	es_ES	Configuración e instalación	13	HCM - Config
+5129	fi_FI	Konfigurointi & Asetukset	13	HCM - Config
+5129	fr_FR	Configuration et paramétrage	13	HCM - Config
+5129	hr_HR	Konfiguracija i postavka	13	HCM - Config
+5129	hu_HU	Konfiguráció és beállítás	13	HCM - Config
+5129	it_IT	Configurazione e impostazione	13	HCM - Config
+5129	ja_JP	コンフィギュレーション及びセットアップ	13	HCM - Config
+5129	ko_KR	구성 및 설정	13	HCM - Config
+5129	nl_NL	Configuratie en instelling	13	HCM - Config
+5129	no_NO	Konfigurasjon og innstilling	13	HCM - Config
+5129	pl_PL	Konfiguracja i ustawienie	13	HCM - Config
+5129	pt_BR	Configuração e ajuste	13	HCM - Config
+5129	pt_PT	Configuração e instalação	13	HCM - Config
+5129	ro_RO	Configurare şi instalare	13	HCM - Config
+5129	ru_RU	конфигурация и установка	13	HCM - Config
+5129	sl_SI	Konfiguracija in nastavitev	13	HCM - Config
+5129	sv_SE	Konfiguration och inställning	13	HCM - Config
+5129	th_TH	การกำหนดค่าและการติดตั้ง	13	HCM - Config
+5129	tr_TR	Konfigürasyon & Kurulum	13	HCM - Config
+5129	vi_VN	Configuration & Setup	13	HCM - Config
+5129	zh_CN	配置与设定	13	HCM - Config
+5129	zh_TW	配置與設定	13	HCM - Config
+5816	bg_BG	Конфигуриране и настройка	36	SADS - Config
+5816	cs_CZ	Konfigurace a setup	36	SADS - Config
+5816	da_DK	Konfiguration & opsætning	36	SADS - Config
+5816	de_DE	Konfiguration & Setup	36	SADS - Config
+5816	el_GR	Διαμόρφωση & Ρύθμιση	36	SADS - Config
+5816	en_GB	Configuration & Setup	36	SADS - Config
+5816	es_ES	Configuración e instalación	36	SADS - Config
+5816	fi_FI	Konfigurointi & Asetukset	36	SADS - Config
+5816	fr_FR	Configuration et paramétrage	36	SADS - Config
+5816	hr_HR	Konfiguracija i postavka	36	SADS - Config
+5816	hu_HU	Konfiguráció és beállítás	36	SADS - Config
+5816	it_IT	Configurazione e impostazione	36	SADS - Config
+5816	ja_JP	コンフィギュレーション及びセットアップ	36	SADS - Config
+5816	ko_KR	구성 및 설정	36	SADS - Config
+5816	nl_NL	Configuratie en instelling	36	SADS - Config
+5816	no_NO	Konfigurasjon og innstilling	36	SADS - Config
+5816	pl_PL	Konfiguracja i ustawienie	36	SADS - Config
+5816	pt_BR	Configuração e ajuste	36	SADS - Config
+5816	pt_PT	Configuração e instalação	36	SADS - Config
+5816	ro_RO	Configurare şi instalare	36	SADS - Config
+5816	ru_RU	конфигурация и установка	36	SADS - Config
+5816	sl_SI	Konfiguracija in nastavitev	36	SADS - Config
+5816	sv_SE	Konfiguration och inställning	36	SADS - Config
+5816	th_TH	การกำหนดค่าและการติดตั้ง	36	SADS - Config
+5816	tr_TR	Konfigürasyon & Kurulum	36	SADS - Config
+5816	vi_VN	Configuration & Setup	36	SADS - Config
+5816	zh_CN	配置与设定	36	SADS - Config
+5816	zh_TW	配置與設定	36	SADS - Config
+8083	bg_BG	Конфигуриране и настройка	4	DAB - Config
+8083	cs_CZ	Konfigurace a setup	4	DAB - Config
+8083	da_DK	Konfiguration & opsætning	4	DAB - Config
+8083	de_DE	Konfiguration & Setup	4	DAB - Config
+8083	el_GR	Διαμόρφωση & Ρύθμιση	4	DAB - Config
+8083	en_GB	Configuration & Setup	4	DAB - Config
+8083	es_ES	Configuración e instalación	4	DAB - Config
+8083	fi_FI	Konfigurointi & Asetukset	4	DAB - Config
+8083	fr_FR	Configuration et paramétrage	4	DAB - Config
+8083	hr_HR	Konfiguracija i postavka	4	DAB - Config
+8083	hu_HU	Konfiguráció és beállítás	4	DAB - Config
+8083	it_IT	Configurazione e impostazione	4	DAB - Config
+8083	ja_JP	コンフィギュレーション及びセットアップ	4	DAB - Config
+8083	ko_KR	구성 및 설정	4	DAB - Config
+8083	nl_NL	Configuratie en instelling	4	DAB - Config
+8083	no_NO	Konfigurasjon og innstilling	4	DAB - Config
+8083	pl_PL	Konfiguracja i ustawienie	4	DAB - Config
+8083	pt_BR	Configuração e ajuste	4	DAB - Config
+8083	pt_PT	Configuração e instalação	4	DAB - Config
+8083	ro_RO	Configurare şi instalare	4	DAB - Config
+8083	ru_RU	конфигурация и установка	4	DAB - Config
+8083	sl_SI	Konfiguracija in nastavitev	4	DAB - Config
+8083	sv_SE	Konfiguration och inställning	4	DAB - Config
+8083	th_TH	การกำหนดค่าและการติดตั้ง	4	DAB - Config
+8083	tr_TR	Konfigürasyon & Kurulum	4	DAB - Config
+8083	vi_VN	Configuration & Setup	4	DAB - Config
+8083	zh_CN	配置与设定	4	DAB - Config
+8083	zh_TW	配置與設定	4	DAB - Config
+8088	bg_BG	Конфигуриране и настройка	27	EPB - Config
+8088	cs_CZ	Konfigurace a setup	27	EPB - Config
+8088	da_DK	Konfiguration & opsætning	27	EPB - Config
+8088	de_DE	Konfiguration & Setup	27	EPB - Config
+8088	el_GR	Διαμόρφωση & Ρύθμιση	27	EPB - Config
+8088	en_GB	Configuration & Setup	27	EPB - Config
+8088	es_ES	Configuración e instalación	27	EPB - Config
+8088	fi_FI	Konfigurointi & Asetukset	27	EPB - Config
+8088	fr_FR	Configuration et paramétrage	27	EPB - Config
+8088	hr_HR	Konfiguracija i postavka	27	EPB - Config
+8088	hu_HU	Konfiguráció és beállítás	27	EPB - Config
+8088	it_IT	Configurazione e impostazione	27	EPB - Config
+8088	ja_JP	コンフィギュレーション及びセットアップ	27	EPB - Config
+8088	ko_KR	구성 및 설정	27	EPB - Config
+8088	nl_NL	Configuratie en instelling	27	EPB - Config
+8088	no_NO	Konfigurasjon og innstilling	27	EPB - Config
+8088	pl_PL	Konfiguracja i ustawienie	27	EPB - Config
+8088	pt_BR	Configuração e ajuste	27	EPB - Config
+8088	pt_PT	Configuração e instalação	27	EPB - Config
+8088	ro_RO	Configurare şi instalare	27	EPB - Config
+8088	ru_RU	конфигурация и установка	27	EPB - Config
+8088	sl_SI	Konfiguracija in nastavitev	27	EPB - Config
+8088	sv_SE	Konfiguration och inställning	27	EPB - Config
+8088	th_TH	การกำหนดค่าและการติดตั้ง	27	EPB - Config
+8088	tr_TR	Konfigürasyon & Kurulum	27	EPB - Config
+8088	vi_VN	Configuration & Setup	27	EPB - Config
+8088	zh_CN	配置与设定	27	EPB - Config
+8088	zh_TW	配置與設定	27	EPB - Config
+8089	bg_BG	Конфигуриране и настройка	17	SDM - Config
+8089	cs_CZ	Konfigurace a setup	17	SDM - Config
+8089	da_DK	Konfiguration & opsætning	17	SDM - Config
+8089	de_DE	Konfiguration & Setup	17	SDM - Config
+8089	el_GR	Διαμόρφωση & Ρύθμιση	17	SDM - Config
+8089	en_GB	Configuration & Setup	17	SDM - Config
+8089	es_ES	Configuración e instalación	17	SDM - Config
+8089	fi_FI	Konfigurointi & Asetukset	17	SDM - Config
+8089	fr_FR	Configuration et paramétrage	17	SDM - Config
+8089	hr_HR	Konfiguracija i postavka	17	SDM - Config
+8089	hu_HU	Konfiguráció és beállítás	17	SDM - Config
+8089	it_IT	Configurazione e impostazione	17	SDM - Config
+8089	ja_JP	コンフィギュレーション及びセットアップ	17	SDM - Config
+8089	ko_KR	구성 및 설정	17	SDM - Config
+8089	nl_NL	Configuratie en instelling	17	SDM - Config
+8089	no_NO	Konfigurasjon og innstilling	17	SDM - Config
+8089	pl_PL	Konfiguracja i ustawienie	17	SDM - Config
+8089	pt_BR	Configuração e ajuste	17	SDM - Config
+8089	pt_PT	Configuração e instalação	17	SDM - Config
+8089	ro_RO	Configurare şi instalare	17	SDM - Config
+8089	ru_RU	конфигурация и установка	17	SDM - Config
+8089	sl_SI	Konfiguracija in nastavitev	17	SDM - Config
+8089	sv_SE	Konfiguration och inställning	17	SDM - Config
+8089	th_TH	การกำหนดค่าและการติดตั้ง	17	SDM - Config
+8089	tr_TR	Konfigürasyon & Kurulum	17	SDM - Config
+8089	vi_VN	Configuration & Setup	17	SDM - Config
+8089	zh_CN	配置与设定	17	SDM - Config
+8089	zh_TW	配置與設定	17	SDM - Config
+8090	bg_BG	Конфигуриране и настройка	20	PTM - Config
+8090	cs_CZ	Konfigurace a setup	20	PTM - Config
+8090	da_DK	Konfiguration & opsætning	20	PTM - Config
+8090	de_DE	Konfiguration & Setup	20	PTM - Config
+8090	el_GR	Διαμόρφωση & Ρύθμιση	20	PTM - Config
+8090	en_GB	Configuration & Setup	20	PTM - Config
+8090	es_ES	Configuración e instalación	20	PTM - Config
+8090	fi_FI	Konfigurointi & Asetukset	20	PTM - Config
+8090	fr_FR	Configuration et paramétrage	20	PTM - Config
+8090	hr_HR	Konfiguracija i postavka	20	PTM - Config
+8090	hu_HU	Konfiguráció és beállítás	20	PTM - Config
+8090	it_IT	Configurazione e impostazione	20	PTM - Config
+8090	ja_JP	コンフィギュレーション及びセットアップ	20	PTM - Config
+8090	ko_KR	구성 및 설정	20	PTM - Config
+8090	nl_NL	Configuratie en instelling	20	PTM - Config
+8090	no_NO	Konfigurasjon og innstilling	20	PTM - Config
+8090	pl_PL	Konfiguracja i ustawienie	20	PTM - Config
+8090	pt_BR	Configuração e ajuste	20	PTM - Config
+8090	pt_PT	Configuração e instalação	20	PTM - Config
+8090	ro_RO	Configurare şi instalare	20	PTM - Config
+8090	ru_RU	конфигурация и установка	20	PTM - Config
+8090	sl_SI	Konfiguracija in nastavitev	20	PTM - Config
+8090	sv_SE	Konfiguration och inställning	20	PTM - Config
+8090	th_TH	การกำหนดค่าและการติดตั้ง	20	PTM - Config
+8090	tr_TR	Konfigürasyon & Kurulum	20	PTM - Config
+8090	vi_VN	Configuration & Setup	20	PTM - Config
+8090	zh_CN	配置与设定	20	PTM - Config
+8090	zh_TW	配置與設定	20	PTM - Config
+8137	bg_BG	Конфигуриране и настройка	24	IMU - Config
+8137	cs_CZ	Konfigurace a setup	24	IMU - Config
+8137	da_DK	Konfiguration & opsætning	24	IMU - Config
+8137	de_DE	Konfiguration & Setup	24	IMU - Config
+8137	el_GR	Διαμόρφωση & Ρύθμιση	24	IMU - Config
+8137	en_GB	Configuration & Setup	24	IMU - Config
+8137	es_ES	Configuración e instalación	24	IMU - Config
+8137	fi_FI	Konfigurointi & Asetukset	24	IMU - Config
+8137	fr_FR	Configuration et paramétrage	24	IMU - Config
+8137	hr_HR	Konfiguracija i postavka	24	IMU - Config
+8137	hu_HU	Konfiguráció és beállítás	24	IMU - Config
+8137	it_IT	Configurazione e impostazione	24	IMU - Config
+8137	ja_JP	コンフィギュレーション及びセットアップ	24	IMU - Config
+8137	ko_KR	구성 및 설정	24	IMU - Config
+8137	nl_NL	Configuratie en instelling	24	IMU - Config
+8137	no_NO	Konfigurasjon og innstilling	24	IMU - Config
+8137	pl_PL	Konfiguracja i ustawienie	24	IMU - Config
+8137	pt_BR	Configuração e ajuste	24	IMU - Config
+8137	pt_PT	Configuração e instalação	24	IMU - Config
+8137	ro_RO	Configurare şi instalare	24	IMU - Config
+8137	ru_RU	конфигурация и установка	24	IMU - Config
+8137	sl_SI	Konfiguracija in nastavitev	24	IMU - Config
+8137	sv_SE	Konfiguration och inställning	24	IMU - Config
+8137	th_TH	การกำหนดค่าและการติดตั้ง	24	IMU - Config
+8137	tr_TR	Konfigürasyon & Kurulum	24	IMU - Config
+8137	vi_VN	Configuration & Setup	24	IMU - Config
+8137	zh_CN	配置与设定	24	IMU - Config
+8137	zh_TW	配置與設定	24	IMU - Config
+8138	bg_BG	Конфигуриране и настройка	34	SAS - Config
+8138	cs_CZ	Konfigurace a setup	34	SAS - Config
+8138	da_DK	Konfiguration & opsætning	34	SAS - Config
+8138	de_DE	Konfiguration & Setup	34	SAS - Config
+8138	el_GR	Διαμόρφωση & Ρύθμιση	34	SAS - Config
+8138	en_GB	Configuration & Setup	34	SAS - Config
+8138	es_ES	Configuración e instalación	34	SAS - Config
+8138	fi_FI	Konfigurointi & Asetukset	34	SAS - Config
+8138	fr_FR	Configuration et paramétrage	34	SAS - Config
+8138	hr_HR	Konfiguracija i postavka	34	SAS - Config
+8138	hu_HU	Konfiguráció és beállítás	34	SAS - Config
+8138	it_IT	Configurazione e impostazione	34	SAS - Config
+8138	ja_JP	コンフィギュレーション及びセットアップ	34	SAS - Config
+8138	ko_KR	구성 및 설정	34	SAS - Config
+8138	nl_NL	Configuratie en instelling	34	SAS - Config
+8138	no_NO	Konfigurasjon og innstilling	34	SAS - Config
+8138	pl_PL	Konfiguracja i ustawienie	34	SAS - Config
+8138	pt_BR	Configuração e ajuste	34	SAS - Config
+8138	pt_PT	Configuração e instalação	34	SAS - Config
+8138	ro_RO	Configurare şi instalare	34	SAS - Config
+8138	ru_RU	конфигурация и установка	34	SAS - Config
+8138	sl_SI	Konfiguracija in nastavitev	34	SAS - Config
+8138	sv_SE	Konfiguration och inställning	34	SAS - Config
+8138	th_TH	การกำหนดค่าและการติดตั้ง	34	SAS - Config
+8138	tr_TR	Konfigürasyon & Kurulum	34	SAS - Config
+8138	vi_VN	Configuration & Setup	34	SAS - Config
+8138	zh_CN	配置与设定	34	SAS - Config
+8138	zh_TW	配置與設定	34	SAS - Config
+8139	bg_BG	Конфигуриране и настройка	23	UHP - Config
+8139	cs_CZ	Konfigurace a setup	23	UHP - Config
+8139	da_DK	Konfiguration & opsætning	23	UHP - Config
+8139	de_DE	Konfiguration & Setup	23	UHP - Config
+8139	el_GR	Διαμόρφωση & Ρύθμιση	23	UHP - Config
+8139	en_GB	Configuration & Setup	23	UHP - Config
+8139	es_ES	Configuración e instalación	23	UHP - Config
+8139	fi_FI	Konfigurointi & Asetukset	23	UHP - Config
+8139	fr_FR	Configuration et paramétrage	23	UHP - Config
+8139	hr_HR	Konfiguracija i postavka	23	UHP - Config
+8139	hu_HU	Konfiguráció és beállítás	23	UHP - Config
+8139	it_IT	Configurazione e impostazione	23	UHP - Config
+8139	ja_JP	コンフィギュレーション及びセットアップ	23	UHP - Config
+8139	ko_KR	구성 및 설정	23	UHP - Config
+8139	nl_NL	Configuratie en instelling	23	UHP - Config
+8139	no_NO	Konfigurasjon og innstilling	23	UHP - Config
+8139	pl_PL	Konfiguracja i ustawienie	23	UHP - Config
+8139	pt_BR	Configuração e ajuste	23	UHP - Config
+8139	pt_PT	Configuração e instalação	23	UHP - Config
+8139	ro_RO	Configurare şi instalare	23	UHP - Config
+8139	ru_RU	конфигурация и установка	23	UHP - Config
+8139	sl_SI	Konfiguracija in nastavitev	23	UHP - Config
+8139	sv_SE	Konfiguration och inställning	23	UHP - Config
+8139	th_TH	การกำหนดค่าและการติดตั้ง	23	UHP - Config
+8139	tr_TR	Konfigürasyon & Kurulum	23	UHP - Config
+8139	vi_VN	Configuration & Setup	23	UHP - Config
+8139	zh_CN	配置与设定	23	UHP - Config
+8139	zh_TW	配置與設定	23	UHP - Config
+9130	bg_BG	Конфигуриране и настройка	38	TCM - Config
+9130	cs_CZ	Konfigurace a setup	38	TCM - Config
+9130	da_DK	Konfiguration & opsætning	38	TCM - Config
+9130	de_DE	Konfiguration & Setup	38	TCM - Config
+9130	el_GR	Διαμόρφωση & Ρύθμιση	38	TCM - Config
+9130	en_GB	Configuration & Setup	38	TCM - Config
+9130	es_ES	Configuración e instalación	38	TCM - Config
+9130	fi_FI	Konfigurointi & Asetukset	38	TCM - Config
+9130	fr_FR	Configuration et paramétrage	38	TCM - Config
+9130	hr_HR	Konfiguracija i postavka	38	TCM - Config
+9130	hu_HU	Konfiguráció és beállítás	38	TCM - Config
+9130	it_IT	Configurazione e impostazione	38	TCM - Config
+9130	ja_JP	コンフィギュレーション及びセットアップ	38	TCM - Config
+9130	ko_KR	구성 및 설정	38	TCM - Config
+9130	nl_NL	Configuratie en instelling	38	TCM - Config
+9130	no_NO	Konfigurasjon og innstilling	38	TCM - Config
+9130	pl_PL	Konfiguracja i ustawienie	38	TCM - Config
+9130	pt_BR	Configuração e ajuste	38	TCM - Config
+9130	pt_PT	Configuração e instalação	38	TCM - Config
+9130	ro_RO	Configurare şi instalare	38	TCM - Config
+9130	ru_RU	конфигурация и установка	38	TCM - Config
+9130	sl_SI	Konfiguracija in nastavitev	38	TCM - Config
+9130	sv_SE	Konfiguration och inställning	38	TCM - Config
+9130	th_TH	การกำหนดค่าและการติดตั้ง	38	TCM - Config
+9130	tr_TR	Konfigürasyon & Kurulum	38	TCM - Config
+9130	vi_VN	Configuration & Setup	38	TCM - Config
+9130	zh_CN	配置与设定	38	TCM - Config
+9130	zh_TW	配置與設定	38	TCM - Config
+9131	bg_BG	Конфигуриране и настройка	35	SCL - Config
+9131	cs_CZ	Konfigurace a setup	35	SCL - Config
+9131	da_DK	Konfiguration & opsætning	35	SCL - Config
+9131	de_DE	Konfiguration & Setup	35	SCL - Config
+9131	el_GR	Διαμόρφωση & Ρύθμιση	35	SCL - Config
+9131	en_GB	Configuration & Setup	35	SCL - Config
+9131	es_ES	Configuración e instalación	35	SCL - Config
+9131	fi_FI	Konfigurointi & Asetukset	35	SCL - Config
+9131	fr_FR	Configuration et paramétrage	35	SCL - Config
+9131	hr_HR	Konfiguracija i postavka	35	SCL - Config
+9131	hu_HU	Konfiguráció és beállítás	35	SCL - Config
+9131	it_IT	Configurazione e impostazione	35	SCL - Config
+9131	ja_JP	コンフィギュレーション及びセットアップ	35	SCL - Config
+9131	ko_KR	구성 및 설정	35	SCL - Config
+9131	nl_NL	Configuratie en instelling	35	SCL - Config
+9131	no_NO	Konfigurasjon og innstilling	35	SCL - Config
+9131	pl_PL	Konfiguracja i ustawienie	35	SCL - Config
+9131	pt_BR	Configuração e ajuste	35	SCL - Config
+9131	pt_PT	Configuração e instalação	35	SCL - Config
+9131	ro_RO	Configurare şi instalare	35	SCL - Config
+9131	ru_RU	конфигурация и установка	35	SCL - Config
+9131	sl_SI	Konfiguracija in nastavitev	35	SCL - Config
+9131	sv_SE	Konfiguration och inställning	35	SCL - Config
+9131	th_TH	การกำหนดค่าและการติดตั้ง	35	SCL - Config
+9131	tr_TR	Konfigürasyon & Kurulum	35	SCL - Config
+9131	vi_VN	Configuration & Setup	35	SCL - Config
+9131	zh_CN	配置与设定	35	SCL - Config
+9131	zh_TW	配置與設定	35	SCL - Config
+9132	bg_BG	Конфигуриране и настройка	32	ECC - Config
+9132	cs_CZ	Konfigurace a setup	32	ECC - Config
+9132	da_DK	Konfiguration & opsætning	32	ECC - Config
+9132	de_DE	Konfiguration & Setup	32	ECC - Config
+9132	el_GR	Διαμόρφωση & Ρύθμιση	32	ECC - Config
+9132	en_GB	Configuration & Setup	32	ECC - Config
+9132	es_ES	Configuración e instalación	32	ECC - Config
+9132	fi_FI	Konfigurointi & Asetukset	32	ECC - Config
+9132	fr_FR	Configuration et paramétrage	32	ECC - Config
+9132	hr_HR	Konfiguracija i postavka	32	ECC - Config
+9132	hu_HU	Konfiguráció és beállítás	32	ECC - Config
+9132	it_IT	Configurazione e impostazione	32	ECC - Config
+9132	ja_JP	コンフィギュレーション及びセットアップ	32	ECC - Config
+9132	ko_KR	구성 및 설정	32	ECC - Config
+9132	nl_NL	Configuratie en instelling	32	ECC - Config
+9132	no_NO	Konfigurasjon og innstilling	32	ECC - Config
+9132	pl_PL	Konfiguracja i ustawienie	32	ECC - Config
+9132	pt_BR	Configuração e ajuste	32	ECC - Config
+9132	pt_PT	Configuração e instalação	32	ECC - Config
+9132	ro_RO	Configurare şi instalare	32	ECC - Config
+9132	ru_RU	конфигурация и установка	32	ECC - Config
+9132	sl_SI	Konfiguracija in nastavitev	32	ECC - Config
+9132	sv_SE	Konfiguration och inställning	32	ECC - Config
+9132	th_TH	การกำหนดค่าและการติดตั้ง	32	ECC - Config
+9132	tr_TR	Konfigürasyon & Kurulum	32	ECC - Config
+9132	vi_VN	Configuration & Setup	32	ECC - Config
+9132	zh_CN	配置与设定	32	ECC - Config
+9132	zh_TW	配置與設定	32	ECC - Config
+14464	bg_BG	Програмиране	1	APA - Prog
+14464	cs_CZ	Programování	1	APA - Prog
+14464	da_DK	Programmering	1	APA - Prog
+14464	de_DE	Programmierung	1	APA - Prog
+14464	el_GR	Προγραμματισμός	1	APA - Prog
+14464	en_GB	Programming	1	APA - Prog
+14464	es_ES	Programación	1	APA - Prog
+14464	fi_FI	Ohjelmointi	1	APA - Prog
+14464	fr_FR	Programmation	1	APA - Prog
+14464	hr_HR	Programiranje	1	APA - Prog
+14464	hu_HU	Programozás	1	APA - Prog
+14464	it_IT	Programmazione	1	APA - Prog
+14464	ja_JP	プログラミング	1	APA - Prog
+14464	ko_KR	프로그래밍	1	APA - Prog
+14464	nl_NL	Programmeren	1	APA - Prog
+14464	no_NO	Programmering	1	APA - Prog
+14464	pl_PL	Programowanie	1	APA - Prog
+14464	pt_BR	Programação	1	APA - Prog
+14464	pt_PT	Programação	1	APA - Prog
+14464	ro_RO	Programare	1	APA - Prog
+14464	ru_RU	программирование	1	APA - Prog
+14464	sl_SI	Programiranje	1	APA - Prog
+14464	sv_SE	Programmering	1	APA - Prog
+14464	th_TH	การตั้งโปรแกรม	1	APA - Prog
+14464	tr_TR	Programlama	1	APA - Prog
+14464	vi_VN	Programming	1	APA - Prog
+14464	zh_CN	编程	1	APA - Prog
+14464	zh_TW	程式設定	1	APA - Prog
+14465	bg_BG	Конфигуриране и настройка	1	APA - Config
+14465	cs_CZ	Konfigurace a setup	1	APA - Config
+14465	da_DK	Konfiguration & opsætning	1	APA - Config
+14465	de_DE	Konfiguration & Setup	1	APA - Config
+14465	el_GR	Διαμόρφωση & Ρύθμιση	1	APA - Config
+14465	en_GB	Configuration & Setup	1	APA - Config
+14465	es_ES	Configuración e instalación	1	APA - Config
+14465	fi_FI	Konfigurointi & Asetukset	1	APA - Config
+14465	fr_FR	Configuration et paramétrage	1	APA - Config
+14465	hr_HR	Konfiguracija i postavka	1	APA - Config
+14465	hu_HU	Konfiguráció és beállítás	1	APA - Config
+14465	it_IT	Configurazione e impostazione	1	APA - Config
+14465	ja_JP	コンフィギュレーション及びセットアップ	1	APA - Config
+14465	ko_KR	구성 및 설정	1	APA - Config
+14465	nl_NL	Configuratie en instelling	1	APA - Config
+14465	no_NO	Konfigurasjon og innstilling	1	APA - Config
+14465	pl_PL	Konfiguracja i ustawienie	1	APA - Config
+14465	pt_BR	Configuração e ajuste	1	APA - Config
+14465	pt_PT	Configuração e instalação	1	APA - Config
+14465	ro_RO	Configurare şi instalare	1	APA - Config
+14465	ru_RU	конфигурация и установка	1	APA - Config
+14465	sl_SI	Konfiguracija in nastavitev	1	APA - Config
+14465	sv_SE	Konfiguration och inställning	1	APA - Config
+14465	th_TH	การกำหนดค่าและการติดตั้ง	1	APA - Config
+14465	tr_TR	Konfigürasyon & Kurulum	1	APA - Config
+14465	vi_VN	Configuration & Setup	1	APA - Config
+14465	zh_CN	配置与设定	1	APA - Config
+14465	zh_TW	配置與設定	1	APA - Config
+26164	bg_BG	Заучаване на имобилайзер	16	IMMO
+26164	cs_CZ	Učení imobilizéru	16	IMMO
+26164	da_DK	Indlæring af startspærre	16	IMMO
+26164	de_DE	Wegfahrsperre Lernvorgang	16	IMMO
+26164	el_GR	Εκμάθηση συστήματος ακινητοποίησης	16	IMMO
+26164	en_GB	Immobilizer Learn	16	IMMO
+26164	es_ES	Aprendizaje de inmovilizador	16	IMMO
+26164	fi_FI	Ajonestolaitteen ohjaustoiminto	16	IMMO
+26164	fr_FR	Apprentissage de l'équipement d'immobilisation	16	IMMO
+26164	hr_HR	Programiranje imobilizatora	16	IMMO
+26164	hu_HU	Indításgátló tanulása	16	IMMO
+26164	it_IT	Acquisizione immobilizzatore	16	IMMO
+26164	ja_JP	イモビライザー学習	16	IMMO
+26164	ko_KR	이모빌라이저 학습	16	IMMO
+26164	nl_NL	Startonderbreker inleren	16	IMMO
+26164	no_NO	Startsperre innlæring	16	IMMO
+26164	pl_PL	Wuczanie immobilizera	16	IMMO
+26164	pt_BR	Aprendizado do imobilizador	16	IMMO
+26164	pt_PT	Programar o imobilizador	16	IMMO
+26164	ro_RO	Memorare sistem de imobilizare	16	IMMO
+26164	ru_RU	Обучение иммобилизатора	16	IMMO
+26164	sl_SI	Odčitavanje imobilizatorja	16	IMMO
+26164	sv_SE	Programmering av startspärr	16	IMMO
+26164	th_TH	อ่านค่าอิมโมบิไลเซอร์	16	IMMO
+26164	tr_TR	Durdurucu Alıştırması	16	IMMO
+26164	vi_VN	Immobilizer Learn	16	IMMO
+26164	zh_CN	锁禁器学习	16	IMMO
+26164	zh_TW	制動器讀認	16	IMMO
+87516	bg_BG	Програмиране	5	ACC - Prog
+87516	cs_CZ	Programování	5	ACC - Prog
+87516	da_DK	Programmering	5	ACC - Prog
+87516	de_DE	Programmierung	5	ACC - Prog
+87516	el_GR	Προγραμματισμός	5	ACC - Prog
+87516	en_GB	Programming	5	ACC - Prog
+87516	es_ES	Programación	5	ACC - Prog
+87516	fi_FI	Ohjelmointi	5	ACC - Prog
+87516	fr_FR	Programmation	5	ACC - Prog
+87516	hr_HR	Programiranje	5	ACC - Prog
+87516	hu_HU	Programozás	5	ACC - Prog
+87516	it_IT	Programmazione	5	ACC - Prog
+87516	ja_JP	プログラミング	5	ACC - Prog
+87516	ko_KR	프로그래밍	5	ACC - Prog
+87516	nl_NL	Programmeren	5	ACC - Prog
+87516	no_NO	Programmering	5	ACC - Prog
+87516	pl_PL	Programowanie	5	ACC - Prog
+87516	pt_BR	Programação	5	ACC - Prog
+87516	pt_PT	Programação	5	ACC - Prog
+87516	ro_RO	Programare	5	ACC - Prog
+87516	ru_RU	программирование	5	ACC - Prog
+87516	sl_SI	Programiranje	5	ACC - Prog
+87516	sv_SE	Programmering	5	ACC - Prog
+87516	th_TH	การตั้งโปรแกรม	5	ACC - Prog
+87516	tr_TR	Programlama	5	ACC - Prog
+87516	vi_VN	Programming	5	ACC - Prog
+87516	zh_CN	编程	5	ACC - Prog
+87516	zh_TW	程式設定	5	ACC - Prog
+87518	bg_BG	Конфигуриране и настройка	5	ACC - Config
+87518	cs_CZ	Konfigurace a setup	5	ACC - Config
+87518	da_DK	Konfiguration & opsætning	5	ACC - Config
+87518	de_DE	Konfiguration & Setup	5	ACC - Config
+87518	el_GR	Διαμόρφωση & Ρύθμιση	5	ACC - Config
+87518	en_GB	Configuration & Setup	5	ACC - Config
+87518	es_ES	Configuración e instalación	5	ACC - Config
+87518	fi_FI	Konfigurointi & Asetukset	5	ACC - Config
+87518	fr_FR	Configuration et paramétrage	5	ACC - Config
+87518	hr_HR	Konfiguracija i postavka	5	ACC - Config
+87518	hu_HU	Konfiguráció és beállítás	5	ACC - Config
+87518	it_IT	Configurazione e impostazione	5	ACC - Config
+87518	ja_JP	コンフィギュレーション及びセットアップ	5	ACC - Config
+87518	ko_KR	구성 및 설정	5	ACC - Config
+87518	nl_NL	Configuratie en instelling	5	ACC - Config
+87518	no_NO	Konfigurasjon og innstilling	5	ACC - Config
+87518	pl_PL	Konfiguracja i ustawienie	5	ACC - Config
+87518	pt_BR	Configuração e ajuste	5	ACC - Config
+87518	pt_PT	Configuração e instalação	5	ACC - Config
+87518	ro_RO	Configurare şi instalare	5	ACC - Config
+87518	ru_RU	конфигурация и установка	5	ACC - Config
+87518	sl_SI	Konfiguracija in nastavitev	5	ACC - Config
+87518	sv_SE	Konfiguration och inställning	5	ACC - Config
+87518	th_TH	การกำหนดค่าและการติดตั้ง	5	ACC - Config
+87518	tr_TR	Konfigürasyon & Kurulum	5	ACC - Config
+87518	vi_VN	Configuration & Setup	5	ACC - Config
+87518	zh_CN	配置与设定	5	ACC - Config
+87518	zh_TW	配置與設定	5	ACC - Config
+90675	bg_BG	Програмиране	12	HUD - Prog
+90675	cs_CZ	Programování	12	HUD - Prog
+90675	da_DK	Programmering	12	HUD - Prog
+90675	de_DE	Programmierung	12	HUD - Prog
+90675	el_GR	Προγραμματισμός	12	HUD - Prog
+90675	en_GB	Programming	12	HUD - Prog
+90675	es_ES	Programación	12	HUD - Prog
+90675	fi_FI	Ohjelmointi	12	HUD - Prog
+90675	fr_FR	Programmation	12	HUD - Prog
+90675	hr_HR	Programiranje	12	HUD - Prog
+90675	hu_HU	Programozás	12	HUD - Prog
+90675	it_IT	Programmazione	12	HUD - Prog
+90675	ja_JP	プログラミング	12	HUD - Prog
+90675	ko_KR	프로그래밍	12	HUD - Prog
+90675	nl_NL	Programmeren	12	HUD - Prog
+90675	no_NO	Programmering	12	HUD - Prog
+90675	pl_PL	Programowanie	12	HUD - Prog
+90675	pt_BR	Programação	12	HUD - Prog
+90675	pt_PT	Programação	12	HUD - Prog
+90675	ro_RO	Programare	12	HUD - Prog
+90675	ru_RU	программирование	12	HUD - Prog
+90675	sl_SI	Programiranje	12	HUD - Prog
+90675	sv_SE	Programmering	12	HUD - Prog
+90675	th_TH	การตั้งโปรแกรม	12	HUD - Prog
+90675	tr_TR	Programlama	12	HUD - Prog
+90675	vi_VN	Programming	12	HUD - Prog
+90675	zh_CN	编程	12	HUD - Prog
+90675	zh_TW	程式設定	12	HUD - Prog
+93928	bg_BG	Конфигуриране и настройка	40	LDW - Config
+93928	cs_CZ	Konfigurace a setup	40	LDW - Config
+93928	da_DK	Konfiguration & opsætning	40	LDW - Config
+93928	de_DE	Konfiguration & Setup	40	LDW - Config
+93928	el_GR	Διαμόρφωση & Ρύθμιση	40	LDW - Config
+93928	en_GB	Configuration & Setup	40	LDW - Config
+93928	es_ES	Configuración e instalación	40	LDW - Config
+93928	fi_FI	Konfigurointi & Asetukset	40	LDW - Config
+93928	fr_FR	Configuration et paramétrage	40	LDW - Config
+93928	hr_HR	Konfiguracija i postavka	40	LDW - Config
+93928	hu_HU	Konfiguráció és beállítás	40	LDW - Config
+93928	it_IT	Configurazione e impostazione	40	LDW - Config
+93928	ja_JP	コンフィギュレーション及びセットアップ	40	LDW - Config
+93928	ko_KR	구성 및 설정	40	LDW - Config
+93928	nl_NL	Configuratie en instelling	40	LDW - Config
+93928	no_NO	Konfigurasjon og innstilling	40	LDW - Config
+93928	pl_PL	Konfiguracja i ustawienie	40	LDW - Config
+93928	pt_BR	Configuração e ajuste	40	LDW - Config
+93928	pt_PT	Configuração e instalação	40	LDW - Config
+93928	ro_RO	Configurare şi instalare	40	LDW - Config
+93928	ru_RU	конфигурация и установка	40	LDW - Config
+93928	sl_SI	Konfiguracija in nastavitev	40	LDW - Config
+93928	sv_SE	Konfiguration och inställning	40	LDW - Config
+93928	th_TH	การกำหนดค่าและการติดตั้ง	40	LDW - Config
+93928	tr_TR	Konfigürasyon & Kurulum	40	LDW - Config
+93928	vi_VN	Configuration & Setup	40	LDW - Config
+93928	zh_CN	配置与设定	40	LDW - Config
+93928	zh_TW	配置與設定	40	LDW - Config
+103924	bg_BG	Програмиране	31	HVSM_R - Prog
+103924	cs_CZ	Programování	31	HVSM_R - Prog
+103924	da_DK	Programmering	31	HVSM_R - Prog
+103924	de_DE	Programmierung	31	HVSM_R - Prog
+103924	el_GR	Προγραμματισμός	31	HVSM_R - Prog
+103924	en_GB	Programming	31	HVSM_R - Prog
+103924	es_ES	Programación	31	HVSM_R - Prog
+103924	fi_FI	Ohjelmointi	31	HVSM_R - Prog
+103924	fr_FR	Programmation	31	HVSM_R - Prog
+103924	hr_HR	Programiranje	31	HVSM_R - Prog
+103924	hu_HU	Programozás	31	HVSM_R - Prog
+103924	it_IT	Programmazione	31	HVSM_R - Prog
+103924	ja_JP	プログラミング	31	HVSM_R - Prog
+103924	ko_KR	프로그래밍	31	HVSM_R - Prog
+103924	nl_NL	Programmeren	31	HVSM_R - Prog
+103924	no_NO	Programmering	31	HVSM_R - Prog
+103924	pl_PL	Programowanie	31	HVSM_R - Prog
+103924	pt_BR	Programação	31	HVSM_R - Prog
+103924	pt_PT	Programação	31	HVSM_R - Prog
+103924	ro_RO	Programare	31	HVSM_R - Prog
+103924	ru_RU	программирование	31	HVSM_R - Prog
+103924	sl_SI	Programiranje	31	HVSM_R - Prog
+103924	sv_SE	Programmering	31	HVSM_R - Prog
+103924	th_TH	การตั้งโปรแกรม	31	HVSM_R - Prog
+103924	tr_TR	Programlama	31	HVSM_R - Prog
+103924	vi_VN	Programming	31	HVSM_R - Prog
+103924	zh_CN	编程	31	HVSM_R - Prog
+103924	zh_TW	程式設定	31	HVSM_R - Prog
+105354	bg_BG	Конфигуриране и настройка	44	VCAP - Config
+105354	cs_CZ	Konfigurace a setup	44	VCAP - Config
+105354	da_DK	Konfiguration & opsætning	44	VCAP - Config
+105354	de_DE	Konfiguration & Setup	44	VCAP - Config
+105354	el_GR	Διαμόρφωση & Ρύθμιση	44	VCAP - Config
+105354	en_GB	Configuration & Setup	44	VCAP - Config
+105354	es_ES	Configuración e instalación	44	VCAP - Config
+105354	fi_FI	Konfigurointi & Asetukset	44	VCAP - Config
+105354	fr_FR	Configuration et paramétrage	44	VCAP - Config
+105354	hr_HR	Konfiguracija i postavka	44	VCAP - Config
+105354	hu_HU	Konfiguráció és beállítás	44	VCAP - Config
+105354	it_IT	Configurazione e impostazione	44	VCAP - Config
+105354	ja_JP	コンフィギュレーション及びセットアップ	44	VCAP - Config
+105354	ko_KR	구성 및 설정	44	VCAP - Config
+105354	nl_NL	Configuratie en instelling	44	VCAP - Config
+105354	no_NO	Konfigurasjon og innstilling	44	VCAP - Config
+105354	pl_PL	Konfiguracja i ustawienie	44	VCAP - Config
+105354	pt_BR	Configuração e ajuste	44	VCAP - Config
+105354	pt_PT	Configuração e instalação	44	VCAP - Config
+105354	ro_RO	Configurare şi instalare	44	VCAP - Config
+105354	ru_RU	конфигурация и установка	44	VCAP - Config
+105354	sl_SI	Konfiguracija in nastavitev	44	VCAP - Config
+105354	sv_SE	Konfiguration och inställning	44	VCAP - Config
+105354	th_TH	การกำหนดค่าและการติดตั้ง	44	VCAP - Config
+105354	tr_TR	Konfigürasyon & Kurulum	44	VCAP - Config
+105354	vi_VN	Configuration & Setup	44	VCAP - Config
+105354	zh_CN	配置与设定	44	VCAP - Config
+105354	zh_TW	配置與設定	44	VCAP - Config
+105432	bg_BG	Подгответе управляващия модул за демонтаж	2	BCM - Prepare
+105432	cs_CZ	Příprava řídicího modulu na demontáž	2	BCM - Prepare
+105432	da_DK	Forbered styremodul for afmontering	2	BCM - Prepare
+105432	de_DE	Steuergerät für den Ausbau vorbereiten	2	BCM - Prepare
+105432	el_GR	Προετοιμασία μονάδας ελέγχου για αφαίρεση	2	BCM - Prepare
+105432	en_GB	Prepare Control Module for Removal	2	BCM - Prepare
+105432	es_ES	Prepare el módulo de control para desinstalación	2	BCM - Prepare
+105432	fi_FI	Valmistele ohjausmoduuli irrottamista varten	2	BCM - Prepare
+105432	fr_FR	Préparer le module de commande pour la dépose	2	BCM - Prepare
+105432	hr_HR	Priprema upravljačkog modula za skidanje	2	BCM - Prepare
+105432	hu_HU	Vezérlőegység előkészítése az eltávolításra	2	BCM - Prepare
+105432	it_IT	Preparare il modulo di controllo per lo smontaggio	2	BCM - Prepare
+105432	ja_JP	解除のためｺﾝﾄﾛｰﾙﾓｼﾞｭｰﾙを用意	2	BCM - Prepare
+105432	ko_KR	분리를 위한 제어 모듈 준비	2	BCM - Prepare
+105432	nl_NL	Bereid regelmodule voor op verwijderen	2	BCM - Prepare
+105432	no_NO	Klargjør kontrollmodul for demontering	2	BCM - Prepare
+105432	pl_PL	Przygotowanie Modułu sterującego do Demontażu	2	BCM - Prepare
+105432	pt_BR	Preparação do módulo de controle para remoção	2	BCM - Prepare
+105432	pt_PT	Preparar o módulo de controlo para desmontagem	2	BCM - Prepare
+105432	ro_RO	Pregătiţi modulul de comandă pentru demontare	2	BCM - Prepare
+105432	ru_RU	Подготовьте модуль управления для демонтажа	2	BCM - Prepare
+105432	sl_SI	Priprava krmilnega modula na demontažo	2	BCM - Prepare
+105432	sv_SE	Förbered styrenheten för demontering	2	BCM - Prepare
+105432	th_TH	เตรียมโมดูลควบคุมสำหรับถอดออก	2	BCM - Prepare
+105432	tr_TR	Kontrol Modülünün Sökme işlemi için hazırlanması	2	BCM - Prepare
+105432	vi_VN	Prepare Control Module for Removal	2	BCM - Prepare
+105432	zh_CN	准备控制模块，以便删除	2	BCM - Prepare
+105432	zh_TW	準備好控制模組以便拆卸	2	BCM - Prepare
+105433	bg_BG	Подгответе управляващия модул за демонтаж	8	EBCM - Prepare
+105433	cs_CZ	Příprava řídicího modulu na demontáž	8	EBCM - Prepare
+105433	da_DK	Forbered styremodul for afmontering	8	EBCM - Prepare
+105433	de_DE	Steuergerät für den Ausbau vorbereiten	8	EBCM - Prepare
+105433	el_GR	Προετοιμασία μονάδας ελέγχου για αφαίρεση	8	EBCM - Prepare
+105433	en_GB	Prepare Control Module for Removal	8	EBCM - Prepare
+105433	es_ES	Prepare el módulo de control para desinstalación	8	EBCM - Prepare
+105433	fi_FI	Valmistele ohjausmoduuli irrottamista varten	8	EBCM - Prepare
+105433	fr_FR	Préparer le module de commande pour la dépose	8	EBCM - Prepare
+105433	hr_HR	Priprema upravljačkog modula za skidanje	8	EBCM - Prepare
+105433	hu_HU	Vezérlőegység előkészítése az eltávolításra	8	EBCM - Prepare
+105433	it_IT	Preparare il modulo di controllo per lo smontaggio	8	EBCM - Prepare
+105433	ja_JP	解除のためｺﾝﾄﾛｰﾙﾓｼﾞｭｰﾙを用意	8	EBCM - Prepare
+105433	ko_KR	분리를 위한 제어 모듈 준비	8	EBCM - Prepare
+105433	nl_NL	Bereid regelmodule voor op verwijderen	8	EBCM - Prepare
+105433	no_NO	Klargjør kontrollmodul for demontering	8	EBCM - Prepare
+105433	pl_PL	Przygotowanie Modułu sterującego do Demontażu	8	EBCM - Prepare
+105433	pt_BR	Preparação do módulo de controle para remoção	8	EBCM - Prepare
+105433	pt_PT	Preparar o módulo de controlo para desmontagem	8	EBCM - Prepare
+105433	ro_RO	Pregătiţi modulul de comandă pentru demontare	8	EBCM - Prepare
+105433	ru_RU	Подготовьте модуль управления для демонтажа	8	EBCM - Prepare
+105433	sl_SI	Priprava krmilnega modula na demontažo	8	EBCM - Prepare
+105433	sv_SE	Förbered styrenheten för demontering	8	EBCM - Prepare
+105433	th_TH	เตรียมโมดูลควบคุมสำหรับถอดออก	8	EBCM - Prepare
+105433	tr_TR	Kontrol Modülünün Sökme işlemi için hazırlanması	8	EBCM - Prepare
+105433	vi_VN	Prepare Control Module for Removal	8	EBCM - Prepare
+105433	zh_CN	准备控制模块，以便删除	8	EBCM - Prepare
+105433	zh_TW	準備好控制模組以便拆卸	8	EBCM - Prepare
+105434	bg_BG	Подгответе управляващия модул за демонтаж	32	ECC - Prepare
+105434	cs_CZ	Příprava řídicího modulu na demontáž	32	ECC - Prepare
+105434	da_DK	Forbered styremodul for afmontering	32	ECC - Prepare
+105434	de_DE	Steuergerät für den Ausbau vorbereiten	32	ECC - Prepare
+105434	el_GR	Προετοιμασία μονάδας ελέγχου για αφαίρεση	32	ECC - Prepare
+105434	en_GB	Prepare Control Module for Removal	32	ECC - Prepare
+105434	es_ES	Prepare el módulo de control para desinstalación	32	ECC - Prepare
+105434	fi_FI	Valmistele ohjausmoduuli irrottamista varten	32	ECC - Prepare
+105434	fr_FR	Préparer le module de commande pour la dépose	32	ECC - Prepare
+105434	hr_HR	Priprema upravljačkog modula za skidanje	32	ECC - Prepare
+105434	hu_HU	Vezérlőegység előkészítése az eltávolításra	32	ECC - Prepare
+105434	it_IT	Preparare il modulo di controllo per lo smontaggio	32	ECC - Prepare
+105434	ja_JP	解除のためｺﾝﾄﾛｰﾙﾓｼﾞｭｰﾙを用意	32	ECC - Prepare
+105434	ko_KR	분리를 위한 제어 모듈 준비	32	ECC - Prepare
+105434	nl_NL	Bereid regelmodule voor op verwijderen	32	ECC - Prepare
+105434	no_NO	Klargjør kontrollmodul for demontering	32	ECC - Prepare
+105434	pl_PL	Przygotowanie Modułu sterującego do Demontażu	32	ECC - Prepare
+105434	pt_BR	Preparação do módulo de controle para remoção	32	ECC - Prepare
+105434	pt_PT	Preparar o módulo de controlo para desmontagem	32	ECC - Prepare
+105434	ro_RO	Pregătiţi modulul de comandă pentru demontare	32	ECC - Prepare
+105434	ru_RU	Подготовьте модуль управления для демонтажа	32	ECC - Prepare
+105434	sl_SI	Priprava krmilnega modula na demontažo	32	ECC - Prepare
+105434	sv_SE	Förbered styrenheten för demontering	32	ECC - Prepare
+105434	th_TH	เตรียมโมดูลควบคุมสำหรับถอดออก	32	ECC - Prepare
+105434	tr_TR	Kontrol Modülünün Sökme işlemi için hazırlanması	32	ECC - Prepare
+105434	vi_VN	Prepare Control Module for Removal	32	ECC - Prepare
+105434	zh_CN	准备控制模块，以便删除	32	ECC - Prepare
+105434	zh_TW	準備好控制模組以便拆卸	32	ECC - Prepare
+105435	bg_BG	Подгответе управляващия модул за демонтаж	9	ECM - Prepare
+105435	cs_CZ	Příprava řídicího modulu na demontáž	9	ECM - Prepare
+105435	da_DK	Forbered styremodul for afmontering	9	ECM - Prepare
+105435	de_DE	Steuergerät für den Ausbau vorbereiten	9	ECM - Prepare
+105435	el_GR	Προετοιμασία μονάδας ελέγχου για αφαίρεση	9	ECM - Prepare
+105435	en_GB	Prepare Control Module for Removal	9	ECM - Prepare
+105435	es_ES	Prepare el módulo de control para desinstalación	9	ECM - Prepare
+105435	fi_FI	Valmistele ohjausmoduuli irrottamista varten	9	ECM - Prepare
+105435	fr_FR	Préparer le module de commande pour la dépose	9	ECM - Prepare
+105435	hr_HR	Priprema upravljačkog modula za skidanje	9	ECM - Prepare
+105435	hu_HU	Vezérlőegység előkészítése az eltávolításra	9	ECM - Prepare
+105435	it_IT	Preparare il modulo di controllo per lo smontaggio	9	ECM - Prepare
+105435	ja_JP	解除のためｺﾝﾄﾛｰﾙﾓｼﾞｭｰﾙを用意	9	ECM - Prepare
+105435	ko_KR	분리를 위한 제어 모듈 준비	9	ECM - Prepare
+105435	nl_NL	Bereid regelmodule voor op verwijderen	9	ECM - Prepare
+105435	no_NO	Klargjør kontrollmodul for demontering	9	ECM - Prepare
+105435	pl_PL	Przygotowanie Modułu sterującego do Demontażu	9	ECM - Prepare
+105435	pt_BR	Preparação do módulo de controle para remoção	9	ECM - Prepare
+105435	pt_PT	Preparar o módulo de controlo para desmontagem	9	ECM - Prepare
+105435	ro_RO	Pregătiţi modulul de comandă pentru demontare	9	ECM - Prepare
+105435	ru_RU	Подготовьте модуль управления для демонтажа	9	ECM - Prepare
+105435	sl_SI	Priprava krmilnega modula na demontažo	9	ECM - Prepare
+105435	sv_SE	Förbered styrenheten för demontering	9	ECM - Prepare
+105435	th_TH	เตรียมโมดูลควบคุมสำหรับถอดออก	9	ECM - Prepare
+105435	tr_TR	Kontrol Modülünün Sökme işlemi için hazırlanması	9	ECM - Prepare
+105435	vi_VN	Prepare Control Module for Removal	9	ECM - Prepare
+105435	zh_CN	准备控制模块，以便删除	9	ECM - Prepare
+105435	zh_TW	準備好控制模組以便拆卸	9	ECM - Prepare
+105436	bg_BG	Подгответе управляващия модул за демонтаж	18	IPC - Prepare
+105436	cs_CZ	Příprava řídicího modulu na demontáž	18	IPC - Prepare
+105436	da_DK	Forbered styremodul for afmontering	18	IPC - Prepare
+105436	de_DE	Steuergerät für den Ausbau vorbereiten	18	IPC - Prepare
+105436	el_GR	Προετοιμασία μονάδας ελέγχου για αφαίρεση	18	IPC - Prepare
+105436	en_GB	Prepare Control Module for Removal	18	IPC - Prepare
+105436	es_ES	Prepare el módulo de control para desinstalación	18	IPC - Prepare
+105436	fi_FI	Valmistele ohjausmoduuli irrottamista varten	18	IPC - Prepare
+105436	fr_FR	Préparer le module de commande pour la dépose	18	IPC - Prepare
+105436	hr_HR	Priprema upravljačkog modula za skidanje	18	IPC - Prepare
+105436	hu_HU	Vezérlőegység előkészítése az eltávolításra	18	IPC - Prepare
+105436	it_IT	Preparare il modulo di controllo per lo smontaggio	18	IPC - Prepare
+105436	ja_JP	解除のためｺﾝﾄﾛｰﾙﾓｼﾞｭｰﾙを用意	18	IPC - Prepare
+105436	ko_KR	분리를 위한 제어 모듈 준비	18	IPC - Prepare
+105436	nl_NL	Bereid regelmodule voor op verwijderen	18	IPC - Prepare
+105436	no_NO	Klargjør kontrollmodul for demontering	18	IPC - Prepare
+105436	pl_PL	Przygotowanie Modułu sterującego do Demontażu	18	IPC - Prepare
+105436	pt_BR	Preparação do módulo de controle para remoção	18	IPC - Prepare
+105436	pt_PT	Preparar o módulo de controlo para desmontagem	18	IPC - Prepare
+105436	ro_RO	Pregătiţi modulul de comandă pentru demontare	18	IPC - Prepare
+105436	ru_RU	Подготовьте модуль управления для демонтажа	18	IPC - Prepare
+105436	sl_SI	Priprava krmilnega modula na demontažo	18	IPC - Prepare
+105436	sv_SE	Förbered styrenheten för demontering	18	IPC - Prepare
+105436	th_TH	เตรียมโมดูลควบคุมสำหรับถอดออก	18	IPC - Prepare
+105436	tr_TR	Kontrol Modülünün Sökme işlemi için hazırlanması	18	IPC - Prepare
+105436	vi_VN	Prepare Control Module for Removal	18	IPC - Prepare
+105436	zh_CN	准备控制模块，以便删除	18	IPC - Prepare
+105436	zh_TW	準備好控制模組以便拆卸	18	IPC - Prepare
+105437	bg_BG	Подгответе управляващия модул за демонтаж	35	SCL - Prepare
+105437	cs_CZ	Příprava řídicího modulu na demontáž	35	SCL - Prepare
+105437	da_DK	Forbered styremodul for afmontering	35	SCL - Prepare
+105437	de_DE	Steuergerät für den Ausbau vorbereiten	35	SCL - Prepare
+105437	el_GR	Προετοιμασία μονάδας ελέγχου για αφαίρεση	35	SCL - Prepare
+105437	en_GB	Prepare Control Module for Removal	35	SCL - Prepare
+105437	es_ES	Prepare el módulo de control para desinstalación	35	SCL - Prepare
+105437	fi_FI	Valmistele ohjausmoduuli irrottamista varten	35	SCL - Prepare
+105437	fr_FR	Préparer le module de commande pour la dépose	35	SCL - Prepare
+105437	hr_HR	Priprema upravljačkog modula za skidanje	35	SCL - Prepare
+105437	hu_HU	Vezérlőegység előkészítése az eltávolításra	35	SCL - Prepare
+105437	it_IT	Preparare il modulo di controllo per lo smontaggio	35	SCL - Prepare
+105437	ja_JP	解除のためｺﾝﾄﾛｰﾙﾓｼﾞｭｰﾙを用意	35	SCL - Prepare
+105437	ko_KR	분리를 위한 제어 모듈 준비	35	SCL - Prepare
+105437	nl_NL	Bereid regelmodule voor op verwijderen	35	SCL - Prepare
+105437	no_NO	Klargjør kontrollmodul for demontering	35	SCL - Prepare
+105437	pl_PL	Przygotowanie Modułu sterującego do Demontażu	35	SCL - Prepare
+105437	pt_BR	Preparação do módulo de controle para remoção	35	SCL - Prepare
+105437	pt_PT	Preparar o módulo de controlo para desmontagem	35	SCL - Prepare
+105437	ro_RO	Pregătiţi modulul de comandă pentru demontare	35	SCL - Prepare
+105437	ru_RU	Подготовьте модуль управления для демонтажа	35	SCL - Prepare
+105437	sl_SI	Priprava krmilnega modula na demontažo	35	SCL - Prepare
+105437	sv_SE	Förbered styrenheten för demontering	35	SCL - Prepare
+105437	th_TH	เตรียมโมดูลควบคุมสำหรับถอดออก	35	SCL - Prepare
+105437	tr_TR	Kontrol Modülünün Sökme işlemi için hazırlanması	35	SCL - Prepare
+105437	vi_VN	Prepare Control Module for Removal	35	SCL - Prepare
+105437	zh_CN	准备控制模块，以便删除	35	SCL - Prepare
+105437	zh_TW	準備好控制模組以便拆卸	35	SCL - Prepare
+105438	bg_BG	Подгответе управляващия модул за демонтаж	17	SDM - Prepare
+105438	cs_CZ	Příprava řídicího modulu na demontáž	17	SDM - Prepare
+105438	da_DK	Forbered styremodul for afmontering	17	SDM - Prepare
+105438	de_DE	Steuergerät für den Ausbau vorbereiten	17	SDM - Prepare
+105438	el_GR	Προετοιμασία μονάδας ελέγχου για αφαίρεση	17	SDM - Prepare
+105438	en_GB	Prepare Control Module for Removal	17	SDM - Prepare
+105438	es_ES	Prepare el módulo de control para desinstalación	17	SDM - Prepare
+105438	fi_FI	Valmistele ohjausmoduuli irrottamista varten	17	SDM - Prepare
+105438	fr_FR	Préparer le module de commande pour la dépose	17	SDM - Prepare
+105438	hr_HR	Priprema upravljačkog modula za skidanje	17	SDM - Prepare
+105438	hu_HU	Vezérlőegység előkészítése az eltávolításra	17	SDM - Prepare
+105438	it_IT	Preparare il modulo di controllo per lo smontaggio	17	SDM - Prepare
+105438	ja_JP	解除のためｺﾝﾄﾛｰﾙﾓｼﾞｭｰﾙを用意	17	SDM - Prepare
+105438	ko_KR	분리를 위한 제어 모듈 준비	17	SDM - Prepare
+105438	nl_NL	Bereid regelmodule voor op verwijderen	17	SDM - Prepare
+105438	no_NO	Klargjør kontrollmodul for demontering	17	SDM - Prepare
+105438	pl_PL	Przygotowanie Modułu sterującego do Demontażu	17	SDM - Prepare
+105438	pt_BR	Preparação do módulo de controle para remoção	17	SDM - Prepare
+105438	pt_PT	Preparar o módulo de controlo para desmontagem	17	SDM - Prepare
+105438	ro_RO	Pregătiţi modulul de comandă pentru demontare	17	SDM - Prepare
+105438	ru_RU	Подготовьте модуль управления для демонтажа	17	SDM - Prepare
+105438	sl_SI	Priprava krmilnega modula na demontažo	17	SDM - Prepare
+105438	sv_SE	Förbered styrenheten för demontering	17	SDM - Prepare
+105438	th_TH	เตรียมโมดูลควบคุมสำหรับถอดออก	17	SDM - Prepare
+105438	tr_TR	Kontrol Modülünün Sökme işlemi için hazırlanması	17	SDM - Prepare
+105438	vi_VN	Prepare Control Module for Removal	17	SDM - Prepare
+105438	zh_CN	准备控制模块，以便删除	17	SDM - Prepare
+105438	zh_TW	準備好控制模組以便拆卸	17	SDM - Prepare
+219249	bg_BG	Подгответе сменения контролен модул за програмиране	28	RADIO
+219249	cs_CZ	příprava vyměněného řídicího modulu na programování	28	RADIO
+219249	da_DK	Forbered udskiftet styremodul til programmering	28	RADIO
+219249	de_DE	Ausgetauschtes Steuergerät für die Programmierung vorbereiten	28	RADIO
+219249	el_GR	Προετοιμασία αλλαγμένης μονάδας ελέγχου για προγραμματισμό	28	RADIO
+219249	en_GB	Prepare Swapped Control Module for programming	28	RADIO
+219249	es_ES	Preparar módulo de control intercambiado para programación	28	RADIO
+219249	fi_FI	Valmistele vaihdetun ohjausmoduulin ohjelmointi	28	RADIO
+219249	fr_FR	Prépaper le module de commande échangé en vue de la programmation	28	RADIO
+219249	hr_HR	priprema zamijenjenog upravljačkog modula za programiranje	28	RADIO
+219249	hu_HU	Készítse elő a cserés vezérlő modult a programozáshoz	28	RADIO
+219249	it_IT	Preparare centralina cambiata per programmazione	28	RADIO
+219249	ja_JP	プログラミング用に交換済みコントロールモジュールを準備してください	28	RADIO
+219249	ko_KR	프로그래밍할 수 있도록 교체했던 제어 모듈 준비	28	RADIO
+219249	nl_NL	bereid omgewisselde regelmodule voor programmering voor	28	RADIO
+219249	no_NO	Klargjør utskiftet kontrollmodul for programmering	28	RADIO
+219249	pl_PL	Przygotować zamieniany moduł sterujący do zaprogramowania	28	RADIO
+219249	pt_BR	Preparação do módulo de controle trocado para programação	28	RADIO
+219249	pt_PT	Prepare o módulo de controlo trocado para programação	28	RADIO
+219249	ro_RO	Pregătire modul de comandă înlocuit pentru programare	28	RADIO
+219249	ru_RU	подготовьте заменяемый модуль управления для программирования	28	RADIO
+219249	sl_SI	Pripravite menjano krmilno enoto za programiranje	28	RADIO
+219249	sv_SE	Förbered den utbytta kontrollmodulen för programmering	28	RADIO
+219249	th_TH	เตรียมการสลับโมดูลควบคุมสำหรับการตั้งโปรแกรม	28	RADIO
+219249	tr_TR	Programlama için yer değiştiren kontrol modülünü hazırlayın	28	RADIO
+219249	vi_VN	Prepare Swapped Control Module for programming	28	RADIO
+219249	zh_CN	准备切换设定控制模块	28	RADIO
+219249	zh_TW	為替換的控制模組進行程式設定的準備	28	RADIO
+222233	bg_BG	Програмиране	6	EPS - Prog
+222233	cs_CZ	Programování	6	EPS - Prog
+222233	da_DK	Programmering	6	EPS - Prog
+222233	de_DE	Programmierung	6	EPS - Prog
+222233	el_GR	Προγραμματισμός	6	EPS - Prog
+222233	en_GB	Programming	6	EPS - Prog
+222233	es_ES	Programación	6	EPS - Prog
+222233	fi_FI	Ohjelmointi	6	EPS - Prog
+222233	fr_FR	Programmation	6	EPS - Prog
+222233	hr_HR	Programiranje	6	EPS - Prog
+222233	hu_HU	Programozás	6	EPS - Prog
+222233	it_IT	Programmazione	6	EPS - Prog
+222233	ja_JP	プログラミング	6	EPS - Prog
+222233	ko_KR	프로그래밍	6	EPS - Prog
+222233	nl_NL	Programmeren	6	EPS - Prog
+222233	no_NO	Programmering	6	EPS - Prog
+222233	pl_PL	Programowanie	6	EPS - Prog
+222233	pt_BR	Programação	6	EPS - Prog
+222233	pt_PT	Programação	6	EPS - Prog
+222233	ro_RO	Programare	6	EPS - Prog
+222233	ru_RU	программирование	6	EPS - Prog
+222233	sl_SI	Programiranje	6	EPS - Prog
+222233	sv_SE	Programmering	6	EPS - Prog
+222233	th_TH	การตั้งโปรแกรม	6	EPS - Prog
+222233	tr_TR	Programlama	6	EPS - Prog
+222233	vi_VN	Programming	6	EPS - Prog
+222233	zh_CN	编程	6	EPS - Prog
+222233	zh_TW	程式設定	6	EPS - Prog
+637978	bg_BG	Конфигуриране и настройка	6	EPS - Config
+637978	cs_CZ	Konfigurace a setup	6	EPS - Config
+637978	da_DK	Konfiguration & opsætning	6	EPS - Config
+637978	de_DE	Konfiguration & Setup	6	EPS - Config
+637978	el_GR	Διαμόρφωση & Ρύθμιση	6	EPS - Config
+637978	en_GB	Configuration & Setup	6	EPS - Config
+637978	es_ES	Configuración e instalación	6	EPS - Config
+637978	fi_FI	Konfigurointi & Asetukset	6	EPS - Config
+637978	fr_FR	Configuration et paramétrage	6	EPS - Config
+637978	hr_HR	Konfiguracija i postavka	6	EPS - Config
+637978	hu_HU	Konfiguráció és beállítás	6	EPS - Config
+637978	it_IT	Configurazione e impostazione	6	EPS - Config
+637978	ja_JP	コンフィギュレーション及びセットアップ	6	EPS - Config
+637978	ko_KR	구성 및 설정	6	EPS - Config
+637978	nl_NL	Configuratie en instelling	6	EPS - Config
+637978	no_NO	Konfigurasjon og innstilling	6	EPS - Config
+637978	pl_PL	Konfiguracja i ustawienie	6	EPS - Config
+637978	pt_BR	Configuração e ajuste	6	EPS - Config
+637978	pt_PT	Configuração e instalação	6	EPS - Config
+637978	ro_RO	Configurare şi instalare	6	EPS - Config
+637978	ru_RU	конфигурация и установка	6	EPS - Config
+637978	sl_SI	Konfiguracija in nastavitev	6	EPS - Config
+637978	sv_SE	Konfiguration och inställning	6	EPS - Config
+637978	th_TH	การกำหนดค่าและการติดตั้ง	6	EPS - Config
+637978	tr_TR	Konfigürasyon & Kurulum	6	EPS - Config
+637978	vi_VN	Configuration & Setup	6	EPS - Config
+637978	zh_CN	配置与设定	6	EPS - Config
+637978	zh_TW	配置與設定	6	EPS - Config
+637979	bg_BG	Подгответе управляващия модул за демонтаж	6	EPS - Prepare
+637979	cs_CZ	Příprava řídicího modulu na demontáž	6	EPS - Prepare
+637979	da_DK	Forbered styremodul for afmontering	6	EPS - Prepare
+637979	de_DE	Steuergerät für den Ausbau vorbereiten	6	EPS - Prepare
+637979	el_GR	Προετοιμασία μονάδας ελέγχου για αφαίρεση	6	EPS - Prepare
+637979	en_GB	Prepare Control Module for Removal	6	EPS - Prepare
+637979	es_ES	Prepare el módulo de control para desinstalación	6	EPS - Prepare
+637979	fi_FI	Valmistele ohjausmoduuli irrottamista varten	6	EPS - Prepare
+637979	fr_FR	Préparer le module de commande pour la dépose	6	EPS - Prepare
+637979	hr_HR	Priprema upravljačkog modula za skidanje	6	EPS - Prepare
+637979	hu_HU	Vezérlőegység előkészítése az eltávolításra	6	EPS - Prepare
+637979	it_IT	Preparare il modulo di controllo per lo smontaggio	6	EPS - Prepare
+637979	ja_JP	解除のためｺﾝﾄﾛｰﾙﾓｼﾞｭｰﾙを用意	6	EPS - Prepare
+637979	ko_KR	분리를 위한 제어 모듈 준비	6	EPS - Prepare
+637979	nl_NL	Bereid regelmodule voor op verwijderen	6	EPS - Prepare
+637979	no_NO	Klargjør kontrollmodul for demontering	6	EPS - Prepare
+637979	pl_PL	Przygotowanie Modułu sterującego do Demontażu	6	EPS - Prepare
+637979	pt_BR	Preparação do módulo de controle para remoção	6	EPS - Prepare
+637979	pt_PT	Preparar o módulo de controlo para desmontagem	6	EPS - Prepare
+637979	ro_RO	Pregătiţi modulul de comandă pentru demontare	6	EPS - Prepare
+637979	ru_RU	Подготовьте модуль управления для демонтажа	6	EPS - Prepare
+637979	sl_SI	Priprava krmilnega modula na demontažo	6	EPS - Prepare
+637979	sv_SE	Förbered styrenheten för demontering	6	EPS - Prepare
+637979	th_TH	เตรียมโมดูลควบคุมสำหรับถอดออก	6	EPS - Prepare
+637979	tr_TR	Kontrol Modülünün Sökme işlemi için hazırlanması	6	EPS - Prepare
+637979	vi_VN	Prepare Control Module for Removal	6	EPS - Prepare
+637979	zh_CN	准备控制模块，以便删除	6	EPS - Prepare
+637979	zh_TW	準備好控制模組以便拆卸	6	EPS - Prepare
+653241	bg_BG	Програмиране	22	ONSTAR - Prog
+653241	cs_CZ	Programování	22	ONSTAR - Prog
+653241	da_DK	Programmering	22	ONSTAR - Prog
+653241	de_DE	Programmierung	22	ONSTAR - Prog
+653241	el_GR	Προγραμματισμός	22	ONSTAR - Prog
+653241	en_GB	Programming	22	ONSTAR - Prog
+653241	es_ES	Programación	22	ONSTAR - Prog
+653241	fi_FI	Ohjelmointi	22	ONSTAR - Prog
+653241	fr_FR	Programmation	22	ONSTAR - Prog
+653241	hr_HR	Programiranje	22	ONSTAR - Prog
+653241	hu_HU	Programozás	22	ONSTAR - Prog
+653241	it_IT	Programmazione	22	ONSTAR - Prog
+653241	ja_JP	プログラミング	22	ONSTAR - Prog
+653241	ko_KR	프로그래밍	22	ONSTAR - Prog
+653241	nl_NL	Programmeren	22	ONSTAR - Prog
+653241	no_NO	Programmering	22	ONSTAR - Prog
+653241	pl_PL	Programowanie	22	ONSTAR - Prog
+653241	pt_BR	Programação	22	ONSTAR - Prog
+653241	pt_PT	Programação	22	ONSTAR - Prog
+653241	ro_RO	Programare	22	ONSTAR - Prog
+653241	ru_RU	программирование	22	ONSTAR - Prog
+653241	sl_SI	Programiranje	22	ONSTAR - Prog
+653241	sv_SE	Programmering	22	ONSTAR - Prog
+653241	th_TH	การตั้งโปรแกรม	22	ONSTAR - Prog
+653241	tr_TR	Programlama	22	ONSTAR - Prog
+653241	vi_VN	Programming	22	ONSTAR - Prog
+653241	zh_CN	编程	22	ONSTAR - Prog
+653241	zh_TW	程式設定	22	ONSTAR - Prog
+725923	bg_BG	Програмиране	29	RSA - Prog
+725923	cs_CZ	Programování	29	RSA - Prog
+725923	da_DK	Programmering	29	RSA - Prog
+725923	de_DE	Programmierung	29	RSA - Prog
+725923	el_GR	Προγραμματισμός	29	RSA - Prog
+725923	en_GB	Programming	29	RSA - Prog
+725923	es_ES	Programación	29	RSA - Prog
+725923	fi_FI	Ohjelmointi	29	RSA - Prog
+725923	fr_FR	Programmation	29	RSA - Prog
+725923	hr_HR	Programiranje	29	RSA - Prog
+725923	hu_HU	Programozás	29	RSA - Prog
+725923	it_IT	Programmazione	29	RSA - Prog
+725923	ja_JP	プログラミング	29	RSA - Prog
+725923	ko_KR	프로그래밍	29	RSA - Prog
+725923	nl_NL	Programmeren	29	RSA - Prog
+725923	no_NO	Programmering	29	RSA - Prog
+725923	pl_PL	Programowanie	29	RSA - Prog
+725923	pt_BR	Programação	29	RSA - Prog
+725923	pt_PT	Programação	29	RSA - Prog
+725923	ro_RO	Programare	29	RSA - Prog
+725923	ru_RU	программирование	29	RSA - Prog
+725923	sl_SI	Programiranje	29	RSA - Prog
+725923	sv_SE	Programmering	29	RSA - Prog
+725923	th_TH	การตั้งโปรแกรม	29	RSA - Prog
+725923	tr_TR	Programlama	29	RSA - Prog
+725923	vi_VN	Programming	29	RSA - Prog
+725923	zh_CN	编程	29	RSA - Prog
+725923	zh_TW	程式設定	29	RSA - Prog
+1050732	bg_BG	Конфигуриране и настройка	7	EHPS - Config
+1050732	cs_CZ	Konfigurace a setup	7	EHPS - Config
+1050732	da_DK	Konfiguration & opsætning	7	EHPS - Config
+1050732	de_DE	Konfiguration & Setup	7	EHPS - Config
+1050732	el_GR	Διαμόρφωση & Ρύθμιση	7	EHPS - Config
+1050732	en_GB	Configuration & Setup	7	EHPS - Config
+1050732	es_ES	Configuración e instalación	7	EHPS - Config
+1050732	fi_FI	Konfigurointi & Asetukset	7	EHPS - Config
+1050732	fr_FR	Configuration et paramétrage	7	EHPS - Config
+1050732	hr_HR	Konfiguracija i postavka	7	EHPS - Config
+1050732	hu_HU	Konfiguráció és beállítás	7	EHPS - Config
+1050732	it_IT	Configurazione e impostazione	7	EHPS - Config
+1050732	ja_JP	コンフィギュレーション及びセットアップ	7	EHPS - Config
+1050732	ko_KR	구성 및 설정	7	EHPS - Config
+1050732	nl_NL	Configuratie en instelling	7	EHPS - Config
+1050732	no_NO	Konfigurasjon og innstilling	7	EHPS - Config
+1050732	pl_PL	Konfiguracja i ustawienie	7	EHPS - Config
+1050732	pt_BR	Configuração e ajuste	7	EHPS - Config
+1050732	pt_PT	Configuração e instalação	7	EHPS - Config
+1050732	ro_RO	Configurare şi instalare	7	EHPS - Config
+1050732	ru_RU	конфигурация и установка	7	EHPS - Config
+1050732	sl_SI	Konfiguracija in nastavitev	7	EHPS - Config
+1050732	sv_SE	Konfiguration och inställning	7	EHPS - Config
+1050732	th_TH	การกำหนดค่าและการติดตั้ง	7	EHPS - Config
+1050732	tr_TR	Konfigürasyon & Kurulum	7	EHPS - Config
+1050732	vi_VN	Configuration & Setup	7	EHPS - Config
+1050732	zh_CN	配置与设定	7	EHPS - Config
+1050732	zh_TW	配置與設定	7	EHPS - Config
+1065783	bg_BG	Програмиране	46	ICM - Prog
+1065783	cs_CZ	Programování	46	ICM - Prog
+1065783	da_DK	Programmering	46	ICM - Prog
+1065783	de_DE	Programmierung	46	ICM - Prog
+1065783	el_GR	Προγραμματισμός	46	ICM - Prog
+1065783	en_GB	Programming	46	ICM - Prog
+1065783	es_ES	Programación	46	ICM - Prog
+1065783	fi_FI	Ohjelmointi	46	ICM - Prog
+1065783	fr_FR	Programmation	46	ICM - Prog
+1065783	hr_HR	Programiranje	46	ICM - Prog
+1065783	hu_HU	Programozás	46	ICM - Prog
+1065783	it_IT	Programmazione	46	ICM - Prog
+1065783	ja_JP	プログラミング	46	ICM - Prog
+1065783	ko_KR	프로그래밍	46	ICM - Prog
+1065783	nl_NL	Programmeren	46	ICM - Prog
+1065783	no_NO	Programmering	46	ICM - Prog
+1065783	pl_PL	Programowanie	46	ICM - Prog
+1065783	pt_BR	Programação	46	ICM - Prog
+1065783	pt_PT	Programação	46	ICM - Prog
+1065783	ro_RO	Programare	46	ICM - Prog
+1065783	ru_RU	программирование	46	ICM - Prog
+1065783	sl_SI	Programiranje	46	ICM - Prog
+1065783	sv_SE	Programmering	46	ICM - Prog
+1065783	th_TH	การตั้งโปรแกรม	46	ICM - Prog
+1065783	tr_TR	Programlama	46	ICM - Prog
+1065783	vi_VN	Programming	46	ICM - Prog
+1065783	zh_CN	编程	46	ICM - Prog
+1065783	zh_TW	程式設定	46	ICM - Prog
+1100413	bg_BG	Конфигуриране и настройка	28	RADIO - Config
+1100413	cs_CZ	Konfigurace a setup	28	RADIO - Config
+1100413	da_DK	Konfiguration & opsætning	28	RADIO - Config
+1100413	de_DE	Konfiguration & Setup	28	RADIO - Config
+1100413	el_GR	Διαμόρφωση & Ρύθμιση	28	RADIO - Config
+1100413	en_GB	Configuration & Setup	28	RADIO - Config
+1100413	es_ES	Configuración e instalación	28	RADIO - Config
+1100413	fi_FI	Konfigurointi & Asetukset	28	RADIO - Config
+1100413	fr_FR	Configuration et paramétrage	28	RADIO - Config
+1100413	hr_HR	Konfiguracija i postavka	28	RADIO - Config
+1100413	hu_HU	Konfiguráció és beállítás	28	RADIO - Config
+1100413	it_IT	Configurazione e impostazione	28	RADIO - Config
+1100413	ja_JP	コンフィギュレーション及びセットアップ	28	RADIO - Config
+1100413	ko_KR	구성 및 설정	28	RADIO - Config
+1100413	nl_NL	Configuratie en instelling	28	RADIO - Config
+1100413	no_NO	Konfigurasjon og innstilling	28	RADIO - Config
+1100413	pl_PL	Konfiguracja i ustawienie	28	RADIO - Config
+1100413	pt_BR	Configuração e ajuste	28	RADIO - Config
+1100413	pt_PT	Configuração e instalação	28	RADIO - Config
+1100413	ro_RO	Configurare şi instalare	28	RADIO - Config
+1100413	ru_RU	конфигурация и установка	28	RADIO - Config
+1100413	sl_SI	Konfiguracija in nastavitev	28	RADIO - Config
+1100413	sv_SE	Konfiguration och inställning	28	RADIO - Config
+1100413	th_TH	การกำหนดค่าและการติดตั้ง	28	RADIO - Config
+1100413	tr_TR	Konfigürasyon & Kurulum	28	RADIO - Config
+1100413	vi_VN	Configuration & Setup	28	RADIO - Config
+1100413	zh_CN	配置与设定	28	RADIO - Config
+1100413	zh_TW	配置與設定	28	RADIO - Config
+1743425	bg_BG	Програмиране	1743424	PSD - Prog
+1743425	cs_CZ	Programování	1743424	PSD - Prog
+1743425	da_DK	Programmering	1743424	PSD - Prog
+1743425	de_DE	Programmierung	1743424	PSD - Prog
+1743425	el_GR	Προγραμματισμός	1743424	PSD - Prog
+1743425	en_GB	Programming	1743424	PSD - Prog
+1743425	es_ES	Programación	1743424	PSD - Prog
+1743425	fi_FI	Ohjelmointi	1743424	PSD - Prog
+1743425	fr_FR	Programmation	1743424	PSD - Prog
+1743425	hr_HR	Programiranje	1743424	PSD - Prog
+1743425	hu_HU	Programozás	1743424	PSD - Prog
+1743425	it_IT	Programmazione	1743424	PSD - Prog
+1743425	ja_JP	プログラミング	1743424	PSD - Prog
+1743425	ko_KR	프로그래밍	1743424	PSD - Prog
+1743425	nl_NL	Programmeren	1743424	PSD - Prog
+1743425	no_NO	Programmering	1743424	PSD - Prog
+1743425	pl_PL	Programowanie	1743424	PSD - Prog
+1743425	pt_BR	Programação	1743424	PSD - Prog
+1743425	pt_PT	Programação	1743424	PSD - Prog
+1743425	ro_RO	Programare	1743424	PSD - Prog
+1743425	ru_RU	программирование	1743424	PSD - Prog
+1743425	sl_SI	Programiranje	1743424	PSD - Prog
+1743425	sv_SE	Programmering	1743424	PSD - Prog
+1743425	th_TH	การตั้งโปรแกรม	1743424	PSD - Prog
+1743425	tr_TR	Programlama	1743424	PSD - Prog
+1743425	vi_VN	Programming	1743424	PSD - Prog
+1743425	zh_CN	编程	1743424	PSD - Prog
+1743425	zh_TW	程式設定	1743424	PSD - Prog
+1818115	bg_BG	Конфигурация и настройка	1743424	PSD - Config
+1818115	cs_CZ	Konfigurace a nastavení	1743424	PSD - Config
+1818115	da_DK	Konfiguration & opsætning	1743424	PSD - Config
+1818115	de_DE	Konfiguration & Setup	1743424	PSD - Config
+1818115	el_GR	Παραμετροποίηση & ρύθμιση	1743424	PSD - Config
+1818115	en_GB	Configuration & Setup	1743424	PSD - Config
+1818115	es_ES	Configuración e instalación	1743424	PSD - Config
+1818115	fi_FI	Konfigurointi ja asetukset	1743424	PSD - Config
+1818115	fr_FR	Configuration et réglage	1743424	PSD - Config
+1818115	hr_HR	Konfiguracija i postavka	1743424	PSD - Config
+1818115	hu_HU	Konfiguráció és telepítés	1743424	PSD - Config
+1818115	it_IT	Configurazione e programmazione	1743424	PSD - Config
+1818115	ja_JP	コンフィギュレーション及び設定	1743424	PSD - Config
+1818115	ko_KR	구성 및 설정	1743424	PSD - Config
+1818115	nl_NL	Configuratie & instellingen	1743424	PSD - Config
+1818115	no_NO	Konfigurasjon & Oppsett	1743424	PSD - Config
+1818115	pl_PL	Konfiguracja i ustawienia	1743424	PSD - Config
+1818115	pt_BR	Configuração e instalação	1743424	PSD - Config
+1818115	pt_PT	Configuração e Definição	1743424	PSD - Config
+1818115	ro_RO	Configurare şi setare	1743424	PSD - Config
+1818115	ru_RU	Конфигурация и настройка	1743424	PSD - Config
+1818115	sl_SI	Konfiguracija in nastavitev	1743424	PSD - Config
+1818115	sv_SE	Konfiguration och inställning	1743424	PSD - Config
+1818115	th_TH	การกำหนดค่าและการติดตั้ง	1743424	PSD - Config
+1818115	tr_TR	Konfigürasyon & Kurulum	1743424	PSD - Config
+1818115	vi_VN	Configuration & Setup	1743424	PSD - Config
+1818115	zh_CN	配置与设定	1743424	PSD - Config
+1818115	zh_TW	配備與設定	1743424	PSD - Config
+1920811	bg_BG	Програмиране	1920811	ACCM - Prog
+1920811	cs_CZ	Programování	1920811	ACCM - Prog
+1920811	da_DK	Programmering	1920811	ACCM - Prog
+1920811	de_DE	Programmierung	1920811	ACCM - Prog
+1920811	el_GR	Προγραμματισμός	1920811	ACCM - Prog
+1920811	en_GB	Programming	1920811	ACCM - Prog
+1920811	es_ES	Programación	1920811	ACCM - Prog
+1920811	fi_FI	Ohjelmointi	1920811	ACCM - Prog
+1920811	fr_FR	Programmation	1920811	ACCM - Prog
+1920811	hr_HR	Programiranje	1920811	ACCM - Prog
+1920811	hu_HU	Programozás	1920811	ACCM - Prog
+1920811	it_IT	Programmazione	1920811	ACCM - Prog
+1920811	ja_JP	プログラミング	1920811	ACCM - Prog
+1920811	ko_KR	프로그래밍	1920811	ACCM - Prog
+1920811	nl_NL	Programmeren	1920811	ACCM - Prog
+1920811	no_NO	Programmering	1920811	ACCM - Prog
+1920811	pl_PL	Programowanie	1920811	ACCM - Prog
+1920811	pt_BR	Programação	1920811	ACCM - Prog
+1920811	pt_PT	Programação	1920811	ACCM - Prog
+1920811	ro_RO	Programare	1920811	ACCM - Prog
+1920811	ru_RU	программирование	1920811	ACCM - Prog
+1920811	sl_SI	Programiranje	1920811	ACCM - Prog
+1920811	sv_SE	Programmering	1920811	ACCM - Prog
+1920811	th_TH	การตั้งโปรแกรม	1920811	ACCM - Prog
+1920811	tr_TR	Programlama	1920811	ACCM - Prog
+1920811	vi_VN	Programming	1920811	ACCM - Prog
+1920811	zh_CN	编程	1920811	ACCM - Prog
+1920811	zh_TW	程式設定	1920811	ACCM - Prog
+1920836	bg_BG	Програмиране	1920835	APM - Prog
+1920836	cs_CZ	Programování	1920835	APM - Prog
+1920836	da_DK	Programmering	1920835	APM - Prog
+1920836	de_DE	Programmierung	1920835	APM - Prog
+1920836	el_GR	Προγραμματισμός	1920835	APM - Prog
+1920836	en_GB	Programming	1920835	APM - Prog
+1920836	es_ES	Programación	1920835	APM - Prog
+1920836	fi_FI	Ohjelmointi	1920835	APM - Prog
+1920836	fr_FR	Programmation	1920835	APM - Prog
+1920836	hr_HR	Programiranje	1920835	APM - Prog
+1920836	hu_HU	Programozás	1920835	APM - Prog
+1920836	it_IT	Programmazione	1920835	APM - Prog
+1920836	ja_JP	プログラミング	1920835	APM - Prog
+1920836	ko_KR	프로그래밍	1920835	APM - Prog
+1920836	nl_NL	Programmeren	1920835	APM - Prog
+1920836	no_NO	Programmering	1920835	APM - Prog
+1920836	pl_PL	Programowanie	1920835	APM - Prog
+1920836	pt_BR	Programação	1920835	APM - Prog
+1920836	pt_PT	Programação	1920835	APM - Prog
+1920836	ro_RO	Programare	1920835	APM - Prog
+1920836	ru_RU	программирование	1920835	APM - Prog
+1920836	sl_SI	Programiranje	1920835	APM - Prog
+1920836	sv_SE	Programmering	1920835	APM - Prog
+1920836	th_TH	การตั้งโปรแกรม	1920835	APM - Prog
+1920836	tr_TR	Programlama	1920835	APM - Prog
+1920836	vi_VN	Programming	1920835	APM - Prog
+1920836	zh_CN	编程	1920835	APM - Prog
+1920836	zh_TW	程式設定	1920835	APM - Prog
+1920854	bg_BG	Програмиране	1920853	BCCM - Prog
+1920854	cs_CZ	Programování	1920853	BCCM - Prog
+1920854	da_DK	Programmering	1920853	BCCM - Prog
+1920854	de_DE	Programmierung	1920853	BCCM - Prog
+1920854	el_GR	Προγραμματισμός	1920853	BCCM - Prog
+1920854	en_GB	Programming	1920853	BCCM - Prog
+1920854	es_ES	Programación	1920853	BCCM - Prog
+1920854	fi_FI	Ohjelmointi	1920853	BCCM - Prog
+1920854	fr_FR	Programmation	1920853	BCCM - Prog
+1920854	hr_HR	Programiranje	1920853	BCCM - Prog
+1920854	hu_HU	Programozás	1920853	BCCM - Prog
+1920854	it_IT	Programmazione	1920853	BCCM - Prog
+1920854	ja_JP	プログラミング	1920853	BCCM - Prog
+1920854	ko_KR	프로그래밍	1920853	BCCM - Prog
+1920854	nl_NL	Programmeren	1920853	BCCM - Prog
+1920854	no_NO	Programmering	1920853	BCCM - Prog
+1920854	pl_PL	Programowanie	1920853	BCCM - Prog
+1920854	pt_BR	Programação	1920853	BCCM - Prog
+1920854	pt_PT	Programação	1920853	BCCM - Prog
+1920854	ro_RO	Programare	1920853	BCCM - Prog
+1920854	ru_RU	программирование	1920853	BCCM - Prog
+1920854	sl_SI	Programiranje	1920853	BCCM - Prog
+1920854	sv_SE	Programmering	1920853	BCCM - Prog
+1920854	th_TH	การตั้งโปรแกรม	1920853	BCCM - Prog
+1920854	tr_TR	Programlama	1920853	BCCM - Prog
+1920854	vi_VN	Programming	1920853	BCCM - Prog
+1920854	zh_CN	编程	1920853	BCCM - Prog
+1920854	zh_TW	程式設定	1920853	BCCM - Prog
+1920889	bg_BG	Програмиране	1920888	BECM - Prog
+1920889	cs_CZ	Programování	1920888	BECM - Prog
+1920889	da_DK	Programmering	1920888	BECM - Prog
+1920889	de_DE	Programmierung	1920888	BECM - Prog
+1920889	el_GR	Προγραμματισμός	1920888	BECM - Prog
+1920889	en_GB	Programming	1920888	BECM - Prog
+1920889	es_ES	Programación	1920888	BECM - Prog
+1920889	fi_FI	Ohjelmointi	1920888	BECM - Prog
+1920889	fr_FR	Programmation	1920888	BECM - Prog
+1920889	hr_HR	Programiranje	1920888	BECM - Prog
+1920889	hu_HU	Programozás	1920888	BECM - Prog
+1920889	it_IT	Programmazione	1920888	BECM - Prog
+1920889	ja_JP	プログラミング	1920888	BECM - Prog
+1920889	ko_KR	프로그래밍	1920888	BECM - Prog
+1920889	nl_NL	Programmeren	1920888	BECM - Prog
+1920889	no_NO	Programmering	1920888	BECM - Prog
+1920889	pl_PL	Programowanie	1920888	BECM - Prog
+1920889	pt_BR	Programação	1920888	BECM - Prog
+1920889	pt_PT	Programação	1920888	BECM - Prog
+1920889	ro_RO	Programare	1920888	BECM - Prog
+1920889	ru_RU	программирование	1920888	BECM - Prog
+1920889	sl_SI	Programiranje	1920888	BECM - Prog
+1920889	sv_SE	Programmering	1920888	BECM - Prog
+1920889	th_TH	การตั้งโปรแกรม	1920888	BECM - Prog
+1920889	tr_TR	Programlama	1920888	BECM - Prog
+1920889	vi_VN	Programming	1920888	BECM - Prog
+1920889	zh_CN	编程	1920888	BECM - Prog
+1920889	zh_TW	程式設定	1920888	BECM - Prog
+1920906	bg_BG	Програмиране	1920905	CHCM - Prog
+1920906	cs_CZ	Programování	1920905	CHCM - Prog
+1920906	da_DK	Programmering	1920905	CHCM - Prog
+1920906	de_DE	Programmierung	1920905	CHCM - Prog
+1920906	el_GR	Προγραμματισμός	1920905	CHCM - Prog
+1920906	en_GB	Programming	1920905	CHCM - Prog
+1920906	es_ES	Programación	1920905	CHCM - Prog
+1920906	fi_FI	Ohjelmointi	1920905	CHCM - Prog
+1920906	fr_FR	Programmation	1920905	CHCM - Prog
+1920906	hr_HR	Programiranje	1920905	CHCM - Prog
+1920906	hu_HU	Programozás	1920905	CHCM - Prog
+1920906	it_IT	Programmazione	1920905	CHCM - Prog
+1920906	ja_JP	プログラミング	1920905	CHCM - Prog
+1920906	ko_KR	프로그래밍	1920905	CHCM - Prog
+1920906	nl_NL	Programmeren	1920905	CHCM - Prog
+1920906	no_NO	Programmering	1920905	CHCM - Prog
+1920906	pl_PL	Programowanie	1920905	CHCM - Prog
+1920906	pt_BR	Programação	1920905	CHCM - Prog
+1920906	pt_PT	Programação	1920905	CHCM - Prog
+1920906	ro_RO	Programare	1920905	CHCM - Prog
+1920906	ru_RU	программирование	1920905	CHCM - Prog
+1920906	sl_SI	Programiranje	1920905	CHCM - Prog
+1920906	sv_SE	Programmering	1920905	CHCM - Prog
+1920906	th_TH	การตั้งโปรแกรม	1920905	CHCM - Prog
+1920906	tr_TR	Programlama	1920905	CHCM - Prog
+1920906	vi_VN	Programming	1920905	CHCM - Prog
+1920906	zh_CN	编程	1920905	CHCM - Prog
+1920906	zh_TW	程式設定	1920905	CHCM - Prog
+1920947	bg_BG	Програмиране	1920946	HPCM2 - Prog
+1920947	cs_CZ	Programování	1920946	HPCM2 - Prog
+1920947	da_DK	Programmering	1920946	HPCM2 - Prog
+1920947	de_DE	Programmierung	1920946	HPCM2 - Prog
+1920947	el_GR	Προγραμματισμός	1920946	HPCM2 - Prog
+1920947	en_GB	Programming	1920946	HPCM2 - Prog
+1920947	es_ES	Programación	1920946	HPCM2 - Prog
+1920947	fi_FI	Ohjelmointi	1920946	HPCM2 - Prog
+1920947	fr_FR	Programmation	1920946	HPCM2 - Prog
+1920947	hr_HR	Programiranje	1920946	HPCM2 - Prog
+1920947	hu_HU	Programozás	1920946	HPCM2 - Prog
+1920947	it_IT	Programmazione	1920946	HPCM2 - Prog
+1920947	ja_JP	プログラミング	1920946	HPCM2 - Prog
+1920947	ko_KR	프로그래밍	1920946	HPCM2 - Prog
+1920947	nl_NL	Programmeren	1920946	HPCM2 - Prog
+1920947	no_NO	Programmering	1920946	HPCM2 - Prog
+1920947	pl_PL	Programowanie	1920946	HPCM2 - Prog
+1920947	pt_BR	Programação	1920946	HPCM2 - Prog
+1920947	pt_PT	Programação	1920946	HPCM2 - Prog
+1920947	ro_RO	Programare	1920946	HPCM2 - Prog
+1920947	ru_RU	программирование	1920946	HPCM2 - Prog
+1920947	sl_SI	Programiranje	1920946	HPCM2 - Prog
+1920947	sv_SE	Programmering	1920946	HPCM2 - Prog
+1920947	th_TH	การตั้งโปรแกรม	1920946	HPCM2 - Prog
+1920947	tr_TR	Programlama	1920946	HPCM2 - Prog
+1920947	vi_VN	Programming	1920946	HPCM2 - Prog
+1920947	zh_CN	编程	1920946	HPCM2 - Prog
+1920947	zh_TW	程式設定	1920946	HPCM2 - Prog
+1938802	bg_BG	Подгответе управляващия модул за програмиране	18	IPC - PrepareProg
+1938802	cs_CZ	Příprava řídicího modulu na programování	18	IPC - PrepareProg
+1938802	da_DK	Forbered kontrolmodul til programmering	18	IPC - PrepareProg
+1938802	de_DE	Steuergerät auf Programmierung vorbereiten	18	IPC - PrepareProg
+1938802	el_GR	Προετοιμασία μονάδας ελέγχου για Προγραμματισμό	18	IPC - PrepareProg
+1938802	en_GB	Prepare Control Module for Programming	18	IPC - PrepareProg
+1938802	es_ES	Preparar el módulo de control para su programación	18	IPC - PrepareProg
+1938802	fi_FI	Valmistele ohjausmoduuli ohjelmointia varten	18	IPC - PrepareProg
+1938802	fr_FR	Préparer le module de commande en vue de sa programmation	18	IPC - PrepareProg
+1938802	hr_HR	Priprema upravljačkog modula za programiranje	18	IPC - PrepareProg
+1938802	hu_HU	Vezérlőegység előkészítése a programozásra	18	IPC - PrepareProg
+1938802	it_IT	Preparazione centralina per la programmazione	18	IPC - PrepareProg
+1938802	ja_JP	プログラミングのためコントロールモジュールを準備	18	IPC - PrepareProg
+1938802	ko_KR	프로그래밍용 제어 모듈 준비	18	IPC - PrepareProg
+1938802	nl_NL	Regelmodule voorbereiden voor programmeren	18	IPC - PrepareProg
+1938802	no_NO	Klargjør kontrollmodul for programmering	18	IPC - PrepareProg
+1938802	pl_PL	Przygotowanie modułu sterującego do programowania	18	IPC - PrepareProg
+1938802	pt_BR	Preparação do módulo de controle para programação	18	IPC - PrepareProg
+1938802	pt_PT	Preparar o módulo de controlo para programação	18	IPC - PrepareProg
+1938802	ro_RO	Pregătiţi modulul de comandă pentru programare	18	IPC - PrepareProg
+1938802	ru_RU	Подготовьте модуль управления для программирования	18	IPC - PrepareProg
+1938802	sl_SI	Priprava krmilnega modula za programiranje	18	IPC - PrepareProg
+1938802	sv_SE	Förbered styrenheten för programmering	18	IPC - PrepareProg
+1938802	th_TH	เตรียมมอดูลควบคุมสำหรับการตั้งโปรแกรม	18	IPC - PrepareProg
+1938802	tr_TR	Kontrol Modülünün Programlama işlemi için hazırlanması	18	IPC - PrepareProg
+1938802	vi_VN	Prepare Control Module for Programming	18	IPC - PrepareProg
+1938802	zh_CN	为设定控制组件做准备	18	IPC - PrepareProg
+1938802	zh_TW	準備好控制模組以便程式設定	18	IPC - PrepareProg
+2122311	bg_BG	Регулиране на празните обороти	9	ECM - Idle
+2122311	cs_CZ	Nastavení volnoběhu	9	ECM - Idle
+2122311	da_DK	Tomgang Juster	9	ECM - Idle
+2122311	de_DE	Einstellung Leerlauf	9	ECM - Idle
+2122311	el_GR	Ρύθμιση ρελαντί	9	ECM - Idle
+2122311	en_GB	Idle Adjust	9	ECM - Idle
+2122311	es_ES	Ajuste del ralentí	9	ECM - Idle
+2122311	fi_FI	Joutokäynnin säätö	9	ECM - Idle
+2122311	fr_FR	Réglage du ralenti	9	ECM - Idle
+2122311	hr_HR	Podešavanje praznog hoda	9	ECM - Idle
+2122311	hu_HU	Alapjárat beállítása	9	ECM - Idle
+2122311	it_IT	Regolazione del minimo	9	ECM - Idle
+2122311	ja_JP	アイドル　調整	9	ECM - Idle
+2122311	ko_KR	공회전 조정	9	ECM - Idle
+2122311	nl_NL	Stationairafstelling	9	ECM - Idle
+2122311	no_NO	Tomgangsjustering	9	ECM - Idle
+2122311	pl_PL	Regulacja biegu jałowego	9	ECM - Idle
+2122311	pt_BR	Ajuste de marcha lenta	9	ECM - Idle
+2122311	pt_PT	Ajuste do Ralenti	9	ECM - Idle
+2122311	ro_RO	Reglaj ralanti	9	ECM - Idle
+2122311	ru_RU	Регулировка холостого хода	9	ECM - Idle
+2122311	sl_SI	Prilagajanje prostega teka	9	ECM - Idle
+2122311	sv_SE	Tomgångsinställning	9	ECM - Idle
+2122311	th_TH	ปรับรอบเดินเบา	9	ECM - Idle
+2122311	tr_TR	Rölanti Ayarı	9	ECM - Idle
+2122311	vi_VN	Idle Adjust	9	ECM - Idle
+2122311	zh_CN	怠速调节	9	ECM - Idle
+2122311	zh_TW	怠速調整	9	ECM - Idle
+2296960	bg_BG	DPF Сервизна регенерация	9	ECM - DPF Reg
+2296960	cs_CZ	Servisní regenerace DPF	9	ECM - DPF Reg
+2296960	da_DK	DPF Serviceregenerering	9	ECM - DPF Reg
+2296960	de_DE	DPF-Service-Regenerierung	9	ECM - DPF Reg
+2296960	el_GR	DPF 'Ανανέωση' σέρβις	9	ECM - DPF Reg
+2296960	en_GB	DPF Service Regeneration	9	ECM - DPF Reg
+2296960	es_ES	Regeneración de servicio del DPF	9	ECM - DPF Reg
+2296960	fi_FI	DPF Huoltotuoreistus	9	ECM - DPF Reg
+2296960	fr_FR	Régénération d'entretien de DPF	9	ECM - DPF Reg
+2296960	hr_HR	DPF servisna regeneracija	9	ECM - DPF Reg
+2296960	hu_HU	DPF Szervit-regeneráció	9	ECM - DPF Reg
+2296960	it_IT	DPF Rigenerazione assistenza	9	ECM - DPF Reg
+2296960	ja_JP	DPFサービス　再生	9	ECM - DPF Reg
+2296960	ko_KR	DPF 서비스 재생	9	ECM - DPF Reg
+2296960	nl_NL	DPF onderhoudsregeneratie	9	ECM - DPF Reg
+2296960	no_NO	DPF Serviceregenerering	9	ECM - DPF Reg
+2296960	pl_PL	Regeneracja serwisowa DPF	9	ECM - DPF Reg
+2296960	pt_BR	Regeneração de serviço do DPF	9	ECM - DPF Reg
+2296960	pt_PT	DPF Regeneração de Serviço	9	ECM - DPF Reg
+2296960	ro_RO	DPF Regenerare service	9	ECM - DPF Reg
+2296960	ru_RU	Сервисная регенерация DPF	9	ECM - DPF Reg
+2296960	sl_SI	Servisna regeneracija DPF	9	ECM - DPF Reg
+2296960	sv_SE	DPF Servicerensning	9	ECM - DPF Reg
+2296960	th_TH	การรีเจเนอเรชั่นบริการ DPF	9	ECM - DPF Reg
+2296960	tr_TR	DPF Servis Rejenerasyonu	9	ECM - DPF Reg
+2296960	vi_VN	DPF Service Regeneration	9	ECM - DPF Reg
+2296960	zh_CN	DPF 服务复新	9	ECM - DPF Reg
+2296960	zh_TW	DPF維修再生	9	ECM - DPF Reg
+2922718	bg_BG	Програмиране	2922717	TCCM - Prog
+2922718	cs_CZ	Programování	2922717	TCCM - Prog
+2922718	da_DK	Programmering	2922717	TCCM - Prog
+2922718	de_DE	Programmierung	2922717	TCCM - Prog
+2922718	el_GR	Προγραμματισμός	2922717	TCCM - Prog
+2922718	en_GB	Programming	2922717	TCCM - Prog
+2922718	es_ES	Programación	2922717	TCCM - Prog
+2922718	fi_FI	Ohjelmointi	2922717	TCCM - Prog
+2922718	fr_FR	Programmation	2922717	TCCM - Prog
+2922718	hr_HR	Programiranje	2922717	TCCM - Prog
+2922718	hu_HU	Programozás	2922717	TCCM - Prog
+2922718	it_IT	Programmazione	2922717	TCCM - Prog
+2922718	ja_JP	プログラミング	2922717	TCCM - Prog
+2922718	ko_KR	프로그래밍	2922717	TCCM - Prog
+2922718	nl_NL	Programmeren	2922717	TCCM - Prog
+2922718	no_NO	Programmering	2922717	TCCM - Prog
+2922718	pl_PL	Programowanie	2922717	TCCM - Prog
+2922718	pt_BR	Programação	2922717	TCCM - Prog
+2922718	pt_PT	Programação	2922717	TCCM - Prog
+2922718	ro_RO	Programare	2922717	TCCM - Prog
+2922718	ru_RU	программирование	2922717	TCCM - Prog
+2922718	sl_SI	Programiranje	2922717	TCCM - Prog
+2922718	sv_SE	Programmering	2922717	TCCM - Prog
+2922718	th_TH	การตั้งโปรแกรม	2922717	TCCM - Prog
+2922718	tr_TR	Programlama	2922717	TCCM - Prog
+2922718	vi_VN	Programming	2922717	TCCM - Prog
+2922718	zh_CN	编程	2922717	TCCM - Prog
+2922718	zh_TW	程式設定	2922717	TCCM - Prog
+3154017	bg_BG	Програмиране	3154016	FICM - Prog
+3154017	cs_CZ	Programování	3154016	FICM - Prog
+3154017	da_DK	Programmering	3154016	FICM - Prog
+3154017	de_DE	Programmierung	3154016	FICM - Prog
+3154017	el_GR	Προγραμματισμός	3154016	FICM - Prog
+3154017	en_GB	Programming	3154016	FICM - Prog
+3154017	es_ES	Programación	3154016	FICM - Prog
+3154017	fi_FI	Ohjelmointi	3154016	FICM - Prog
+3154017	fr_FR	Programmation	3154016	FICM - Prog
+3154017	hr_HR	Programiranje	3154016	FICM - Prog
+3154017	hu_HU	Programozás	3154016	FICM - Prog
+3154017	it_IT	Programmazione	3154016	FICM - Prog
+3154017	ja_JP	プログラミング	3154016	FICM - Prog
+3154017	ko_KR	프로그래밍	3154016	FICM - Prog
+3154017	nl_NL	Programmeren	3154016	FICM - Prog
+3154017	no_NO	Programmering	3154016	FICM - Prog
+3154017	pl_PL	Programowanie	3154016	FICM - Prog
+3154017	pt_BR	Programação	3154016	FICM - Prog
+3154017	pt_PT	Programação	3154016	FICM - Prog
+3154017	ro_RO	Programare	3154016	FICM - Prog
+3154017	ru_RU	программирование	3154016	FICM - Prog
+3154017	sl_SI	Programiranje	3154016	FICM - Prog
+3154017	sv_SE	Programmering	3154016	FICM - Prog
+3154017	th_TH	การตั้งโปรแกรม	3154016	FICM - Prog
+3154017	tr_TR	Programlama	3154016	FICM - Prog
+3154017	vi_VN	Programming	3154016	FICM - Prog
+3154017	zh_CN	编程	3154016	FICM - Prog
+3154017	zh_TW	程式設定	3154016	FICM - Prog
+3317177	bg_BG	Програмиране	1920981	Power Inverter Module - Programming
+3317177	cs_CZ	Programování	1920981	Power Inverter Module - Programming
+3317177	da_DK	Programmering	1920981	Power Inverter Module - Programming
+3317177	de_DE	Programmierung	1920981	Power Inverter Module - Programming
+3317177	el_GR	Προγραμματισμός	1920981	Power Inverter Module - Programming
+3317177	en_GB	Programming	1920981	Power Inverter Module - Programming
+3317177	es_ES	Programación	1920981	Power Inverter Module - Programming
+3317177	fi_FI	Ohjelmointi	1920981	Power Inverter Module - Programming
+3317177	fr_FR	Programmation	1920981	Power Inverter Module - Programming
+3317177	hr_HR	Programiranje	1920981	Power Inverter Module - Programming
+3317177	hu_HU	Programozás	1920981	Power Inverter Module - Programming
+3317177	it_IT	Programmazione	1920981	Power Inverter Module - Programming
+3317177	ja_JP	プログラミング	1920981	Power Inverter Module - Programming
+3317177	ko_KR	프로그래밍	1920981	Power Inverter Module - Programming
+3317177	nl_NL	Programmeren	1920981	Power Inverter Module - Programming
+3317177	no_NO	Programmering	1920981	Power Inverter Module - Programming
+3317177	pl_PL	Programowanie	1920981	Power Inverter Module - Programming
+3317177	pt_BR	Programação	1920981	Power Inverter Module - Programming
+3317177	pt_PT	Programação	1920981	Power Inverter Module - Programming
+3317177	ro_RO	Programare	1920981	Power Inverter Module - Programming
+3317177	ru_RU	программирование	1920981	Power Inverter Module - Programming
+3317177	sl_SI	Programiranje	1920981	Power Inverter Module - Programming
+3317177	sv_SE	Programmering	1920981	Power Inverter Module - Programming
+3317177	th_TH	การตั้งโปรแกรม	1920981	Power Inverter Module - Programming
+3317177	tr_TR	Programlama	1920981	Power Inverter Module - Programming
+3317177	vi_VN	Programming	1920981	Power Inverter Module - Programming
+3317177	zh_CN	编程	1920981	Power Inverter Module - Programming
+3317177	zh_TW	程式設定	1920981	Power Inverter Module - Programming
+3317185	bg_BG	Програмиране	3317181	Motor Control Processor A - Programming
+3317185	cs_CZ	Programování	3317181	Motor Control Processor A - Programming
+3317185	da_DK	Programmering	3317181	Motor Control Processor A - Programming
+3317185	de_DE	Programmierung	3317181	Motor Control Processor A - Programming
+3317185	el_GR	Προγραμματισμός	3317181	Motor Control Processor A - Programming
+3317185	en_GB	Programming	3317181	Motor Control Processor A - Programming
+3317185	es_ES	Programación	3317181	Motor Control Processor A - Programming
+3317185	fi_FI	Ohjelmointi	3317181	Motor Control Processor A - Programming
+3317185	fr_FR	Programmation	3317181	Motor Control Processor A - Programming
+3317185	hr_HR	Programiranje	3317181	Motor Control Processor A - Programming
+3317185	hu_HU	Programozás	3317181	Motor Control Processor A - Programming
+3317185	it_IT	Programmazione	3317181	Motor Control Processor A - Programming
+3317185	ja_JP	プログラミング	3317181	Motor Control Processor A - Programming
+3317185	ko_KR	프로그래밍	3317181	Motor Control Processor A - Programming
+3317185	nl_NL	Programmeren	3317181	Motor Control Processor A - Programming
+3317185	no_NO	Programmering	3317181	Motor Control Processor A - Programming
+3317185	pl_PL	Programowanie	3317181	Motor Control Processor A - Programming
+3317185	pt_BR	Programação	3317181	Motor Control Processor A - Programming
+3317185	pt_PT	Programação	3317181	Motor Control Processor A - Programming
+3317185	ro_RO	Programare	3317181	Motor Control Processor A - Programming
+3317185	ru_RU	программирование	3317181	Motor Control Processor A - Programming
+3317185	sl_SI	Programiranje	3317181	Motor Control Processor A - Programming
+3317185	sv_SE	Programmering	3317181	Motor Control Processor A - Programming
+3317185	th_TH	การตั้งโปรแกรม	3317181	Motor Control Processor A - Programming
+3317185	tr_TR	Programlama	3317181	Motor Control Processor A - Programming
+3317185	vi_VN	Programming	3317181	Motor Control Processor A - Programming
+3317185	zh_CN	编程	3317181	Motor Control Processor A - Programming
+3317185	zh_TW	程式設定	3317181	Motor Control Processor A - Programming
+3318778	bg_BG	Програмиране	3318771	Hybrid Powertrain Control Module - Prog
+3318778	cs_CZ	Programování	3318771	Hybrid Powertrain Control Module - Prog
+3318778	da_DK	Programmering	3318771	Hybrid Powertrain Control Module - Prog
+3318778	de_DE	Programmierung	3318771	Hybrid Powertrain Control Module - Prog
+3318778	el_GR	Προγραμματισμός	3318771	Hybrid Powertrain Control Module - Prog
+3318778	en_GB	Programming	3318771	Hybrid Powertrain Control Module - Programming
+3318778	es_ES	Programación	3318771	Hybrid Powertrain Control Module - Prog
+3318778	fi_FI	Ohjelmointi	3318771	Hybrid Powertrain Control Module - Prog
+3318778	fr_FR	Programmation	3318771	Hybrid Powertrain Control Module - Prog
+3318778	hr_HR	Programiranje	3318771	Hybrid Powertrain Control Module - Prog
+3318778	hu_HU	Programozás	3318771	Hybrid Powertrain Control Module - Prog
+3318778	it_IT	Programmazione	3318771	Hybrid Powertrain Control Module - Prog
+3318778	ja_JP	プログラミング	3318771	Hybrid Powertrain Control Module - Prog
+3318778	ko_KR	프로그래밍	3318771	Hybrid Powertrain Control Module - Prog
+3318778	nl_NL	Programmeren	3318771	Hybrid Powertrain Control Module - Prog
+3318778	no_NO	Programmering	3318771	Hybrid Powertrain Control Module - Prog
+3318778	pl_PL	Programowanie	3318771	Hybrid Powertrain Control Module - Prog
+3318778	pt_BR	Programação	3318771	Hybrid Powertrain Control Module - Prog
+3318778	pt_PT	Programação	3318771	Hybrid Powertrain Control Module - Prog
+3318778	ro_RO	Programare	3318771	Hybrid Powertrain Control Module - Prog
+3318778	ru_RU	программирование	3318771	Hybrid Powertrain Control Module - Prog
+3318778	sl_SI	Programiranje	3318771	Hybrid Powertrain Control Module - Prog
+3318778	sv_SE	Programmering	3318771	Hybrid Powertrain Control Module - Prog
+3318778	th_TH	การตั้งโปรแกรม	3318771	Hybrid Powertrain Control Module - Prog
+3318778	tr_TR	Programlama	3318771	Hybrid Powertrain Control Module - Prog
+3318778	vi_VN	Programming	3318771	Hybrid Powertrain Control Module - Programming
+3318778	zh_CN	编程	3318771	Hybrid Powertrain Control Module - Prog
+3318778	zh_TW	程式設定	3318771	Hybrid Powertrain Control Module - Prog
+3318779	bg_BG	Програмиране	3318772	Drive Motor Control Module 1 - Programming
+3318779	cs_CZ	Programování	3318772	Drive Motor Control Module 1 - Programming
+3318779	da_DK	Programmering	3318772	Drive Motor Control Module 1 - Programming
+3318779	de_DE	Programmierung	3318772	Drive Motor Control Module 1 - Programming
+3318779	el_GR	Προγραμματισμός	3318772	Drive Motor Control Module 1 - Programming
+3318779	en_GB	Programming	3318772	Drive Motor Control Module 1 - Programming
+3318779	es_ES	Programación	3318772	Drive Motor Control Module 1 - Programming
+3318779	fi_FI	Ohjelmointi	3318772	Drive Motor Control Module 1 - Programming
+3318779	fr_FR	Programmation	3318772	Drive Motor Control Module 1 - Programming
+3318779	hr_HR	Programiranje	3318772	Drive Motor Control Module 1 - Programming
+3318779	hu_HU	Programozás	3318772	Drive Motor Control Module 1 - Programming
+3318779	it_IT	Programmazione	3318772	Drive Motor Control Module 1 - Programming
+3318779	ja_JP	プログラミング	3318772	Drive Motor Control Module 1 - Programming
+3318779	ko_KR	프로그래밍	3318772	Drive Motor Control Module 1 - Programming
+3318779	nl_NL	Programmeren	3318772	Drive Motor Control Module 1 - Programming
+3318779	no_NO	Programmering	3318772	Drive Motor Control Module 1 - Programming
+3318779	pl_PL	Programowanie	3318772	Drive Motor Control Module 1 - Programming
+3318779	pt_BR	Programação	3318772	Drive Motor Control Module 1 - Programming
+3318779	pt_PT	Programação	3318772	Drive Motor Control Module 1 - Programming
+3318779	ro_RO	Programare	3318772	Drive Motor Control Module 1 - Programming
+3318779	ru_RU	программирование	3318772	Drive Motor Control Module 1 - Programming
+3318779	sl_SI	Programiranje	3318772	Drive Motor Control Module 1 - Programming
+3318779	sv_SE	Programmering	3318772	Drive Motor Control Module 1 - Programming
+3318779	th_TH	การตั้งโปรแกรม	3318772	Drive Motor Control Module 1 - Programming
+3318779	tr_TR	Programlama	3318772	Drive Motor Control Module 1 - Programming
+3318779	vi_VN	Programming	3318772	Drive Motor Control Module 1 - Programming
+3318779	zh_CN	编程	3318772	Drive Motor Control Module 1 - Programming
+3318779	zh_TW	程式設定	3318772	Drive Motor Control Module 1 - Programming
+3318780	bg_BG	Програмиране	3318773	Drive Motor Control Module 2 - Programming
+3318780	cs_CZ	Programování	3318773	Drive Motor Control Module 2 - Programming
+3318780	da_DK	Programmering	3318773	Drive Motor Control Module 2 - Programming
+3318780	de_DE	Programmierung	3318773	Drive Motor Control Module 2 - Programming
+3318780	el_GR	Προγραμματισμός	3318773	Drive Motor Control Module 2 - Programming
+3318780	en_GB	Programming	3318773	Drive Motor Control Module 2 - Programming
+3318780	es_ES	Programación	3318773	Drive Motor Control Module 2 - Programming
+3318780	fi_FI	Ohjelmointi	3318773	Drive Motor Control Module 2 - Programming
+3318780	fr_FR	Programmation	3318773	Drive Motor Control Module 2 - Programming
+3318780	hr_HR	Programiranje	3318773	Drive Motor Control Module 2 - Programming
+3318780	hu_HU	Programozás	3318773	Drive Motor Control Module 2 - Programming
+3318780	it_IT	Programmazione	3318773	Drive Motor Control Module 2 - Programming
+3318780	ja_JP	プログラミング	3318773	Drive Motor Control Module 2 - Programming
+3318780	ko_KR	프로그래밍	3318773	Drive Motor Control Module 2 - Programming
+3318780	nl_NL	Programmeren	3318773	Drive Motor Control Module 2 - Programming
+3318780	no_NO	Programmering	3318773	Drive Motor Control Module 2 - Programming
+3318780	pl_PL	Programowanie	3318773	Drive Motor Control Module 2 - Programming
+3318780	pt_BR	Programação	3318773	Drive Motor Control Module 2 - Programming
+3318780	pt_PT	Programação	3318773	Drive Motor Control Module 2 - Programming
+3318780	ro_RO	Programare	3318773	Drive Motor Control Module 2 - Programming
+3318780	ru_RU	программирование	3318773	Drive Motor Control Module 2 - Programming
+3318780	sl_SI	Programiranje	3318773	Drive Motor Control Module 2 - Programming
+3318780	sv_SE	Programmering	3318773	Drive Motor Control Module 2 - Programming
+3318780	th_TH	การตั้งโปรแกรม	3318773	Drive Motor Control Module 2 - Programming
+3318780	tr_TR	Programlama	3318773	Drive Motor Control Module 2 - Programming
+3318780	vi_VN	Programming	3318773	Drive Motor Control Module 2 - Programming
+3318780	zh_CN	编程	3318773	Drive Motor Control Module 2 - Programming
+3318780	zh_TW	程式設定	3318773	Drive Motor Control Module 2 - Programming
+3318781	bg_BG	Програмиране	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	cs_CZ	Programování	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	da_DK	Programmering	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	de_DE	Programmierung	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	el_GR	Προγραμματισμός	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	en_GB	Programming	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	es_ES	Programación	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	fi_FI	Ohjelmointi	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	fr_FR	Programmation	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	hr_HR	Programiranje	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	hu_HU	Programozás	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	it_IT	Programmazione	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	ja_JP	プログラミング	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	ko_KR	프로그래밍	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	nl_NL	Programmeren	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	no_NO	Programmering	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	pl_PL	Programowanie	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	pt_BR	Programação	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	pt_PT	Programação	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	ro_RO	Programare	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	ru_RU	программирование	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	sl_SI	Programiranje	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	sv_SE	Programmering	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	th_TH	การตั้งโปรแกรม	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	tr_TR	Programlama	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	vi_VN	Programming	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	zh_CN	编程	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3318781	zh_TW	程式設定	3318774	Auxxilliary Transmission Fluid Pump Control Module - Programming
+3668578	bg_BG	Конфигурация и настройка	1920888	BECM - Config
+3668578	cs_CZ	Konfigurace a nastavení	1920888	BECM - Config
+3668578	da_DK	Konfiguration & opsætning	1920888	BECM - Config
+3668578	de_DE	Konfiguration & Setup	1920888	BECM - Config
+3668578	el_GR	Παραμετροποίηση & ρύθμιση	1920888	BECM - Config
+3668578	en_GB	Configuration & Setup	1920888	BECM - Config
+3668578	es_ES	Configuración e instalación	1920888	BECM - Config
+3668578	fi_FI	Konfigurointi ja asetukset	1920888	BECM - Config
+3668578	fr_FR	Configuration et réglage	1920888	BECM - Config
+3668578	hr_HR	Konfiguracija i postavka	1920888	BECM - Config
+3668578	hu_HU	Konfiguráció és telepítés	1920888	BECM - Config
+3668578	it_IT	Configurazione e programmazione	1920888	BECM - Config
+3668578	ja_JP	コンフィギュレーション及び設定	1920888	BECM - Config
+3668578	ko_KR	구성 및 설정	1920888	BECM - Config
+3668578	nl_NL	Configuratie & instellingen	1920888	BECM - Config
+3668578	no_NO	Konfigurasjon & Oppsett	1920888	BECM - Config
+3668578	pl_PL	Konfiguracja i ustawienia	1920888	BECM - Config
+3668578	pt_BR	Configuração e instalação	1920888	BECM - Config
+3668578	pt_PT	Configuração e Definição	1920888	BECM - Config
+3668578	ro_RO	Configurare şi setare	1920888	BECM - Config
+3668578	ru_RU	Конфигурация и настройка	1920888	BECM - Config
+3668578	sl_SI	Konfiguracija in nastavitev	1920888	BECM - Config
+3668578	sv_SE	Konfiguration och inställning	1920888	BECM - Config
+3668578	th_TH	การกำหนดค่าและการติดตั้ง	1920888	BECM - Config
+3668578	tr_TR	Konfigürasyon & Kurulum	1920888	BECM - Config
+3668578	vi_VN	Configuration & Setup	1920888	BECM - Config
+3668578	zh_CN	配置与设定	1920888	BECM - Config
+3668578	zh_TW	配備與設定	1920888	BECM - Config
+3668579	bg_BG	Конфигурация и настройка	3317272	GCM - Config
+3668579	cs_CZ	Konfigurace a nastavení	3317272	GCM - Config
+3668579	da_DK	Konfiguration & opsætning	3317272	GCM - Config
+3668579	de_DE	Konfiguration & Setup	3317272	GCM - Config
+3668579	el_GR	Παραμετροποίηση & ρύθμιση	3317272	GCM - Config
+3668579	en_GB	Configuration & Setup	3317272	GCM - Config
+3668579	es_ES	Configuración e instalación	3317272	GCM - Config
+3668579	fi_FI	Konfigurointi ja asetukset	3317272	GCM - Config
+3668579	fr_FR	Configuration et réglage	3317272	GCM - Config
+3668579	hr_HR	Konfiguracija i postavka	3317272	GCM - Config
+3668579	hu_HU	Konfiguráció és telepítés	3317272	GCM - Config
+3668579	it_IT	Configurazione e programmazione	3317272	GCM - Config
+3668579	ja_JP	コンフィギュレーション及び設定	3317272	GCM - Config
+3668579	ko_KR	구성 및 설정	3317272	GCM - Config
+3668579	nl_NL	Configuratie & instellingen	3317272	GCM - Config
+3668579	no_NO	Konfigurasjon & Oppsett	3317272	GCM - Config
+3668579	pl_PL	Konfiguracja i ustawienia	3317272	GCM - Config
+3668579	pt_BR	Configuração e instalação	3317272	GCM - Config
+3668579	pt_PT	Configuração e Definição	3317272	GCM - Config
+3668579	ro_RO	Configurare şi setare	3317272	GCM - Config
+3668579	ru_RU	Конфигурация и настройка	3317272	GCM - Config
+3668579	sl_SI	Konfiguracija in nastavitev	3317272	GCM - Config
+3668579	sv_SE	Konfiguration och inställning	3317272	GCM - Config
+3668579	th_TH	การกำหนดค่าและการติดตั้ง	3317272	GCM - Config
+3668579	tr_TR	Konfigürasyon & Kurulum	3317272	GCM - Config
+3668579	vi_VN	Configuration & Setup	3317272	GCM - Config
+3668579	zh_CN	配置与设定	3317272	GCM - Config
+3668579	zh_TW	配備與設定	3317272	GCM - Config

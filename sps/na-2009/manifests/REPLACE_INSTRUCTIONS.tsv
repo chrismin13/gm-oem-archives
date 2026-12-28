@@ -1,0 +1,2 @@
+REPLACE_MESSAGE_ID	LANGUAGE_CODE	DESCRIPTION
+2	1033	When performing TDM set-up & programming Using Existing Keys procedure you must first pull the Key Information and Passwords from the old TDM before replacing the TDM. Failure to do so will require new keys.

@@ -1,0 +1,67 @@
+TABLE	DB_ROWS	EXPORTED_ROWS	BLOBS	COLUMNS
+COP	12133	12133	0	Origin_Part_No:integer, Old_Part_No:integer, New_Part_No:integer, Rep_Type:char(1), Bulletin_No:char(25), Hardware_Indx:smallint, Description_Id:integer, Usage_Index_No:integer
+COP_Controllers	0	0	0	Controller_Index_No:integer, Model_Year:varchar(2), Make:varchar(2), Line:varchar(2), Series:varchar(2), Engine:varchar(2), VIN_Pos:integer, VIN_Value:varchar(2), Pre_RPO_Code:varchar(8), Post_RPO_Code:varchar(8), Beginning_Sequence:integer, Ending_Sequence:integer
+COP_Usage_Associate	0	0	0	Usage_Index_No:integer, Controller_Index_No:integer
+CVN	29363	29363	0	Part_No:integer, CVN:char(8)
+Calibration_Files	2831	2831	0	Calibration_Part_No:integer, Calibration_File:blob
+Controller_Description	1998	1998	0	Controller_Id:smallint, Language_Code:integer, Desc_Indx:smallint, Controller_Name:char(10), Description:char(100), Prog_Type_ID:integer
+DB_Version	1	1	0	Description:char(20)
+Default_Bits	135	135	0	Default_Bits_Index:integer, RPO_Code:char(4), Default_Bits:smallint
+EIL	23828	23828	0	End_Item_No:integer, Calibration_Part_No:integer, Module_Id:tinyint
+Hardware_List	52	52	0	Hardware_Indx:smallint, Hardware_List:varchar(500), Description_Id:integer
+Learn_Procedure	0	0	0	Model_Year:char(1), Make:char(1), Line:char(1), Series:char(1), Engine:char(1), Controller_Id:tinyint, Proc_Name:char(10), Message_Info:char(40)
+Model_Designator	0	0	0	Model_Designator_ID:integer, Model_Designator:varchar(100), Process:char(1)
+New_CVN	38	38	0	Part_No:integer, CVN:char(8)
+OptionByte	874	874	0	Model_Year:char(1), Make:char(1), Line:char(1), Series:char(1), Engine:char(1), Body:char(1), Device_ID:smallint, Block_No:integer, Byte_Offset:integer, Defined_Bits:smallint, Dependency_ID:integer, Descrpt_ID:integer, Label_ID:smallint, Default_Bits_Index:integer
+OptionByte_Bit_Descrpt	401	401	0	Model_Year:char(1), Make:char(1), Line:char(1), Series:char(1), Engine:char(1), Body:char(1), Device_ID:smallint, Block_No:integer, Byte_Offset:integer, Bit_Offset:tinyint, Bit_Descrpt_ID:integer
+OptionByte_Dependency	15	15	0	Dependency_ID:integer, Device_ID:smallint, Block_No:integer, Byte_Offset:integer, Byte_Data:integer
+OptionByte_Descrpt	414	414	0	Descrpt_ID:integer, Language_Code:integer, Description:char(255)
+Option_List	985	985	0	Model_Year:char(1), Make:char(1), Line:char(1), Series:char(1), Engine:char(1), RPO_Code:char(4), RPO_Label_Id:tinyint
+PROM_COP	13870	13870	0	Origin_Part_No:integer, Old_Part_No:integer, New_Part_No:integer, Rep_Type:char(1), Language_Code:integer, Release_Comments:char(255), Rep_Description:char(255)
+PROM_Calpak	52	52	0	Calpak_Part_No:integer, Language_Code:integer, Description:char(60)
+PROM_Convert_Truck_Make	218	218	0	Model_Year:char(1), Truck_Make:char(1), Truck_Description:char(30), Car_Make:char(1), Car_Description:char(30)
+PROM_Data	6472	6472	0	PROM_No:smallint, PROM_Part_No:integer, Broadcast_Code:char(4), Program_Part_No:char(8), OEM_No:integer, ECU_Part_No:integer, Scanner_ID:smallint, Air_Flag:char(1), Transm_Type:char(1), Rel_Type:char(1)
+PROM_ECU	594	594	0	ECU_Part_No:integer, Controller:char(3), Language_Code:integer, Description:char(60)
+PROM_ECU_Calpak	54	54	0	ECU_Part_No:integer, Calpak_Part_No:integer
+PROM_Emission_Type	34	34	0	RPO_Type:char(3), RPO_Code_Label_ID:smallint, Language_Code:integer, Description:char(30)
+PROM_Prog_Method_Description	2	2	0	Method_Id:tinyint, Language_Code:integer, Description:char(100)
+PROM_RPO_Code_Labels	14	14	0	RPO_Label_Id:tinyint, Language_Code:integer, Label:char(100)
+PROM_RPO_Description	1426	1426	0	RPO_Code:char(4), Language_Code:integer, RPO_Type_no:smallint, Minimum_Model_Year:smallint, Maximum_Model_Year:smallint, Description:char(100)
+PROM_Supported_PROMs	100241	100241	0	Model_Year:char(1), Make:char(1), Line:char(1), Series:char(1), Body_Style:char(1), RPO_Code:char(4), RPO_Type:char(3), RPO_Exists:char(1), RPO_Code_Label_ID:smallint, PROM_No:smallint
+PROM_U_Model_Year	27	27	0	Model_Year:smallint, Year_VIN:char(1), VIN_Length:smallint
+PROM_VIN_Engine	3116	3116	0	Model_Year:char(1), ENG_CorT:char(1), ENG_Divuse:char(1), ENG_Code:char(1), ENG_Body:char(8), ENG_Disp:float, ENG_Cyl:char(2), ENG_Carb:char(6), ENG_Fuelsy:char(2), ENG_Desc:char(15), ENG_RPO:char(3), ENG_Carbf:char(6), ENG_Descf:char(15), ENG_Mod:char(1), ENG_Modate:char(6), ENG_Field:char(2), ENG_Reason:char(40)
+PROM_VIN_Line	2561	2561	0	Model_year:char(1), SRS_CorT:char(1), SRS_Make:char(1), SRS_Series:char(2), SRS_Body:char(2), SRS_Desc:char(20), SRS_Descf:char(20), SRS_Mod:char(1), SRS_Date:char(6), SRS_Field:char(2), SRS_Reason:char(40)
+Part_Description	33966	33966	0	Description_Id:integer, Short_Description:char(40), Language_Code:integer, Rep_Description:char(255)
+Post_Option_Label_Ids	442	442	0	Post_RPO_Code:char(4), RPO_Label_Id:smallint
+Pre_Post_Prog_Msg	1377	1377	0	Message_Id:smallint, Language_Code:integer, Description:char(500)
+Programming_Method_Description	36	36	0	Method_Id:tinyint, Language_Code:integer, Description:char(100)
+Programming_Sequence	21	21	0	Programming_Sequence_Id:integer, Controller_Order:integer, Controller_Id:integer, Pre_Programming_Inst:varchar(50), Post_Programming_Inst:varchar(50), On_Failure:integer, Replace_Mode_Supported:char(1)
+Programming_Sequence_Constrnts	0	0	0	Programming_Sequence_Id:integer, Part_No:integer
+Programming_Type	2	2	0	Prog_Type_ID:integer, Description:varchar(100)
+REPLACE_ATTRIBUTES	0	0	0	REPLACE_ID:integer, ATTRIBUTE:varchar(50), FORMULA_ID:integer
+REPLACE_INSTRUCTIONS	0	0	0	REPLACE_MESSAGE_ID:integer, LANGUAGE_CODE:varchar(5), DESCRIPTION:varchar(1000)
+RPO_Code_Labels	495	495	0	RPO_Label_Id:tinyint, Language_Code:integer, Label:char(100)
+RPO_Description	6111	6111	0	RPO_Code:char(4), Language_Code:integer, Description:char(100)
+RPO_String	0	0	0	RPO_String_ID:integer, RPO_String:varchar(1024)
+Reconfig	4871	4871	0	Model_Year:char(1), Make:char(1), Line:char(1), Series:char(1), Engine:char(1), Origin_Part_Id5:integer, Origin_Part_Id7:integer, Tire_RPO:char(4), Axle_RPO:char(4)
+Request_Method_Data	304	304	0	ReqMethID:integer, DeviceID:integer, Protocol:integer, Pin_Link:integer, ReadVIN:integer, VINReadType:integer, VINAddresses:char(*), ReadParts:integer, PartReadType:integer, PartAddresses:char(*), PartFormat:char(*), PartLength:char(*), PartStartByte:char(*), ReadHWID:integer, HWIDReadType:integer, HWIDAddresses:char(*), HWIDFormat:integer, HWIDLength:integer, HWIDStartByte:integer, ReadSecuritySeed:integer, ReadCVN:integer, SpecialReqType:integer
+Security_Groups	3	3	0	Sec_Id:tinyint, Sec_List:varchar(510)
+Support_Tables_Exist	0	0	0	SupportTablesExist_Flag:integer, Description:char(40)
+Supported_Controllers	1564	1564	0	Model_Year:char(1), Make:char(1), Line:char(1), Series:char(1), Engine:char(1), VIN_Digit_4_OR_6:char(1), VIN_Pos:smallint, VIN_Value:char(1), RPO_Code:char(4), Pre_RPO_Code:char(4), Post_RPO_Code:char(4), Controller_Id:integer, Desc_Indx:smallint, Device_Id:smallint, ReqMthID:integer, Programming_Methods:tinyint, Vci:integer, Pre_Programming_Inst:smallint, Pre_Prog_Msgs:varchar(25), Post_Programming_Inst:smallint, Post_Prog_Msgs:varchar(25), Beginning_Sequence:integer, Ending_Sequence:integer, REPLACE_ID:integer, REPLACE_MESSAGE_ID:integer, Sec_Id:tinyint
+Supported_TPM	28	28	0	Model_Year:char(1), Make:char(1), Line:char(1), TPM_Index:integer
+TPM_Extended_Type1	14	14	0	Description:char(25), Value:integer
+TPM_LoadRangeC_Type1	17	17	0	Description:char(25), Value:integer
+TPM_LoadRangeD_Type1	20	20	0	Description:char(25), Value:integer
+TPM_LoadRangeE_Type1	19	19	0	Description:char(25), Value:integer
+TPM_LoadRange_Index	1	1	0	TPM_Index:integer, Option1:char(25), Option2:char(25), Option3:char(25), Option4:char(25), Option5:char(25)
+TPM_Standard_Type1	15	15	0	Description:char(25), Value:integer
+Temp_CVN	0	0	0	Part_No:integer, CVN:char(8)
+Type4_String	2421	2421	0	String_Id:smallint, Language_Code:integer, Description:char(255)
+VCI_AsBuilt_Id	306	306	0	VIN_Id:smallint, VIN_1To8:char(8), VIN_10:char(1), VIN_11:char(1)
+VCI_AsBuilt_String	1963011	1963011	0	VIN_Id:smallint, VIN_12To17:char(6), Controller_Id_String:char(*), VCI_String:char(*)
+VCI_Origin_Members_String	10212	10212	0	VCI:integer, Origin_Part_No_String:char(*), Module_Id_String:char(*)
+VTDNavInfo	5	5	0	Value:integer
+VTD_Security_Info	2727	2727	0	Model_Year:char(1), Make:char(1), Line:char(1), Series:char(1), Engine:char(1), Plant:char(1), Device_Id:integer, Algo_No:integer
+Win_Languages	30	30	0	LCID:integer, ACP:integer, Language_Acronym:char(4)
+XML_Parts	0	0	0	XML_ID:integer, XML_Origin_Part_Nbr:integer, Type4_Origin_Part_Nbr:integer
+XML_VCI	0	0	0	VCI:integer, RPO_String_ID:integer, Model_Designator_ID:integer, XML_ID:integer

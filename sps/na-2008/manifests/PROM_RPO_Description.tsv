@@ -1,0 +1,1427 @@
+RPO_Code	Language_Code	RPO_Type_no	Minimum_Model_Year	Maximum_Model_Year	Description
+**A 	1033	1	1980	1982	1.8L GAS 4 CYL ISUZU                                                                                
+**A 	1036	1	1980	1982	1,8 L, 4 CYL., À ESSENCE, ISUZU                                                                     
+**B 	1033	1	1998	2000	2.2L GAS 4 CYL DOHC ISUZU (X22SE)                                                                   
+**B 	1036	1	1998	2000	2,2 L, 4 CYL., À ESSENCE, DACT, ISUZU (X22SE)                                                       
+**C 	1033	1	1998	2000	3.2L GAS 6 CYL DOHC ISUZU (6VD1)                                                                    
+**C 	1036	1	1998	2000	3,2 L, 6 CYL., À ESSENCE, DACT, ISUZU (6VD1)                                                        
+**D 	1033	1	1998	2000	3.5L GAS 6 CYL DOHC ISUZU (6VE1)                                                                    
+**D 	1036	1	1998	2000	3,2 L, 6 CYL., À ESSENCE, DACT, ISUZU (6VE1)                                                        
++AIR	1033	8	1980	2010	With Aircondition                                                                                   
++AIR	1036	8	1980	2010	Avec climatisation                                                                                  
+-AIR	1033	8	1980	2010	Without Aircondition                                                                                
+-AIR	1036	8	1980	2010	Sans climatisation                                                                                  
+005 	1033	5	1990	1999	AXLE RATIO 4.56                                                                                     
+005 	1036	5	1990	1999	RAPPORT DE PONT 4,56                                                                                
+058 	1033	5	1996	1999	AXLE RATIO 5.13                                                                                     
+058 	1036	5	1996	1999	RAPPORT DE PONT 5,13                                                                                
+066 	1033	5	1990	1999	AXLE RATIO 4.10                                                                                     
+066 	1036	5	1990	1999	RAPPORT DE PONT 4,10                                                                                
+1A2 	1033	7	1989	1996	VEHICLE-PUBLIC SERVICE                                                                              
+1A2 	1036	7	1989	1996	VÉHICULE – FONCTION PUBLIQUE                                                                        
+3CF 	1033	6	1988	1996	TIRE REAR P205/75R15/N RWL R/PE ST TL ALS (9591671)                                                 
+3CF 	1036	6	1988	1996	PNEUS ARRIÈRE P205/75R15/N RWL R/PE ST TL ALS (9591671)                                             
+3CG 	1033	6	1989	1994	TIRE REAR                                                                                           
+3CG 	1036	6	1989	1994	PNEUS ARRIÈRE                                                                                       
+3EB 	1033	6	1989	1994	TIRE REAR                                                                                           
+3EB 	1036	6	1989	1994	PNEUS ARRIÈRE                                                                                       
+3HI 	1033	6	1993	1999	TIRE REAR TL225/75R16/E BW R/ST ST HWY                                                              
+3HI 	1036	6	1993	1999	PNEUS ARRIÈRE TL225/75R16/E BW R/ST ST HWY                                                          
+3HS 	1033	6	1993	1999	TIRE REAR LT225/75R16/D BW R/PE ST TL HWY                                                           
+3HS 	1036	6	1993	1999	PNEUS ARRIÈRE LT225/75R16/D BW R/PE ST TL HWY                                                       
+3QY 	1033	6	1991	1999	TIRE REAR 8.00R19.5/E BW R/ST TL HWY                                                                
+3QY 	1036	6	1991	1999	PNEUS ARRIÈRE 8.00R19.5/E BW R/ST TL HWY                                                            
+3TA 	1033	6	1991	1999	TIRE REAR 225/70R19.5F BW R/ST ST TL OOR (SEO)                                                      
+3TA 	1036	6	1991	1999	PNEUS ARRIÈRE 225/70R19.5F BW R/ST ST TL OOR (SEO)                                                  
+3TN 	1033	6	1991	1999	TIRE REAR 225/70R19.5F BW R/ST ST TL HWY (SEO)                                                      
+3TN 	1036	6	1991	1999	PNEUS ARRIÈRE 225/70R19.5F BW R/ST ST TL HWY (SEO)                                                  
+3TU 	1033	6	1991	1999	TIRE REAR 8.00R19.5F BW R/PE ST TL HWY (MICHELIN XZA)                                               
+3TU 	1036	6	1991	1999	PNEUS ARRIÈRE 8.00R19.5F BW R/PE ST TL HWY (MICHELIN XZA)                                           
+3TW 	1033	6	1990	1999	TIRE REAR 8.00R19.5F BL R/PE ST TL ALS (15560411)                                                   
+3TW 	1036	6	1990	1999	PNEUS ARRIÈRE 8.00R19.5F BL R/PE ST TL ALS (15560411)                                               
+3TX 	1033	6	1990	1999	TIRE REAR 8.00R19.5F BL R/PE ST TL HWY                                                              
+3TX 	1036	6	1990	1999	PNEUS ARRIÈRE 8.00R19.5F BL R/PE ST TL HWY                                                          
+5G7 	1033	7	1995	1995	PROVISIONS TRANSMISSION OVERDRIVE (50 MPH) UPSHIFT                                                  
+5G7 	1036	7	1995	1995	PRÉPARATION POUR PASSAGE ASCENDANT EN SURMULTIPLIÉE (50 MI/H)                                       
+5R7 	1033	7	1994	1997	CHASSIS PKG P/T ECONOMIZER W/INJ PUMP & ANODIZED ALUM  PISTONS                                      
+5R7 	1036	7	1994	1997	GROUPE CHÂSSIS AVEC POMPE D’INJECTION ET PISTONS EN ALUMINIUM ANODISÉ                               
+5X2 	1033	5	1987	1992	RR WIDE TRACK DUAL 3.73:1 RATIO                                                                     
+5X2 	1036	5	1987	1992	PONT ARRIÈRE DROIT À VOIE LARGE À DOUBLE RÉDUCTION – 3,73:1                                         
+5X3 	1033	5	1987	1991	RR WIDE TRACK DUAL 4.10:1 RATIO                                                                     
+5X3 	1036	5	1987	1991	PONT ARRIÈRE DROIT À VOIE LARGE À DOUBLE RÉDUCTION – 4,10:1                                         
+5X4 	1033	5	1987	1991	RR WIDE TRACK DUAL 4.56:1 RATIO                                                                     
+5X4 	1036	5	1987	1991	PONT ARRIÈRE DROIT À VOIE LARGE À DOUBLE RÉDUCTION - 4,56:1                                         
+8E9 	1033	7	1992	1996	BUMPER, FRONT PAINTED, WHITE                                                                        
+8E9 	1036	7	1992	1996	PARE-CHOCS AVANT PEINT BLANC                                                                        
+8H6 	1033	7	1993	1994	NATURAL GAS VEHICLE PROVISIONS (DEDICATED)                                                          
+8H6 	1036	7	1993	1994	PRÉPARATION POUR VÉHICULE AU GAZ NATUREL (SPÉCIALISÉ)                                               
+8S9 	1033	7	1989	1999	CHASSIS, SPECIAL, UTILITY BODY                                                                      
+8S9 	1036	7	1989	1999	CHÂSSIS SPÉCIAL POUR CARROSSERIE-ATELIER                                                            
+8W2 	1033	7	1992	1996	CHASSIS, 10,000 LBS GVW                                                                             
+8W2 	1036	7	1992	1996	CHÂSSIS, PNBV 10 000 LB                                                                             
+9B0 	1033	7	1995	1995	MODULE PCM 1360 RPM AUXILIARY HIGH IDLE                                                             
+9B0 	1036	7	1995	1995	MODULE PCM – RALENTI ÉLEVÉ AUXILIAIRE DE 1 360 TR/MIN                                               
+9B9 	1033	7	1992	1996	GOVERNOR ELECTRONIC SPEED SENSOR 70 MPH                                                             
+9B9 	1036	7	1992	1996	LIMITEUR DE RÉGIME ÉLECTRONIQUE AVEC CAPTEUR DE VITESSE 70 MI/H                                     
+9C1 	1033	7	1989	1996	POLICE CAR                                                                                          
+9C1 	1036	7	1989	1996	VOITURE DE POLICE                                                                                   
+9C2 	1033	7	1991	1998	GOVERNOR ELECT. SPEED SENSOR 65 MPH                                                                 
+9C2 	1036	7	1991	1998	LIMITEUR DE RÉGIME ÉLECTRONIQUE AVEC CAPTEUR DE VITESSE 65 MI/H                                     
+9C5 	1033	7	1989	1997	TRANSMISSION POWERTRAIN, FLEET ALLOWANCE                                                            
+9C5 	1036	7	1989	1997	ALLOCATION DE PARCS – TRANSMISSION, GROUPE PROPULSEUR                                               
+9E6 	1033	7	1989	1996	GVWR RATING (11,300 POUNDS)                                                                         
+9E6 	1036	7	1989	1996	PNBV (11 300 LB)                                                                                    
+9E9 	1033	7	1993	1997	GVW RATING,  8600 POUNDS                                                                            
+9E9 	1036	7	1993	1997	PNBV (8 600 LB)                                                                                     
+A1Z 	1033	7	1992	1992	EQUIPMENT TO BE USED FOR IRAN                                                                       
+A1Z 	1036	7	1992	1992	ÉQUIPEMENT DESTINÉ À L’IRAN                                                                         
+AUT 	1033	3	1980	2010	Automatic                                                                                           
+AUT 	1036	3	1980	2010	Automatique                                                                                         
+B05 	1033	7	1982	1997	BODY EQUIPMENT, ARMORED                                                                             
+B05 	1036	7	1982	1997	ÉQUIPEMENT DE CARROSSERIE BLINDÉE                                                                   
+B1Y 	1033	7	1989	1993	COMPONENTS, OVERSEAS (EXPORT-IRAQ)                                                                  
+B1Y 	1036	7	1989	1993	ÉLÉMENTS POUR MARCHÉ OUTRE-MER (EXPORTATION-IRAQ)                                                   
+B2T 	1033	7	1987	1988	1988 MODEL DESIGNATION OPTION                                                                       
+B2T 	1033	7	1991	1991	EUROSPORT PACKAGE (MERCHANDISING OPTION)                                                            
+B2T 	1036	7	1987	1988	OPTION DE DÉSIGNATION MODÈLE 1988                                                                   
+B2T 	1036	7	1991	1991	GROUPE EUROSPORT (OPTION DE COMMERCIALISATION)                                                      
+B4U 	1033	7	1988	1993	SPORTS PERFORMANCE PACKAGE                                                                          
+B4U 	1036	7	1988	1993	GROUPE PERFORMANCES SPORT                                                                           
+B9Q 	1033	7	1984	1997	CONVERSION, HEARSE                                                                                  
+B9Q 	1036	7	1984	1997	CONVERSION POUR CORBILLARD                                                                          
+BAK 	1033	2	1993	1993	DIAGNOSTIC SYSTEM OBD 2 EMISSIONS REQUIREMENTS                                                      
+BAK 	1036	2	1993	1993	SYSTÈME DE DIAGNOSTIC OBD 2 POUR NORMES ANTIPOLLUTION                                               
+BT7 	1033	7	1989	1999	FLEET INCENTIVE-TRANSAMERICA COMMERCIAL FINANCE                                                     
+BT7 	1036	7	1989	1999	ALLOCATION DE PARCS - TRANSAMERICA COMMERCIAL FINANCE                                               
+C05 	1033	7	1980	1999	ROOF CONVERTIBLE FOLDING                                                                            
+C05 	1036	7	1980	1999	CAPOTE REPLIABLE                                                                                    
+C1G 	1033	7	1986	1987	STE PACKAGE COMPONENTS                                                                              
+C1G 	1036	7	1986	1987	ÉLÉMENTS DE GROUPE STE                                                                              
+C3D 	1033	7	1991	1997	GVW RATING (14800 LB)                                                                               
+C3D 	1036	7	1991	1997	PNBV (14 800 LB)                                                                                    
+C40 	1033	7	1984	1996	HEATER, OUTSIDE AIR, WITH FAN (ELECTRONIC CONTROLS)                                                 
+C40 	1036	7	1984	1996	CHAUFFAGE D’AIR EXTÉRIEUR AVEC VENTILATEUR (COMMANDES ÉLECTRONIQUES)                                
+C41 	1033	7	1980	1998	HEATER, OUTSIDE AIR, WITH FAN AND DEFROSTER                                                         
+C41 	1036	7	1980	1998	CHAUFFAGE D’AIR EXTÉRIEUR AVEC VENTILATEUR ET DÉGIVREUR                                             
+C42 	1033	7	1980	1998	HEATER, OUTSIDE AIR, WITH DEFROSTER (HEAVY DUTY)                                                    
+C42 	1036	7	1980	1998	CHAUFFAGE D’AIR EXTÉRIEUR AVEC DÉGIVREUR (GRAND RENDEMENT)                                          
+C50 	1033	7	1980	1981	DEFOGGER, REAR WINDOW                                                                               
+C50 	1033	7	1989	1997	DEFROSTER, HEATED, WINDSHIELD                                                                       
+C50 	1036	7	1980	1981	DÉSEMBUEUR DE LUNETTE                                                                               
+C50 	1036	7	1989	1997	DÉGIVREUR DE PARE-BRISE                                                                             
+C56 	1033	7	1984	1991	VENTILATOR, FORCED AIR RIGHT SIDE                                                                   
+C56 	1036	7	1984	1991	VENTILATEUR D’AIR PULSÉ, CÔTÉ DROIT                                                                 
+C58 	1033	7	1988	1992	GVW RATING (15000 LBS)                                                                              
+C58 	1036	7	1988	1992	PNBV (15 000 LB)                                                                                    
+C5B 	1033	7	1988	1998	GVW RATING (15000 LBS)                                                                              
+C5B 	1036	7	1988	1998	PNBV (15 000 LB)                                                                                    
+C5G 	1033	7	1985	1998	GVW RATING (5600 LBS)                                                                               
+C5G 	1036	7	1985	1998	PNBV (5 600 LB)                                                                                     
+C5M 	1033	7	1985	1995	GVW RATING (6100 LBS)                                                                               
+C5M 	1036	7	1985	1995	PNBV (6 100 LB)                                                                                     
+C5Z 	1033	7	1985	1995	GVW RATING (7200 LBS)                                                                               
+C5Z 	1036	7	1985	1995	PNBV (7 200 LB)                                                                                     
+C60 	1033	7	1980	1999	AIR CONDITIONER, FRONT, MANUAL CONTROLS                                                             
+C60 	1036	7	1980	1999	CLIMATISEUR AVANT À COMMANDES MANUELLES                                                             
+C67 	1033	7	1984	1998	AIR CONDITIONER FRONT ELECTRONIC CONTROLS                                                           
+C67 	1036	7	1984	1998	CLIMATISEUR AVANT À COMMANDES ÉLECTRONIQUES                                                         
+C6D 	1033	7	1989	1995	GVW RATING (10100 LBS)                                                                              
+C6D 	1036	7	1989	1995	PNBV (10 100 LB)                                                                                    
+C6E 	1033	7	1996	1997	GVW RATING (9400 LBS)                                                                               
+C6E 	1036	7	1996	1997	PNBV (9 400 LB)                                                                                     
+C6G 	1033	7	1985	1994	GVW RATING (7600 LBS)                                                                               
+C6G 	1036	7	1985	1994	PNBV (7 600 LB)                                                                                     
+C6N 	1033	7	1985	1994	GVW RATING (8200 LBS)                                                                               
+C6N 	1036	7	1985	1994	PNBV (8 200 LB)                                                                                     
+C6P 	1033	7	1985	1996	GVW RATING (8600 LBS)                                                                               
+C6P 	1036	7	1985	1996	PNBV (8 600 LB)                                                                                     
+C6S 	1033	7	1985	1995	GVW RATING (8900 LBS)                                                                               
+C6S 	1036	7	1985	1995	PNBV (8 900 LB)                                                                                     
+C6U 	1033	7	1985	1996	GVW RATING (9000 LBS)                                                                               
+C6U 	1036	7	1985	1996	PNBV (9 000 LB)                                                                                     
+C6W 	1033	7	1985	1995	GVW RATING (9200 LBS)                                                                               
+C6W 	1036	7	1985	1995	PNBV (9 200 LB)                                                                                     
+C6Y 	1033	7	1985	1996	GVW RATING (9600 LBS)                                                                               
+C6Y 	1036	7	1985	1996	PNBV (9 600 LB)                                                                                     
+C7A 	1033	7	1985	1998	GVW RATING (10000 LBS)                                                                              
+C7A 	1036	7	1985	1998	PNBV (10 000 LB)                                                                                    
+C7C 	1033	7	1985	1996	GVW RATING (10500 LBS)                                                                              
+C7C 	1036	7	1985	1996	PNBV (10 500 LB)                                                                                    
+C7E 	1033	7	1985	1998	GVW RATING (11000 LBS)                                                                              
+C7E 	1036	7	1985	1998	PNBV (11 000 LB)                                                                                    
+C7G 	1033	7	1985	1998	GVW RATING (11500 LBS)                                                                              
+C7G 	1036	7	1985	1998	PNBV (11 500 LB)                                                                                    
+C7J 	1033	7	1985	1997	GVW RATING (11800 LBS)                                                                              
+C7J 	1036	7	1985	1997	PNBV (11 800 LB)                                                                                    
+C7L 	1033	7	1985	1998	GVW RATING (12000 LBS)                                                                              
+C7L 	1036	7	1985	1998	PNBV (12 000 LB)                                                                                    
+C7M 	1033	7	1985	1997	GVW RATING (14100 LBS)                                                                              
+C7M 	1036	7	1985	1997	PNBV (14 100 LB)                                                                                    
+C7N 	1033	7	1985	1998	GVW RATING (12300 LBS)                                                                              
+C7N 	1036	7	1985	1998	PNBV (12 300 LB)                                                                                    
+C7P 	1033	7	1985	1997	GVW RATING (16000 LBS)                                                                              
+C7P 	1036	7	1985	1997	PNBV (16 000 LB)                                                                                    
+C7Q 	1033	7	1985	1995	GVW RATING (10200 LBS)                                                                              
+C7Q 	1036	7	1985	1995	PNBV (10 200 LB)                                                                                    
+C7S 	1033	7	1985	1998	GVW RATING (14500 LBS)                                                                              
+C7S 	1036	7	1985	1998	PNBV (14 500 LB)                                                                                    
+CB5 	1033	7	1994	1997	COVERING ROOF VINYL PADDED FULL                                                                     
+CB5 	1036	7	1994	1997	REVÊTEMENT DE TOIT EN VINYLE ENTIÈREMENT COUSSINÉ                                                   
+CTF 	1033	7	1990	1995	INTERIM DESIGN CHGE VEH. OPT. LABEL FOR VERIFICATION                                                
+CTF 	1036	7	1990	1995	MODIFICATION DE CONCEPTION PROVISOIRE, ÉTIQUETTE D’OPTION DE VÉHICULE POUR VÉRIFICATION             
+CU6 	1033	7	1990	1999	COUNTRY TAIWAN (EXPORT)                                                                             
+CU6 	1036	7	1990	1999	PAYS TAIWAN (EXPORTATION)                                                                           
+CW5 	1033	7	1994	1999	COUNTRY VENEZUELA  (EXPORT)                                                                         
+CW5 	1036	7	1994	1999	PAYS VENEZUELA (EXPORTATION)                                                                        
+CW6 	1033	7	1992	1999	COUNTRY GUAM (EXPORT)                                                                               
+CW6 	1036	7	1992	1999	PAYS GUAM (EXPORTATION)                                                                             
+CY6 	1033	7	1997	1999	COUNTRY GABON                                                                                       
+CY6 	1036	7	1997	1999	PAYS GABON                                                                                          
+DK4 	1033	7	1982	1991	CONSOLE, FRONT COMPARTMENT FLOOR (MINI OPERATING)                                                   
+DK4 	1036	7	1982	1991	CONSOLE AVANT AU PLANCHER(MINI-CONSOLE FONCTIONNELLE)                                               
+E38 	1033	7	1980	1995	BODY, EQUIPMENT, STEEL (12 FT) HI-CUBE VAN                                                          
+E38 	1036	7	1980	1995	CARROSSERIE-ATELIER GRAND FOURGON (12 PIEDS) EN ACIER                                               
+E63 	1033	7	1980	1999	BODY EQUIPMENT, FLEETSIDE PICKUP BOX                                                                
+E63 	1036	7	1980	1999	CARROSSERIE-ATELIER, CAISSE FLEETSIDE                                                               
+F16 	1033	5	1980	1996	AXLE, FRONT, 2.53 RATIO                                                                             
+F16 	1036	5	1980	1996	PONT AVANT, RAPPORT DE 2,53                                                                         
+F17 	1033	5	1980	1997	TRANSAXLE, FINAL DRIVE,  2.84 RATIO                                                                 
+F17 	1036	5	1980	1997	BOÎTE-PONT, RAPPORT FINAL DE 2,84                                                                   
+F25 	1033	5	1980	1987	AXLE, FRONT 3.32 RATIO                                                                              
+F25 	1036	5	1980	1987	PONT AVANT, RAPPORT DE 3,32                                                                         
+F41 	1033	7	1980	1998	SUSPENSION, FIRM RIDE HANDLING FRONT AND REAR                                                       
+F41 	1036	7	1980	1998	SUSPENSIONS AVANT ET ARRIÈRE CONDUITE FERME                                                         
+F47 	1033	5	1982	1986	AXLE, FRONT, 2.73 RATIO                                                                             
+F47 	1036	5	1982	1986	PONT AVANT, RAPPORT DE 2,73                                                                         
+F57 	1033	5	1982	1985	AXLE, FRONT 3.15 RATIO                                                                              
+F57 	1036	5	1982	1985	PONT AVANT, RAPPORT DE 3,15                                                                         
+F62 	1033	5	1980	1994	TRANSAXLE, FINAL DRIVE, 2.39 RATIO                                                                  
+F62 	1036	5	1980	1994	BOÎTE-PONT, RAPPORT FINAL DE 2,39                                                                   
+F67 	1033	5	1982	1986	AXLE, FRONT, 3.19 RATIO                                                                             
+F67 	1036	5	1982	1986	PONT AVANT, RAPPORT DE 3,19                                                                         
+F68 	1033	5	1982	1996	TRANSAXLE, FINAL DRIVE,  3.45 RATIO                                                                 
+F68 	1036	5	1982	1996	BOÎTE-PONT, RAPPORT FINAL DE 3,45                                                                   
+F73 	1033	7	1988	1990	DRIVE, ALL WHEEL                                                                                    
+F73 	1036	7	1988	1990	TRACTION INTÉGRALE                                                                                  
+F75 	1033	5	1980	1998	TRANSAXLE, FINAL DRIVE,  3.18 RATIO                                                                 
+F75 	1036	5	1980	1998	BOÎTE-PONT, RAPPORT FINAL DE 3,18                                                                   
+F77 	1033	5	1982	1990	TRANSAXLE, FINAL DRIVE,  3.73 RATIO                                                                 
+F77 	1036	5	1982	1990	BOÎTE-PONT, RAPPORT FINAL DE 3,73                                                                   
+F79 	1033	5	1982	1997	TRANSAXLE, FINAL DRIVE,  2.97 RATIO                                                                 
+F79 	1036	5	1982	1997	BOÎTE-PONT, RAPPORT FINAL DE 2,97                                                                   
+F83 	1033	5	1995	1998	TRANSAXLE, FINAL DRIVE,  3.05 RATIO                                                                 
+F83 	1036	5	1995	1998	BOÎTE-PONT, RAPPORT FINAL DE 3,05                                                                   
+FE1 	1033	7	1985	1999	SUSPENSION SYSTEM, SOFT RIDE                                                                        
+FE1 	1036	7	1985	1999	SUSPENSION CONDUITE SOUPLE                                                                          
+FE2 	1033	7	1982	1998	SUSPENSION SYSTEM, RIDE AND HANDLING                                                                
+FE2 	1036	7	1982	1998	SUSPENSION TENUE DE ROUTE                                                                           
+FE7 	1033	7	1984	1999	SUSPENSION SYSTEM, FRONT AND REAR, HEAVY DUTY                                                       
+FE7 	1036	7	1984	1999	SUSPENSIONS AVANT ET ARRIÈRE RENFORCÉES                                                             
+FP3 	1033	5	1986	1997	TRANSAXLE, FINAL DRIVE,  2.73 RATIO                                                                 
+FP3 	1036	5	1986	1997	BOÎTE-PONT, RAPPORT FINAL DE 2,73                                                                   
+FP5 	1033	5	1987	1987	TRANSAXLE, FINAL DRIVE,  2.95 RATIO                                                                 
+FP5 	1036	5	1987	1987	BOÎTE-PONT, RAPPORT FINAL DE 2,95                                                                   
+FQ2 	1033	5	1995	1998	AXLE, FRONT, 3.48 RATIO                                                                             
+FQ2 	1036	5	1995	1998	PONT AVANT, RAPPORT DE 3,48                                                                         
+FQ3 	1033	5	1994	1999	TRANSAXLE FINAL DRIVE 2.86 RATIO                                                                    
+FQ3 	1036	5	1994	1999	BOÎTE-PONT, RAPPORT FINAL DE 2,86                                                                   
+FQ8 	1033	5	1991	1991	TRANSAXLE, FINAL DRIVE,  2.96 RATIO                                                                 
+FQ8 	1036	5	1991	1991	BOÎTE-PONT, RAPPORT FINAL DE 2,96                                                                   
+FR2 	1033	5	1995	1998	TRANSAXLE, FINAL DRIVE,  2.93 RATIO                                                                 
+FR2 	1036	5	1995	1998	BOÎTE-PONT, RAPPORT FINAL DE 2,93                                                                   
+FR9 	1033	5	1997	1998	TRANSAXLE FINAL DRIVE 3.29 RATIO                                                                    
+FR9 	1036	5	1997	1998	BOÎTE-PONT, RAPPORT FINAL DE 3,29                                                                   
+FV1 	1033	5	1989	1996	TRANSAXLE, FINAL DRIVE,  3.72 RATIO                                                                 
+FV1 	1036	5	1989	1996	BOÎTE-PONT, RAPPORT FINAL DE 3,72                                                                   
+FV3 	1033	5	1993	1997	TRANSAXLE FINAL DRIVE 3.11                                                                          
+FV3 	1036	5	1993	1997	BOÎTE-PONT, RAPPORT FINAL DE 3,11                                                                   
+FV4 	1033	5	1994	1998	TRANSAXLE, FINAL DRIVE,  3.71 RATIO                                                                 
+FV4 	1036	5	1994	1998	BOÎTE-PONT, RAPPORT FINAL DE 3,71                                                                   
+FW1 	1033	7	1995	1999	RIDE AND HANDLING, MANUAL ELECTRONIC CONTROLLED                                                     
+FW1 	1036	7	1995	1999	TENUE DE ROUTE À COMMANDES ÉLECTRONIQUE ET MANUELLE                                                 
+FW2 	1033	5	1982	1998	TRANSAXLE, FINAL DRIVE,  3.06 RATIO                                                                 
+FW2 	1036	5	1982	1998	BOÎTE-PONT, RAPPORT FINAL DE 3,06                                                                   
+FW4 	1033	5	1982	1985	AXLE, FRONT, 3.36 RATIO                                                                             
+FW4 	1036	5	1982	1985	PONT AVANT, RAPPORT DE 3,36                                                                         
+FW5 	1033	5	1982	1994	AXLE, FRONT, 4.10 RATIO                                                                             
+FW5 	1036	5	1982	1994	PONT AVANT, RAPPORT DE 4,10                                                                         
+FW6 	1033	5	1996	1999	TRANSAXLE, FINAL DRIVE, 3.42 RATIO                                                                  
+FW6 	1036	5	1996	1999	BOÎTE-PONT, RAPPORT FINAL DE 3,42                                                                   
+FW7 	1033	5	1982	1996	TRANSAXLE, FINAL DRIVE,  3.83 RATIO                                                                 
+FW7 	1036	5	1982	1996	BOÎTE-PONT, RAPPORT FINAL DE 3,83                                                                   
+FW9 	1033	5	1982	1997	TRANSAXLE, FINAL DRIVE,  3.43 RATIO                                                                 
+FW9 	1036	5	1982	1997	BOÎTE-PONT, RAPPORT FINAL DE 3,43                                                                   
+FX4 	1033	5	1985	1991	TRANSAXLE, FINAL DRIVE,  3.35 RATIO                                                                 
+FX4 	1036	5	1985	1991	BOÎTE-PONT, RAPPORT FINAL DE 3,35                                                                   
+FX8 	1033	5	1986	1996	TRANSAXLE, FINAL DRIVE,  3.61 RATIO                                                                 
+FX8 	1036	5	1986	1996	BOÎTE-PONT, RAPPORT FINAL DE 3,61                                                                   
+G44 	1033	5	1985	1999	AXLE, REAR, 3.07 RATIO                                                                              
+G44 	1036	5	1985	1999	PONT ARRIÈRE, RAPPORT DE 3,07                                                                       
+G80 	1033	5	1980	1999	AXLE, REAR, POSITRACTIOIN, LIMITED SLIP                                                             
+G80 	1036	5	1980	1999	PONT ARRIÈRE À ANTIPATINAGE POSITRACTION                                                            
+G90 	1033	5	1997	1999	AXLE REAR 3.15 RATIO                                                                                
+G90 	1036	5	1997	1999	PONT ARRIÈRE, RAPPORT DE 3,15                                                                       
+G92 	1033	5	1980	1999	AXLE, REAR, PERFORMANCE RATIO (MERCHANDISING OPTION)                                                
+G92 	1036	5	1980	1999	PONT ARRIÈRE RAPPORT DE PERFORMANCE (OPTION DE COMMERCIALISATION)                                   
+GH0 	1033	5	1989	1996	AXLE, REAR 3.54 RATIO                                                                               
+GH0 	1036	5	1989	1996	PONT ARRIÈRE, RAPPORT DE 3,54                                                                       
+GH2 	1033	5	1980	1988	AXLE, REAR, 2.29 RATIO                                                                              
+GH2 	1036	5	1980	1988	PONT ARRIÈRE, RAPPORT DE 2,29                                                                       
+GH3 	1033	5	1986	1989	AXLE, REAR, 2.77 RATIO                                                                              
+GH3 	1036	5	1986	1989	PONT ARRIÈRE, RAPPORT DE 2,77                                                                       
+GK9 	1033	5	1989	1999	AXLE, REAR, 4.63 RATIO                                                                              
+GK9 	1036	5	1989	1999	PONT ARRIÈRE, RAPPORT DE 4,63                                                                       
+GM1 	1033	5	1986	1999	AXLE, REAR, 2.59 RATIO                                                                              
+GM1 	1036	5	1986	1999	PONT ARRIÈRE, RAPPORT DE 2,59                                                                       
+GM3 	1033	5	1985	1999	AXLE, REAR, 3.45 RATIO                                                                              
+GM3 	1036	5	1985	1999	PONT ARRIÈRE, RAPPORT DE 3,45                                                                       
+GM8 	1033	5	1980	1997	AXLE, REAR, 2.56 RATIO                                                                              
+GM8 	1036	5	1980	1997	PONT ARRIÈRE, RAPPORT DE 2,56                                                                       
+GS4 	1033	5	1985	1986	AXLE, REAR, 2.70 RATIO                                                                              
+GS4 	1036	5	1985	1986	PONT ARRIÈRE, RAPPORT DE 2,70                                                                       
+GT4 	1033	5	1980	1999	AXLE, REAR, 3.73 RATIO                                                                              
+GT4 	1036	5	1980	1999	PONT ARRIÈRE, RAPPORT DE 3,73                                                                       
+GT5 	1033	5	1980	1999	AXLE, REAR, 4.10 RATIO                                                                              
+GT5 	1036	5	1980	1999	PONT ARRIÈRE, RAPPORT DE 4,10                                                                       
+GT7 	1033	5	1989	1997	AXLE, REAR, 3.33 RATIO                                                                              
+GT7 	1036	5	1989	1997	PONT ARRIÈRE, RAPPORT DE 3,33                                                                       
+GU1 	1033	5	1980	1988	AXLE, REAR, 2.41 RATIO                                                                              
+GU1 	1036	5	1980	1988	PONT ARRIÈRE, RAPPORT DE 2,41                                                                       
+GU2 	1033	5	1980	1998	AXLE, REAR, 2.73 RATIO                                                                              
+GU2 	1036	5	1980	1998	PONT ARRIÈRE, RAPPORT DE 2,73                                                                       
+GU4 	1033	5	1980	1999	AXLE, REAR, 3.08 RATIO                                                                              
+GU4 	1036	5	1980	1999	PONT ARRIÈRE, RAPPORT DE 3,08                                                                       
+GU5 	1033	5	1980	1998	AXLE, REAR, 3.23 RATIO                                                                              
+GU5 	1036	5	1980	1998	PONT ARRIÈRE, RAPPORT DE 3,23                                                                       
+GU6 	1033	5	1980	1999	AXLE, REAR, 3.42 RATIO                                                                              
+GU6 	1036	5	1980	1999	PONT ARRIÈRE, RAPPORT DE 3,42                                                                       
+GV8 	1033	5	1982	1985	AXLE, REAR, 2.72 RATIO                                                                              
+GV8 	1036	5	1982	1985	PONT ARRIÈRE, RAPPORT DE 2,72                                                                       
+GW6 	1033	5	1985	1989	AXLE, REAR, 3.27 RATIO                                                                              
+GW6 	1033	5	1991	1991	AXLE, REAR, 3.27 RATIO                                                                              
+GW6 	1036	5	1985	1989	PONT ARRIÈRE, RAPPORT DE 3,27                                                                       
+GW6 	1036	5	1991	1991	PONT ARRIÈRE, RAPPORT DE 3,27                                                                       
+GW9 	1033	5	1980	1995	AXLE, REAR, 2.93 RATIO                                                                              
+GW9 	1036	5	1980	1995	PONT ARRIÈRE, RAPPORT DE 2,93                                                                       
+GX3 	1033	5	1988	1998	TRANSAXLE, FINAL DRIVE, 3.33 RATIO                                                                  
+GX3 	1036	5	1988	1998	BOÎTE-PONT, RAPPORT FINAL DE 3,33                                                                   
+GY5 	1033	5	1980	1987	AXLE, FRONT,3.65 RATIO                                                                              
+GY5 	1036	5	1980	1987	PONT AVANT, RAPPORT DE 3,65                                                                         
+H04 	1033	5	1980	1995	AXLE, REAR, 4.11 RATIO                                                                              
+H04 	1036	5	1980	1995	PONT ARRIÈRE, RAPPORT DE 4,11                                                                       
+HC4 	1033	5	1980	1999	AXLE, REAR, 4.56 RATIO                                                                              
+HC4 	1036	5	1980	1999	PONT ARRIÈRE, RAPPORT DE 4,56                                                                       
+HC7 	1033	5	1980	1999	AXLE, REAR, 5.13 RATIO                                                                              
+HC7 	1036	5	1980	1999	PONT ARRIÈRE, RAPPORT DE 5,13                                                                       
+HC8 	1033	5	1980	1987	AXLE, REAR 3.21 RATIO                                                                               
+HC8 	1036	5	1980	1987	PONT ARRIÈRE, RAPPORT DE 3,21                                                                       
+HF7 	1033	5	1980	1994	AXLE, HEAVY DUTY REAR, 4.56 RATIO                                                                   
+HF7 	1036	5	1980	1994	PONT ARRIÈRE ROBUSTE, RAPPORT DE 4,56                                                               
+K20 	1033	7	1988	1988	MODULE, ELECTRONIC CONTROL                                                                          
+K20 	1033	7	1990	1997	MODULE, ELECTRONIC CONTROL                                                                          
+K20 	1036	7	1988	1988	MODULE DE COMMANDE ÉLECTRONIQUE                                                                     
+K20 	1036	7	1990	1997	MODULE DE COMMANDE ÉLECTRONIQUE                                                                     
+K21 	1033	7	1992	1993	MODULE ELECTRONIC CONTROL VARIATION 1                                                               
+K21 	1036	7	1992	1993	MODULE DE COMMANDE ÉLECTRONIQUE, VARIATION 1                                                        
+K29 	1033	7	1995	1995	MODULE, POWERTRAIN CONTROL                                                                          
+K29 	1036	7	1995	1995	MODULE DE COMMANDE DE GROUPE PROPULSEUR                                                             
+K34 	1033	7	1980	1999	CRUISE CONTROL, AUTOMATIC ELECTRONIC                                                                
+K34 	1036	7	1980	1999	RÉGULATEUR AUTOMATIQUE DE VITESSE ÉLECTRONIQUE                                                      
+K60 	1033	7	1984	1999	GENERATOR, 100 AMP                                                                                  
+K60 	1036	7	1984	1999	ALTERNATEUR 100 A                                                                                   
+KA1 	1033	7	1991	1998	HEATER - SEAT                                                                                       
+KA1 	1036	7	1991	1998	CHAUFFAGE DE SIÈGE                                                                                  
+KB2 	1033	7	1986	1987	HEADS, ENGINE CYLINDER (CAST IRON)                                                                  
+KB2 	1036	7	1986	1987	CULASSES DE MOTEUR (FONTE)                                                                          
+KC4 	1033	7	1993	1999	COOLING SYSTEM, ENGINE OIL                                                                          
+KC4 	1036	7	1993	1999	CIRCUIT DE REFROIDISSEMENT D’HUILE MOTEUR                                                           
+KL5 	1033	7	1991	1997	NATURAL GAS CONVERSION                                                                              
+KL5 	1036	7	1991	1997	CONVERSION POUR GAZ NATUREL                                                                         
+KXB 	1033	7	1994	1999	GENERATOR, DUAL, 100 AMP                                                                            
+KXB 	1036	7	1994	1999	ALTERNATEUR DOUBLE 100 A                                                                            
+KYR 	1033	7	1980	1998	GOVERNOR, VEHICLE SPEED 65 MPH                                                                      
+KYR 	1036	7	1980	1998	LIMITEUR DE RÉGIME AVEC CAPTEUR DE VITESSE 65 MI/H                                                  
+L01 	1033	1	1989	1999	1.6L GAS 4 CYL (1.6-6) OHC                                                                          
+L01 	1036	1	1989	1999	1,6 L, 4 CYL., À ESSENCE, (1.6-6) ACT,                                                              
+L03 	1033	1	1985	1997	5.0L GAS 8 CYL TBI V8                                                                               
+L03 	1036	1	1985	1997	5 L, 8 CYL., À ESSENCE, INJECTION MONOPOINT, V8                                                     
+L05 	1033	1	1985	1999	5.7L GAS 8 CYL  (5.7K) V8 TBI                                                                       
+L05 	1036	1	1985	1999	5,7 L, 8 CYL., À ESSENCE, V8 (5.7K), INJECTION MONOPOINT                                            
+L14 	1033	1	1994	1997	7.0L, NATURAL GAS 8 CYL TBI                                                                         
+L14 	1036	1	1994	1997	7 L, 8 CYL., GAZ NATUREL, INJECTION MONOPOINT                                                       
+L17 	1033	1	1980	1987	1.6L GAS 4 CYL (1.6C) 2BBL L4                                                                       
+L17 	1036	1	1980	1987	1,6 L, 4 CYL., À ESSENCE, DOUBLE CORPS, L4 (1.6C)                                                   
+L18 	1033	1	1980	1980	1.6L GAS 4 CYL L4 HIGH OUTPUT                                                                       
+L18 	1033	1	1981	2000	8.1L GAS 8 CYL MFI                                                                                  
+L18 	1036	1	1980	1980	1,6 L, 4 CYL., À ESSENCE, L4, GRAND RENDEMENT                                                       
+L18 	1036	1	1981	2000	8,1 L, 8 CYL., À ESSENCE, IMP                                                                       
+L19 	1033	1	1985	1999	7.4L GAS 8 CYL TBI V8                                                                               
+L19 	1036	1	1985	1999	7,4 L, 8 CYL., À ESSENCE, INJECTION MONOPOINT, V8                                                   
+L21 	1033	1	1998	2000	7.4L GAS 8 CYL MFI                                                                                  
+L21 	1036	1	1998	2000	7,4 L, 8 CYL., À ESSENCE, IMP                                                                       
+L24 	1033	1	1995	1999	1.9L GAS, 4 CYL LONGITUDINAL SATURN ONLY                                                            
+L24 	1036	1	1995	1999	1,9 L, 4 CYL., À ESSENCE, LONGITUDINAL, SATURN SEULEMENT                                            
+L25 	1033	1	1980	1995	4.8L GAS 6 CYL 1BBL                                                                                 
+L25 	1036	1	1980	1995	4,8 L, 6 CYL., À ESSENCE, 1 CORPS                                                                   
+L26 	1033	1	1991	1996	4.9L GAS 8 CYL  (4.9B) V8 SFI                                                                       
+L26 	1036	1	1991	1996	4,9 L, 8 CYL., À ESSENCE, (4.9B) V8, ISC                                                            
+L27 	1033	1	1988	1996	3.8L GAS 6 CYL SFI V6                                                                               
+L27 	1036	1	1988	1996	3,8 L, 6 CYL., À ESSENCE, ISC, V6                                                                   
+L29 	1033	1	1996	1999	7.4L GAS 8 CYL MFI                                                                                  
+L29 	1036	1	1996	1999	7,4 L, 8 CYL., À ESSENCE, IMP                                                                       
+L30 	1033	1	1996	1999	5.0L GAS 8 CYL CENTRAL PORT INJECTION                                                               
+L30 	1036	1	1996	1999	5 L, 8 CYL., À ESSENCE, IRC                                                                         
+L31 	1033	1	1996	1999	5.7L GAS 8 CYL CENTRAL PORT INJECTION                                                               
+L31 	1036	1	1996	1999	5,7 L, 8 CYL., À ESSENCE, IRC                                                                       
+L32 	1033	1	1993	1995	3.4L GAS 6 CYL (3.4S) V6 SFI                                                                        
+L32 	1036	1	1993	1995	3,4 L, 6 CYL., À ESSENCE, V6 (3.4S), ISC                                                            
+L34 	1033	1	1980	1980	5.7L GAS 8 CYL (350 CID) (350R) V8                                                                  
+L34 	1033	1	1983	1999	2.0L GAS 4 CYL L4                                                                                   
+L34 	1036	1	1980	1980	5,7 L, 8 CYL., À ESSENCE, V8 (350 po3) (350R)                                                       
+L34 	1036	1	1983	1999	2 L, 4 CYL., À ESSENCE, L4                                                                          
+L35 	1033	1	1987	1999	4.3L GAS 6 CYL CPI,  V6 90 DEG                                                                      
+L35 	1036	1	1987	1999	4,3 L, 6 CYL., À ESSENCE, CPI, V6 90 DEGRÉS                                                         
+L36 	1033	1	1995	2000	3.8L GAS 6 CYL MFI V6                                                                               
+L36 	1036	1	1995	2000	3,8 L, 6 CYL., À ESSENCE, IMP, V6                                                                   
+L37 	1033	1	1980	1981	4.9L GAS 8 CYL (301 CID) (301w) V8                                                                  
+L37 	1033	1	1993	2000	4.6L GAS 8 CYL V8 OHC                                                                               
+L37 	1036	1	1980	1981	4,9 L, 8 CYL., À ESSENCE, V8 (301 po3) (301w)                                                       
+L37 	1036	1	1993	2000	4,6 L, 8 CYL., À ESSENCE, V8, ACT                                                                   
+L38 	1033	1	1987	1994	2.5L GAS 4 CYL TBI HO                                                                               
+L38 	1036	1	1987	1994	2,5 L, 4 CYL., À ESSENCE, INJECTION MONOPOINT,GRAND RENDEMENT                                       
+L39 	1033	1	1980	1982	4.4L GAS 8 CYL (267 CID) V8                                                                         
+L39 	1036	1	1980	1982	4,4 L, 8 CYL., À ESSENCE, V8 (267 po3)                                                              
+L3I 	1033	1	1997	2000	5.7L BI-FUEL V8                                                                                     
+L3I 	1036	1	1997	2000	5,7 L, BI-FUEL V8                                                                                   
+L40 	1033	1	1992	1996	2.3L GAS 4 CYL  (2.3-3) MFI SOHC                                                                    
+L40 	1036	1	1992	1996	2,3 L, 4 CYL., À ESSENCE, (2.3-3) IMP, SACT                                                         
+L43 	1033	1	1980	1990	7.0L GAS 8 CYL (427 CID) W/4BBL CARB V8                                                             
+L43 	1036	1	1980	1990	7 L, 8 CYL., À ESSENCE, V8 (427 po3), CARBURATEUR QUADRUPLE CORPS                                   
+L44 	1033	1	1985	1988	2.8L GAS 6 CYL MFI V6 HO                                                                            
+L44 	1036	1	1985	1988	2,8 L, 6 CYL., À ESSENCE, IMP, V6, GRAND RENDEMENT                                                  
+L46 	1033	1	1982	1982	1.8L GAS 4 CYL LONGITUDINAL                                                                         
+L46 	1033	1	1998	2000	3.0L 60° V6                                                                                         
+L46 	1036	1	1982	1982	1,8 L, 4 CYL., À ESSENCE, LONGITUDINAL                                                              
+L46 	1036	1	1998	2000	3 L, V6 60 DEGRÉS                                                                                   
+L47 	1033	1	1994	1999	4.0L GAS 8 CYL SFI OHC                                                                              
+L47 	1036	1	1994	1999	4 L, 8 CYL., À ESSENCE, ISC, ACT                                                                    
+L48 	1033	1	1980	1980	5.7L GAS 8 CYL (350 CID) V8                                                                         
+L48 	1036	1	1980	1980	5,7 L, 8 CYL., À ESSENCE, V8 (350 po3)                                                              
+L49 	1033	1	1980	1980	5.7L 8 CYL (350 CID) V8                                                                             
+L49 	1033	1	1992	1995	6.5L  DIESEL 8 CYL                                                                                  
+L49 	1036	1	1980	1980	5,7 L, 8 CYL., V8 (350 po3)                                                                         
+L49 	1036	1	1992	1995	6,5 L, 8 CYL., DIESEL,                                                                              
+L54 	1033	1	1986	1986	4.3L DIESEL 6 CYL (4.3-8)  V6                                                                       
+L54 	1036	1	1986	1986	4,3 L, 6 CYL., DIESEL, V6 (4.3-8)                                                                   
+L56 	1033	1	1992	1999	6.5L DIESEL 8 CYL (6.5S) TURBO                                                                      
+L56 	1036	1	1992	1999	6,5 L, 8 CYL., DIESEL, (6.5S) TURBO                                                                 
+L57 	1033	1	1991	1999	6.5L DIESEL 8 CYL HIGH OUTPUT                                                                       
+L57 	1036	1	1991	1999	6,5 L, 8 CYL., DIESEL, GRAND RENDEMENT                                                              
+L61 	1033	1	1980	1984	6.0L GAS 8 CYL (368 CID) V8                                                                         
+L61 	1033	1	1998	2000	2.2L GAS 4 CYL                                                                                      
+L61 	1036	1	1980	1984	6 L, 8 CYL., À ESSENCE, V8 (368 po3)                                                                
+L61 	1036	1	1998	2000	2,2 L, 4 CYL., À ESSENCE                                                                            
+L62 	1033	1	1980	1984	6.0L GAS 8 CYL (368 CID) V8                                                                         
+L62 	1036	1	1980	1984	6 L, 8 CYL., À ESSENCE, V8 (368 po3)                                                                
+L64 	1033	1	1993	1993	3.1L FLEXIBLE FUEL  6 CYL (GAS/ALC) MFI V6                                                          
+L64 	1036	1	1993	1993	3,1 L, 6 CYL., CARBURANT MIXTE (GAZ/ALC), IMP, V6                                                   
+L65 	1033	1	1985	1999	6.5L DIESEL TURBO HO                                                                                
+L65 	1036	1	1985	1999	6,5 L, DIESEL TURBO, GRAND RENDEMENT                                                                
+L67 	1033	1	1991	1999	3.8L GAS 6 CYL (3.8-1) SFI,  V6 SUPERCHARGED                                                        
+L67 	1036	1	1991	1999	3,8 L, 6 CYL., À ESSENCE, (3.8-1) ISC,  V6, SURALIMENTÉ                                             
+L68 	1033	1	1985	1991	2.5L GAS 4 CYL TBI SHORTER LENGTH                                                                   
+L68 	1036	1	1985	1991	2,5 L, 4 CYL., À ESSENCE, INJECTION MONOPOINT, RACCOURCI                                            
+L69 	1033	1	1983	1988	5.0L GAS 8 CYL 4BBL HO                                                                              
+L69 	1036	1	1983	1988	5 L, 8 CYL., À ESSENCE, QUADRUPLE CORPS, GRAND RENDEMENT                                            
+L72 	1033	1	1992	1998	1.3L GAS 4 CYL                                                                                      
+L72 	1036	1	1992	1998	1,3 L, 4 CYL., À ESSENCE                                                                            
+L73 	1033	1	1988	1999	1.6L GAS 4 CYL TBI                                                                                  
+L73 	1036	1	1988	1999	1,6 L, 4 CYL., À ESSENCE, INJECTION MONOPOINT                                                       
+L77 	1033	1	1980	1981	5.7L GAS 8 CYL (350 CID) (350X-B) V8                                                                
+L77 	1036	1	1980	1981	5,7 L, 8 CYL., À ESSENCE, V8 (350 po3) (350X-B)                                                     
+L81 	1033	1	1981	1981	5.7L GAS 8 CYL 4 BBL V8                                                                             
+L81 	1033	1	1997	2000	3.0L GAS 6 CYL MFI V6                                                                               
+L81 	1036	1	1981	1981	5,7 L, 8 CYL., À ESSENCE, V8, QUADRUPLE CORPS                                                       
+L81 	1036	1	1997	2000	3 L, 6 CYL., À ESSENCE, IMP, V6                                                                     
+L82 	1033	1	1980	1980	5.7L GAS 8 CYL (350) V8 (SPECIAL HI-PERFORMANCE)                                                    
+L82 	1033	1	1993	1999	3.1L GAS 6 CYL SFI  V6 HO                                                                           
+L82 	1036	1	1980	1980	5,7 L, 8 CYL., À ESSENCE, V8 (350), (SPÉCIAL HAUTE PERFORMANCE)                                     
+L82 	1036	1	1993	1999	3,1 L, 6 CYL., À ESSENCE, ISC,  V6, GRAND RENDEMENT                                                 
+L83 	1033	1	1982	1984	5.7L GAS 8 CYL  V8                                                                                  
+L83 	1036	1	1982	1984	5,7 L, 8 CYL., À ESSENCE, V8                                                                        
+L86 	1033	1	1980	1990	6.0L GAS 8 CYL 4BBL                                                                                 
+L86 	1036	1	1980	1990	6 L, 8 CYL., À ESSENCE, QUADRUPLE CORPS                                                             
+L98 	1033	1	1982	1992	5.7L GAS 8 CYL  MFI                                                                                 
+L98 	1036	1	1982	1992	5,7 L, 8 CYL., À ESSENCE, IMP                                                                       
+L99 	1033	1	1994	1997	4.3L GAS 8 CYL MFI                                                                                  
+L99 	1036	1	1994	1997	4,3 L, 8 CYL., À ESSENCE, IMP                                                                       
+LA1 	1033	1	1996	2000	3.4L GAS 6 CYL MFI HO                                                                               
+LA1 	1036	1	1996	2000	3,4 L, 6 CYL., À ESSENCE, IMP, GRAND RENDEMENT                                                      
+LA5 	1033	1	1984	1986	1.8L GAS 4 CYL MFI OHC TURBO                                                                        
+LA5 	1036	1	1984	1986	1,8 L, 4 CYL., À ESSENCE, IMP, ACT, TURBO                                                           
+LA7 	1033	1	1985	1986	1.5L DIESEL 4 CYL ISUZU                                                                             
+LA7 	1036	1	1985	1986	1,5 L, 4 CYL., DIESEL, ISUZU                                                                        
+LA9 	1033	1	1995	1997	2.2L GAS 4 CYL MFI DOHC                                                                             
+LA9 	1036	1	1995	1997	2,2 L, 4 CYL., À ESSENCE, IMP, DACT                                                                 
+LB1 	1033	1	1985	1992	4.3L GAS 6 CYL 4BBL V6 90 DEG                                                                       
+LB1 	1036	1	1985	1992	4,3 L, 6 CYL., À ESSENCE, QUADRUPLE CORPS, V6 90 DEGRÉS                                             
+LB4 	1033	1	1982	1997	4.3L GAS (4.3Z) V6                                                                                  
+LB4 	1036	1	1982	1997	4,3 L, À ESSENCE, V6 (4.3Z)                                                                         
+LB6 	1033	1	1985	1989	2.8L GAS 6 CYL MFI                                                                                  
+LB6 	1036	1	1985	1989	2,8 L, 6 CYL., À ESSENCE, IMP                                                                       
+LB8 	1033	1	1985	1989	2.8L GAS 6 CYL MFI V6 LONGITUDINAL                                                                  
+LB8 	1036	1	1985	1989	2,8 L, 6 CYL., À ESSENCE, IMP, V6, LONGITUDINAL                                                     
+LB9 	1033	1	1982	1992	5.0L GAS 8 CYL MFI HO                                                                               
+LB9 	1036	1	1982	1992	5 L, 8 CYL., À ESSENCE, IMP, GRAND RENDEMENT                                                        
+LC0 	1033	1	1987	1988	1.5L GAS 4 CYL MFI TURBO                                                                            
+LC0 	1033	1	1991	1999	1.4L GAS 4 CYL TBI                                                                                  
+LC0 	1036	1	1987	1988	1,5 L, 4 CYL., À ESSENCE, IMP, TURBO                                                                
+LC0 	1036	1	1991	1999	1,4 L, 4 CYL., À ESSENCE, INJECTION MONOPOINT                                                       
+LC1 	1033	1	1982	1984	2.8L GAS 6 CYL 2BBL V6 LONGITUDINAL                                                                 
+LC1 	1036	1	1982	1984	2,8 L, 6 CYL., À ESSENCE, DOUBLE CORPS, V6, LONGITUDINAL                                            
+LC2 	1033	1	1986	1987	3.8L GAS 6 CYL V6 TURBO SFI                                                                         
+LC2 	1033	1	1989	1989	3.8L GAS 6 CYL (3.8-7) V6 TURBO SFI                                                                 
+LC2 	1036	1	1986	1987	3,8 L, 6 CYL., À ESSENCE, V6, TURBO, ISC                                                            
+LC2 	1036	1	1989	1989	3,8 L, 6 CYL., À ESSENCE, (3.8-7) V6, TURBO, ISC                                                    
+LC3 	1033	1	1980	1984	3.8L GAS 6 CYL 2BBL V6 90 DEG                                                                       
+LC3 	1036	1	1980	1984	3,8 L, 6 CYL., À ESSENCE, DOUBLE CORPS, V6 90 DEGRÉS                                                
+LC4 	1033	1	1980	1985	4.1L GAS 6 CYL  V6                                                                                  
+LC4 	1036	1	1980	1985	4,1 L, 6 CYL., À ESSENCE, V6                                                                        
+LC5 	1033	1	1985	1989	1.5L GAS 4 CYL 2BBL                                                                                 
+LC5 	1036	1	1985	1989	1,5 L, 4 CYL., À ESSENCE, DOUBLE CORPS                                                              
+LC7 	1033	1	1987	1988	4.1L GAS 8 CYL DFI                                                                                  
+LC7 	1036	1	1987	1988	4,1 L, 8 CYL., À ESSENCE, DFI                                                                       
+LC8 	1033	1	1980	1983	3.8L GAS 6 CYL (231 CID) V6                                                                         
+LC8 	1036	1	1980	1983	3,8 L, 6 CYL., À ESSENCE, V6 (231 po3)                                                              
+LC9 	1033	1	1985	1988	1.6L GAS 4 CYL 2BBL TOYOTA                                                                          
+LC9 	1036	1	1985	1988	1,6 L, 4 CYL., À ESSENCE, DOUBLE CORPS, TOYOTA                                                      
+LD2 	1033	1	1985	1996	2.3L GAS 4 CYL  (2.3D) DOHC                                                                         
+LD2 	1036	1	1985	1996	2,3 L, 4 CYL., À ESSENCE, (2.3D) DACT                                                               
+LD4 	1033	1	1987	1995	2.3L GAS 4 CYL MFI DOHC                                                                             
+LD4 	1036	1	1987	1995	2,3 L, 4 CYL., À ESSENCE, IMP, DACT                                                                 
+LD5 	1033	1	1980	1987	3.8L GAS 6 CYL 2BBL V6                                                                              
+LD5 	1036	1	1980	1987	3,8 L, 6 CYL., À ESSENCE, DOUBLE CORPS, V6                                                          
+LD6 	1033	1	1995	1997	2.2L GAS 4 CYL MFI OHC                                                                              
+LD6 	1036	1	1995	1997	2,2 L, 4 CYL., À ESSENCE, IMP, ACT                                                                  
+LD8 	1033	1	1993	2000	4.6L GAS 8 CYL V8 OHC                                                                               
+LD8 	1036	1	1993	2000	4,6 L, 8 CYL., À ESSENCE, V8, ACT                                                                   
+LD9 	1033	1	1996	1999	2.4L GAS 4 CYL MFI, DOHC                                                                            
+LD9 	1036	1	1996	1999	2,4 L, 4 CYL., À ESSENCE, IMP, DACT                                                                 
+LE2 	1033	1	1980	1986	2.8L GAS 6 CYL 2BBL V6 TRANSVERSE                                                                   
+LE2 	1036	1	1980	1986	2,8 L, 6 CYL., À ESSENCE, DOUBLE CORPS, V6,TRANSVERSAL                                              
+LE3 	1033	1	1980	1984	4.1L GAS 6 CYL 2BBL VARAJET STANDARD                                                                
+LE3 	1036	1	1980	1984	4,1 L, 6 CYL., À ESSENCE, DOUBLE CORPS, VARAJET STANDARD                                            
+LE4 	1033	1	1980	1980	6.6L GAS 8 CYL (400 CID) (400X) V8                                                                  
+LE4 	1033	1	1992	1994	2.0L GAS  4 CYL (2.0H)                                                                              
+LE4 	1036	1	1980	1980	6,6 L, 8 CYL., À ESSENCE, V8 (400 po3) (400X)                                                       
+LE4 	1036	1	1992	1994	2 L, 4 CYL., À ESSENCE, (2.0H)                                                                      
+LE7 	1033	1	1995	1997	2.2L DIESEL 4 CYL                                                                                   
+LE7 	1036	1	1995	1997	2,2 L, 4 CYL., DIESEL,                                                                              
+LE8 	1033	1	1980	1991	7.4L GAS 8 CYL 4BBL HD                                                                              
+LE8 	1036	1	1980	1991	7,4 L, 8 CYL., À ESSENCE, QUADRUPLE CORPS, HD                                                       
+LE9 	1033	1	1981	1990	5.0L GAS 8 CYL( 305 CID)  4 BBL V8                                                                  
+LE9 	1036	1	1981	1990	5 L, 8 CYL., À ESSENCE, V8 (305 po3), QUADRUPLE CORPS                                               
+LF3 	1033	1	1981	1986	5.0L GAS 8 CYL (305) TRUCK V8                                                                       
+LF3 	1036	1	1981	1986	5 L, 8 CYL., À ESSENCE, V8 – CAMION (305)                                                           
+LF4 	1033	1	1980	1980	6.6L GAS 8 CYL (400 CID) (400R) V8                                                                  
+LF4 	1036	1	1980	1980	6,6 L, 8 CYL., À ESSENCE, V8 (400 po3)(400R)                                                        
+LF5 	1033	1	1980	1991	5.7L GAS 8 CYL 2BBL HD                                                                              
+LF5 	1036	1	1980	1991	5,7 L, 8 CYL., À ESSENCE, DOUBLE CORPS, HD                                                          
+LF6 	1033	1	1996	1999	4.3L GAS 6 CYL CPI 90 DEG                                                                           
+LF6 	1036	1	1996	1999	4,3 L, 6 CYL., À ESSENCE, CPI, 90 DEGRÉS                                                            
+LF9 	1033	1	1980	1985	5.7L DIESEL 8 CYL                                                                                   
+LF9 	1036	1	1980	1985	5,7 L, 8 CYL., DIESEL                                                                               
+LG0 	1033	1	1985	1995	2.3L GAS 4 CYL  (2.3A) HO                                                                           
+LG0 	1036	1	1985	1995	2,3 L, 4 CYL., À ESSENCE, (2.3A) GRAND RENDEMENT                                                    
+LG2 	1033	1	1986	1987	3.8L GAS 6 CYL SFI V6                                                                               
+LG2 	1036	1	1986	1987	3,8 L, 6 CYL., À ESSENCE, ISC, V6                                                                   
+LG3 	1033	1	1986	1988	3.8L GAS 6 CYL SFI V6 HO                                                                            
+LG3 	1036	1	1986	1988	3,8 L, 6 CYL., À ESSENCE, ISC, V6, GRAND RENDEMENT                                                  
+LG4 	1033	1	1980	1988	5.0L GAS 8 CYL 4BBL                                                                                 
+LG4 	1033	1	1997	2000	7.8L DI Turbo Diesel 6 cyl                                                                          
+LG4 	1036	1	1980	1988	5 L, 8 CYL., À ESSENCE, QUADRUPLE CORPS                                                             
+LG4 	1036	1	1997	2000	7,8 L, 6 CYL., DIESEL, INJECTION DIRECTE, TURBO                                                     
+LG5 	1033	1	1989	1990	3.1L GAS 6 CYL MFI V6 TURBO                                                                         
+LG5 	1036	1	1989	1990	3,1 L, 6 CYL., À ESSENCE, IMP, V6, TURBO                                                            
+LG6 	1033	1	1987	1996	3.1L (3.1D) V6 TBI                                                                                  
+LG6 	1036	1	1987	1996	3,1 L, (3.1D) V6, INJECTION MONOPOINT                                                               
+LG7 	1033	1	1985	1993	3.3L GAS 6 CYL MFI                                                                                  
+LG7 	1036	1	1985	1993	3,3 L, 6 CYL., À ESSENCE, IMP                                                                       
+LG8 	1033	1	1985	1990	5.0L GAS 8 CYL 4BBL HO                                                                              
+LG8 	1033	1	1999	2001	3.1L GAS 6 CYL SFI                                                                                  
+LG8 	1036	1	1985	1990	5 L, 8 CYL., À ESSENCE, QUADRUPLE CORPS, GRAND RENDEMENT                                            
+LG8 	1036	1	1999	2001	3,1 L, 6 CYL., À ESSENCE, ISC                                                                       
+LG9 	1033	1	1980	1981	5.0L GAS, 305 CID (305g) V8                                                                         
+LG9 	1036	1	1980	1981	5 L, À ESSENCE, V8, 305 po3 (305g)                                                                  
+LH0 	1033	1	1988	1996	3.1L GAS 6 CYL (3.1T) V6                                                                            
+LH0 	1036	1	1988	1996	3,1 L, 6 CYL., À ESSENCE, V6 (3.1T)                                                                 
+LH3 	1033	1	1980	1991	8.2L DIESEL 8 CYL TURBO                                                                             
+LH3 	1036	1	1980	1991	8,2 L, 8 CYL., DIESEL, TURBO                                                                        
+LH4 	1033	1	1980	1991	8.2L DIESEL 8 CYL NATURALLY ASPERATED                                                               
+LH4 	1036	1	1980	1991	8,2 L, 8 CYL., DIESEL, ATMOSPHÉRIQUE                                                                
+LH6 	1033	1	1982	1993	6.2L DIESEL 8 CYL                                                                                   
+LH6 	1036	1	1982	1993	6,2 L, 8 CYL., DIESEL,                                                                              
+LH7 	1033	1	1981	1984	2.8L GAS 6 CYL (2.8Z) V6 (HI OUTPUT)                                                                
+LH7 	1036	1	1981	1984	2,8 L, 6 CYL., À ESSENCE, V6 (2.8Z)(GRAND RENDEMENT)                                                
+LH8 	1033	1	1982	1986	1.8L GAS 4 CYL TBI OHC                                                                              
+LH8 	1036	1	1982	1986	1,8 L, 4 CYL., À ESSENCE, INJECTION MONOPOINT, ACT                                                  
+LH9 	1033	1	1998	2001	4.1L GAS 6 CYL                                                                                      
+LH9 	1036	1	1998	2001	4,1 L, 6 CYL., À ESSENCE                                                                            
+LJ5 	1033	1	1981	1986	1.8L DIESEL 4 CYL                                                                                   
+LJ5 	1036	1	1981	1986	1,8 L, 4 CYL., DIESEL                                                                               
+LK0 	1033	1	1991	1993	1.9L GAS, 4 CYL LONGITUDINAL (SATURN ONLY)                                                          
+LK0 	1036	1	1991	1993	1,9 L, 4 CYL., À ESSENCE, LONGITUDINAL (SATURN SEULEMENT)                                           
+LK9 	1033	1	1982	1985	3.0L GAS 6 CYL 2BBL V6                                                                              
+LK9 	1036	1	1982	1985	3 L, 6 CYL., À ESSENCE, DOUBLE CORPS, V6                                                            
+LL0 	1033	1	1991	1999	1.9L GAS, 4 CYL LONGITUDINAL SATURN ONLY                                                            
+LL0 	1036	1	1991	1999	1,9 L, 4 CYL., À ESSENCE, LONGITUDINAL, SATURN SEULEMENT                                            
+LL1 	1033	1	1983	1984	2.8L GAS 6 CYL  V6                                                                                  
+LL1 	1036	1	1983	1984	2,8 L, 6 CYL., À ESSENCE, V6                                                                        
+LL2 	1033	1	1982	1993	2.8L GAS 6 CYL TBI HO                                                                               
+LL2 	1036	1	1982	1993	2,8 L, 6 CYL., À ESSENCE, INJECTION MONOPOINT, GRAND RENDEMENT                                      
+LL4 	1033	1	1982	1994	6.2L DIESEL 8 CYL HEAVY DUTY                                                                        
+LL4 	1036	1	1982	1994	6,2 L, 8 CYL., DIESEL, GRAND RENDEMENT                                                              
+LL6 	1033	1	1996	1998	2.5L GAS 6 CYL V6 MFI DOHC HO                                                                       
+LL6 	1036	1	1996	1998	2,5 L, 6 CYL., À ESSENCE, V6, IMP, DACT, GRAND RENDEMENT                                            
+LL8 	1033	1	1987	1989	2.0L GAS 4 CYL TBI HO                                                                               
+LL8 	1036	1	1987	1989	2 L, 4 CYL., À ESSENCE, INJECTION MONOPOINT, GRAND RENDEMENT                                        
+LL9 	1033	1	1996	1998	2.2L DIESEL 4 CYL TURBO L4 DOHC DI                                                                  
+LL9 	1036	1	1996	1998	2,2 L, 4 CYL., DIESEL, TURBO L4 DACT, DI                                                            
+LM1 	1033	1	1980	1988	5.7L GAS 8 CYL (350CID) V8                                                                          
+LM1 	1036	1	1980	1988	5,7 L, 8 CYL., À ESSENCE, V8 (350 po3)                                                              
+LM3 	1033	1	1990	1992	2.2L GAS 4 CYL TBI                                                                                  
+LM3 	1036	1	1990	1992	2,2 L, 4 CYL., À ESSENCE, INJECTION MONOPOINT                                                       
+LM7 	1033	1	1989	1999	5.3L GAS 8 CYL MFI                                                                                  
+LM7 	1036	1	1989	1999	5,3 L, 8 CYL., À ESSENCE, IMP                                                                       
+LM9 	1033	1	1983	1985	3.8L GAS 6 CYL SFI V6 TURBO                                                                         
+LM9 	1036	1	1983	1985	3,8 L, 6 CYL., À ESSENCE, ISC, V6, TURBO                                                            
+LN1 	1033	1	1997	2000	Electric Motor                                                                                      
+LN1 	1036	1	1997	2000	Moteur électrique                                                                                   
+LN2 	1033	1	1991	2000	2.2L GAS 4 CYL (2.2-4) MFI                                                                          
+LN2 	1036	1	1991	2000	2,2 L, 4 CYL., À ESSENCE, (2.2-4) IMP                                                               
+LN3 	1033	1	1983	1985	3.8L GAS 6 CYL MFI V6                                                                               
+LN3 	1033	1	1988	1992	3.8L GAS 6 CYL SFI, (3800 SERIES)                                                                   
+LN3 	1036	1	1983	1985	3,8 L, 6 CYL., À ESSENCE, IMP, V6                                                                   
+LN3 	1036	1	1988	1992	3,8 L, 6 CYL., À ESSENCE, ISC (SÉRIE 3800)                                                          
+LN4 	1033	1	1998	2000	7.1L Diesel 6 CYL (Isuzu)                                                                           
+LN4 	1036	1	1998	2000	7,1 L, 6 CYL., DIESEL, (Isuzu)                                                                      
+LN7 	1033	1	1985	1988	3.0L GAS 6 CYL MFI                                                                                  
+LN7 	1033	1	1989	1999	5.3L GAS 8 CYL MFI                                                                                  
+LN7 	1036	1	1985	1988	3 L, 6 CYL., À ESSENCE, IMP                                                                         
+LN7 	1036	1	1989	1999	5,3 L, 8 CYL., À ESSENCE, IMP                                                                       
+LN8 	1033	1	1985	1992	2.5L GAS 4 CYL TBI LONGITUDINAL                                                                     
+LN8 	1036	1	1985	1992	2,5 L, 4 CYL., À ESSENCE, INJECTION MONOPOINT, LONGITUDINAL                                         
+LNZ 	1033	1	1997	2000	2.2L 4 CYL (2.2-4) Bi-Fuel                                                                          
+LNZ 	1036	1	1997	2000	2,2 L, 4 CYL (2.2-4) À DOUBLE INJECTION                                                             
+LP2 	1033	1	1989	1999	1.0L GAS 3 CYL (1.0-6)  L3 TBI                                                                      
+LP2 	1036	1	1989	1999	1 L, 3 CYL., À ESSENCE, L3 (1.0-6), INJECTION MONOPOINT                                             
+LP4 	1033	1	1998	2000	7.4L GAS 8 CYL  MFI                                                                                 
+LP4 	1036	1	1998	2000	7,4 L, 8 CYL., À ESSENCE, IMP                                                                       
+LP9 	1033	1	1984	1985	5.7L GAS 8 CYL 2BBL HD                                                                              
+LP9 	1036	1	1984	1985	5,7 L, 8 CYL., À ESSENCE, DOUBLE CORPS, HD                                                          
+LQ0 	1033	1	1996	1998	2.6L GAS 4 CYL MFI ISUZU                                                                            
+LQ0 	1036	1	1996	1998	2,6 L, 4 CYL., À ESSENCE, IMP, ISUZU                                                                
+LQ1 	1033	1	1991	1999	3.4L GAS 6 CYL (3.4X) SFI OHC V6 HO                                                                 
+LQ1 	1036	1	1991	1999	3,4 L, 6 CYL., À ESSENCE, (3.4X) ISC, ACT, V6,GRAND RENDEMENT                                       
+LQ2 	1033	1	1983	1984	2.0L GAS 4 CYL MFI                                                                                  
+LQ2 	1036	1	1983	1984	2 L, 4 CYL., À ESSENCE, IMP                                                                         
+LQ4 	1033	1	1989	1999	6.0L GAS 8 CYL MFI                                                                                  
+LQ4 	1036	1	1989	1999	6 L, 8 CYL., À ESSENCE, IMP                                                                         
+LQ5 	1033	1	1983	1986	2.0L GAS 4 CYL TBI                                                                                  
+LQ5 	1036	1	1983	1986	2 L, 4 CYL., À ESSENCE, INJECTION MONOPOINT                                                         
+LQ6 	1033	1	1987	1992	4.5L GAS 8 CYL SFI HO                                                                               
+LQ6 	1036	1	1987	1992	4,5 L, 8 CYL., À ESSENCE, ISC, GRAND RENDEMENT                                                      
+LQ7 	1033	1	1983	1985	2.2L DIESEL 4 CYL ISUZU                                                                             
+LQ7 	1036	1	1983	1985	2,2 L, 4 CYL., DIESEL, ISUZU                                                                        
+LQ8 	1033	1	1982	1983	2.5L GAS 4 CYL                                                                                      
+LQ8 	1036	1	1982	1983	2,5 L, 4 CYL., À ESSENCE                                                                            
+LQ9 	1033	1	1982	1986	2.5L GAS 4 CYL TBI LONGITUDINAL                                                                     
+LQ9 	1036	1	1982	1986	2,5 L, 4 CYL., À ESSENCE, INJECTION MONOPOINT,LONGITUDINAL                                          
+LQC 	1033	1	1980	1990	DIESEL CATERPILLAR 3208T                                                                            
+LQC 	1036	1	1980	1990	DIESEL, CATERPILLAR 3208T                                                                           
+LQM 	1033	2	1997	1998	POWER OPTION GMPT V8, 6.5L, 175 GROSS HP @ 2800 RPM                                                 
+LQM 	1036	2	1997	1998	OPTION PUISSANCE GMPT, V8, 6,5 L, 175 HP À 2 800 TR/MIN                                             
+LQN 	1033	2	1997	1998	POWER OPTION GMPT V8, 6.5L, 190 GROSS HP @ 2800 RPM                                                 
+LQN 	1036	2	1997	1998	OPTION PUISSANCE GMPT, V8, 6,5 L, 190 HP À 2 800 TR/MIN                                             
+LQS 	1033	1	1988	1991	3.4L DIESEL 6 CYL ONAN L634T-A                                                                      
+LQS 	1036	1	1988	1991	3,4 L, 6 CYL., DIESEL, ONAN L634T-A                                                                 
+LR0 	1033	1	1990	1999	7.0L GAS  8 CYL TBI                                                                                 
+LR0 	1036	1	1990	1999	7 L, 8 CYL., À ESSENCE, INJECTION MONOPOINT                                                         
+LR1 	1033	1	1982	1985	1.95L GAS 4 CYL 2BBL                                                                                
+LR1 	1036	1	1982	1985	1.95 L, 4 CYL., À ESSENCE, DOUBLE CORPS,                                                            
+LR2 	1033	1	1982	1990	2.8L GAS 6 CYL 2BBL V6 60 DEG TRUCK                                                                 
+LR2 	1036	1	1982	1990	2,8 L, 6 CYL., À ESSENCE, DOUBLE CORPS, V6 60 DEGRÉS - CAMION                                       
+LR4 	1033	1	1999	2000	4.8L GAS V6 SFI                                                                                     
+LR4 	1036	1	1999	2000	4,8 L, À ESSENCE, V6, ISC                                                                           
+LR6 	1033	1	1988	1989	4.5L GAS 8 CYL 2TBI                                                                                 
+LR6 	1036	1	1988	1989	4,5 L, 8 CYL., À ESSENCE, INJECTION MONOPOINT,                                                      
+LR8 	1033	1	1982	1992	2.5L GAS 4 CYL TBI                                                                                  
+LR8 	1036	1	1982	1992	2,5 L, 4 CYL., À ESSENCE, INJECTION MONOPOINT,                                                      
+LR9 	1033	1	1982	1984	2.0L GAS 4 CYL 2BBL                                                                                 
+LR9 	1036	1	1982	1984	2 L, 4 CYL., À ESSENCE, DOUBLE CORPS                                                                
+LS0 	1033	1	1988	1999	6.0L GAS  8 CYL TBI                                                                                 
+LS0 	1036	1	1988	1999	6 L, 8 CYL., À ESSENCE, INJECTION MONOPOINT,                                                        
+LS1 	1033	1	1997	1999	5.7L GAS 8 CYL MFI V8                                                                               
+LS1 	1036	1	1997	1999	5,7 L, 8 CYL., À ESSENCE, IMP, V8                                                                   
+LS3 	1033	1	1987	1993	1.0L GAS 3 CYL MFI OHC TURBO SUZUKI                                                                 
+LS3 	1036	1	1987	1993	1 L, 3 CYL., À ESSENCE, IMP, ACT, TURBO, SUZUKI                                                     
+LS5 	1033	1	1989	1995	1.6L GAS 4 CYL (1.6U) L4                                                                            
+LS5 	1036	1	1989	1995	1,6 L, 4 CYL., À ESSENCE, (1.6U) L4                                                                 
+LS6 	1033	1	1990	1990	5.7L GAS  8 CYL TBI                                                                                 
+LS6 	1036	1	1990	1990	5,7 L, 8 CYL., À ESSENCE, INJECTION MONOPOINT                                                       
+LS9 	1033	1	1980	1986	5.7L GAS 8 CYL 4BBL                                                                                 
+LS9 	1036	1	1980	1986	5,7 L, 8 CYL., À ESSENCE, QUADRUPLE CORPS                                                           
+LSA 	1033	1	1985	1989	4.3L DRESS KIT UPS RETROFIT                                                                         
+LSA 	1036	1	1985	1989	4,3 L, JEU D’ÉQUIPEMENT DE MODIFICATION UPS                                                         
+LST 	1033	1	1987	1994	3.9L DIESEL 4 CYL CUMMINS 4BT                                                                       
+LST 	1036	1	1987	1994	3,9 L, 4 CYL., DIESEL, CUMMINS, 4BT                                                                 
+LT1 	1033	1	1992	1998	5.7L GAS 8 CYL (5.7P) MFI HO                                                                        
+LT1 	1036	1	1992	1998	5,7 L, 8 CYL., À ESSENCE, (5.7P) IMP, GRAND RENDEMENT                                               
+LT2 	1033	1	1987	1992	2.0L GAS 4 CYL TBI OHC                                                                              
+LT2 	1036	1	1987	1992	2 L, 4 CYL., À ESSENCE, INJECTION MONOPOINT, ACT                                                    
+LT3 	1033	1	1987	1990	2.0L GAS 4 CYL MFI OHC TURBO                                                                        
+LT3 	1036	1	1987	1990	2 L, 4 CYL., À ESSENCE, IMP, ACT, TURBO                                                             
+LT4 	1033	1	1996	1996	5.7L GAS 8 CYL MFI, HIGH OUTPUT                                                                     
+LT4 	1036	1	1996	1996	5,7 L, 8 CYL., À ESSENCE, IMP,, GRAND RENDEMENT                                                     
+LT5 	1033	1	1980	1981	ENGINE PERFORMANCE PACKAGE (ALT) HIGH ALTITUDE                                                      
+LT5 	1033	1	1989	1995	5.7L GAS 8 CYL (5.7J) SFI V8                                                                        
+LT5 	1036	1	1980	1981	GROUPE PERFORMANCE MOTEUR (ALT) À HAUTE ALTITUDE                                                    
+LT5 	1036	1	1989	1995	5,7 L, 8 CYL., À ESSENCE, (5.7J) ISC, V8                                                            
+LT6 	1033	1	1982	1984	4.3L DIESEL 6 CYL V6 LONGITUDINAL                                                                   
+LT6 	1036	1	1982	1984	4,3 L, 6 CYL., DIESEL, V6, LONGITUDINAL                                                             
+LT7 	1033	1	1982	1985	4.3L DIESEL 6 CYL V6 TRANSVERSE                                                                     
+LT7 	1036	1	1982	1985	4,3 L, 6 CYL., DIESEL, V6, TRANSVERSAL                                                              
+LT8 	1033	1	1982	1987	4.1L GAS 8 CYL 2TBI                                                                                 
+LT8 	1036	1	1982	1987	4,1 L, 8 CYL., À ESSENCE, INJECTION MONOPOINT                                                       
+LT9 	1033	1	1980	1994	5.7L GAS 8 CYL (350CID) (350M) V8                                                                   
+LT9 	1036	1	1980	1994	5,7 L, 8 CYL., À ESSENCE, V8 (350 po3) (350M)                                                       
+LU0 	1033	1	1993	1995	1.6L GAS  4 CYL MFI OHC                                                                             
+LU0 	1036	1	1993	1995	1,6 L, 4 CYL., À ESSENCE, IMP, ACT                                                                  
+LU2 	1033	1	1985	1995	4.3L GAS 6 CYL TBI V6 90 DEG HO                                                                     
+LU2 	1036	1	1985	1995	4,3 L, 6 CYL., À ESSENCE, INJECTION MONOPOINT, V6 90 DEGRÉS, GRAND RENDEMENT                        
+LU5 	1033	1	1982	1983	5.0L GAS 8 CYL  V8                                                                                  
+LU5 	1036	1	1982	1983	5 L, 8 CYL., À ESSENCE, V8                                                                          
+LU8 	1033	1	1980	1981	4.9L GAS 8 CYL V8                                                                                   
+LU8 	1036	1	1980	1981	4,9 L, 8 CYL., À ESSENCE, V8                                                                        
+LV2 	1033	1	1980	1991	5.0L GAS 8 CYL 4BBL                                                                                 
+LV2 	1036	1	1980	1991	5 L, 8 CYL., À ESSENCE, QUADRUPLE CORPS                                                             
+LV4 	1033	1	1991	1991	1.6L GAS 4 CYL OHC TURBO PREMIUM FUEL                                                               
+LV4 	1036	1	1991	1991	1,6 L, 4 CYL., À ESSENCE, ACT, TURBO, SUPERCARBURANT                                                
+LV6 	1033	1	1990	1999	1.8L GAS 4 CYL (1.8-8) MFI                                                                          
+LV6 	1036	1	1990	1999	1,8 L, 4 CYL., À ESSENCE, (1.8-8) IMP                                                               
+LV8 	1033	1	1980	1982	4.3L GAS 8 CYL  (260 CID) V8                                                                        
+LV8 	1036	1	1980	1982	4,3 L, 8 CYL., À ESSENCE, V8 (260 po3)                                                              
+LVA 	1033	7	1989	1998	GOVERNOR, ROAD SPEED 60 MPH                                                                         
+LVA 	1036	7	1989	1998	LIMITEUR DE RÉGIME, VITESSE DE CROISIÈRE 60 MI/H                                                    
+LW0 	1033	1	1988	1993	1.6L GAS 4 CYL MFI OHC HO                                                                           
+LW0 	1036	1	1988	1993	1,6 L, 4 CYL., À ESSENCE, IMP, ACT, GRAND RENDEMENT                                                 
+LW2 	1033	1	1990	1990	4.5L GAS 8 CYL MFI                                                                                  
+LW2 	1036	1	1990	1990	4,5 L, 8 CYL., À ESSENCE, IMP                                                                       
+LW9 	1033	1	1980	1983	2.5L GAS 4 CYL  LONGITUDINAL                                                                        
+LW9 	1036	1	1980	1983	2,5 L, 4 CYL., À ESSENCE, LONGITUDINAL                                                              
+LX0 	1033	1	1990	1999	6.6L DIESEL 6 CYL L6 TURBO                                                                          
+LX0 	1036	1	1990	1999	6,6 L, 6 CYL., DIESEL, L6, TURBO                                                                    
+LX5 	1033	1	1998	2000	3.5 L  V6                                                                                           
+LX5 	1036	1	1998	2000	3,5 L, V6                                                                                           
+LX8 	1033	1	1980	1980	2.5L GAS 4 CYL (151 CID) LONGITUDINAL                                                               
+LX8 	1036	1	1980	1980	2,5 L, 4 CYL., À ESSENCE, (151 po3) LONGITUDINAL                                                    
+LY8 	1033	1	1998	2000	1.3L GAS  4 CYL  L4                                                                                 
+LY8 	1036	1	1998	2000	1,3 L, 4 CYL., À ESSENCE, L4                                                                        
+LY9 	1033	1	1985	1988	1.0L GAS 3 CYL 2BBL OHC SUZUKI                                                                      
+LY9 	1036	1	1985	1988	1 L, 3 CYL., À ESSENCE, DOUBLE CORPS, ACT, SUZUKI                                                   
+M08 	1033	3	1982	1984	MAN 4 SPD BORG WARNER 77MM 3.50                                                                     
+M08 	1036	3	1982	1984	BOÎTE MAN. 4 VITESSES, BORG WARNER, 77 MM, 3,50                                                     
+M10 	1033	3	1990	1994	AUTO 4 SPD ISUZU ELECTRONIC CONV                                                                    
+M10 	1036	3	1990	1994	BOÎTE AUTOM. 4 VITESSES, ISUZU, CONVERTISSEUR ÉLECTRONIQUE                                          
+M13 	1033	3	1991	1998	AUTO 4 SPD (4T60-E)                                                                                 
+M13 	1036	3	1991	1998	BOÎTE AUTOM. 4 VITESSES (4T60-E)                                                                    
+M14 	1033	7	1992	1992	CONVERSION ETHYLNOL FUEL                                                                            
+M14 	1036	7	1992	1992	CONVERSION POUR CARBURANT ETHYLNOL                                                                  
+M15 	1033	3	1997	1999	TRANSMISSION, AUTO 4 SPD, HMD, 4T65-E ENHANCED ELECTRONIC                                           
+M15 	1036	3	1997	1999	BOÎTE AUTOM. 4 VITESSES, HMD, 4T65-E, COMMANDE ÉLECTRONIQUE AMÉLIORÉE                               
+M17 	1033	3	1980	1987	MAN 4 SPD MUNCIE 76MM 3.31 1ST                                                                      
+M17 	1036	3	1980	1987	BOÎTE MAN. 4 VITESSES, MUNCIE 76 MM, 3,31 1re                                                       
+M18 	1033	3	1980	1981	TRANSMISSION, MANUAL 4 SPEED BORG-WARNER                                                            
+M18 	1036	3	1980	1981	BOÎTE MAN. 4 VITESSES, BORG-WARNER                                                                  
+M19 	1033	3	1980	1988	MAN 4 SPD MUNCIE 76MM 3.53 1ST                                                                      
+M19 	1036	3	1980	1988	BOÎTE MAN. 4 VITESSES, MUNCIE, 76 MM, 3,53 1re                                                      
+M20 	1033	3	1980	1995	MAN 4 SPD MUNCIE                                                                                    
+M20 	1036	3	1980	1995	BOÎTE MAN. 4 VITESSES, MUNCIE                                                                       
+M21 	1033	3	1980	1981	MAN 4 SPD 82MM 2.43 1ST                                                                             
+M21 	1033	3	1988	1994	MAN 4 SPD 82MM 2.43 1ST                                                                             
+M21 	1036	3	1980	1981	BOÎTE MAN. 4 VITESSES, 82 MM, 2,43 1re                                                              
+M21 	1036	3	1988	1994	BOÎTE MAN. 4 VITESSES, 82 MM, 2,43 1re                                                              
+M24 	1033	3	1980	1983	MAN 4 SPD BORG WARNER                                                                               
+M24 	1036	3	1980	1983	BOÎTE MAN. 4 VITESSES, BORG WARNER                                                                  
+M26 	1033	3	1980	1985	MAN 4 SPD MUNCIE 76MM 3.50 1ST                                                                      
+M26 	1036	3	1980	1985	BOÎTE MAN. 4 VITESSES, MUNCIE, 76 MM, 3,50 1re                                                      
+M27 	1033	3	1991	1998	MAN 5 SPD GETRAG 84MM 2.46 1ST                                                                      
+M27 	1036	3	1991	1998	BOÎTE MAN. 5 VITESSES, GETRAG, 84 MM, 2,46 1re                                                      
+M28 	1033	3	1993	1995	MAN 6 SPD  BORG WARNER 85MM 3.36 1ST 1.35 3RD                                                       
+M28 	1036	3	1993	1995	BOÎTE MAN. 6 VITESSES, BORG WARNER, 85 MM, 3,36 1re, 1,35 3e                                        
+M29 	1033	3	1980	1981	AUTOMATIC 3-SPEED (THM200)                                                                          
+M29 	1033	3	1993	1995	MAN 6 SPD BORG WARNER 85MM 2.97                                                                     
+M29 	1036	3	1980	1981	BOÎTE AUTOM. 3 VITESSES (THM200)                                                                    
+M29 	1036	3	1993	1995	BOÎTE MAN. 6 VITESSES, BORG WARNER, 85 MM, 2,97                                                     
+M30 	1033	3	1987	1999	TRANSMISSION, AUTOMATIC 4 SPEED 4L60E ELECTRONIC                                                    
+M30 	1036	3	1987	1999	BOÎTE AUTOM. 4 VITESSES, 4L60E, COMMANDE ÉLECTRONIQUE                                               
+M31 	1033	3	1980	1985	AUTO THM 250 CONV CLUTCH                                                                            
+M31 	1036	3	1980	1985	BOÎTE AUTOM., THM 250, EMBRAYAGE DE CONVERTISSEUR                                                   
+M32 	1033	3	1992	1996	MAN 5 SPD ISUZU 76MM 3.72 1ST .70                                                                   
+M32 	1036	3	1992	1996	BOÎTE MAN. 5 VITESSES, ISUZU, 76 MM, 3,72 1re, 0,70                                                 
+M33 	1033	3	1980	1981	AUTO 3 SPD TORQUE CONV                                                                              
+M33 	1036	3	1980	1981	BOÎTE AUTOM. 3 VITESSES, CONVERTISSEUR DE COUPLE                                                    
+M34 	1033	3	1980	1983	AUTO 3 SPD THM 125                                                                                  
+M34 	1036	3	1980	1983	BOÎTE AUTOM. 3 VITESSES, THM 125                                                                    
+M38 	1033	3	1980	1981	TRANSMISSION, AUTOMATIC 3 SPEED (THM350)                                                            
+M38 	1036	3	1980	1981	BOÎTE AUTOM. 3 VITESSES (THM350)                                                                    
+M39 	1033	3	1985	1993	MAN 5 SPD BORG WARNER 77MM 2.95                                                                     
+M39 	1036	3	1985	1993	BOÎTE MAN. 5 VITESSES, BORG WARNER, 77 MM, 2,95                                                     
+M40 	1033	3	1980	1994	AUTO 3 SPD TORQUE CONV VAR 1                                                                        
+M40 	1036	3	1980	1994	BOÎTE AUTOM. 3 VITESSES, CONVERTISSEUR DE COUPLE,VAR. 1                                             
+M49 	1033	3	1988	1998	MAN 5 SPD BORG WARNER 77MM 3.75 1ST .76 5TH O/D                                                     
+M49 	1036	3	1988	1998	BOÎTE MAN. 5 VITESSES, BORG WARNER, 77 MM, 3,75 1re, 0,76 5e, SURMULTIPLIÉE                         
+M50 	1033	3	1994	1999	MAN 5 SPD NVG 85MM 3.49 1ST O/D                                                                     
+M50 	1036	3	1994	1999	BOÎTE MAN. 5 VITESSES, NVG, 85 MM, 3,49 1re, SURMULTIPLIÉE                                          
+M57 	1033	3	1980	1985	AUTO 4 SPD (THM325-4L)                                                                              
+M57 	1036	3	1980	1985	BOÎTE AUTOM. 4 VITESSES, (THM325-4L)                                                                
+M62 	1033	3	1980	1987	MAN 3 SPD 76MM 2.85 RATIO                                                                           
+M62 	1036	3	1980	1987	BOÎTE MAN. 3 VITESSES, 76 MM, RAPPORT DE 2,85                                                       
+M63 	1033	3	1980	1981	TRANSMISSION, MANUAL 3 SPEED                                                                        
+M63 	1036	3	1980	1981	BOÎTE MAN. 3 VITESSES                                                                               
+M64 	1033	3	1980	1988	MAN 3 SPD MUNCIE                                                                                    
+M64 	1036	3	1980	1988	BOÎTE MAN. 3 VITESSES, MUNCIE                                                                       
+M67 	1033	3	1980	1982	MAN 4 SPD MUNCIE                                                                                    
+M67 	1036	3	1980	1982	BOÎTE MAN. 4 VITESSES, MUNCIE                                                                       
+M73 	1033	3	1980	1988	MAN 4 SPD ISUZU 77.5MM 4.09 RATIO                                                                   
+M73 	1036	3	1980	1988	BOÎTE MAN. 4 VITESSES, ISUZU, 77,5 MM, RAPPORT DE 4,09                                              
+M75 	1033	3	1980	1986	MAN 5 SPD 77MM 3.40 1ST                                                                             
+M75 	1036	3	1980	1986	BOÎTE MAN. 5 VITESSES, 77 MM, 3,40 1re                                                              
+M77 	1033	3	1980	1984	MAN 4 SPD BORG WARNER 77MM 4.07                                                                     
+M77 	1036	3	1980	1984	BOÎTE MAN. 4 VITESSES, BORG WARNER, 77 MM, 4,07                                                     
+M79 	1033	3	1986	1994	MAN 5 SPD ISUZU 72MM 3.41 1ST                                                                       
+M79 	1036	3	1986	1994	BOÎTE MAN. 5 VITESSES, ISUZU, 72 MM, 3,41 1re                                                       
+MAG 	1033	7	1989	1996	MARKETING AREA GULF STATES ORGANIZATION                                                             
+MAG 	1036	7	1989	1996	ZONE DE COMMERCIALISATION ORGANISATION DES PAYS DU GOLFE                                            
+MAI 	1033	7	1989	1996	MARKETING AREA                                                                                      
+MAI 	1036	7	1989	1996	ZONE DE COMMERCIALISATION                                                                           
+MAN 	1033	3	1980	2010	Manual                                                                                              
+MAN 	1036	3	1980	2010	Manuelle                                                                                            
+MB1 	1033	3	1984	1992	MAN 5 SPD BORG WARNER 76MM 4.03                                                                     
+MB1 	1036	3	1984	1992	BOÎTE MAN. 5 VITESSES, BORG WARNER, 76 MM, 4,03                                                     
+MB4 	1033	3	1982	1987	MAN 5 SPD BORG WARNER 77MM 3.76                                                                     
+MB4 	1036	3	1982	1987	BOÎTE MAN. 5 VITESSES, BORG WARNER, 77 MM, 3,76                                                     
+MB6 	1033	3	1982	1984	MAN 5 SPD BORG WARNER 76MM 4.03                                                                     
+MB6 	1036	3	1982	1984	BOÎTE MAN. 5 VITESSES, BORG WARNER, 76 MM, 4,03                                                     
+MC0 	1033	3	1988	1990	MAN 4 SPD GETRAG 84MM  1ST 4.00                                                                     
+MC0 	1036	3	1988	1990	BOÎTE MAN. 4 VITESSES, GETRAG, 84 MM, 1re 4,00                                                      
+MC4 	1033	3	1986	1987	MAN 5 SPD BORG WARNER 77MM 3.35                                                                     
+MC4 	1036	3	1986	1987	BOÎTE MAN. 5 VITESSES, BORG WARNER, 77 MM, 3,35                                                     
+MC5 	1033	3	1985	1985	MAN 5 SPD BORG WARNER 77MM 2.55                                                                     
+MC5 	1036	3	1985	1985	BOÎTE MAN. 5 VITESSES, BORG WARNER, 77 MM, 2,55                                                     
+MC9 	1033	3	1983	1989	MAN 4 SPD (BORG-WARNER)                                                                             
+MC9 	1036	3	1983	1989	BOÎTE MAN. 4 VITESSES, (BORG-WARNER)                                                                
+MD2 	1033	3	1980	1996	AUTO 3 SPD THM 180C                                                                                 
+MD2 	1036	3	1980	1996	BOÎTE AUTOM. 3 VITESSES, THM 180C                                                                   
+MD3 	1033	3	1980	1981	AUTO 3 SP STRASBOURG THM 180 OPEN                                                                   
+MD3 	1036	3	1980	1981	BOÎTE AUTOM. 3 VITESSES, STRASBOURG THM 180 OPEN                                                    
+MD5 	1033	3	1986	1986	MAN 5 SPD MUNCIE                                                                                    
+MD5 	1036	3	1986	1986	BOÎTE MAN. 5 VITESSES, MUNCIE                                                                       
+MD8 	1033	3	1980	1997	AUTO 4 SPD THM 700 R4                                                                               
+MD8 	1036	3	1980	1997	BOÎTE AUTOM. 4 VITESSES, THM 700 R4                                                                 
+MD9 	1033	3	1980	1997	AUTO 3 SPD THM 125 CLUTCH                                                                           
+MD9 	1036	3	1980	1997	BOÎTE AUTOM. 3 VITESSES, THM 125, EMBRAYAGE                                                         
+ME2 	1033	3	1985	1985	MAN 5 SPD NEW PROCESS 5500 6.29                                                                     
+ME2 	1036	3	1985	1985	BOÎTE MAN. 5 VITESSES, NEW PROCESS 5500, 6,29                                                       
+ME4 	1033	3	1990	1998	AUTOMATIC ALLISON MT643G                                                                            
+ME4 	1036	3	1990	1998	BOÎTE AUTOM., ALLISON MT643G                                                                        
+ME6 	1033	3	1990	1998	AUTOMATIC ALLISON MT653DRGG                                                                         
+ME6 	1036	3	1990	1998	BOÎTE AUTOM., ALLISON MT653DRGG                                                                     
+ME9 	1033	3	1982	1995	AUTO 4 SPD THM 440 T4                                                                               
+ME9 	1036	3	1982	1995	BOÎTE AUTOM. 4 VITESSES, THM 440 T4                                                                 
+MF1 	1033	3	1983	1998	TRANSMISSION, AUTOMATIC ALLISON AT545                                                               
+MF1 	1036	3	1983	1998	BOÎTE AUTOM., ALLISON AT545                                                                         
+MF2 	1033	3	1987	1987	MAN 5 SPD BORG-WARNER                                                                               
+MF2 	1036	3	1987	1987	BOÎTE MAN. 5 VITESSES, BORG-WARNER                                                                  
+MF4 	1033	3	1984	1986	TRANSFER CASE NP205 1.96 LO RANGE                                                                   
+MF4 	1036	3	1984	1986	BOÎTE DE TRANSFERT, NP205, 1,96 GAMME BASSE                                                         
+MG1 	1033	3	1987	1992	MAN 5 SPD MUNCIE 76MM 3.50 1ST                                                                      
+MG1 	1036	3	1987	1992	BOÎTE MAN. 5 VITESSES, MUNCIE, 76 MM, 3,50 1re                                                      
+MG2 	1033	3	1983	1996	MAN 5 SPD MUNCIE                                                                                    
+MG2 	1036	3	1983	1996	BOÎTE MAN. 5 VITESSES, MUNCIE                                                                       
+MG3 	1033	3	1986	1989	MAN 5 SPD MUNCIE 76MM 3.92 1ST                                                                      
+MG3 	1036	3	1986	1989	BOÎTE MAN. 5 VITESSES, MUNCIE, 76 MM, 3,92 1re                                                      
+MG4 	1033	3	1989	1990	MAN 5 SPD ISUZU 72MM 3.41 1ST                                                                       
+MG4 	1033	3	1992	1993	MAN 5 SPD ISUZU 72MM 3.41 1ST                                                                       
+MG4 	1036	3	1989	1990	BOÎTE MAN. 5 VITESSES, ISUZU, 72 MM, 3,41 1re                                                       
+MG4 	1036	3	1992	1993	BOÎTE MAN. 5 VITESSES, ISUZU, 72 MM, 3,41 1re                                                       
+MG5 	1033	3	1987	1999	MAN 5 SPD GETRAG 84MM 4.00 1ST                                                                      
+MG5 	1036	3	1987	1999	BOÎTE MAN. 5 VITESSES, GETRAG, 84 MM, 4,00 1re                                                      
+MH1 	1033	3	1993	1998	AUTO 4 SPD THM F-4 ELECTRONIC CONV                                                                  
+MH1 	1036	3	1993	1998	BOÎTE AUTOM. 4 VITESSES, THM F-4, CONVERTISSEUR ÉLECTRONIQUE                                        
+MH2 	1033	3	1986	1986	MAN 5 SPD                                                                                           
+MH2 	1036	3	1986	1986	BOÎTE MAN. 5 VITESSES,                                                                              
+MH3 	1033	3	1985	1991	MAN 5 SPD BORG WARNER 77MM 3.50                                                                     
+MH3 	1036	3	1985	1991	BOÎTE MAN. 5 VITESSES, BORG WARNER, 77 MM, 3,50                                                     
+MH5 	1033	3	1985	1991	MAN 4 SPD DOUG NASH CO 83 MM 2.88                                                                   
+MH5 	1036	3	1985	1991	BOÎTE MAN. 4 VITESSES, DOUG NASH CO, 83 MM, 2,88                                                    
+MJ1 	1033	3	1995	1998	MAN 5 SPD ISUZU 76MM 3.545 1ST .829 5TH O/D                                                         
+MJ1 	1036	3	1995	1998	BOÎTE MAN. 5 VITESSES, ISUZU, 76 MM, 3,545 1re,.829 5e, SURMULTIPLIÉE                               
+MK2 	1033	3	1982	1991	MAN 4 SPD DOUG NASH CO 83MM 2.88                                                                    
+MK2 	1036	3	1982	1991	BOÎTE MAN. 4 VITESSES, DOUG NASH CO, 83 MM, 2,88                                                    
+MK4 	1033	3	1982	1984	MAN 5 SPD BORG WARNER 77MM 3.76                                                                     
+MK4 	1036	3	1982	1984	BOÎTE MAN. 5 VITESSES, BORG WARNER, 77 MM, 3,76                                                     
+MK5 	1033	3	1982	1985	MAN 5 SPD BORG WARNER 77MM 3.50                                                                     
+MK5 	1036	3	1982	1985	BOÎTE MAN. 5 VITESSES, BORG WARNER, 77 MM, 3,50                                                     
+MK6 	1033	3	1982	1992	MAN 5 SPD BORG WARNER 2.95 1ST O/D                                                                  
+MK6 	1036	3	1982	1992	BOÎTE MAN. 5 VITESSES, BORG WARNER, 2,95 1re,SURMULTIPLIÉE                                          
+MK7 	1033	3	1982	1997	MAN 5 SPD ISUZU 3.91 1ST 1.45 3RD                                                                   
+MK7 	1036	3	1982	1997	BOÎTE MAN. 5 VITESSES, ISUZU, 3,91 1re, 1,45 3e                                                     
+ML2 	1033	3	1985	1993	MAN 5 SPD BORG WARNER 77MM 4.03                                                                     
+ML2 	1036	3	1985	1993	BOÎTE MAN. 5 VITESSES, BORG WARNER, 77 MM, 4,03                                                     
+ML3 	1033	3	1984	1994	MAN 5 SPD BORG WARNER 77MM 3.76                                                                     
+ML3 	1036	3	1984	1994	BOÎTE MAN. 5 VITESSES, BORG WARNER, 77 MM, 3,76                                                     
+ML8 	1033	3	1984	1985	MAN 5 SPD BORG WARNER 77MM 3.50                                                                     
+ML8 	1036	3	1984	1985	BOÎTE MAN. 5 VITESSES, BORG WARNER, 77 MM, 3,50                                                     
+ML9 	1033	3	1989	1999	MAN 6 SPD ZF 90MM 2.68 1ST O/D                                                                      
+ML9 	1036	3	1989	1999	BOÎTE MAN. 6 VITESSES, ZF 90 MM, 2,68 1re, SURMULTIPLIÉE                                            
+MM0 	1033	3	1987	1998	MAN 6 SPD FULLER FS5106 9.01 1ST D/DRIVE                                                            
+MM0 	1036	3	1987	1998	BOÎTE MAN. 6 VITESSES, FULLER FS5106, 9,01 1re,PRISE DIRECTE                                        
+MM3 	1033	3	1982	1989	MERCHANDISED TRANS MAN 3 SPD PROVISIONS                                                             
+MM3 	1036	3	1982	1989	BOÎTE MAN. 3 VITESSES (OPTION DE COMMERCIALISATION)                                                 
+MM4 	1033	3	1982	1994	MERCHANDISED TRANS MAN 4 SPD PROVISIONS                                                             
+MM4 	1036	3	1982	1994	BOÎTE MAN. 4 VITESSES (OPTION DE COMMERCIALISATION)                                                 
+MM5 	1033	3	1982	1999	MERCHANDISED TRANS MAN 5 SPD PROVISIONS                                                             
+MM5 	1036	3	1982	1999	BOÎTE MAN. 5 VITESSES (OPTION DE COMMERCIALISATION)                                                 
+MM6 	1033	3	1994	1998	MAN 6 SPD BORG WARNER 85MM 1ST 2.66 6TH 0.50 O/D                                                    
+MM6 	1036	3	1994	1998	BOÎTE MAN. 6 VITESSES, BORG WARNER, 85 MM, 1re 2,66 6e 0,50, SURMULTIPLIÉE                          
+MN3 	1033	3	1997	1999	TRANSMISSION AUTO 4 SPD, 4T65-E                                                                     
+MN3 	1036	3	1997	1999	BOÎTE AUTOM. 4 VITESSES, 4T65-E                                                                     
+MN4 	1033	3	1995	1998	TRANSMISSION AUTO 4 SPEED, 4T40-E                                                                   
+MN4 	1036	3	1995	1998	BOÎTE AUTOM. 4 VITESSES, 4T40-E                                                                     
+MN7 	1033	3	1997	1999	AUTO 4 SPD, 4T65-E, HEAVY DUTY                                                                      
+MN7 	1036	3	1997	1999	BOÎTE AUTOM. 4 VITESSES, 4T65-E, HEAVY DUTY                                                         
+MNC 	1033	3	1996	1997	TRANSMISSION, MAN 5 SPEED, EATON, 6.82 1ST, 1.28 4TH D/DRIVE                                        
+MNC 	1036	3	1996	1997	BOÎTE MAN. 5 VITESSES, EATON, 6,82 1re, 1,28 4e,PRISE DIRECTE                                       
+MPE 	1033	3	1987	1998	TRANSMISSION, MAN 13 SPD FULLER RT6613 D/DRIVE                                                      
+MPE 	1036	3	1987	1998	BOÎTE MAN. 13 VITESSES, FULLER RT6613, PRISEDIRECTE                                                 
+MPH 	1033	3	1990	1998	MAN 10 SPD FULLER RT6610 D/DRIVE                                                                    
+MPH 	1036	3	1990	1998	BOÎTE MAN. 10 VITESSES, FULLER RT6610, PRISE DIRECTE                                                
+MPU 	1033	3	1988	1998	MAN 5 SPD CLARK/FULLER FS5005A D/DRIVE                                                              
+MPU 	1036	3	1988	1998	BOÎTE MAN. 5 VITESSES, CLARK/FULLER FS5005A, PRISE DIRECTE                                          
+MPV 	1033	3	1988	1998	MAN 5 SPD CLARK/FULLER FS5005C D/DRIVE                                                              
+MPV 	1036	3	1988	1998	BOÎTE MAN. 5 VITESSES, CLARK/FULLER FS5005C, PRISE DIRECTE                                          
+MPW 	1033	3	1989	1994	MAN 4 SPD BORG WARNER 109MM 4.02                                                                    
+MPW 	1036	3	1989	1994	BOÎTE MAN. 4 VITESSES, BORG WARNER, 109 MM, 4,02                                                    
+MR2 	1033	3	1985	1986	MAN 4 SPD MUNCIE 76MM 3.50 1ST                                                                      
+MR2 	1036	3	1985	1986	BOÎTE MAN. 4 VITESSES, MUNCIE, 76 MM, 3,50 1re                                                      
+MR3 	1033	3	1983	1996	MAN 5 SPD ISUZU 76MM 3.73 1ST                                                                       
+MR3 	1036	3	1983	1996	BOÎTE MAN. 5 VITESSES, ISUZU, 76 MM, 3,73 1re                                                       
+MR8 	1033	3	1985	1985	MAN 5 SPD ISUZU 76MM 3.73 1ST                                                                       
+MR8 	1036	3	1985	1985	BOÎTE MAN. 5 VITESSES, ISUZU, 76 MM, 3,73 1re                                                       
+MS7 	1033	3	1988	1995	AUTO 4 SPD TOYOTA ELECTRONIC CONV                                                                   
+MS7 	1036	3	1988	1995	BOÎTE AUTOM. 4 VITESSES, TOYOTA, CONVERTISSEUR ÉLECTRONIQUE                                         
+MSA 	1033	3	1988	1998	MAN 5 SPD CLARK/FULLER FS4005C D/DRIVE                                                              
+MSA 	1036	3	1988	1998	BOÎTE MAN. 5 VITESSES, CLARK/FULLER FS4005C, PRISE DIRECTE                                          
+MSC 	1033	3	1988	1998	TRANSMISSION, MAN 5 SPEED CLARK/FULLER FS4005B D/DRIVE                                              
+MSC 	1036	3	1988	1998	BOÎTE MAN. 5 VITESSES CLARK/FULLER FS4005B, PRISE DIRECTE                                           
+MSG 	1033	3	1995	1997	MAN 5 SPD CLARK/FULLER 450                                                                          
+MSG 	1036	3	1995	1997	BOÎTE MAN. 5 VITESSES, CLARK/FULLER 450                                                             
+MT1 	1033	3	1985	1999	AUTO 4 SPD THM R2 (4L80)                                                                            
+MT1 	1036	3	1985	1999	BOÎTE AUTOM. 4 VITESSES, THM R2 (4L80)                                                              
+MT2 	1033	3	1985	1993	MAN 5 SPD ISUZU 76MM 3.72 1ST .74                                                                   
+MT2 	1036	3	1985	1993	BOÎTE MAN. 5 VITESSES, ISUZU, 76 MM, 3,72 1re,0,74                                                  
+MT8 	1033	3	1985	1997	MAN 5 SPD NEW PROCESS 109MM 6.34                                                                    
+MT8 	1036	3	1985	1997	BOÎTE MAN. 5 VITESSES, NEW PROCESS, 109 MM, 6,34                                                    
+MT9 	1033	3	1994	1998	TRANSMISSION AUTOMATIC ALLISON AT542                                                                
+MT9 	1036	3	1994	1998	BOÎTE AUTOM., ALLISON AT542                                                                         
+MU1 	1033	3	1990	1996	MAN 5 SPD HMD 76MM 3.77 1ST 1.03                                                                    
+MU1 	1036	3	1990	1996	BOÎTE MAN. 5 VITESSES, HMD, 76 MM, 3,77 1re, 1,03                                                   
+MV2 	1033	3	1985	1985	MAN 5 SPD 3.42 1ST                                                                                  
+MV2 	1036	3	1985	1985	BOÎTE MAN. 5 VITESSES, 3,42 1re                                                                     
+MV4 	1033	3	1980	1989	AUTO THM 350 CONV CLUTCH                                                                            
+MV4 	1036	3	1980	1989	BOÎTE AUTOM., THM 350 CONV CLUTCH                                                                   
+MV5 	1033	3	1989	1995	MAN 5 SPD HMD 76MM 3.50 1ST 1.03                                                                    
+MV5 	1036	3	1989	1995	BOÎTE MAN. 5 VITESSES, HMD, 76 MM, 3,50 1re, 1,03                                                   
+MV9 	1033	3	1980	1992	AUTO 3 SPD THM 200 CONV CLUTCH                                                                      
+MV9 	1036	3	1980	1992	BOÎTE AUTOM. 3 VITESSES, THM 200, EMBRAYAGE DE CONVERTISSEUR                                        
+MW1 	1033	3	1982	1995	MAN 5 SPD                                                                                           
+MW1 	1036	3	1982	1995	BOÎTE MAN. 5 VITESSES                                                                               
+MW2 	1033	3	1996	1998	MAN 5 SPD, NEW VENTURE GEAR , 76MM, 3.94 1ST, .83 5TH, OD                                           
+MW2 	1036	3	1996	1998	BOÎTE MAN. 5 VITESSES, NEW VENTURE GEAR, 76 MM,3,94 1re, 0,83 5e, SURMULTIPLIÉE                     
+MW3 	1033	3	1994	1999	MAN 5 SPD NEW VENTURE GEAR 109MM 5.61 1ST O/D                                                       
+MW3 	1036	3	1994	1999	BOÎTE MAN. 5 VITESSES, NEW VENTURE GEAR, 109 MM,5,61 1re, SURMULTIPLIÉE                             
+MW4 	1033	3	1991	1991	MAN 5 SPD GETRAG 84MM 1ST 3.54                                                                      
+MW4 	1036	3	1991	1991	BOÎTE MAN. 5 VITESSES, GETRAG, 84 MM, 1re 3,54                                                      
+MW9 	1033	3	1980	1992	AUTO 4 SPD THM 200 CONV CLUTCH                                                                      
+MW9 	1036	3	1980	1992	BOÎTE AUTOM. 4 VITESSES, THM 200, EMBRAYAGE DE CONVERTISSEUR                                        
+MX0 	1033	3	1982	1999	MERCHANDISED TRANS AUTO PROVISIONS O/D                                                              
+MX0 	1036	3	1982	1999	BOÎTE AUTOM., SURMULTIPLIÉE (OPTION DE COMMERCIALISATION)                                           
+MX1 	1033	3	1982	1997	MERCHANDISED TRANS AUTO PROVISIONS                                                                  
+MX1 	1036	3	1982	1997	BOÎTE AUTOM. (OPTION DE COMMERCIALISATION)                                                          
+MX2 	1033	3	1980	1984	AUTO 3 SPD THM 350 CONV CLUTCH 3                                                                    
+MX2 	1036	3	1980	1984	BOÎTE AUTOM. 3 VITESSES, THM 350, EMBRAYAGE DE CONVERTISSEUR 3                                      
+MX3 	1033	3	1980	1981	TRANSMISSION, AUTOMATIC 3 SPEED (THM350C)                                                           
+MX3 	1036	3	1980	1981	TRANSMISSION, BOÎTE AUTOM. 3 VITESSES (THM350C)                                                     
+MX6 	1033	3	1985	1986	MAN 4 SPD MUNCIE 76MM 3.31 1ST                                                                      
+MX6 	1036	3	1985	1986	BOÎTE MAN. 4 VITESSES, MUNCIE 76 MM, 3,31 1re                                                       
+MY1 	1033	3	1980	1994	MAN 4 SPD BRASIL 70MM 3.75 1ST                                                                      
+MY1 	1036	3	1980	1994	BOÎTE MAN. 4 VITESSES, BRASIL 70 MM, 3,75 1re                                                       
+MY2 	1033	3	1985	1996	MAN 5 SPD                                                                                           
+MY2 	1036	3	1985	1996	BOÎTE MAN. 5 VITESSES,                                                                              
+MY5 	1033	3	1989	1995	MAN 5 SPD HMD 3.50 1ST 1.03                                                                         
+MY5 	1036	3	1989	1995	BOÎTE MAN. 5 VITESSES, HMD, 3,50 1re, 1,03                                                          
+MY6 	1033	3	1980	1991	MAN 4 SPD NEW PROCESS 89MM 3.09                                                                     
+MY6 	1036	3	1980	1991	BOÎTE MAN. 4 VITESSES, NEW PROCESS, 89 MM, 3,09                                                     
+MY7 	1033	3	1980	1988	MAN 5 SPD ISUZU 3.92 1ST 1.33 3RD                                                                   
+MY7 	1036	3	1980	1988	BOÎTE MAN. 5 VITESSES, ISUZU, 3,92 1re, 1,33 3e                                                     
+MY8 	1033	3	1980	1986	MAN 4 SPD MUNCIE 76MM 3.53 1ST                                                                      
+MY8 	1036	3	1980	1986	BOÎTE MAN. 4 VITESSES, MUNCIE, 76 MM, 3,53 1re                                                      
+MZU 	1033	3	1991	1993	MAN 4 SPD NEW PROCESS 435                                                                           
+MZU 	1036	3	1991	1993	BOÎTE MAN. 4 VITESSES, NEW PROCESS, 435                                                             
+N04 	1033	7	1980	1985	LOCK, GAS CAP, REMOTE CONTROL                                                                       
+N04 	1036	7	1980	1985	VERROU DE BOUCHON DE RÉSERVOIR D’ESSENCE À TÉLÉCOMMANDE                                             
+N05 	1033	7	1980	1997	LOCK, FUEL FILLER CAP                                                                               
+N05 	1036	7	1980	1997	VERROU DE BOUCHON DE RÉSERVOIR D’ESSENCE                                                            
+N10 	1033	7	1980	1998	EXHAUST SYSTEM, DUAL                                                                                
+N10 	1036	7	1980	1998	TUYAU D’ÉCHAPPEMENT DOUBLE                                                                          
+N14 	1033	7	1990	1997	CONVERSION METHANOL FUEL                                                                            
+N14 	1036	7	1990	1997	CONVERSION POUR MÉTHANOL                                                                            
+N15 	1033	7	1992	1997	FLEXIBLE FUEL ETHANOL                                                                               
+N15 	1036	7	1992	1997	CARBURANT MIXTE, ÉTHANOL                                                                            
+N32 	1033	7	1987	1996	STEERING WHEEL (CUSTOM)                                                                             
+N32 	1036	7	1987	1996	VOLANT (SPÉCIAL)                                                                                    
+N40 	1033	7	1982	1999	STERRING, HYDRAULIC (NON-VARIABLE)                                                                  
+N40 	1036	7	1982	1999	DIRECTION HYDRAULIQUE (INVARIABLE)                                                                  
+NA1 	1033	2	1986	1999	EMISSION SYSTEM, LESS THAN 8500 LB GVW                                                              
+NA1 	1036	2	1986	1999	SYSTÈME ANTIPOLLUTION, PNBV INFÉRIEUR À 8 500 LB                                                    
+NA2 	1033	2	1980	1981	STANDARD                                                                                            
+NA2 	1036	2	1980	1981	STANDARD                                                                                            
+NA3 	1033	2	1995	1998	EMISSION SYSTEM JAPAN                                                                               
+NA3 	1036	2	1995	1998	SYSTÈME ANTIPOLLUTION - JAPON                                                                       
+NA4 	1033	2	1987	1999	GVW ABOVE 8500 LB                                                                                   
+NA4 	1036	2	1987	1999	PNBV SUPÉRIEUR À 8 500 LB                                                                           
+NA5 	1033	2	1980	1999	FEDERAL REQUIREMENTS                                                                                
+NA5 	1036	2	1980	1999	NORMES FÉDÉRALES                                                                                    
+NA6 	1033	2	1980	1998	ALTITUDE REQUIREMENTS                                                                               
+NA6 	1036	2	1980	1998	NORMES HAUTE ALTITUDE                                                                               
+NA7 	1033	2	1995	1998	EMISSION SYSTEM EUROPEAN                                                                            
+NA7 	1036	2	1995	1998	SYSTÈME ANTIPOLLUTION - EUROPE                                                                      
+NA8 	1033	2	1997	1999	EMISSION SYSTEM MEXICO DOMESTIC                                                                     
+NA8 	1036	2	1997	1999	SYSTÈME ANTIPOLLUTION – MEXIQUE, DOMESTIQUE                                                         
+NA9 	1033	2	1980	1997	EVAPORATIVE CONTROL                                                                                 
+NA9 	1036	2	1980	1997	RECYCLAGE DES VAPEURS DE CARBURANT                                                                  
+NB1 	1033	2	1980	1985	CLOSED LOOP                                                                                         
+NB1 	1036	2	1980	1985	BOUCLE FERMÉE                                                                                       
+NB2 	1033	2	1980	1999	CALIFORNIA REQUIREMENTS                                                                             
+NB2 	1036	2	1980	1999	NORMES CALIFORNIE                                                                                   
+NB3 	1033	2	1987	1991	GVW ABOVE 10000 LB                                                                                  
+NB3 	1036	2	1987	1991	PNBV SUPÉRIEUR À 10 000 LB                                                                          
+NB5 	1033	7	1980	1983	EXHAUST SYSTEM, SINGLE                                                                              
+NB5 	1033	7	1990	1996	EXHAUST SYSTEM, SINGLE                                                                              
+NB5 	1036	7	1980	1983	TUYAU D’ÉCHAPPEMENT SIMPLE                                                                          
+NB5 	1036	7	1990	1996	TUYAU D’ÉCHAPPEMENT SIMPLE                                                                          
+NB6 	1033	2	1990	1999	EMISSION SYSTEM CALIFORNIA TIER 1                                                                   
+NB6 	1036	2	1990	1999	SYSTÈME ANTIPOLLUTION, CALIFORNIE, PREMIÈRE CATÉGORIE                                               
+NB7 	1033	2	1993	1998	EMISSION SYSTEM, CALIFORNIA, TLEV                                                                   
+NB7 	1036	2	1993	1998	SYSTÈME ANTIPOLLUTION, CALIFORNIE, TLEV                                                             
+NC5 	1033	7	1988	1997	EXHAUST SYSTEM, DUAL VERTICAL TAILPIPES (CHROME)                                                    
+NC5 	1036	7	1988	1997	TUYAU D’ÉCHAPPEMENT DOUBLE, TUYAUX ARRIÈRE VERTICAUX (CHROME)                                       
+NC6 	1033	7	1980	1997	EXHAUST SYSTEM, SPORTY                                                                              
+NC6 	1036	7	1980	1997	TUYAU D’ÉCHAPPEMENT SPORT                                                                           
+NC7 	1033	2	1988	1996	EMISSION SYSTEM, FEDERAL OVERRIDE                                                                   
+NC7 	1036	2	1988	1996	SYSTÈME ANTIPOLLUTION, ANNULATION NORMES FÉDÉRALES                                                  
+NC8 	1033	2	1980	1984	INTERNAL EGR (DIESEL)                                                                               
+NC8 	1036	2	1980	1984	RECYCLAGE INTERNE DES GAZ D’ÉCHAPPEMENT (DIESEL)                                                    
+NF2 	1033	2	1994	1999	EMISSION SYSTEM, FEDERAL, TIER 1                                                                    
+NF2 	1033	7	1980	1985	FUEL TANK 75 LITER                                                                                  
+NF2 	1036	2	1994	1999	SYSTÈME ANTIPOLLUTION, NORMES FÉDÉRALES, PREMIÈRE CATÉGORIE                                         
+NF2 	1036	7	1980	1985	RÉSERVOIR DE CARBURANT 75 LITRES                                                                    
+NM1 	1033	2	1983	1985	SWITZERLAND SWEDEN                                                                                  
+NM1 	1036	2	1983	1985	SUISSE, SUÈDE                                                                                       
+NM2 	1033	2	1997	1999	EMISSION SYSTEM EXPORT, LEADED FUEL                                                                 
+NM2 	1036	2	1997	1999	SYSTÈME ANTIPOLLUTION, EXPORTATION, ESSENCE AU PLOMB                                                
+NM4 	1033	2	1980	1985	NON-CLOSED LOOP                                                                                     
+NM4 	1036	2	1980	1985	BOUCLE OUVERTE                                                                                      
+NM5 	1033	2	1980	1989	EMISSION SYSTEM, NON-CLOSED LOOP (CANADA)                                                           
+NM5 	1036	2	1980	1989	SYSTÈME ANTIPOLLUTION, BOUCLE OUVERTE (CANADA)                                                      
+NM6 	1033	2	1980	1985	CANADA RECALIBRATION                                                                                
+NM6 	1036	2	1980	1985	CALIBRATION POUR LE CANADA                                                                          
+NM8 	1033	2	1980	1999	EMISSION SYSTEM, LEADED FUEL                                                                        
+NM8 	1036	2	1980	1999	SYSTÈME ANTIPOLLUTION, ESSENCE AU PLOMB                                                             
+NN1 	1033	2	1980	1984	DUAL BED MONOLITH CONV                                                                              
+NN1 	1036	2	1980	1984	CATALYSEUR MONOLITHIQUE À TROIS VOIES                                                               
+NN3 	1033	2	1980	1984	EMISSION SYSTEM, SINGLE BED BEAD CONVERTER                                                          
+NN3 	1036	2	1980	1984	SYSTÈME ANTIPOLLUTION, CATALYSEUR À DEUX VOIES                                                      
+NN5 	1033	2	1985	1997	EMISSION CALIFORNIA OVERRIDE SYSTEM                                                                 
+NN5 	1036	2	1985	1997	SYSTÈME ANTIPOLLUTION, ANNULATION NORMES CALIFORNIE                                                 
+NN6 	1033	2	1994	1999	EMISSION OVERRIDE, DIESEL FUEL (EXPORT)                                                             
+NN6 	1036	2	1994	1999	ANNULATION NORMES ANTIPOLLUTION, DIESEL (EXPORTATION)                                               
+NN8 	1033	2	1992	1997	EMISSION UNLEADED FUEL EXPORT                                                                       
+NN8 	1036	2	1992	1997	SYSTÈME ANTIPOLLUTION, ESSENCE AU PLOMB, EXPORTATION                                                
+NN9 	1033	2	1982	1985	EMISSION SYSTEM LEADED FUEL EXPORT                                                                  
+NN9 	1036	2	1982	1985	SYSTÈME ANTIPOLLUTION, ESSENCE AU PLOMB, EXPORTATION                                                
+NP1 	1033	7	1980	1981	ECONOMY EQUIPMENT V6                                                                                
+NP1 	1033	7	1991	1999	TRANSFER CASE ELECTRONIC SHIFT TWO SPEED                                                            
+NP1 	1036	7	1980	1981	ÉQUIPEMENT ÉCONOMIE V6,                                                                             
+NP1 	1036	7	1991	1999	BOÎTE DE TRANSFERT, SÉLECTION ÉLECTRONIQUE, DEUX RAPPORTS                                           
+NP8 	1033	3	1998	2001	TRANSFER CASE ACTIVE, TWO SPEED, PUSH BUTTON CONTROL                                                
+NP8 	1036	3	1998	2001	BOÎTE DE TRANSFERT ACTIVE, DEUX RAPPORTS, COMMANDE À POUSSOIR                                       
+NRQ 	1033	7	1992	1999	EXHAUST, CLOSE COUPLED                                                                              
+NRQ 	1036	7	1992	1999	ÉCHAPPEMENT À COUPLAGE DIRECT                                                                       
+NXX 	1033	2	1990	1992	FEDERAL EVAPORATIVE                                                                                 
+NXX 	1036	2	1990	1992	RECYCLAGE DES VAPEURS DE CARBURANT, NORMES FÉDÉRALES                                                
+PF9 	1033	7	1994	1999	WHEEL 16 X 7 ALUMINUM CAST                                                                          
+PF9 	1036	7	1994	1999	ROUES EN FONTE D’ALUMINIUM 16 X 7                                                                   
+QAB 	1033	6	1988	1991	TIRE ALL P195/70R14/N BL R/PE ST TL ALS                                                             
+QAB 	1036	6	1988	1991	TOUS LES PNEUS - P195/70R14/N BL R/PE ST TL ALS                                                     
+QCB 	1033	6	1995	1998	TIRE ALL P235/55R16 BW R/PE ST TL AL2 96T                                                           
+QCB 	1036	6	1995	1998	TOUS LES PNEUS - P235/55R16 BW R/PE ST TL AL2 96T                                                   
+QCE 	1033	6	1991	1998	TIRE ALL P205/75R15/N BL R/PE ST TL ALS (9591630)                                                   
+QCE 	1036	6	1991	1998	TOUS LES PNEUS - P205/75R15/N BL R/PE ST TL ALS (9591630)                                           
+QCF 	1033	6	1991	1996	TIRE ALL P205/75R15/N RWL R/PE ST TL ALS                                                            
+QCF 	1036	6	1991	1996	TOUS LES PNEUS - P205/75R15/N RWL R/PE ST TL ALS                                                    
+QCG 	1033	6	1989	1989	TIRE ALL                                                                                            
+QCG 	1036	6	1989	1989	TOUS LES PNEUS -                                                                                    
+QCU 	1033	6	1990	1998	TIRE ALL P215/75R15/N BL R/PE ST TL ALS                                                             
+QCU 	1036	6	1990	1998	TOUS LES PNEUS - P215/75R15/N BL R/PE ST TL ALS                                                     
+QDP 	1033	6	1988	1991	TIRE ALL P195/70R15/N BL R/PE ST TL AL3                                                             
+QDP 	1036	6	1988	1991	TOUS LES PNEUS - P195/70R15/N BL R/PE ST TL AL3                                                     
+QDZ 	1033	6	1988	1988	TIRE ALL P245/50VR16/N BL R/PE ST TL HW4                                                            
+QDZ 	1036	6	1988	1988	TOUS LES PNEUS - P245/50VR16/N BL R/PE ST TL HW4                                                    
+QEA 	1033	6	1995	1998	TIRE ALL P215/60R16 BW R/PE ST TL AL2 94T                                                           
+QEA 	1036	6	1995	1998	TOUS LES PNEUS - P215/60R16 BW R/PE ST TL AL2 94T                                                   
+QEB 	1033	6	1991	1998	TIRE ALL P235/75R15/N WOL R/PE ST TL OOR                                                            
+QEB 	1036	6	1991	1998	TOUS LES PNEUS - P235/75R15/N WOL R/PE ST TL OOR                                                    
+QFE 	1033	6	1990	1996	TIRE ALL P185/75R14/N BL R/PE ST TL ALS                                                             
+QFE 	1036	6	1990	1996	TOUS LES PNEUS - P185/75R14/N BL R/PE ST TL ALS                                                     
+QFF 	1033	6	1990	1996	TIRE ALL P185/75R14/N WS2 R/PE ST TL ALS                                                            
+QFF 	1036	6	1990	1996	TOUS LES PNEUS - P185/75R14/N WS2 R/PE ST TL ALS                                                    
+QFK 	1033	6	1998	1999	TIRE ALL P275/40ZR17 93W BW R/PE ST TL HW4                                                          
+QFK 	1036	6	1998	1999	TOUS LES PNEUS - P275/40ZR17 93W BW R/PE ST TL HW4                                                  
+QFT 	1033	6	1989	1995	TIRE ALL P205/75R14/N BL R/PE ST TL ALS                                                             
+QFT 	1036	6	1989	1995	TOUS LES PNEUS - P205/75R14/N BL R/PE ST TL ALS                                                     
+QFZ 	1033	6	1994	1998	TIRE ALL P245/50ZR16 BW R/PE ST TL AL3                                                              
+QFZ 	1036	6	1994	1998	TOUS LES PNEUS - P245/50ZR16 BW R/PE ST TL AL3                                                      
+QGW 	1033	6	1980	1999	ALL P215/60 R/16 N BL R/PE ST TL HWY                                                                
+QGW 	1036	6	1980	1999	TOUS LES PNEUS -  P215/60 R/16 N BL R/PE ST TL HWY                                                  
+QGY 	1033	6	1980	1999	P205/70R15/N BL R/PE ST TL ALS                                                                      
+QGY 	1036	6	1980	1999	P205/70R15/N BL R/PE ST TL ALS                                                                      
+QGZ 	1033	6	1989	1998	P205/70R15/N WS R/PE ST TL ALS                                                                      
+QGZ 	1036	6	1989	1998	P205/70R15/N WS R/PE ST TL ALS                                                                      
+QHF 	1033	6	1988	1994	TIRE P205/60R15/N BL R/PE ST TL AL3                                                                 
+QHF 	1036	6	1988	1994	PNEUS P205/60R15/N BL R/PE ST TL AL3                                                                
+QHY 	1033	6	1989	1993	TIRE ALL P205/70R14/N WS2 R/PE ST TL ALS                                                            
+QHY 	1036	6	1989	1993	TOUS LES PNEUS - P205/70R14/N WS2 R/PE ST TL ALS                                                    
+QID 	1033	6	1991	1996	TIRE ALL LT195/75R14/C BL R/PE ST TL ALS                                                            
+QID 	1036	6	1991	1996	TOUS LES PNEUS - LT195/75R14/C BL R/PE ST TL ALS                                                    
+QII 	1033	6	1993	1998	TIRE ALL P215/60R16 BW R/PE ST TL AL3 94H                                                           
+QII 	1036	6	1993	1998	TOUS LES PNEUS - P215/60R16 BW R/PE ST TL AL3 94H                                                   
+QIN 	1033	6	1991	1997	TIRE ALL P205/70R15/N BL R/PE ST TL AL2 95S                                                         
+QIN 	1036	6	1991	1997	TOUS LES PNEUS - P205/70R15/N BL R/PE ST TL AL2 95S                                                 
+QIT 	1033	6	1992	1996	TIRE ALL LT245/75R16/C BL R/PE ST TL ALS                                                            
+QIT 	1036	6	1992	1996	TOUS LES PNEUS - LT245/75R16/C BL R/PE ST TL ALS                                                    
+QJ1 	1033	6	1993	1994	TIRE, ALL P185/70R14/N BL R/NY TL HWY                                                               
+QJ1 	1036	6	1993	1994	TOUS LES PNEUS - P185/70R14/N BL R/NY TL HWY                                                        
+QJA 	1033	6	1992	1993	TIRE, ALL P215/60HR14/N BL R/ST TL HWY (OVERSEAS)                                                   
+QJA 	1036	6	1992	1993	TOUS LES PNEUS - P215/60HR14/N BL R/ST TL HWY (OVERSEAS)                                            
+QJI 	1033	6	1993	1994	TIRE, ALL P185/70R14/N BL R/NY TL HWY                                                               
+QJI 	1036	6	1993	1994	TOUS LES PNEUS - P185/70R14/N BL R/NY TL HWY                                                        
+QLC 	1033	6	1989	1998	P245/50ZR16/N BL R/PE ST TL HWY                                                                     
+QLC 	1036	6	1989	1998	P245/50ZR16/N BL R/PE ST TL HWY                                                                     
+QLM 	1033	6	1990	1990	TIRE ALL P215/60R15/N BL R/PE ST TL ALS                                                             
+QLM 	1036	6	1990	1990	TOUS LES PNEUS - P215/60R15/N BL R/PE ST TL ALS                                                     
+QLW 	1033	6	1989	1992	TIRE ALL P195/70R14/N BL R/PE ST TL AL3 BLACKWALL                                                   
+QLW 	1036	6	1989	1992	TOUS LES PNEUS - P195/70R14/N BL R/PE ST TL AL3 FLANCS NOIRS                                        
+QMB 	1033	6	1988	1992	TIRE ALL P215/60R14/N SB RADIAL, BLACK LETTER, EAGLE GT                                             
+QMB 	1036	6	1988	1992	TOUS LES PNEUS - P215/60R14/N SB RADIAUX, LETTRAGE NOIR, EAGLE GT                                   
+QMT 	1033	6	1991	1998	P235/55R16/N BL R/PE ST TL AL2                                                                      
+QMT 	1036	6	1991	1998	P235/55R16/N BL R/PE ST TL AL2                                                                      
+QMW 	1033	6	1988	1996	P195/75R14/N BL R/PE ST TL ALS                                                                      
+QMW 	1036	6	1988	1996	P195/75R14/N BL R/PE ST TL ALS                                                                      
+QMX 	1033	6	1989	1996	P195/75R14/N WS2 R/PE ST T ALS                                                                      
+QMX 	1036	6	1989	1996	P195/75R14/N WS2 R/PE ST T ALS                                                                      
+QNA 	1033	6	1996	1998	TIRE ALL P205/65R15 BW R/PE ST TL HWY 94H                                                           
+QNA 	1036	6	1996	1998	TOUS LES PNEUS - P205/65R15 BW R/PE ST TL HWY 94H                                                   
+QNI 	1033	6	1997	1997	TIRE ALL P225/60ZR16 BW R/PE ST TL HW4 97W                                                          
+QNI 	1036	6	1997	1997	TOUS LES PNEUS - P225/60ZR16 BW R/PE ST TL HW4 97W                                                  
+QNJ 	1033	6	1992	1998	TIRE ALL P215/65R15 BW R/PE ST TL AL3 95H                                                           
+QNJ 	1036	6	1992	1998	TOUS LES PNEUS - P215/65R15 BW R/PE ST TL AL3 95H                                                   
+QNS 	1033	6	1988	1996	P215/65R15/N                                                                                        
+QNS 	1036	6	1988	1996	P215/65R15/N                                                                                        
+QNX 	1033	6	1980	1999	P225/60R16/N BL R/PE ST TL AL2                                                                      
+QNX 	1036	6	1980	1999	P225/60R16/N BL R/PE ST TL AL2                                                                      
+QPA 	1033	6	1997	1998	TIRE ALL P215/70R15 WOL PE ST TL AL2 97S                                                            
+QPA 	1036	6	1997	1998	TOUS LES PNEUS - P215/70R15 WOL PE ST TL AL2 97S                                                    
+QPB 	1033	6	1996	1998	TIRE ALL P215/70R15 BW R/PE ST TL AL2 97S                                                           
+QPB 	1036	6	1996	1998	TOUS LES PNEUS - P215/70R15 BW R/PE ST TL AL2 97S                                                   
+QPE 	1033	6	1990	1998	P215/60R16/N R/PE ST TL AL2                                                                         
+QPE 	1036	6	1990	1998	P215/60R16/N R/PE ST TL AL2                                                                         
+QPH 	1033	6	1988	1997	P215/65R15/N BL R/PE ST TL AL2                                                                      
+QPH 	1036	6	1988	1997	P215/65R15/N BL R/PE ST TL AL2                                                                      
+QPJ 	1033	6	1990	1996	P215/65R15/N WS1  R/PE ST TL AL2                                                                    
+QPJ 	1036	6	1990	1996	P215/65R15/N WS1  R/PE ST TL AL2                                                                    
+QPK 	1033	6	1992	1999	TIRE ALL P215/70R15/N BL R/PE ST TL ALS 97S                                                         
+QPK 	1036	6	1992	1999	TOUS LES PNEUS - P215/70R15/N BL R/PE ST TL ALS 97S                                                 
+QPX 	1033	6	1993	1999	TIRE ALL P225/60R16 BW R/PE ST TL ALS 97S                                                           
+QPX 	1036	6	1993	1999	TOUS LES PNEUS - P225/60R16 BW R/PE ST TL ALS 97S                                                   
+QPY 	1033	6	1993	1997	TIRE ALL P255/60R16 WS2 R/PE ST TL ALS 97S                                                          
+QPY 	1036	6	1993	1997	TOUS LES PNEUS - P255/60R16 WS2 R/PE ST TL ALS 97S                                                  
+QVF 	1033	6	1992	1997	TIRE ALL P225/60ZR16/N BL R/PE ST TL AL3                                                            
+QVF 	1036	6	1992	1997	TOUS LES PNEUS - P225/60ZR16/N BL R/PE ST TL AL3                                                    
+QVG 	1033	6	1992	1998	TIRE ALL P225/60R16/N BLR/PE ST TL AL3 97H                                                          
+QVG 	1036	6	1992	1998	TOUS LES PNEUS - P225/60R16/N BLR/PE ST TL AL3 97H                                                  
+QXJ 	1033	6	1990	1997	P225/60R16/N NL R/PE ST TL AL3                                                                      
+QXJ 	1036	6	1990	1997	P225/60R16/N NL R/PE ST TL AL3                                                                      
+QYH 	1033	6	1991	1991	TIRE ALL P215/65R15/N WOL R/PE ST TL HWY (9590776)                                                  
+QYH 	1036	6	1991	1991	TOUS LES PNEUS - P215/65R15/N WOL R/PE ST TL HWY (9590776)                                          
+QYZ 	1033	6	1980	1999	TIRE ALL                                                                                            
+QYZ 	1036	6	1980	1999	TOUS LES PNEUS                                                                                      
+R05 	1033	7	1982	1999	WHEELS, DUAL REAR                                                                                   
+R05 	1036	7	1982	1999	ROUES ARRIÈRE JUMELÉES                                                                              
+R1P 	1033	7	1988	1997	COACHBUILDER, HEAVY DUTY OPTION                                                                     
+R1P 	1036	7	1988	1997	OPTION SERVICE INTENSIF POUR CARROSSIER                                                             
+R1W 	1033	7	1989	1996	NOISE CONTROL, AIR CLEANER, ECM (EXPORT)                                                            
+R1W 	1036	7	1989	1996	INSONORISATION, FILTRE À AIR, MODULE ECM (EXPORTATION)                                              
+R1X 	1033	7	1989	1997	NOISE CONT, AIR CLNR, ECM, EXH INTER PIPE (EXPORT)                                                  
+R1X 	1036	7	1989	1997	INSONORISATION, FILTRE À AIR, MODULE ECM, TUYAU DE RACCORDEMENT D’ÉCHAPPEMENT (EXPORTATION)         
+R6F 	1033	7	1993	1993	CHEVROLET, 10 GALLON TANK, NATURAL GAS VEHICLE                                                      
+R6F 	1036	7	1993	1993	CHEVROLET, RÉSERVOIR 10 GALLONS, VÉHICULE AU GAZ NATUREL                                            
+R7G 	1033	7	1993	1993	CHEVROLET 'TAP IN' NATURAL GAS VEHICLE (DEDICATED)                                                  
+R7G 	1036	7	1993	1993	CHEVROLET, VÉHICULE AU GAZ NATUREL (SPÉCIALISÉ)                                                     
+R7U 	1033	7	1993	1993	GMC, 10 GALLON TANK, NATURAL GAS VEHICLE                                                            
+R7U 	1036	7	1993	1993	GMC, RÉSERVOIR 10 GALLONS, VÉHICULE AU GAZ NATUREL                                                  
+R9F 	1033	7	1993	1993	GMC 'TAP IN' NATURAL GAS VEHICLE (DEDICATED)                                                        
+R9F 	1036	7	1993	1993	GMC, VÉHICULE AU GAZ NATUREL (SPÉCIALISÉ)                                                           
+RHD 	1033	7	1996	2001	RIGHTHAND DRIVE                                                                                     
+RHD 	1036	7	1996	2001	CONDUITE À DROITE                                                                                   
+T2T 	1033	7	1986	1991	T-TYPE, PERFORMANCE SPECIFICS                                                                       
+T2T 	1036	7	1986	1991	T-TYPE, OPTIONS PERFORMANCE                                                                         
+T46 	1033	7	1980	1997	HOOD, STEEL                                                                                         
+T46 	1036	7	1980	1997	CAPOT EN ACIER                                                                                      
+T90 	1033	7	1980	1999	LAMP, SIGNALING AND MARKER (EXPORT)                                                                 
+T90 	1036	7	1980	1999	CLIGNOTANTS ET FEUX DE GABARIT (EXPORTATION)                                                        
+THB 	1033	7	1990	1996	FLEET SALES METRO LEASING GO #                                                                      
+THB 	1036	7	1990	1996	VENTES DE PARC, LOCATION DE METRO GO #                                                              
+TMU 	1033	7	1994	1999	FLEET SALES METRO LEASING GO#F7109                                                                  
+TMU 	1036	7	1994	1999	VENTES DE PARC, LOCATION DE METRO GO#F7109                                                          
+U02 	1033	7	1980	1997	CLUSTER, INST, KM AND MILES, DIGITAL DISPLAY                                                        
+U02 	1036	7	1980	1997	ENSEMBLE D’INSTRUMENTS À AFFICHAGE NUMÉRIQUE, KM ET MILLES                                          
+U51 	1033	7	1987	1996	DISPLAY DRIVER INFORMATION SYSTEM                                                                   
+U51 	1036	7	1987	1996	AFFICHAGE DE CENTRALISEUR INFORMATIQUE DE BORD                                                      
+U68 	1033	7	1987	1997	DISPLAY, DRIVER INFORMATION CENTER                                                                  
+U68 	1036	7	1987	1997	AFFICHAGE DE CENTRALISEUR INFORMATIQUE DE BORD                                                      
+UA6 	1033	7	1980	1998	THEFT, DETERRENT SYSTEM                                                                             
+UA6 	1036	7	1980	1998	SYSTÈME ANTIVOL                                                                                     
+UD6 	1033	7	1984	1999	ALARM, EXHAUST TEMPERATURE (EXPORT)                                                                 
+UD6 	1036	7	1984	1999	ALARME DE TEMPÉRATURE D’ÉCHAPPEMENT (EXPORTATION)                                                   
+UL5 	1033	7	1982	1999	RADIO, DELETE                                                                                       
+UL5 	1036	7	1982	1999	SUPPRIMER RADIO                                                                                     
+UM6 	1033	7	1980	1999	RADIO, AM/FM STEREO, CASSETTE, ETR, INCLUDES CLOCK                                                  
+UM6 	1036	7	1980	1999	RADIO AM/FM STÉRÉO À SYNTONISATION ÉLECTRONIQUE,LECTEUR DE CASSETTE, AVEC MONTRE                    
+UR3 	1033	2	1980	1984	LIGHT, FUEL ECONOMY INDICATOR                                                                       
+UR3 	1036	2	1980	1984	TÉMOIN D’ÉCONOMIE DE CARBURANT                                                                      
+UU8 	1033	7	1982	1998	AM/FM STEREO CASSETTE ETR DELCO/BOSE DOLBY INCL CLOCK                                               
+UU8 	1036	7	1982	1998	RADIO AM/FM STÉRÉO À SYNTONISATION ÉLECTRONIQUE ET LECTEUR DE CASSETTE DELCO/BOSE DOLBY, AVEC MONTRE
+UW1 	1033	7	1982	1996	DIAGNOSTIC SYSTEM                                                                                   
+UW1 	1036	7	1982	1996	SYSTÈME DE DIAGNOSTIC                                                                               
+UY9 	1033	7	1980	1997	SPEEDMETER, KILOMETER AND MILES MECHANICAL DISPLAY                                                  
+UY9 	1036	7	1980	1997	COMPTEUR DE VITESSE À AFFICHAGE MÉCANIQUE EN KM ET MILLES                                           
+V2L 	1033	7	1995	1997	PLANT OPERATION MEXICAN DOMESTIC DESIGNED VEHICLES ONLY                                             
+V2L 	1036	7	1995	1997	VÉHICULES DESTINÉS AU MARCHÉ SEULEMENT                                                              
+V41 	1033	7	1986	1991	ACCESSORY KIT                                                                                       
+V41 	1036	7	1986	1991	TROUSSE D’ACCESSOIRES                                                                               
+V4F 	1033	7	1984	1995	COACHBUILDER OPTION                                                                                 
+V4F 	1036	7	1984	1995	OPTION POUR CARROSSIER                                                                              
+V4I 	1033	7	1989	1993	NOISE CONTROL, AIR CLEANER, ECM, MUFFLER (EXPORT)                                                   
+V4I 	1036	7	1989	1993	INSONORISATION, FILTRE À AIR, MODULE ECM, SILENCIEUX (EXPORTATION)                                  
+V4J 	1033	7	1985	1985	TRIM, INTERIOR                                                                                      
+V4J 	1033	7	1990	1990	SEMI-AUTOMATIC SOFT TOP                                                                             
+V4J 	1033	7	1991	1991	IDENT MID-YEAR INTROD. OF REATTA CONV. PWR PULL                                                     
+V4J 	1033	7	1993	1994	MID YEAR INTRODUCTION IDENTIFICATION                                                                
+V4J 	1036	7	1985	1985	GARNISSAGE INTÉRIEUR                                                                                
+V4J 	1036	7	1990	1990	TOIT SOUPLE SEMI-AUTOMATIQUE                                                                        
+V4J 	1036	7	1991	1991	IDENTIFICATION D’INTRODUCTION EN MILIEU D’ANNÉE DU CABRIOLET REATTA                                 
+V4J 	1036	7	1993	1994	IDENTIFICATION D’INTRODUCTION EN MILIEU D’ANNÉE                                                     
+V4U 	1033	7	1985	1985	ELDORADO/SEVILLE COMMEMORATIVE EDITION)                                                             
+V4U 	1033	7	1986	1995	EQUIPMENT COACHBUILDER (NOT TO EXCEED 7200 LBS)                                                     
+V4U 	1036	7	1985	1985	ELDORADO/SEVILLE (ÉDITION COMMÉMORATIVE)                                                            
+V4U 	1036	7	1986	1995	ÉQUIPEMENT POUR CARROSSIER (NE DOIT PAS DÉPASSER 7 200 LB)                                          
+V60 	1033	7	1990	1999	VEHICLE STATEMENT, GULF STATES ORG. INCOMP. VEHICLE                                                 
+V60 	1036	7	1990	1999	DESCRIPTION DU VÉHICULE, ORGANISATION DES PAYS DU GOLFE, VÉHICULE INCOMPLET                         
+V73 	1033	7	1994	1999	VEHICLE STATEMENT - US/CANADA                                                                       
+V73 	1036	7	1994	1999	DESCRIPTION DU VÉHICULE – É.-U./CANADA                                                              
+V78 	1033	7	1982	1999	VEHICLE STATEMENT (DELETE) (EXPORT)                                                                 
+V78 	1036	7	1982	1999	DESCRIPTION DU VÉHICULE (SUPPRIMER) (EXPORTATION)                                                   
+V83 	1033	7	1980	1981	TRAILER PROVISIONS, CLASS 3, 3500-5000                                                              
+V83 	1033	7	1989	1999	VEHICLE STATEMENT, ECE ORGANIZATION                                                                 
+V83 	1036	7	1980	1981	PRÉPARATION POUR REMORQUE, CATÉGORIE 3, 3500-5000                                                   
+V83 	1036	7	1989	1999	DESCRIPTION DU VÉHICULE, ORGANISATION ECE                                                           
+V87 	1033	7	1980	1999	VEHICLE STATEMENT, GULF STATES ORGANIZATION                                                         
+V87 	1036	7	1980	1999	DESCRIPTION DU VÉHICULE, ORGANISATION DES PAYS DU GOLFE                                             
+V92 	1033	7	1987	1998	TRAILER PROVISIONS                                                                                  
+V92 	1036	7	1987	1998	PRÉPARATION POUR REMORQUE                                                                           
+VB4 	1033	7	1980	1990	PROVISION OPTIONS, GULF STATES ORGANIZATION (EXPORT)                                                
+VB4 	1036	7	1980	1990	OPTIONS DE PRÉPARATION, ORGANISATION DES PAYS DU GOLFE (EXPORTATION)                                
+VD1 	1033	7	1980	1999	PROVISION OPTIONS, EUROPE (EXPORT)                                                                  
+VD1 	1036	7	1980	1999	OPTIONS DE PRÉPARATION, EUROPE (EXPORTATION)                                                        
+VE1 	1033	2	1980	1999	PROVISION OPTIONS, JAPAN (EXPORT)                                                                   
+VE1 	1036	2	1980	1999	OPTIONS DE PRÉPARATION, JAPON (EXPORTATION)                                                         
+VNC 	1033	7	1989	1996	GOVERNOR, ROAD SPEED GMC 45 MPH                                                                     
+VNC 	1036	7	1989	1996	LIMITEUR DE RÉGIME, VITESSE DE CROISIÈRE 45 MI/H, GMC                                               
+VND 	1033	7	1988	1996	GOVERNOR, ROAD SPEED GMC 50 MPH                                                                     
+VND 	1036	7	1988	1996	LIMITEUR DE RÉGIME, VITESSE DE CROISIÈRE 50 MI/H,GMC                                                
+VNE 	1033	7	1988	1996	GOVERNOR, ROAD SPEED GMC 55 MPH                                                                     
+VNE 	1036	7	1988	1996	LIMITEUR DE RÉGIME, VITESSE DE CROISIÈRE 55 MI/H, GMC                                               
+VP6 	1033	7	1982	1983	NOISE LEVEL CONTROL                                                                                 
+VP6 	1033	7	1989	1999	NOISE LEVEL CONTROL                                                                                 
+VP6 	1036	7	1982	1983	RÉDUCTION DU NIVEAU SONORE                                                                          
+VP6 	1036	7	1989	1999	RÉDUCTION DU NIVEAU SONORE                                                                          
+VSE 	1033	7	1992	1993	NATURAL GAS VEHICLE PROVISIONS, PAS INC                                                             
+VSE 	1036	7	1992	1993	PRÉPARATION POUR VÉHICULE AU GAZ NATUREL, PAS INC                                                   
+VT7 	1033	7	1982	1990	PROVISION OPTIONS, UNREGULATED COUNTRIES (EXPORT)                                                   
+VT7 	1036	7	1982	1990	OPTIONS DE PRÉPARATION, PAYS NON RÉGLEMENTÉS (EXPORTATION)                                          
+VV1 	1033	2	1991	1997	FUEL UNLEADED GAS                                                                                   
+VV1 	1036	2	1991	1997	ESSENCE SANS PLOMB                                                                                  
+VZ2 	1033	7	1990	1997	CALIBRATION, SPEEDOMETER A                                                                          
+VZ2 	1036	7	1990	1997	CALIBRATION DE COMPTEUR DE VITESSE A                                                                
+VZ3 	1033	7	1990	1996	CALIBRATION, SPEEDOMETER B                                                                          
+VZ3 	1036	7	1990	1996	CALIBRATION DE COMPTEUR DE VITESSE B                                                                
+W40 	1033	7	1982	1984	HURST/OLDS SPECIALITY CAR                                                                           
+W40 	1033	7	1990	1991	SPORT PERFORMANCE PACKAGE                                                                           
+W40 	1036	7	1982	1984	VOITURE SPÉCIALE HURST/OLDS                                                                         
+W40 	1036	7	1990	1991	GROUPE PERFORMANCE SPORT                                                                            
+W41 	1033	7	1991	1993	MERCHANDISED PKG HIGH OUTPUT QUAD 442                                                               
+W41 	1036	7	1991	1993	GROUPE DE COMMERCIALISATION GRAND RENDEMENT, QUAD 442                                               
+W44 	1033	7	1980	1981	CONVERTIBLE TOP SIMULATED                                                                           
+W44 	1033	7	1992	1993	MERCHANDISED PKG SPORT ACHIEVA SC                                                                   
+W44 	1036	7	1980	1981	CAPOTE SIMULÉE                                                                                      
+W44 	1036	7	1992	1993	GROUPE DE COMMERCIALISATION SPORT ACHIEVA SC                                                        
+W99 	1033	7	1989	1999	MISC EQUIP FOR VENUZUELA                                                                            
+W99 	1036	7	1989	1999	ÉQUIPEMENT DIVERS POUR LE VENEZUELA                                                                 
+WA2 	1033	7	1997	1998	MATERIAL ID LESABRE TIMING                                                                          
+WA2 	1036	7	1997	1998	DOCUMENT D’IDENTIFICATION D’ANNÉE-MODÈLE DES LESABRE                                                
+WF4 	1033	7	1985	1985	IMPROVED DRIVEABILITY SYSTEM (SEE OPTION LABEL)                                                     
+WF4 	1036	7	1985	1985	CONDUITE AMÉLIORÉE (VOIR ÉTIQUETTE D’OPTION)                                                        
+WS6 	1033	7	1996	1996	PERFORMANCE PACKAGE, SPECIAL PERFORMANCE PKG                                                        
+WS6 	1036	7	1996	1996	GROUPE PERFORMANCE, GROUPE PERFORMANCE SPÉCIALE                                                     
+WS9 	1033	7	1982	1986	LEADER, FUEL ECONOMY                                                                                
+WS9 	1036	7	1982	1986	LEADER ÉCONOMIE D’ESSENCE                                                                           
+WX3 	1033	7	1994	1996	IMPALA SS                                                                                           
+WX3 	1036	7	1994	1996	IMPALA SS                                                                                           
+WX8 	1033	7	1995	1995	CAPRICE SS (EXPORT)                                                                                 
+WX8 	1036	7	1995	1995	CAPRICE SS (EXPORTATION)                                                                            
+X78 	1033	7	1994	1998	PECULIAR EQUIPMENT- COLUMBIA  (EXPORT)                                                              
+X78 	1036	7	1994	1998	ÉQUIPEMENT PARTICULIER - COLOMBIE (EXPORTATION)                                                     
+X88 	1033	7	1980	1999	CONVERSION CHEVROLET                                                                                
+X88 	1036	7	1980	1999	CONVERSION CHEVROLET                                                                                
+XGY 	1033	6	1992	1999	TIRE FRT P205/70R15 BL R/PE ST TL ALS 95S                                                           
+XGY 	1036	6	1992	1999	PNEUS AVANT P205/70R15 BL R/PE ST TL ALS 95S                                                        
+XNA 	1033	6	1993	1999	TIRE FRONT 205/65R15 BW R/PE ST TL HWY 94H                                                          
+XNA 	1036	6	1993	1999	PNEUS AVANT 205/65R15 BW R/PE ST TL HWY 94H                                                         
+XPA 	1033	6	1997	1999	TIRE FRONT P215/70R15 WOL PE ST TL AL2 97S                                                          
+XPA 	1036	6	1997	1999	PNEUS AVANT P215/70R15 WOL PE ST TL AL2 97S                                                         
+XPK 	1033	6	1988	1989	TIRE FRONT 7.50-16LT/E BL NY TT HWY (346991)                                                        
+XPK 	1036	6	1988	1989	PNEUS AVANT 7.50-16LT/E BL NY TT HWY (346991)                                                       
+XPU 	1033	6	1997	1999	TIRE FRONT P215/70R15 BW R/PE ST TL AL2 97S                                                         
+XPU 	1036	6	1997	1999	PNEUS AVANT P215/70R15 BW R/PE ST TL AL2 97S                                                        
+XTV 	1033	6	1995	1999	TIRE FRONT 8.00R19.5 E RADIAL R/B SBR HWY TBLS B/W GOODYEAR WRAN                                    
+XTV 	1036	6	1995	1999	PNEUS AVANT 8.00R19.5 E RADIAUX R/B SBR HWY TBLS B/W GOODYEAR WRAN                                  
+Y45 	1033	7	1993	1993	PROVISION OPTIONS ULTRA SEATING PACKAGE                                                             
+Y45 	1036	7	1993	1993	OPTIONS DE PRÉPARATION GROUPE SIÈGES ULTRA                                                          
+Y84 	1033	7	1980	1985	TRANS AM SPECIAL EDITION                                                                            
+Y84 	1033	7	1987	1995	TRANS AM GTA OPTION (MERCHANDISING OPTION)                                                          
+Y84 	1036	7	1980	1985	TRANS AM, SPECIAL EDITION                                                                           
+Y84 	1036	7	1987	1995	TRANS AM, OPTION GTA (OPTION DE COMMERCIALISATION)                                                  
+Y88 	1033	7	1980	1982	TRANS AM, SPECIAL EDITION (GOLD)                                                                    
+Y88 	1033	7	1983	1989	TOURING EDITION PACKAGE, 6000 STE SEDAN (SPECIAL]                                                   
+Y88 	1036	7	1980	1982	TRANS AM, SPECIAL EDITION (OR)                                                                      
+Y88 	1036	7	1983	1989	GROUPE TOURING EDITION, BERLINE 6000 STE (SPÉCIAL]                                                  
+Y92 	1033	7	1982	1992	SPECIAL EDITION OPTION 'SE'                                                                         
+Y92 	1036	7	1982	1992	OPTION SPECIAL EDITION 'SE'                                                                         
+YAR 	1033	7	1989	1990	TIRE REAR                                                                                           
+YAR 	1036	7	1989	1990	PNEUS ARRIÈRE                                                                                       
+YAS 	1033	7	1989	1990	TIRE REAR                                                                                           
+YAS 	1036	7	1989	1990	PNEUS ARRIÈRE                                                                                       
+YBF 	1033	6	1995	1998	TIRE P235/70R15 BW R/PE ST TL ALS 102S                                                              
+YBF 	1036	6	1995	1998	PNEU P235/70R15 BW R/PE ST TL ALS 102S                                                              
+YBG 	1033	6	1995	1998	TIRE P235/70R15 WOL R/PE ST TL ALS 102S                                                             
+YBG 	1036	6	1995	1998	PNEU P235/70R15 WOL R/PE ST TL ALS 102S                                                             
+YCA 	1033	6	1995	1998	TIRE P205/75R15 WOL R/PE ST TL ALS 97S                                                              
+YCA 	1036	6	1995	1998	PNEU P205/75R15 WOL R/PE ST TL ALS 97S                                                              
+YCE 	1033	6	1990	1998	TIRE REAR P205/75R15/N BL R/PE ST TL ALS (9591039)                                                  
+YCE 	1036	6	1990	1998	PNEUS ARRIÈRE P205/75R15/N BL R/PE ST TL ALS (9591039)                                              
+YCF 	1033	7	1988	1996	TIRE REAR                                                                                           
+YCF 	1036	7	1988	1996	PNEUS ARRIÈRE                                                                                       
+YEB 	1033	6	1991	1998	TIRE P235/75R15 (STEEL BELTED) TBLS RADIAL OOR W/LTRS                                               
+YEB 	1036	6	1991	1998	PNEUS P235/75R15 (CEINTURÉS D’ACIER) TBLS RADIAUX OOR W/LTRS                                        
+YES 	1033	6	1991	1991	TIRE P235/75R15/N BL R/PE ST TL OOR (9590853)                                                       
+YES 	1036	6	1991	1991	PNEUS P235/75R15/N BL R/PE ST TL OOR (9590853)                                                      
+YF2 	1033	7	1990	1999	PREPARATION NEW VEHICLE NOT ALLOWED                                                                 
+YF2 	1036	7	1990	1999	PRÉPARATION DES VÉHICULES NEUFS NON PERMISE                                                         
+YFL 	1033	6	1990	1996	TIRE REAR P235/75R15/N BW R/PE ST TL ALS                                                            
+YFL 	1036	6	1990	1996	PNEUS ARRIÈRE P235/75R15/N BW R/PE ST TL ALS                                                        
+YFT 	1033	6	1991	1993	TIRE REAR P205/75R14/N BL R/PE ST TL ALS (9590957)                                                  
+YFT 	1036	6	1991	1993	PNEUS ARRIÈRE P205/75R14/N BL R/PE ST TL ALS (9590957)                                              
+YJ1 	1033	7	1990	1996	REGULAR BODY OPTIONS ONLY                                                                           
+YJ1 	1036	7	1990	1996	OPTIONS POUR CARROSSERIE DE BASE SEULEMENT                                                          
+YJJ 	1033	6	1995	1998	TIRE REAR 31 X 10.50R15LT/C BW R/PE ST TL OOR                                                       
+YJJ 	1036	6	1995	1998	PNEUS ARRIÈRE 31 X 10.50R15LT/C BW R/PE ST TL OOR                                                   
+YJL 	1033	6	1991	1998	TIRE REAR P205/75R15/N WOL R/PE ST TL OOR (9591082)                                                 
+YJL 	1036	6	1991	1998	PNEUS ARRIÈRE P205/75R15/N WOL R/PE ST TL OOR (9591082)                                             
+YJT 	1033	6	1989	1992	TIRE REAR                                                                                           
+YJT 	1036	6	1989	1992	PNEUS ARRIÈRE                                                                                       
+YMW 	1033	6	1991	1996	TIRE REAR P195/75R14/N BL R/PE ST TL ALS (9591011)                                                  
+YMW 	1036	6	1991	1996	PNEUS ARRIÈRE P195/75R14/N BL R/PE ST TL ALS (9591011)                                              
+YPP 	1033	6	1991	1996	TIRE REAR P215/65R15/N WOL R/PE ST TL AL3 95H                                                       
+YPP 	1036	6	1991	1996	PNEUS ARRIÈRE P215/65R15/N WOL R/PE ST TL AL3 95H                                                   
+YSA 	1033	7	1991	1993	TIRE P205/75-R14SBR (TBLS) ALL SEASONS WL                                                           
+YSA 	1036	7	1991	1993	PNEU P205/75-R14SBR (TBLS) TOUTES SAISONS WL                                                        
+YTV 	1033	6	1995	1998	TIRE REAR 8.00R019.5 E RADIAL R/B SBR HWY TBLS B/W GOODYEAR                                         
+YTV 	1036	6	1995	1998	PNEUS ARRIÈRE 8.00R019.5 E RADIAUX R/B SBR HWY TBLS B/W GOODYEAR                                    
+YW9 	1033	7	1985	1994	UPS RETROFIT KIT                                                                                    
+YW9 	1036	7	1985	1994	TROUSSE DE MODIFICATION UPS                                                                         
+YWG 	1033	6	1991	1999	TIRE REAR 7.50R16/D BW R/ST ST TL HWY                                                               
+YWG 	1036	6	1991	1999	PNEUS ARRIÈRE 7.50R16/D BW R/ST ST TL HWY                                                           
+YYK 	1033	6	1990	1999	TIRE REAR LT215/85R16/D BL R/PE ST TL HWY (9590795)                                                 
+YYK 	1036	6	1990	1999	PNEUS ARRIÈRE LT215/85R16/D BL R/PE ST TL HWY (9590795)                                             
+YYL 	1033	6	1990	1999	TIRE REAR LT215/85R16/D BL R/PE ST TL OOR (9590797)                                                 
+YYL 	1036	6	1990	1999	PNEUS ARRIÈRE LT215/85R16/D BL R/PE ST TL OOR (9590797)                                             
+YYN 	1033	6	1990	1999	TIRE REAR LT235/85R16/E BL R/PE ST TL HWY (9590803)                                                 
+YYN 	1036	6	1990	1999	PNEUS ARRIÈRE LT235/85R16/E BL R/PE ST TL HWY (9590803)                                             
+Z08 	1033	7	1982	1990	CONVERTIBLE EQUIPMENT PACKAGE                                                                       
+Z08 	1036	7	1982	1990	GROUPE ÉQUIPEMENT CABRIOLET                                                                         
+Z19 	1033	7	1980	1981	SPORT PACKAGE, SPECTRE                                                                              
+Z19 	1033	7	1982	1985	SPORT PACKAGE, X11                                                                                  
+Z19 	1036	7	1980	1981	GROUPE SPORT, SPECTRE                                                                               
+Z19 	1036	7	1982	1985	GROUPE SPORT, X11                                                                                   
+Z21 	1033	7	1986	1993	GT PACKAGE                                                                                          
+Z21 	1036	7	1986	1993	GROUPE GT                                                                                           
+Z22 	1033	7	1982	1982	SUPER FUEL ECONOMY MODEL                                                                            
+Z22 	1036	7	1982	1982	MODÈLE À TRÈS FAIBLE CONSOMMATION                                                                   
+Z24 	1033	7	1985	1985	SPORT COUPE                                                                                         
+Z24 	1036	7	1985	1985	COUPÉ SPORT                                                                                         
+Z28 	1033	7	1982	1995	PERFORMANCE PACKAGE, SPECIAL                                                                        
+Z28 	1036	7	1982	1995	GROUPE PERFORMANCE SPÉCIAL                                                                          
+Z34 	1033	7	1991	1994	CHEVROLET LUMINA Z34 (MERCH. OPTION)                                                                
+Z34 	1036	7	1991	1994	CHEVROLET LUMINA Z34 (OPTION DE COMMERCIALISATION)                                                  
+Z49 	1033	7	1980	1997	CANADA                                                                                              
+Z49 	1036	7	1980	1997	CANADA                                                                                              
+Z79 	1033	7	1992	1994	TYPHOON                                                                                             
+Z79 	1036	7	1992	1994	TYPHOON                                                                                             
+Z7M 	1033	7	1988	1994	PONTIAC GRAND PRIX 'SE'                                                                             
+Z7M 	1036	7	1988	1994	PONTIAC GRAND PRIX 'SE'                                                                             
+Z88 	1033	7	1980	1999	GMC TRUCK                                                                                           
+Z88 	1036	7	1980	1999	CAMION GMC                                                                                          
+Z89 	1033	7	1996	1999	CONVERSION NAME PLT ISUZU                                                                           
+Z89 	1036	7	1996	1999	CONVERSION POUR ÉCUSSON ISUZU                                                                       
+ZJ6 	1033	7	1982	1985	FUEL ECONOMY PACKAGE                                                                                
+ZJ6 	1036	7	1982	1985	GROUPE ÉCONOMIE D’ESSENCE                                                                           
+ZR2 	1033	7	1994	1998	HIGH WIDER PERFORMANCE PACKAGE 4X4 SPORT                                                            
+ZR2 	1036	7	1994	1998	GROUPE PERFORMANCE PACKAGE, 4X4 SPORT                                                               
+ZR9 	1033	7	1991	1994	SYCLONE                                                                                             
+ZR9 	1036	7	1991	1994	SYCLONE                                                                                             
+ZV8 	1033	7	1988	1994	EUROSPORT PACKAGE                                                                                   
+ZV8 	1036	7	1988	1994	GROUPE EUROSPORT                                                                                    
+ZW9 	1033	7	1982	1999	BASE BODY OR CHASSIS                                                                                
+ZW9 	1036	7	1982	1999	CARROSSERIE DE BASE OU CHÂSSIS                                                                      

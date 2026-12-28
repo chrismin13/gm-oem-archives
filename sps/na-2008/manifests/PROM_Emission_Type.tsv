@@ -1,0 +1,35 @@
+RPO_Type	RPO_Code_Label_ID	Language_Code	Description
+ALT	2	1033	Altitude Emission             
+ALT	2	1036	Émission - Haute altitude     
+AXL	5	1033	Axle Ratio                    
+AXL	5	1036	Rapport de pont               
+CAL	2	1033	California Emission           
+CAL	2	1036	Émissions - Californie        
+EM*	2	1033	All Emissions apply           
+EM*	2	1036	Toutes les émissions          
+ENG	1	1033	Engine                        
+ENG	1	1036	Moteur                        
+EUR	2	1033	Europe Emissions              
+EUR	2	1036	Émissions - Europe            
+EXH	4	1033	Exhaust System                
+EXH	4	1036	Échappement                   
+EXP	2	1033	Export Emission               
+EXP	2	1036	Émissions - Exportation       
+F/A	2	1033	Federal or Altitude Emission  
+F/A	2	1036	Émission-Fédérales / altitude 
+FED	2	1033	Federal Emission              
+FED	2	1036	Emissions - Normes fédérales  
+JAP	2	1033	Emission System Japan         
+JAP	2	1036	Système antipollution - Japon 
+LED	2	1033	LEADED FUEL                   
+LED	2	1036	ESSENCE AU PLOMB              
+MEX	2	1033	Mexico Emissions              
+MEX	2	1036	Émissions - Mexique           
+NAT	2	1033	Federal or California Emission
+NAT	2	1036	Émission-Fédérale / Californie
+SPL	7	1033	Special                       
+SPL	7	1036	Spécial                       
+TIR	6	1033	Tire Size                     
+TIR	6	1036	Dimension des pneus           
+TRN	3	1033	Transmission                  
+TRN	3	1036	Transmission                  

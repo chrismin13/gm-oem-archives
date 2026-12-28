@@ -1,0 +1,13 @@
+ITEM	VERSION
+ExportDB	spas_ga@localhost
+ExportDate	30.11.11 20:34
+ExportSettings1	SMIDS=null;Models=null;MY=null;ST=null
+ExportSettings2	RelDateFrom=;RelDateTo=;ModDateFrom=;ModDateTo=;AND;Released only
+ExportSettings3	VCRelDateFrom=;VCRelDateTo=;VCModDateFrom=;VCModDateTo=;AND;VC Released only
+ExportSettings4	Blobs=true;AsBuilt=true;AB Released only
+JRE Version	1.6.0_22
+Label	spsgadb_Rel48/2011_30112011_A
+SPAS	4.10.0.24
+SPAS_Version	V4.10.0.26 Serverversion
+SPS_DBModel	2.7.3.0
+T2W_DBModel	2.7.3.0

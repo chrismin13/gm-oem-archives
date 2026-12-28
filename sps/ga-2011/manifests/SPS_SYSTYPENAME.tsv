@@ -1,0 +1,47 @@
+NAMEID	LANGUAGEID	NAME
+1	cs_CZ	Typ systému
+1	da_DK	Systemtype
+1	de_DE	System Typ
+1	el_GR	Τύπος συστήματος
+1	en_GB	System Type
+1	es_ES	System Type
+1	fi_FI	Järjestelmätyyppi
+1	fr_FR	System Type
+1	hu_HU	Rendszer típus
+1	it_IT	System Type
+1	ja_JP	システムタイプ
+1	ko_KR	System Type
+1	nl_NL	Type systeem
+1	no_NO	Systemtype
+1	pl_PL	Typ układu
+1	pt_BR	System Type
+1	pt_PT	Tipo do sistema
+1	ru_RU	System Type
+1	sv_SE	Systemtyp
+1	th_TH	ชนิดของระบบ
+1	tr_TR	Sistem tipi
+1	zh_CN	系统类型
+1	zh_TW	系統型式
+2	cs_CZ	ECU Hardwaru
+2	da_DK	ECU Hardware
+2	de_DE	ECU Hardware
+2	el_GR	ECU Υλικός εξοπλισμός
+2	en_GB	ECU Hardware
+2	es_ES	ECU Hardware
+2	fi_FI	ECU Laitteet
+2	fr_FR	ECU Matériel
+2	hu_HU	ECU Hardver
+2	it_IT	ECU Hardware
+2	ja_JP	ECUハードウェア
+2	ko_KR	ECU 하드웨어
+2	nl_NL	ECU Hardware
+2	no_NO	ECU Maskinvare
+2	pl_PL	ECU Oprzyrządowanie
+2	pt_BR	ECU Hardware
+2	pt_PT	ECU Hardware
+2	ru_RU	ECU Аппаратные средства
+2	sv_SE	ECU Hårdvara
+2	th_TH	ECU ฮาร์ดแวร์
+2	tr_TR	ECU Parça
+2	zh_CN	ECU硬件
+2	zh_TW	ECU 硬體

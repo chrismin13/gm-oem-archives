@@ -1,0 +1,15 @@
+RPO_Label_Id	Language_Code	Label
+1	1033	Engine                                                                                              
+1	1036	MOTEUR                                                                                              
+2	1033	Emission System                                                                                     
+2	1036	SYSTÈME ANTIPOLLUTION                                                                               
+3	1033	Transmission                                                                                        
+3	1036	TRANSMISSION                                                                                        
+5	1033	Axle Ratio                                                                                          
+5	1036	RAPPORT DE PONT                                                                                     
+6	1033	Tire Size                                                                                           
+6	1036	DIMENSION DES PNEUS                                                                                 
+7	1033	Special RPO                                                                                         
+7	1036	RPO spéciale                                                                                        
+8	1033	Air Condition                                                                                       
+8	1036	Climatisation                                                                                       

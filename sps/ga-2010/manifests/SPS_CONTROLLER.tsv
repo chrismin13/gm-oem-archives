@@ -1,0 +1,1891 @@
+CONTROLLERID	LANGUAGEID	DESCRIPTION	SHORTDESCR
+11	bg_BG	Модул за управление на предни фарове - Програмиране	HCM
+11	cs_CZ	Řídicí jednotka světlometů - Programování	HCM
+11	da_DK	Forlygtestyremodul - Programmering	HCM
+11	de_DE	Steuergerät Scheinwerfer - Programmierung	HCM
+11	el_GR	Μονάδα ελέγχου προβολέων - Προγραμματισμός	HCM
+11	en_GB	Headlamp Control Module - Programming	HCM
+11	es_ES	Módulo de control de los faros - Programación	HCM
+11	fi_FI	Valonheitinten ohjausmoduuli - Ohjelmointi	HCM
+11	fr_FR	Module de commande de phare - Programmation	HCM
+11	hr_HR	Upravljački modul prednjih svjetala - Programiranje	HCM
+11	hu_HU	Fényszóró vezérlőmodul - Programozás	HCM
+11	it_IT	Centralina proiettori - Programmazione	HCM
+11	ja_JP	ヘッドライト コントロールモジュール - プログラミング	HCM
+11	ko_KR	헤드램프 제어 모듈 - 프로그래밍	HCM
+11	nl_NL	Koplampregelmodule - Programmeren	HCM
+11	no_NO	Hovedlykt kontrollmodul - Programmering	HCM
+11	pl_PL	Moduł sterujący reflektorów - Programowanie	HCM
+11	pt_BR	Módulo de controle do farol dianteiro - Programação	HCM
+11	pt_PT	Módulo de controlo dos faróis - Programação	HCM
+11	ro_RO	Modul control faruri - Programare	HCM
+11	ru_RU	Модуль управления фарами - программирование	HCM
+11	sl_SI	Krmilni modul žarometov - Programiranje	HCM
+11	sv_SE	Strålkastarstyrenhet - Programmering	HCM
+11	th_TH	มอดูลควบคุมไฟหน้า - การตั้งโปรแกรม	HCM
+11	tr_TR	Ön Far Kontrol Modülü - Programlama	HCM
+11	zh_CN	前大灯控制模块 - 编程	HCM
+11	zh_TW	前大燈控制模組 - 程式設定	HCM
+12	bg_BG	Контролен модул за асистенция при паркиране - Програмиране	UPA
+12	cs_CZ	Řídicí modul parkovacího asistenta - Programování	UPA
+12	da_DK	Styremodul for parkeringshjælp - Programmering	UPA
+12	de_DE	Steuergerät Einparkhilfe - Programmierung	UPA
+12	el_GR	Μονάδα ελέγχου υποβοήθησης στάθμευσης - Προγραμματισμός	UPA
+12	en_GB	Parking Assist Control Module - Programming	UPA
+12	es_ES	Módulo de control de ayuda de aparcamiento - Programación	UPA
+12	fi_FI	Pysäköintiavustajan ohjausmoduuli - Ohjelmointi	UPA
+12	fr_FR	Module de commande d'aide au stationnement - Programmation	UPA
+12	hr_HR	Upravljački modul pomoći pri parkiranju - Programiranje	UPA
+12	hu_HU	Parkolássegítő vezérlő modul - Programozás	UPA
+12	it_IT	Centralina sistema di ausilio al parcheggio - Programmazione	UPA
+12	ja_JP	パーキングアシストコントロールモジュール - プログラミング	UPA
+12	ko_KR	주차 보조 제어 모듈 - 프로그래밍	UPA
+12	nl_NL	Parkeerhulpregelmodule - Programmeren	UPA
+12	no_NO	Kontrollmodul for parkeringshjelp - Programmering	UPA
+12	pl_PL	Moduł sterujący układu pomocy przy parkowaniu - Programowanie	UPA
+12	pt_BR	Módulo de controle de auxílio para estacionamento - Programação	UPA
+12	pt_PT	Módulo de comando de estacionamento assistido - Programação	UPA
+12	ro_RO	Modul de control asistenţă la parcare - Programare	UPA
+12	ru_RU	Модуль управления облегчением парковки - программирование	UPA
+12	sl_SI	Kontrolni modul za pomoč pri parkiranju - Programiranje	UPA
+12	sv_SE	Parkeringshjälp styrenhet - Programmering	UPA
+12	th_TH	โมดูลควบคุมระบบช่วยจอด - การตั้งโปรแกรม	UPA
+12	tr_TR	Park Yardım Kontrol Modülü - Programlama	UPA
+12	zh_CN	驻车辅助控制模块 - 编程	UPA
+12	zh_TW	駐車輔助控制模組 - 程式設定	UPA
+13	bg_BG	Модул за управление на каросерията - Програмиране	BCM
+13	cs_CZ	Modul řízení karosérie - Programování	BCM
+13	da_DK	Karosserielektronikmodul - Programmering	BCM
+13	de_DE	Karosserieelektronikmodul - Programmierung	BCM
+13	el_GR	Μονάδα ελέγχου αμαξώματος - Προγραμματισμός	BCM
+13	en_GB	Body Control Module - Programming	BCM
+13	es_ES	Módulo de control de la carrocería - Programación	BCM
+13	fi_FI	Korin ohjausmoduuli - Ohjelmointi	BCM
+13	fr_FR	Module de commande de carrosserie - Programmation	BCM
+13	hr_HR	Upravljački modul karoserije - Programiranje	BCM
+13	hu_HU	Karosszéria vezérlőmodul - Programozás	BCM
+13	it_IT	Centralina carrozzeria - Programmazione	BCM
+13	ja_JP	ボディ コントロールモジュール - プログラミング	BCM
+13	ko_KR	차체 제어 모듈 - 프로그래밍	BCM
+13	nl_NL	Regelmodule carrosserie - Programmeren	BCM
+13	no_NO	Karosseri kontrollmodul - Programmering	BCM
+13	pl_PL	Moduł sterujący nadwozia - Programowanie	BCM
+13	pt_BR	Módulo de controle da carroceria - Programação	BCM
+13	pt_PT	Módulo de controlo da carroçaria - Programação	BCM
+13	ro_RO	Modul control caroserie - Programare	BCM
+13	ru_RU	Модуль управления кузовным оборудованием - программирование	BCM
+13	sl_SI	Krmilni modul karoserije - Programiranje	BCM
+13	sv_SE	Karosstyrenhet - Programmering	BCM
+13	th_TH	มอดูลควบคุมตัวถัง - การตั้งโปรแกรม	BCM
+13	tr_TR	Karoseri Kontrol Modülü - Programlama	BCM
+13	zh_CN	车身控制模块 - 编程	BCM
+13	zh_TW	車身控制模組 - 程式設定	BCM
+14	bg_BG	Модул за управление на цифров радиоприемник - Програмиране	DAB
+14	cs_CZ	Řídicí jednotka digitálního radiopřijímače - Programování	DAB
+14	da_DK	Digital radiomodtager - Styremodul - Programmering	DAB
+14	de_DE	Digital Radio Empfänger Steuergerät - Programmierung	DAB
+14	el_GR	Μονάδα ελέγχου ψηφιακού δέκτη ραδιοφώνου - Προγραμματισμός	DAB
+14	en_GB	Digital Radio Receiver Control Module - Programming	DAB
+14	es_ES	Módulo de control del receptor de radio digital - Programación	DAB
+14	fi_FI	Digitaalisen radiovastaanottimen ohjausmoduuli - Ohjelmointi	DAB
+14	fr_FR	Module de commande du récepteur radio numérique - Programmation	DAB
+14	hr_HR	Upravljački modul digitalnog radio prijamnika - Programiranje	DAB
+14	hu_HU	Digitális rádióvevő vezérlőmodul - Programozás	DAB
+14	it_IT	Centralina ricevitore radio digitale - Programmazione	DAB
+14	ja_JP	デジタルラジオレシーバー コントロールモジュール - プログラミング	DAB
+14	ko_KR	디지털 라디오 수신기 제어 모듈 - 프로그래밍	DAB
+14	nl_NL	Regelmodule digitale radio-ontvanger - Programmeren	DAB
+14	no_NO	Digital radiomottaker kontrollmodul - Programmering	DAB
+14	pl_PL	Moduł sterujący radioodbiornika cyfrowego - Programowanie	DAB
+14	pt_BR	Módulo de controle do receptor de rádio digital - Programação	DAB
+14	pt_PT	Módulo de controlo do receptor de rádio digital - Programação	DAB
+14	ro_RO	Modul control receptor radio digital - Programare	DAB
+14	ru_RU	Модуль управления цифровым радиоприемником - программирование	DAB
+14	sl_SI	Krmilni modul digitalnega radio sprejemnika - Programiranje	DAB
+14	sv_SE	Styrenhet digital radiomottagare - Programmering	DAB
+14	th_TH	มอดูลควบคุมเครื่องรับสัญญาณวิทยุดิจิตอล - การตั้งโปรแกรม	DAB
+14	tr_TR	Dijital Radyo Alıcısı Kontrol Modülü - Programlama	DAB
+14	zh_CN	数字收音机接收器控制模块 - 编程	DAB
+14	zh_TW	數字收音機接收器控制模組 - 程式設定	DAB
+15	bg_BG	Модул за управление на електронни спирачки - Програмиране	EBCM
+15	cs_CZ	Elektronický brzdový řídicí modul - Programování	EBCM
+15	da_DK	Kontrolmodul for elektronisk bremse - Programmering	EBCM
+15	de_DE	Elektronisches Bremskraftverteilermodul - Programmierung	EBCM
+15	el_GR	Ηλεκτρονική μονάδα ελέγχου φρένων - Προγραμματισμός	EBCM
+15	en_GB	Electronic Brake Control Module - Programming	EBCM
+15	es_ES	Módulo de control electrónico de frenos - Programación	EBCM
+15	fi_FI	Elektronisten jarrujen ohjausmoduuli - Ohjelmointi	EBCM
+15	fr_FR	Module de Contrôle de Freinage Electronique - Programmation	EBCM
+15	hr_HR	Elektronički upravljački modul kočnice - Programiranje	EBCM
+15	hu_HU	Elektronikus fékvezérlő egység - Programozás	EBCM
+15	it_IT	Centralina Freno Elettronico - Programmazione	EBCM
+15	ja_JP	エレクトリックブレーキ コントロールモジュール - プログラミング	EBCM
+15	ko_KR	전자 브레이크 제어 모듈 - 프로그래밍	EBCM
+15	nl_NL	Elektronische remregelmodule - Programmeren	EBCM
+15	no_NO	Elektronisk brems kontrollmodul - Programmering	EBCM
+15	pl_PL	Elektroniczny moduł sterujący hamulców - Programowanie	EBCM
+15	pt_BR	Módulo de controle eletrônico do freio - Programação	EBCM
+15	pt_PT	Módulo Electrónico de Controlo dos Travões - Programação	EBCM
+15	ro_RO	Modul control frână electronică - Programare	EBCM
+15	ru_RU	Электронный модуль управления тормозами - программирование	EBCM
+15	sl_SI	Kontrolni modul elektronske zavore - Programiranje	EBCM
+15	sv_SE	Elektronisk bromsstyrenhet - Programmering	EBCM
+15	th_TH	มอดูลควบคุมเบรกอิเล็กทรอนิกส์ - การตั้งโปรแกรม	EBCM
+15	tr_TR	Elektronik Fren Kontrol Modülü - Programlama	EBCM
+15	zh_CN	电子制动控制模块 - 编程	EBCM
+15	zh_TW	電子制動控制模組 - 程式設定	EBCM
+16	bg_BG	Модул за дистанционно управление на нагревател и климатик - Програмиране	ECC
+16	cs_CZ	Řídicí jednotka dálkového topení a klimatizace - Programování	ECC
+16	da_DK	Fjernbetjent varmeapparat og klimaanlægsstyremodul - Programmering	ECC
+16	de_DE	Steuergerät Heizung und Klimaanlage fernbetätigt - Programmierung	ECC
+16	el_GR	Μονάδα τηλεχειριστηρίου καλοριφέρ και κλιματισμού - Προγραμματισμός	ECC
+16	en_GB	Remote Heater and Air Conditioning Control Module - Programming	ECC
+16	es_ES	Módulo de control remoto de la calefacción y el aire acondicionado - Programación	ECC
+16	fi_FI	Etälämmittimen ja ilmastointilaitteen ohjausmoduuli - Ohjelmointi	ECC
+16	fr_FR	Module de commande à distance de chauffage et air conditionné - Programmation	ECC
+16	hr_HR	Upravljački modul daljinskog grijača i klima uređaja - Programiranje	ECC
+16	hu_HU	Fűtés és légkondicionáló távvezérlőmodul - Programozás	ECC
+16	it_IT	Centralina riscaldamento e aria condizionate telecomandati - Programmazione	ECC
+16	ja_JP	リモートヒーターおよびエアコン コントロールモジュール - プログラミング	ECC
+16	ko_KR	원격 히터 및 에어컨 제어 모듈 - 프로그래밍	ECC
+16	nl_NL	Regelmodule externe verwarming en airconditioning - Programmeren	ECC
+16	no_NO	Fjernstyring varmer og klimaanlegg kontrollmodul - Programmering	ECC
+16	pl_PL	Zdalny moduł sterujący ogrzewania i klimatyzacji - Programowanie	ECC
+16	pt_BR	Módulo do controle remoto do aquecedor e do ar condicionado - Programação	ECC
+16	pt_PT	Módulo de controlo do aquecedor remoto e do ar condicionado - Programação	ECC
+16	ro_RO	Modul control de la distanţă radiator şi aer condiţionat - Programare	ECC
+16	ru_RU	Модуль управления нагревателем и кондиционером с пульта ДУ - программирование	ECC
+16	sl_SI	Krmilni modul gretja na daljavo in klimatske naprave - Programiranje	ECC
+16	sv_SE	Styrenhet fjärrkontroll värme och luftkonditionering - Programmering	ECC
+16	th_TH	มอดูลควบคุมรีโมตฮีตเตอร์และระบบปรับอากาศ - การตั้งโปรแกรม	ECC
+16	tr_TR	Uzaktan Isıtıcı ve Klima Kontrol Modülü - Programlama	ECC
+16	zh_CN	遥控加热器和空调控制模块 - 编程	ECC
+16	zh_TW	遙控加熱器與音響控制模組 - 程式設定	ECC
+17	bg_BG	Модул за управление на ръчна спирачка - Програмиране	EPB
+17	cs_CZ	Řídicí jednotka ruční brzdy - Programování	EPB
+17	da_DK	Håndbremsestyremodul - Programmering	EPB
+17	de_DE	Steuergerät Feststellbremse - Programmierung	EPB
+17	el_GR	Μονάδα ελέγχου πέδησης στάθμευσης - Προγραμματισμός	EPB
+17	en_GB	Parking Brake Control Module - Programming	EPB
+17	es_ES	Módulo de control del freno de estacionamiento - Programación	EPB
+17	fi_FI	Jarrujen ohjausmoduuli - Ohjelmointi	EPB
+17	fr_FR	Module de Contrôle de Frein stationnement - Programmation	EPB
+17	hr_HR	Upravljački modul ručne kočnice - Programiranje	EPB
+17	hu_HU	Kézifék vezérlő egység - Programozás	EPB
+17	it_IT	Centralina Freno di stazionamento - Programmazione	EPB
+17	ja_JP	パーキングブレーキ コントロールモジュール - プログラミング	EPB
+17	ko_KR	주차 브레이크 제어 모듈 - 프로그래밍	EPB
+17	nl_NL	Parkeerremregelmodule - Programmeren	EPB
+17	no_NO	Parkeringsbrems kontrollmodul - Programmering	EPB
+17	pl_PL	Moduł sterujący hamulca postojowego - Programowanie	EPB
+17	pt_BR	Módulo de controle do freio de estacionamento - Programação	EPB
+17	pt_PT	Módulo de Controlo do travão de estacionamento - Programação	EPB
+17	ro_RO	Modul control frână de parcare - Programare	EPB
+17	ru_RU	Модуль управления стояночным тормозом - программирование	EPB
+17	sl_SI	Kontrolni modul ročne zavore - Programiranje	EPB
+17	sv_SE	Styrenhet parkeringsbroms - Programmering	EPB
+17	th_TH	มอดูลควบคุมเบรกจอด - การตั้งโปรแกรม	EPB
+17	tr_TR	El Freni Kontrol Modülü - Programlama	EPB
+17	zh_CN	驻车制动控制模块 - 编程	EPB
+17	zh_TW	駐車制動控制模組 - 程式設定	EPB
+18	bg_BG	Модул за управление на двигателя - Програмиране	ECM
+18	cs_CZ	Řídicí jednotka motoru - Programování	ECM
+18	da_DK	Motorstyremodul - Programmering	ECM
+18	de_DE	Motorsteuergerät - Programmierung	ECM
+18	el_GR	Μονάδα ελέγχου κινητήρα - Προγραμματισμός	ECM
+18	en_GB	Engine Control Module - Programming	ECM
+18	es_ES	Módulo de control del motor - Programación	ECM
+18	fi_FI	Moottorin ohjausmoduuli - Ohjelmointi	ECM
+18	fr_FR	Module de commande du moteur - Programmation	ECM
+18	hr_HR	Upravljački modul motora - Programiranje	ECM
+18	hu_HU	Motor vezérlőmodul - Programozás	ECM
+18	it_IT	Centralina motore - Programmazione	ECM
+18	ja_JP	エンジン コントロールモジュール - プログラミング	ECM
+18	ko_KR	엔진 제어 모듈 - 프로그래밍	ECM
+18	nl_NL	Motorregelmodule - Programmeren	ECM
+18	no_NO	Motor kontrollmodul - Programmering	ECM
+18	pl_PL	Moduł sterujący silnika - Programowanie	ECM
+18	pt_BR	Módulo de controle do motor - Programação	ECM
+18	pt_PT	Módulo de controlo do motor - Programação	ECM
+18	ro_RO	Modul control motor - Programare	ECM
+18	ru_RU	Модуль управления двигателем - программирование	ECM
+18	sl_SI	Krmilni modul motorja - Programiranje	ECM
+18	sv_SE	Motorstyrenhet - Programmering	ECM
+18	th_TH	มอดูลควบคุมเครื่องยนต์ - การตั้งโปรแกรม	ECM
+18	tr_TR	Motor Far Kontrol Modülü - Programlama	ECM
+18	zh_CN	发动机控制模块 - 编程	ECM
+18	zh_TW	引擎控制模組 - 程式設定	ECM
+19	bg_BG	Модул за управление на горивната помпа - Програмиране	FSCM
+19	cs_CZ	Řídicí jednotka palivového čerpadla - Programování	FSCM
+19	da_DK	Brændstofpumpestyremodul - Programmering	FSCM
+19	de_DE	Steuergerät Kraftstoffpumpe - Programmierung	FSCM
+19	el_GR	Μονάδα ελέγχου αντλίας καυσίμου - Προγραμματισμός	FSCM
+19	en_GB	Fuel Pump Control Module - Programming	FSCM
+19	es_ES	Módulo de control de la bomba de combustible - Programación	FSCM
+19	fi_FI	Polttoainepumpun ohjausmoduuli - Ohjelmointi	FSCM
+19	fr_FR	Module de commande de la pompe à carburant - Programmation	FSCM
+19	hr_HR	Upravljački modul pumpe za gorivo - Programiranje	FSCM
+19	hu_HU	Üzemanyag-szivattyú vezérlőmodul - Programozás	FSCM
+19	it_IT	Centralina pompa alimentazione - Programmazione	FSCM
+19	ja_JP	燃料ポンプ コントロールモジュール - プログラミング	FSCM
+19	ko_KR	연료 펌프 제어 모듈 - 프로그래밍	FSCM
+19	nl_NL	Brandstofpompregelmodule - Programmeren	FSCM
+19	no_NO	Drivstoffpumpe kontrollmodul - Programmering	FSCM
+19	pl_PL	Moduł sterujący pompy paliwowej - Programowanie	FSCM
+19	pt_BR	Módulo de controle da bomba de combustível - Programação	FSCM
+19	pt_PT	Módulo de controlo da bomba de combustível - Programação	FSCM
+19	ro_RO	Modul control pompă de carburant - Programare	FSCM
+19	ru_RU	Модуль управления топливным насосом - программирование	FSCM
+19	sl_SI	Krmilni modul črpalke za gorivo - Programiranje	FSCM
+19	sv_SE	Styrenhet bränslepump - Programmering	FSCM
+19	th_TH	มอดูลควบคุมปั๊มน้ำมันเชื้อเพลิง - การตั้งโปรแกรม	FSCM
+19	tr_TR	Yakıt Pompası Kontrol Modülü - Programlama	FSCM
+19	zh_CN	燃油泵控制模块 - 编程	FSCM
+19	zh_TW	燃油泵控制模組 - 程式設定	FSCM
+20	bg_BG	Модул за управление на отопление на предни седалки - Програмиране	HVSM_F
+20	cs_CZ	Řídicí jednotka vyhřívání předního sedadla - Programování	HVSM_F
+20	da_DK	Forsædevarmestyremodul - Programmering	HVSM_F
+20	de_DE	Steuergerät Vordersitzheizung - Programmierung	HVSM_F
+20	el_GR	Μονάδα ελέγχου θέρμανσης μπροστινού καθίσματος - Προγραμματισμός	HVSM_F
+20	en_GB	Front Seat Heating Control Module - Programming	HVSM_F
+20	es_ES	Módulo de control de la calefacción de los asientos delanteros - Programación	HVSM_F
+20	fi_FI	Etuistuimen lämmityksen ohjausmoduuli - Ohjelmointi	HVSM_F
+20	fr_FR	Module de commande de chauffage du siège avant - Programmation	HVSM_F
+20	hr_HR	Upravljački modul grijanja prednjeg sjedala - Programiranje	HVSM_F
+20	hu_HU	Első ülés fűtés vezérlőmodul - Programozás	HVSM_F
+20	it_IT	Centralina riscaldamento sedile anteriore - Programmazione	HVSM_F
+20	ja_JP	フロントシートヒーター コントロールモジュール - プログラミング	HVSM_F
+20	ko_KR	프런트 시트 난방 제어 모듈 - 프로그래밍	HVSM_F
+20	nl_NL	Regelmodule voorstoelverwarming - Programmeren	HVSM_F
+20	no_NO	Forsetevarmer kontrollmodul - Programmering	HVSM_F
+20	pl_PL	Moduł sterujący podgrzewania przednich siedzeń - Programowanie	HVSM_F
+20	pt_BR	Módulo de controle do aquecimento do assento dianteiro - Programação	HVSM_F
+20	pt_PT	Módulo de controlo do aquecimento do banco dianteiro - Programação	HVSM_F
+20	ro_RO	Modul control încălzire scaun faţă - Programare	HVSM_F
+20	ru_RU	Модуль управления нагревом переднего сиденья - программирование	HVSM_F
+20	sl_SI	Krmilni modul gretja sprednjega sedeža - Programiranje	HVSM_F
+20	sv_SE	Styrenhet framsäte - Programmering	HVSM_F
+20	th_TH	มอดูลควบคุมการทำความร้อนเบาะนั่งด้านหน้า - การตั้งโปรแกรม	HVSM_F
+20	tr_TR	Ön Koltuk Isıtma Kontrol Modülü - Programlama	HVSM_F
+20	zh_CN	前座椅加热控制模块 - 编程	HVSM_F
+20	zh_TW	前座椅加熱控制模組 - 程式設定	HVSM_F
+21	bg_BG	Модул за управление на дълги светлини на предни фарове - Програмиране	HBSM
+21	cs_CZ	Řídicí jednotka dálkových světlometů - Programování	HBSM
+21	da_DK	Styremodul for fjernlys - Programmering	HBSM
+21	de_DE	Steuergerät Fernlicht Scheinwerfer - Programmierung	HBSM
+21	el_GR	Μονάδα ελέγχου μεγάλης σκάλας προβολέων - Προγραμματισμός	HBSM
+21	en_GB	Headlamp High Beam Control Module - Programming	HBSM
+21	es_ES	Módulo de control de las luces de carretera - Programación	HBSM
+21	fi_FI	Valonheitinten kaukovalojen ohjausmoduuli - Ohjelmointi	HBSM
+21	fr_FR	Module de commande des feux de route - Programmation	HBSM
+21	hr_HR	Upravljački modul dugih prednjih svjetla - Programiranje	HBSM
+21	hu_HU	Fényszóró távolsági fényszóró vezérlőmodul - Programozás	HBSM
+21	it_IT	Centralina abbaglianti - Programmazione	HBSM
+21	ja_JP	ハイビームヘッドライト コントロールモジュール - プログラミング	HBSM
+21	ko_KR	헤드램프 상향등 제어 모듈 - 프로그래밍	HBSM
+21	nl_NL	Grootlichtregelmodule koplamp - Programmeren	HBSM
+21	no_NO	Hovedlykt fjernlys kontrollmodul - Programmering	HBSM
+21	pl_PL	Moduł sterujący świateł drogowych - Programowanie	HBSM
+21	pt_BR	Módulo de controle do farol alto do farol dianteiro - Programação	HBSM
+21	pt_PT	Módulo de controlo dos faróis máximos - Programação	HBSM
+21	ro_RO	Modul control fază lungă - Programare	HBSM
+21	ru_RU	Модуль управления фарами дальнего света - программирование	HBSM
+21	sl_SI	Krmilni modul visokega snopa žarometov - Programiranje	HBSM
+21	sv_SE	Styrenhet helljus strålkastare - Programmering	HBSM
+21	th_TH	มอดูลควบคุมไฟสูงของไฟหน้า - การตั้งโปรแกรม	HBSM
+21	tr_TR	Ön Far Uzun Huzme Kontrol Modülü - Programlama	HBSM
+21	zh_CN	前大灯远光控制模块 - 编程	HBSM
+21	zh_TW	前大燈遠光控制模組 - 程式設定	HBSM
+22	bg_BG	Арматурно табло - Програмиране	IPC
+22	cs_CZ	Sdružený přístroj - Programování	IPC
+22	da_DK	Instrumentgruppe - Programmering	IPC
+22	de_DE	Kombiinstrument - Programmierung	IPC
+22	el_GR	Σύμπλεγμα οργάνων - Προγραμματισμός	IPC
+22	en_GB	Instrument Cluster - Programming	IPC
+22	es_ES	Cuadro de instrumentos - Programación	IPC
+22	fi_FI	Kojelaudan mittaristo - Ohjelmointi	IPC
+22	fr_FR	Instrument groupe énergétique - Programmation	IPC
+22	hr_HR	Sklop instrumenata - Programiranje	IPC
+22	hu_HU	Kombinált kijelző - Programozás	IPC
+22	it_IT	Quadro strumenti - Programmazione	IPC
+22	ja_JP	インスツルメントクラスタ - プログラミング	IPC
+22	ko_KR	계기 클러스터 - 프로그래밍	IPC
+22	nl_NL	Instrumentengroep - Programmeren	IPC
+22	no_NO	Instrumentgruppe - Programmering	IPC
+22	pl_PL	Zestaw wskaźników - Programowanie	IPC
+22	pt_BR	Conjunto de instrumentos - Programação	IPC
+22	pt_PT	Painel de instrumentos - Programação	IPC
+22	ro_RO	Tablou de bord - Programare	IPC
+22	ru_RU	Комбинация приборов - программирование	IPC
+22	sl_SI	Skupina instrumentov - Programiranje	IPC
+22	sv_SE	Instrumentgrupp - Programmering	IPC
+22	th_TH	ชุดแผงหน้าปัด - การตั้งโปรแกรม	IPC
+22	tr_TR	Gösterge Kümesi - Programlama	IPC
+22	zh_CN	仪表组 - 编程	IPC
+22	zh_TW	儀表組 - 程式設定	IPC
+23	bg_BG	Модул за управление на камерата за посока на автомобила - Програмиране	LDW
+23	cs_CZ	Řídicí jednotka směrové kamery vozidla - Programování	LDW
+23	da_DK	Styremodul for bilretningskamera - Programmering	LDW
+23	de_DE	Steuergerät Fahrzeugrichtungskamera - Programmierung	LDW
+23	el_GR	Μονάδα ελέγχου κάμερας κατεύθυνσης οχήματος - Προγραμματισμός	LDW
+23	en_GB	Vehicle Direction Camera Control Module - Programming	LDW
+23	es_ES	Módulo de control de la cámara de dirección - Programación	LDW
+23	fi_FI	Ajoneuvon suuntakameran ohjausmoduuli - Ohjelmointi	LDW
+23	fr_FR	Module de commande de la caméra de direction du véhicule - Programmation	LDW
+23	hr_HR	Upravljački modul kamere za držanje smjera vozila - Programiranje	LDW
+23	hu_HU	Gépjármű irány kamera vezérlő modul - Programozás	LDW
+23	it_IT	Centralina telecamera direzione veicolo - Programmazione	LDW
+23	ja_JP	車両方向カメラ コントロールモジュール - プログラミング	LDW
+23	ko_KR	차량 방향 카메라 제어 모듈 - 프로그래밍	LDW
+23	nl_NL	Regelmodule voertuigrichtingscamera - Programmeren	LDW
+23	no_NO	Bilretningskamera kontrollmodul - Programmering	LDW
+23	pl_PL	Moduł sterujący kamery kierunkowej pojazdu - Programowanie	LDW
+23	pt_BR	Módulo de controle da câmera de direção do veículo - Programação	LDW
+23	pt_PT	módulo de controlo de direcção de câmara do veículo - Programação	LDW
+23	ro_RO	Modul control cameră direcţie vehicul - Programare	LDW
+23	ru_RU	Модуль управления камерой вида в направлении движения автомобиля - программирование	LDW
+23	sl_SI	Krmilni modul kamere smeri vozila - Programiranje	LDW
+23	sv_SE	Styrenhet bilriktningskamera - Programmering	LDW
+23	th_TH	มอดูลควบคุมกล้องตรวจจับทิศทางของรถ - การตั้งโปรแกรม	LDW
+23	tr_TR	Araç Yönlendirme Kamerası Kontrol Modülü - Programlama	LDW
+23	zh_CN	车辆方向摄像机控制模块 - 编程	LDW
+23	zh_TW	車輛方向攝像機控制模組 - 程式設定	LDW
+24	bg_BG	Модул за управление на памет на седалки - Програмиране	MSM
+24	cs_CZ	Řídicí jednotka sedadla s pamětí - Programování	MSM
+24	da_DK	Sædehukommelsesstyremodul - Programmering	MSM
+24	de_DE	Steuergerät Memorysitz - Programmierung	MSM
+24	el_GR	Μονάδα ελέγχου καθίσματος με μνήμη - Προγραμματισμός	MSM
+24	en_GB	Memory Seat Control Module - Programming	MSM
+24	es_ES	Módulo de control de la memorización de la posición del asiento - Programación	MSM
+24	fi_FI	Istuinmuistin ohjausmoduuli - Ohjelmointi	MSM
+24	fr_FR	Module de commande du siège à mémoire - Programmation	MSM
+24	hr_HR	Upravljački modul memorije sjedala - Programiranje	MSM
+24	hu_HU	Memóriaülés vezérlőmodul - Programozás	MSM
+24	it_IT	Centralina sedile con memoria - Programmazione	MSM
+24	ja_JP	シート記憶装置 コントロールモジュール - プログラミング	MSM
+24	ko_KR	메모리 시트 제어 모듈 - 프로그래밍	MSM
+24	nl_NL	Regelmodule stoel met geheugen - Programmeren	MSM
+24	no_NO	Seteminne kontrollmodul - Programmering	MSM
+24	pl_PL	Moduł sterujący pamięci ustawień fotela - Programowanie	MSM
+24	pt_BR	Módulo de controle da memória do assento - Programação	MSM
+24	pt_PT	Módulo da memória de controlo do banco - Programação	MSM
+24	ro_RO	Modul control memorie scaun - Programare	MSM
+24	ru_RU	Модуль управления памятью сиденья - программирование	MSM
+24	sl_SI	Krmilni modul spomina sedeža - Programiranje	MSM
+24	sv_SE	Styrenhet minnessäte - Programmering	MSM
+24	th_TH	มอดูลควบคุมเบาะนั่งพร้อมหน่วยความจำ - การตั้งโปรแกรม	MSM
+24	tr_TR	Bellek Koltuk Kontrol Modülü - Programlama	MSM
+24	zh_CN	记忆座椅控制模块 - 编程	MSM
+24	zh_TW	記憶座椅控制模組 - 程式設定	MSM
+25	bg_BG	Модул за управление на безключов вход - Програмиране	PEPS
+25	cs_CZ	Řídicí jednotka vstupu bez klíče - Programování	PEPS
+25	da_DK	Nøglefrit adgangsstyremodul - Programmering	PEPS
+25	de_DE	Steuergerät schlüssellose Zentralverriegelung - Programmierung	PEPS
+25	el_GR	Μονάδα ελέγχου εισόδου χωρίς κλειδί - Προγραμματισμός	PEPS
+25	en_GB	Keyless Entry Control Module - Programming	PEPS
+25	es_ES	Módulo de control del sistema de entrada sin llaves - Programación	PEPS
+25	fi_FI	Avaimettoman sisäänkäynnin ohjausmoduuli - Ohjelmointi	PEPS
+25	fr_FR	Module de commande commande sans clef - Programmation	PEPS
+25	hr_HR	Upravljački modul ulaza bez ključa - Programiranje	PEPS
+25	hu_HU	Kulcs nélküli nyitás vezérlőmodul - Programozás	PEPS
+25	it_IT	Centralina accesso senza chiave - Programmazione	PEPS
+25	ja_JP	キーレスエントリー コントロールモジュール - プログラミング	PEPS
+25	ko_KR	무키 입력 제어 모듈 - 프로그래밍	PEPS
+25	nl_NL	Regelmodule sleutelloos instappen - Programmeren	PEPS
+25	no_NO	Nøkkelfri tilgang kontrollmodul - Programmering	PEPS
+25	pl_PL	Moduł sterujący wejścia bez kluczyka - Programowanie	PEPS
+25	pt_BR	Módulo de controle da entrada sem chave - Programação	PEPS
+25	pt_PT	Módulo de controlo de entrada sem chave - Programação	PEPS
+25	ro_RO	Modul control acces fără cheie - Programare	PEPS
+25	ru_RU	Модуль управления входом без ключа - программирование	PEPS
+25	sl_SI	Krmilni modul vstopa brez ključa - Programiranje	PEPS
+25	sv_SE	Styrenhet öppning utan nyckel - Programmering	PEPS
+25	th_TH	มอดูลควบคุมการเข้ารถแบบไม่ใช้กุญแจ - การตั้งโปรแกรม	PEPS
+25	tr_TR	Anahtarsız Giriş Kontrol Modülü - Programlama	PEPS
+25	zh_CN	无钥匙进入控制模块 - 编程	PEPS
+25	zh_TW	無鑰匙進入控制模組 - 程式設定	PEPS
+26	bg_BG	Интерфейсен модул на мултимедиен плейър - Програмиране	PDIM
+26	cs_CZ	Modul rozhraní pro přehrávač multimedia player - Programování	PDIM
+26	da_DK	Interfacemodul for multimedieafspiller - Programmering	PDIM
+26	de_DE	Schnittstellenmodul Multimedia-Player - Programmierung	PDIM
+26	el_GR	Μονάδα διασύνδεσης συσκευής αναπαραγωγής πολυμέσων - Προγραμματισμός	PDIM
+26	en_GB	Multimedia Player Interface Module - Programming	PDIM
+26	es_ES	Módulo de interfaz del reproductor multimedia - Programación	PDIM
+26	fi_FI	Multimediasoittimen liitäntämoduuli - Ohjelmointi	PDIM
+26	fr_FR	Module interface de lecteur multimédia - Programmation	PDIM
+26	hr_HR	Modul sučelja multimedijskog plejera - Programiranje	PDIM
+26	hu_HU	Multimédiás lejátszó interfész modul - Programozás	PDIM
+26	it_IT	Centralina interfaccia lettore multimediale - Programmazione	PDIM
+26	ja_JP	マルチメディアプレーヤーインターフェースモジュール - プログラミング	PDIM
+26	ko_KR	멀티미디어 플레이어 인터페이스 모듈 - 프로그래밍	PDIM
+26	nl_NL	Interfacemodule multimediaspeler - Programmeren	PDIM
+26	no_NO	Multimediaspiller grensesnittmodul - Programmering	PDIM
+26	pl_PL	Moduł interfejsu odtwarzacza multimedialnego - Programowanie	PDIM
+26	pt_BR	Módulo da interface do reprodutor de multimídia - Programação	PDIM
+26	pt_PT	Módulo de Interface do jogador multimédia - Programação	PDIM
+26	ro_RO	Modul interfaţă player multimedia - Programare	PDIM
+26	ru_RU	Модуль взаимодействия с мультимедийным проигрывателем - программирование	PDIM
+26	sl_SI	Modul vmesnika multimedijskega predvajalnika - Programiranje	PDIM
+26	sv_SE	Styrenhet multimediespelare - Programmering	PDIM
+26	th_TH	มอดูลอินเตอร์เฟสเครื่องเล่นมัลติมีเดีย - การตั้งโปรแกรม	PDIM
+26	tr_TR	Mültimedya Çalar Arayüzey Modülü - Programlama	PDIM
+26	zh_CN	多媒体播放器界面模块 - 编程	PDIM
+26	zh_TW	多媒體播放器界面模組 - 程式設定	PDIM
+27	bg_BG	Модул за управление на заден диференциален съединител - Програмиране	RDCM
+27	cs_CZ	Řídicí jednotka spojky diferenciálu vzadu - Programování	RDCM
+27	da_DK	Styremodul for bagdifferentialekobling - Programmering	RDCM
+27	de_DE	Steuergerät Differentialkupplung hinten - Programmierung	RDCM
+27	el_GR	Μονάδα ελέγχου συμπλέκτη πίσω διαφορικού - Προγραμματισμός	RDCM
+27	en_GB	Rear Differential Clutch Control Module - Programming	RDCM
+27	es_ES	Módulo de control del embrague del diferencial trasero - Programación	RDCM
+27	fi_FI	Takatasauspyörästön kytkimen ohjausmoduuli - Ohjelmointi	RDCM
+27	fr_FR	Module de commande de l'embrayage différentiel arrière - Programmation	RDCM
+27	hr_HR	Upravljački modul spojke stražnjeg diferencijala - Programiranje	RDCM
+27	hu_HU	Hátsó differenciálmű tengelykapcsoló vezérlőmodul - Programozás	RDCM
+27	it_IT	Centralina frizione differenziale posteriore - Programmazione	RDCM
+27	ja_JP	リアデファレンシャルクラッチ コントロールモジュール - プログラミング	RDCM
+27	ko_KR	리어 디퍼렌셜 클러치 제어 모듈 - 프로그래밍	RDCM
+27	nl_NL	Regelmodule differentieelkoppeling achter - Programmeren	RDCM
+27	no_NO	Bakre differensial clutch kontrollmodul - Programmering	RDCM
+27	pl_PL	Moduł sterujący sprzęgła tylnego mechanizmu różnicowego - Programowanie	RDCM
+27	pt_BR	Módulo de controle da embreagem do diferencial traseiro - Programação	RDCM
+27	pt_PT	módulo de controlo da Embraiagem Diferencial Traseira - Programação	RDCM
+27	ro_RO	Modul control ambreiaj diferenţial spate - Programare	RDCM
+27	ru_RU	Модуль управления муфтой заднего дифференциала - программирование	RDCM
+27	sl_SI	Krmilni modul sklopke zadnjega diferenciala - Programiranje	RDCM
+27	sv_SE	Styrenhet differentialkoppling bak - Programmering	RDCM
+27	th_TH	มอดูลควบคุมคลัตช์เฟืองท้ายด้านหลัง - การตั้งโปรแกรม	RDCM
+27	tr_TR	Arka Diferansiyel Kavrama Kontrol Modülü - Programlama	RDCM
+27	zh_CN	后差速器离合器控制模块 - 编程	RDCM
+27	zh_TW	後差速器離合器控制模組 - 程式設定	RDCM
+28	bg_BG	Модул за управление на окачване - Програмиране	SADS
+28	cs_CZ	Řídicí jednotka zavěšení kol - Programování	SADS
+28	da_DK	Ophængsstyremodul - Programmering	SADS
+28	de_DE	Steuergerät Radaufhängung - Programmierung	SADS
+28	el_GR	Μονάδα ελέγχου ανάρτησης - Προγραμματισμός	SADS
+28	en_GB	Suspension Control Module - Programming	SADS
+28	es_ES	Módulo de control de la suspensión - Programación	SADS
+28	fi_FI	Ripustuksen ohjausmoduuli - Ohjelmointi	SADS
+28	fr_FR	Module de commande de suspension - Programmation	SADS
+28	hr_HR	Upravljački modul ovjesa - Programiranje	SADS
+28	hu_HU	Felfüggesztés vezérlőmodul - Programozás	SADS
+28	it_IT	Centralina sospensioni - Programmazione	SADS
+28	ja_JP	サスペンション コントロールモジュール - プログラミング	SADS
+28	ko_KR	서스펜션 제어 모듈 - 프로그래밍	SADS
+28	nl_NL	Regelmodule wielophanging - Programmeren	SADS
+28	no_NO	Oppheng kontrollmodul - Programmering	SADS
+28	pl_PL	Moduł sterujący zawieszenia - Programowanie	SADS
+28	pt_BR	Módulo de controle da suspensão - Programação	SADS
+28	pt_PT	Módulo de controlo da suspensão - Programação	SADS
+28	ro_RO	Modul control suspensii - Programare	SADS
+28	ru_RU	Модуль управления подвеской - программирование	SADS
+28	sl_SI	Krmilni modul vzmetenja - Programiranje	SADS
+28	sv_SE	Styrenhet upphängning - Programmering	SADS
+28	th_TH	มอดูลควบคุมกันสะเทือน - การตั้งโปรแกรม	SADS
+28	tr_TR	Süspansiyon Kontrol Modülü - Programlama	SADS
+28	zh_CN	悬架控制模块 - 编程	SADS
+28	zh_TW	懸架控制模組 - 程式設定	SADS
+29	bg_BG	Сензорен и диагностичен модул на надуваеми ограничители - Програмиране	SDM
+29	cs_CZ	Snímací a diagnostický modul nafukovacího zádržného systému - Programování	SDM
+29	da_DK	Airbagføler- og diagnosemodul - Programmering	SDM
+29	de_DE	Sensor- und Diagnosemodul Aufblasbare Rückhaltesysteme - Programmierung	SDM
+29	el_GR	Μονάδα εντοπισμού και διαγνωστικού ελέγχου πλευστού συστήματος συγκράτησης - Προγραμματισμός	SDM
+29	en_GB	Inflatable Restraint Sensing and Diagnostic Module - Programming	SDM
+29	es_ES	Módulo de detección y diagnóstico del sistema de seguridad inflable - Programación	SDM
+29	fi_FI	Täyteen puhallettava rajoituksen tunnistava ja diagnosoiva moduuli - Ohjelmointi	SDM
+29	fr_FR	Module de détection de retenue gonflable et de diagnostic - Programmation	SDM
+29	hr_HR	Osjetilni i dijagnostički modul zračnih jastuka - Programiranje	SDM
+29	hu_HU	Légzsák érzékelő és diagnosztikai modul - Programozás	SDM
+29	it_IT	Centralina rilevamento e diagnostica dispositivi di sicurezza a trattenuta gonfiabili - Programmazione	SDM
+29	ja_JP	膨張式拘束装置感知および診断モジュール - プログラミング	SDM
+29	ko_KR	팽창식 에어백 감지 및 진단 모듈 - 프로그래밍	SDM
+29	nl_NL	Sensor- en diagnosemodule airbags - Programmeren	SDM
+29	no_NO	Oppblåsbart sikkerhetssystem føler og diagnosemodul - Programmering	SDM
+29	pl_PL	Moduł czujnikowy i diagnostyczny poduszek powietrznych - Programowanie	SDM
+29	pt_BR	Módulo sensor e de diagnóstico da restrição inflável - Programação	SDM
+29	pt_PT	Módulo de sensores e diagnóstico sistema de retenção - Programação	SDM
+29	ro_RO	Modul diagnostic şi detecţie airbag - Programare	SDM
+29	ru_RU	Сенсорно-диагностический модуль надувной системы безопасности - программирование	SDM
+29	sl_SI	Zaznavanje napihljivega zadrževanja in diagnostični modul - Programiranje	SDM
+29	sv_SE	Sensor- och diagnosenhet uppblåsbart säkerhetssystem - Programmering	SDM
+29	th_TH	มอดูลการตรวจจับและการวินิจฉัยของระบบถุงลมนิรภัยและเข็มขัดนิรภัยแบบพองตัวได้ - การตั้งโปรแกรม	SDM
+29	tr_TR	Şişirilebilir Emniyet Algılama ve Diyagnostik Modülü - Programlama	SDM
+29	zh_CN	气囊保护传感和故障诊断控制模块 - 编程	SDM
+29	zh_TW	氣囊保護傳感和故障診斷模組 - 程式設定	SDM
+30	bg_BG	Радио - Програмиране	RADIO
+30	cs_CZ	Rádio - Programování	RADIO
+30	da_DK	Radio - Programmering	RADIO
+30	de_DE	Radio - Programmierung	RADIO
+30	el_GR	Ραδιόφωνο - Προγραμματισμός	RADIO
+30	en_GB	Radio - Programming	RADIO
+30	es_ES	Radio - Programación	RADIO
+30	fi_FI	Radio - Ohjelmointi	RADIO
+30	fr_FR	Radio - Programmation	RADIO
+30	hr_HR	Radio - Programiranje	RADIO
+30	hu_HU	Rádió - Programozás	RADIO
+30	it_IT	Radio - Programmazione	RADIO
+30	ja_JP	ラジオ - プログラミング	RADIO
+30	ko_KR	라디오 - 프로그래밍	RADIO
+30	nl_NL	Radio - Programmeren	RADIO
+30	no_NO	Radio - Programmering	RADIO
+30	pl_PL	Radio - Programowanie	RADIO
+30	pt_BR	Rádio - Programação	RADIO
+30	pt_PT	Rádio - Programação	RADIO
+30	ro_RO	Radio - Programare	RADIO
+30	ru_RU	Радио - программирование	RADIO
+30	sl_SI	Radio - Programiranje	RADIO
+30	sv_SE	Radio - Programmering	RADIO
+30	th_TH	วิทยุ - การตั้งโปรแกรม	RADIO
+30	tr_TR	Radyo - Programlama	RADIO
+30	zh_CN	收音机 - 编程	RADIO
+30	zh_TW	收音機 - 程式設定	RADIO
+31	bg_BG	Модул за управление на блокировката на кормилната колона - Програмиране	SCL
+31	cs_CZ	Řídicí jednotka zámku sloupku řízení - Programování	SCL
+31	da_DK	Ratlåsstyremodul - Programmering	SCL
+31	de_DE	Steuergerät Lenksäulenschloss - Programmierung	SCL
+31	el_GR	Μονάδα ελέγχου κλειδώματος κολόνας τιμονιού - Προγραμματισμός	SCL
+31	en_GB	Steering Column Lock Control Module - Programming	SCL
+31	es_ES	Módulo de control del bloqueo de la columna de la dirección - Programación	SCL
+31	fi_FI	Ohjauspylvään lukituksen ohjausmoduuli - Ohjelmointi	SCL
+31	fr_FR	Module de commande de verrouillage de la colonne de direction - Programmation	SCL
+31	hr_HR	Upravljački modul brave stupa upravljača - Programiranje	SCL
+31	hu_HU	Kormányzár vezérlőmodul - Programozás	SCL
+31	it_IT	Centralina bloccasterzo - Programmazione	SCL
+31	ja_JP	ステアリングコラムロック コントロールモジュール - プログラミング	SCL
+31	ko_KR	스티어링 컬럼 록 제어 모듈 - 프로그래밍	SCL
+31	nl_NL	Regelmodule stuurkolomslot - Programmeren	SCL
+31	no_NO	Rattlås kontrollmodul - Programmering	SCL
+31	pl_PL	Moduł sterujący blokady kolumny kierownicy - Programowanie	SCL
+31	pt_BR	Módulo de controle do travamento da coluna da direção - Programação	SCL
+31	pt_PT	Módulo de controlo do bloqueio da coluna da direcção - Programação	SCL
+31	ro_RO	Modul control blocare coloană de direcţie - Programare	SCL
+31	ru_RU	Модуль управления замком рулевой колонки - программирование	SCL
+31	sl_SI	Krmilni modul zaklepa volanskega droga - Programiranje	SCL
+31	sv_SE	Styrenhet rattlås - Programmering	SCL
+31	th_TH	มอดูลควบคุมล็อกแกนพวงมาลัย - การตั้งโปรแกรม	SCL
+31	tr_TR	Direksiyon Kolonu Kilit Kontrol Modülü - Programlama	SCL
+31	zh_CN	转向柱锁控制模块 - 编程	SCL
+31	zh_TW	轉向柱鎖控制模組 - 程式設定	SCL
+32	bg_BG	Модул за управление на скоростна кутия - Програмиране	TCM
+32	cs_CZ	Řídicí jednotka převodovky - Programování	TCM
+32	da_DK	Transmissionsstyremodul - Programmering	TCM
+32	de_DE	Getriebesteuergerät - Programmierung	TCM
+32	el_GR	Μονάδα ελέγχου κιβωτίου ταχυτήτων - Προγραμματισμός	TCM
+32	en_GB	Transmission Control Module - Programming	TCM
+32	es_ES	Módulo de control de la caja de cambios - Programación	TCM
+32	fi_FI	Vaihteiston ohjausmoduuli - Ohjelmointi	TCM
+32	fr_FR	Module de commande de transmission - Programmation	TCM
+32	hr_HR	Upravljački modul mjenjača - Programiranje	TCM
+32	hu_HU	Sebességváltó vezérlőmodul - Programozás	TCM
+32	it_IT	Centralina cambio automatico - Programmazione	TCM
+32	ja_JP	トランスミッション コントロールモジュール - プログラミング	TCM
+32	ko_KR	변속기 제어 모듈 - 프로그래밍	TCM
+32	nl_NL	Transmissieregelmodule - Programmeren	TCM
+32	no_NO	Girkasse kontrollmodul - Programmering	TCM
+32	pl_PL	Moduł sterujący skrzyni biegów - Programowanie	TCM
+32	pt_BR	Módulo de controle da transmissão - Programação	TCM
+32	pt_PT	Módulo de Controlo da Transmissão - Programação	TCM
+32	ro_RO	Modul control transmisie - Programare	TCM
+32	ru_RU	Модуль управления коробкой передач - программирование	TCM
+32	sl_SI	Krmilni modul menjalnika - Programiranje	TCM
+32	sv_SE	Styrenhet växellåda - Programmering	TCM
+32	th_TH	มอดูลควบคุมระบบเกียร์ - การตั้งโปรแกรม	TCM
+32	tr_TR	Şanzıman Kontrol Modülü - Programlama	TCM
+32	zh_CN	变速箱控制模块 - 编程	TCM
+32	zh_TW	變速箱控制模組 - 程式設定	TCM
+33	bg_BG	Модул за управление на мобилен телефон - Програмиране	UHP
+33	cs_CZ	Řídicí jednotka mobilního telefonu - Programování	UHP
+33	da_DK	Mobiltelefonstyremodul - Programmering	UHP
+33	de_DE	Steuergerät Mobiltelefon - Programmierung	UHP
+33	el_GR	Μονάδα ελέγχου κινητού τηλεφώνου - Προγραμματισμός	UHP
+33	en_GB	Mobile Telephone Control Module - Programming	UHP
+33	es_ES	Módulo de control del teléfono móvil - Programación	UHP
+33	fi_FI	Kännykän ohjausmoduuli - Ohjelmointi	UHP
+33	fr_FR	Module de commande de téléphone mobile - Programmation	UHP
+33	hr_HR	Upravljački modul mobilnog telefona - Programiranje	UHP
+33	hu_HU	Mobiltelefon vezérlőmodul - Programozás	UHP
+33	it_IT	centralina telefono cellulare - Programmazione	UHP
+33	ja_JP	携帯電話 コントロールモジュール - プログラミング	UHP
+33	ko_KR	이동 전화 제어 모듈 - 프로그래밍	UHP
+33	nl_NL	Regelmodule mobiele telefoon - Programmeren	UHP
+33	no_NO	Mobiltelefon kontrollmodul - Programmering	UHP
+33	pl_PL	Moduł sterujący telefonu komórkowego - Programowanie	UHP
+33	pt_BR	Módulo de controle de telefone móvel - Programação	UHP
+33	pt_PT	Módulo de controlo do telemóvel - Programação	UHP
+33	ro_RO	Modul control telefon mobil - Programare	UHP
+33	ru_RU	Модуль управления мобильным телефоном - программирование	UHP
+33	sl_SI	Krmilni modul mobilnega telefona - Programiranje	UHP
+33	sv_SE	Styrenhet mobiltelefon - Programmering	UHP
+33	th_TH	มอดูลควบคุมโทรศัพท์เคลื่อนที่ - การตั้งโปรแกรม	UHP
+33	tr_TR	Mobil Telefon Kontrol Modülü - Programlama	UHP
+33	zh_CN	移动电话控制模块 - 编程	UHP
+33	zh_TW	移動電話控制模組 - 程式設定	UHP
+35	bg_BG	Модул за управление на вариращо сервоуправление - Програмиране	VES
+35	cs_CZ	Řídicí jednotka posilovače s variabilním úsilím - Programování	VES
+35	da_DK	Styremodul for variabel servostyring - Programmering	VES
+35	de_DE	Steuergerät variable Servolenkung - Programmierung	VES
+35	el_GR	Μονάδα ελέγχου μεταβλητού υδραυλικού τιμονιού - Προγραμματισμός	VES
+35	en_GB	Variable Power Steering Control Module - Programming	VES
+35	es_ES	Módulo de control de la servodirección variable - Programación	VES
+35	fi_FI	Vaihtuvatehoisen ohjaustehostimen ohjausmoduuli - Ohjelmointi	VES
+35	fr_FR	Module de commande de direction assistée variable - Programmation	VES
+35	hr_HR	Upravljački modul varijabilnog servoupravljača - Programiranje	VES
+35	hu_HU	Változó szervokormány vezérlőmodul - Programozás	VES
+35	it_IT	centralina servosterzo a sforzo variabile - Programmazione	VES
+35	ja_JP	可変式パワーステアリング コントロールモジュール - プログラミング	VES
+35	ko_KR	가변 파워 스티어링 제어 모듈 - 프로그래밍	VES
+35	nl_NL	Regelmodule variabele stuurbekrachtiging - Programmeren	VES
+35	no_NO	Variabel servostyring kontrollmodul - Programmering	VES
+35	pl_PL	Moduł sterujący wspomagania układu kierowniczego o zmiennej sile - Programowanie	VES
+35	pt_BR	Módulo de controle da direção elétrica variável - Programação	VES
+35	pt_PT	Módulo de controlo da direcção assistida - Programação	VES
+35	ro_RO	Modul control servodirecţie variabilă - Programare	VES
+35	ru_RU	Модуль управления рулевым управлением с регулируемым усилителем - программирование	VES
+35	sl_SI	Krmilni modul spremenljivega servokrmiljenja - Programiranje	VES
+35	sv_SE	Styrenhet variabel servostyrning - Programmering	VES
+35	th_TH	มอดูลควบคุมพวงมาลัยเพาเวอร์แบบแปรผัน - การตั้งโปรแกรม	VES
+35	tr_TR	Değişken Servo Direksiyon Kontrol Modülü - Programlama	VES
+35	zh_CN	可变动力转向控制模块 - 编程	VES
+35	zh_TW	可變動力轉向控制模組 - 程式設定	VES
+116	bg_BG	Модул за управление на интерфейс за ремарке - Програмиране	TIM
+116	cs_CZ	Řídicí jednotka rozhraní přívěsu - Programování	TIM
+116	da_DK	Anhængerinterface-styremodul - Programmering	TIM
+116	de_DE	Steuergerät Anhängerschnittstelle - Programmierung	TIM
+116	el_GR	Μονάδα ελέγχου διασύνδεσης τρέιλερ - Προγραμματισμός	TIM
+116	en_GB	Trailer Interface Control Module - Programming	TIM
+116	es_ES	Módulo de control de la interfaz del remolque - Programación	TIM
+116	fi_FI	Perävaunun liitännän ohjausmoduuli - Ohjelmointi	TIM
+116	fr_FR	Module de commande de l'interface de remorque - Programmation	TIM
+116	hr_HR	Upravljački modul sučelja za prikolicu - Programiranje	TIM
+116	hu_HU	Utánfutó interfész vezérlőmodul - Programozás	TIM
+116	it_IT	Centralina interfaccia rimorchio - Programmazione	TIM
+116	ja_JP	トレーラーインターフェース コントロールモジュール - プログラミング	TIM
+116	ko_KR	트레일러 인터페이스 제어 모듈 - 프로그래밍	TIM
+116	nl_NL	Aanhangerinterfaceregelmodule - Programmeren	TIM
+116	no_NO	Tilhenger grensesnitt kontrollmodul - Programmering	TIM
+116	pl_PL	Moduł sterujący złącza przyczepy - Programowanie	TIM
+116	pt_BR	Módulo de controle da interface do reboque - Programação	TIM
+116	pt_PT	Módulo de controlo da Interface do reboque - Programação	TIM
+116	ro_RO	Modul control interfaţă remorcă - Programare	TIM
+116	ru_RU	Модуль управления взаимодействием с прицепом - программирование	TIM
+116	sl_SI	Krmilni modul vmesnika prikolice - Programiranje	TIM
+116	sv_SE	Styrenhet släpgränssnitt - Programmering	TIM
+116	th_TH	มอดูลควบคุมอินเตอร์เฟสรถพ่วงท้าย - การตั้งโปรแกรม	TIM
+116	tr_TR	Römork Arayüzeyi Kontrol Modülü - Programlama	TIM
+116	zh_CN	拖车接口控制模块 - 编程	TIM
+116	zh_TW	拖車接口控制模組 - 程式設定	TIM
+230	bg_BG	Контролен модул за асистенция при паркиране - Конфигуриране и настройка	UPA
+230	cs_CZ	Řídicí modul parkovacího asistenta - Konfigurace a setup	UPA
+230	da_DK	Styremodul for parkeringshjælp - Konfiguration & opsætning	UPA
+230	de_DE	Steuergerät Einparkhilfe - Konfiguration & Setup	UPA
+230	el_GR	Μονάδα ελέγχου υποβοήθησης στάθμευσης - Διαμόρφωση & Ρύθμιση	UPA
+230	en_GB	Parking Assist Control Module - Configuration & Setup	UPA
+230	es_ES	Módulo de control de ayuda de aparcamiento - Configuración e instalación	UPA
+230	fi_FI	Pysäköintiavustajan ohjausmoduuli - Konfigurointi & Asetukset	UPA
+230	fr_FR	Module de commande d'aide au stationnement - Configuration et paramétrage	UPA
+230	hr_HR	Upravljački modul pomoći pri parkiranju - Konfiguracija i postavka	UPA
+230	hu_HU	Parkolássegítő vezérlő modul - Konfiguráció és beállítás	UPA
+230	it_IT	Centralina sistema di ausilio al parcheggio - Configurazione e impostazione	UPA
+230	ja_JP	パーキングアシストコントロールモジュール - コンフィギュレーション及びセットアップ	UPA
+230	ko_KR	주차 보조 제어 모듈 - 구성 및 설정	UPA
+230	nl_NL	Parkeerhulpregelmodule - Configuratie en instelling	UPA
+230	no_NO	Kontrollmodul for parkeringshjelp - Konfigurasjon og innstilling	UPA
+230	pl_PL	Moduł sterujący układu pomocy przy parkowaniu - Konfiguracja i ustawienie	UPA
+230	pt_BR	Módulo de controle de auxílio para estacionamento - Configuração e ajuste	UPA
+230	pt_PT	Módulo de comando de estacionamento assistido - Configuração e instalação	UPA
+230	ro_RO	Modul de control asistenţă la parcare - Configurare şi instalare	UPA
+230	ru_RU	Модуль управления облегчением парковки - конфигурация и установка	UPA
+230	sl_SI	Kontrolni modul za pomoč pri parkiranju - Konfiguracija in nastavitev	UPA
+230	sv_SE	Parkeringshjälp styrenhet - Konfiguration och inställning	UPA
+230	th_TH	โมดูลควบคุมระบบช่วยจอด - การกำหนดค่าและการติดตั้ง	UPA
+230	tr_TR	Park Yardım Kontrol Modülü - Konfigürasyon & Kurulum	UPA
+230	zh_CN	驻车辅助控制模块 - 配置与设定	UPA
+230	zh_TW	駐車輔助控制模組 - 配置與設定	UPA
+613	bg_BG	Модул за управление на вдигаща се врата - Програмиране	PTM
+613	cs_CZ	Řídicí jednotka výklopné zádě - Programování	PTM
+613	da_DK	Bagklapstyremodul - Programmering	PTM
+613	de_DE	Steuergerät Heckklappe oben angeschlagen - Programmierung	PTM
+613	el_GR	Μονάδα ελέγχου ανυψούμενης πίσω πόρτας - Προγραμματισμός	PTM
+613	en_GB	Liftgate Control Module - Programming	PTM
+613	es_ES	Módulo de control de la puerta levadiza - Programación	PTM
+613	fi_FI	Nostoportin ohjausmoduuli - Ohjelmointi	PTM
+613	fr_FR	Module de commande du hayon - Programmation	PTM
+613	hr_HR	Upravljački modul zaklopnih vrata - Programiranje	PTM
+613	hu_HU	Ötödik ajtó vezérlőmodul - Programozás	PTM
+613	it_IT	Centralina portellone - Programmazione	PTM
+613	ja_JP	リフトゲート コントロールモジュール - プログラミング	PTM
+613	ko_KR	리프트게이트 제어 모듈 - 프로그래밍	PTM
+613	nl_NL	Achterklepregelmodule - Programmeren	PTM
+613	no_NO	Bakluke kontrollmodul - Programmering	PTM
+613	pl_PL	Moduł sterujący klapy podnoszonej - Programowanie	PTM
+613	pt_BR	Módulo de controle da porta do compartimento de bagagem - Programação	PTM
+613	pt_PT	Módulo de controlo da porta traseira - Programação	PTM
+613	ro_RO	Modul control poartă ridicare - Programare	PTM
+613	ru_RU	Модуль управления грузоподъемной задней дверью кузова - программирование	PTM
+613	sl_SI	Krmilni modul dvižnih vrat - Programiranje	PTM
+613	sv_SE	Styrenhet baklucka - Programmering	PTM
+613	th_TH	มอดูลควบคุมประตูยก - การตั้งโปรแกรม	PTM
+613	tr_TR	Düşey Açılır Kapak Kontrol Modülü - Programlama	PTM
+613	zh_CN	掀开式门控制模块 - 编程	PTM
+613	zh_TW	掀開式門控制模組 - 程式設定	PTM
+676	bg_BG	Модул за управление на двигателя - Конфигуриране и настройка	ECM
+676	cs_CZ	Řídicí jednotka motoru - Konfigurace a setup	ECM
+676	da_DK	Motorstyremodul - Konfiguration & opsætning	ECM
+676	de_DE	Motorsteuergerät - Konfiguration & Setup	ECM
+676	el_GR	Μονάδα ελέγχου κινητήρα - Διαμόρφωση & Ρύθμιση	ECM
+676	en_GB	Engine Control Module - Configuration & Setup	ECM
+676	es_ES	Módulo de control del motor - Configuración e instalación	ECM
+676	fi_FI	Moottorin ohjausmoduuli - Konfigurointi & Asetukset	ECM
+676	fr_FR	Module de commande du moteur - Configuration et paramétrage	ECM
+676	hr_HR	Upravljački modul motora - Konfiguracija i postavka	ECM
+676	hu_HU	Motor vezérlőmodul - Konfiguráció és beállítás	ECM
+676	it_IT	Centralina motore - Configurazione e impostazione	ECM
+676	ja_JP	エンジン コントロールモジュール - コンフィギュレーション及びセットアップ	ECM
+676	ko_KR	엔진 제어 모듈 - 구성 및 설정	ECM
+676	nl_NL	Motorregelmodule - Configuratie en instelling	ECM
+676	no_NO	Motor kontrollmodul - Konfigurasjon og innstilling	ECM
+676	pl_PL	Moduł sterujący silnika - Konfiguracja i ustawienie	ECM
+676	pt_BR	Módulo de controle do motor - Configuração e ajuste	ECM
+676	pt_PT	Módulo de controlo do motor - Configuração e instalação	ECM
+676	ro_RO	Modul control motor - Configurare şi instalare	ECM
+676	ru_RU	Модуль управления двигателем - конфигурация и установка	ECM
+676	sl_SI	Krmilni modul motorja - Konfiguracija in nastavitev	ECM
+676	sv_SE	Motorstyrenhet - Konfiguration och inställning	ECM
+676	th_TH	มอดูลควบคุมเครื่องยนต์ - การกำหนดค่าและการติดตั้ง	ECM
+676	tr_TR	Motor Far Kontrol Modülü - Konfigürasyon & Kurulum	ECM
+676	zh_CN	发动机控制模块 - 配置与设定	ECM
+676	zh_TW	引擎控制模組 - 配置與設定	ECM
+953	bg_BG	Арматурно табло - Конфигуриране и настройка	IPC
+953	cs_CZ	Sdružený přístroj - Konfigurace a setup	IPC
+953	da_DK	Instrumentgruppe - Konfiguration & opsætning	IPC
+953	de_DE	Kombiinstrument - Konfiguration & Setup	IPC
+953	el_GR	Σύμπλεγμα οργάνων - Διαμόρφωση & Ρύθμιση	IPC
+953	en_GB	Instrument Cluster - Configuration & Setup	IPC
+953	es_ES	Cuadro de instrumentos - Configuración e instalación	IPC
+953	fi_FI	Kojelaudan mittaristo - Konfigurointi & Asetukset	IPC
+953	fr_FR	Instrument groupe énergétique - Configuration et paramétrage	IPC
+953	hr_HR	Sklop instrumenata - Konfiguracija i postavka	IPC
+953	hu_HU	Kombinált kijelző - Konfiguráció és beállítás	IPC
+953	it_IT	Quadro strumenti - Configurazione e impostazione	IPC
+953	ja_JP	インスツルメントクラスタ - コンフィギュレーション及びセットアップ	IPC
+953	ko_KR	계기 클러스터 - 구성 및 설정	IPC
+953	nl_NL	Instrumentengroep - Configuratie en instelling	IPC
+953	no_NO	Instrumentgruppe - Konfigurasjon og innstilling	IPC
+953	pl_PL	Zestaw wskaźników - Konfiguracja i ustawienie	IPC
+953	pt_BR	Conjunto de instrumentos - Configuração e ajuste	IPC
+953	pt_PT	Painel de instrumentos - Configuração e instalação	IPC
+953	ro_RO	Tablou de bord - Configurare şi instalare	IPC
+953	ru_RU	Комбинация приборов - конфигурация и установка	IPC
+953	sl_SI	Skupina instrumentov - Konfiguracija in nastavitev	IPC
+953	sv_SE	Instrumentgrupp - Konfiguration och inställning	IPC
+953	th_TH	ชุดแผงหน้าปัด - การกำหนดค่าและการติดตั้ง	IPC
+953	tr_TR	Gösterge Kümesi - Konfigürasyon & Kurulum	IPC
+953	zh_CN	仪表组 - 配置与设定	IPC
+953	zh_TW	儀表組 - 配置與設定	IPC
+954	bg_BG	Модул за управление на дълги светлини на предни фарове - Конфигуриране и настройка	HBSM
+954	cs_CZ	Řídicí jednotka dálkových světlometů - Konfigurace a setup	HBSM
+954	da_DK	Styremodul for fjernlys - Konfiguration & opsætning	HBSM
+954	de_DE	Steuergerät Fernlicht Scheinwerfer - Konfiguration & Setup	HBSM
+954	el_GR	Μονάδα ελέγχου μεγάλης σκάλας προβολέων - Διαμόρφωση & Ρύθμιση	HBSM
+954	en_GB	Headlamp High Beam Control Module - Configuration & Setup	HBSM
+954	es_ES	Módulo de control de las luces de carretera - Configuración e instalación	HBSM
+954	fi_FI	Valonheitinten kaukovalojen ohjausmoduuli - Konfigurointi & Asetukset	HBSM
+954	fr_FR	Module de commande des feux de route - Configuration et paramétrage	HBSM
+954	hr_HR	Upravljački modul dugih prednjih svjetla - Konfiguracija i postavka	HBSM
+954	hu_HU	Fényszóró távolsági fényszóró vezérlőmodul - Konfiguráció és beállítás	HBSM
+954	it_IT	Centralina abbaglianti - Configurazione e impostazione	HBSM
+954	ja_JP	ハイビームヘッドライト コントロールモジュール - コンフィギュレーション及びセットアップ	HBSM
+954	ko_KR	헤드램프 상향등 제어 모듈 - 구성 및 설정	HBSM
+954	nl_NL	Grootlichtregelmodule koplamp - Configuratie en instelling	HBSM
+954	no_NO	Hovedlykt fjernlys kontrollmodul - Konfigurasjon og innstilling	HBSM
+954	pl_PL	Moduł sterujący świateł drogowych - Konfiguracja i ustawienie	HBSM
+954	pt_BR	Módulo de controle do farol alto do farol dianteiro - Configuração e ajuste	HBSM
+954	pt_PT	Módulo de controlo dos faróis máximos - Configuração e instalação	HBSM
+954	ro_RO	Modul control fază lungă - Configurare şi instalare	HBSM
+954	ru_RU	Модуль управления фарами дальнего света - конфигурация и установка	HBSM
+954	sl_SI	Krmilni modul visokega snopa žarometov - Konfiguracija in nastavitev	HBSM
+954	sv_SE	Styrenhet helljus strålkastare - Konfiguration och inställning	HBSM
+954	th_TH	มอดูลควบคุมไฟสูงของไฟหน้า - การกำหนดค่าและการติดตั้ง	HBSM
+954	tr_TR	Ön Far Uzun Huzme Kontrol Modülü - Konfigürasyon & Kurulum	HBSM
+954	zh_CN	前大灯远光控制模块 - 配置与设定	HBSM
+954	zh_TW	前大燈遠光控制模組 - 配置與設定	HBSM
+955	bg_BG	Модул за управление на заден диференциален съединител - Конфигуриране и настройка	RDCM
+955	cs_CZ	Řídicí jednotka spojky diferenciálu vzadu - Konfigurace a setup	RDCM
+955	da_DK	Styremodul for bagdifferentialekobling - Konfiguration & opsætning	RDCM
+955	de_DE	Steuergerät Differentialkupplung hinten - Konfiguration & Setup	RDCM
+955	el_GR	Μονάδα ελέγχου συμπλέκτη πίσω διαφορικού - Διαμόρφωση & Ρύθμιση	RDCM
+955	en_GB	Rear Differential Clutch Control Module - Configuration & Setup	RDCM
+955	es_ES	Módulo de control del embrague del diferencial trasero - Configuración e instalación	RDCM
+955	fi_FI	Takatasauspyörästön kytkimen ohjausmoduuli - Konfigurointi & Asetukset	RDCM
+955	fr_FR	Module de commande de l'embrayage différentiel arrière - Configuration et paramétrage	RDCM
+955	hr_HR	Upravljački modul spojke stražnjeg diferencijala - Konfiguracija i postavka	RDCM
+955	hu_HU	Hátsó differenciálmű tengelykapcsoló vezérlőmodul - Konfiguráció és beállítás	RDCM
+955	it_IT	Centralina frizione differenziale posteriore - Configurazione e impostazione	RDCM
+955	ja_JP	リアデファレンシャルクラッチ コントロールモジュール - コンフィギュレーション及びセットアップ	RDCM
+955	ko_KR	리어 디퍼렌셜 클러치 제어 모듈 - 구성 및 설정	RDCM
+955	nl_NL	Regelmodule differentieelkoppeling achter - Configuratie en instelling	RDCM
+955	no_NO	Bakre differensial clutch kontrollmodul - Konfigurasjon og innstilling	RDCM
+955	pl_PL	Moduł sterujący sprzęgła tylnego mechanizmu różnicowego - Konfiguracja i ustawienie	RDCM
+955	pt_BR	Módulo de controle da embreagem do diferencial traseiro - Configuração e ajuste	RDCM
+955	pt_PT	módulo de controlo da Embraiagem Diferencial Traseira - Configuração e instalação	RDCM
+955	ro_RO	Modul control ambreiaj diferenţial spate - Configurare şi instalare	RDCM
+955	ru_RU	Модуль управления муфтой заднего дифференциала - конфигурация и установка	RDCM
+955	sl_SI	Krmilni modul sklopke zadnjega diferenciala - Konfiguracija in nastavitev	RDCM
+955	sv_SE	Styrenhet differentialkoppling bak - Konfiguration och inställning	RDCM
+955	th_TH	มอดูลควบคุมคลัตช์เฟืองท้ายด้านหลัง - การกำหนดค่าและการติดตั้ง	RDCM
+955	tr_TR	Arka Diferansiyel Kavrama Kontrol Modülü - Konfigürasyon & Kurulum	RDCM
+955	zh_CN	后差速器离合器控制模块 - 配置与设定	RDCM
+955	zh_TW	後差速器離合器控制模組 - 配置與設定	RDCM
+956	bg_BG	Модул за управление на интерфейс за ремарке - Конфигуриране и настройка	TIM
+956	cs_CZ	Řídicí jednotka rozhraní přívěsu - Konfigurace a setup	TIM
+956	da_DK	Anhængerinterface-styremodul - Konfiguration & opsætning	TIM
+956	de_DE	Steuergerät Anhängerschnittstelle - Konfiguration & Setup	TIM
+956	el_GR	Μονάδα ελέγχου διασύνδεσης τρέιλερ - Διαμόρφωση & Ρύθμιση	TIM
+956	en_GB	Trailer Interface Control Module - Configuration & Setup	TIM
+956	es_ES	Módulo de control de la interfaz del remolque - Configuración e instalación	TIM
+956	fi_FI	Perävaunun liitännän ohjausmoduuli - Konfigurointi & Asetukset	TIM
+956	fr_FR	Module de commande de l'interface de remorque - Configuration et paramétrage	TIM
+956	hr_HR	Upravljački modul sučelja za prikolicu - Konfiguracija i postavka	TIM
+956	hu_HU	Utánfutó interfész vezérlőmodul - Konfiguráció és beállítás	TIM
+956	it_IT	Centralina interfaccia rimorchio - Configurazione e impostazione	TIM
+956	ja_JP	トレーラーインターフェース コントロールモジュール - コンフィギュレーション及びセットアップ	TIM
+956	ko_KR	트레일러 인터페이스 제어 모듈 - 구성 및 설정	TIM
+956	nl_NL	Aanhangerinterfaceregelmodule - Configuratie en instelling	TIM
+956	no_NO	Tilhenger grensesnitt kontrollmodul - Konfigurasjon og innstilling	TIM
+956	pl_PL	Moduł sterujący złącza przyczepy - Konfiguracja i ustawienie	TIM
+956	pt_BR	Módulo de controle da interface do reboque - Configuração e ajuste	TIM
+956	pt_PT	Módulo de controlo da Interface do reboque - Configuração e instalação	TIM
+956	ro_RO	Modul control interfaţă remorcă - Configurare şi instalare	TIM
+956	ru_RU	Модуль управления взаимодействием с прицепом - конфигурация и установка	TIM
+956	sl_SI	Krmilni modul vmesnika prikolice - Konfiguracija in nastavitev	TIM
+956	sv_SE	Styrenhet släpgränssnitt - Konfiguration och inställning	TIM
+956	th_TH	มอดูลควบคุมอินเตอร์เฟสรถพ่วงท้าย - การกำหนดค่าและการติดตั้ง	TIM
+956	tr_TR	Römork Arayüzeyi Kontrol Modülü - Konfigürasyon & Kurulum	TIM
+956	zh_CN	拖车接口控制模块 - 配置与设定	TIM
+956	zh_TW	拖車接口控制模組 - 配置與設定	TIM
+983	bg_BG	Модул за управление на електронни спирачки - Конфигуриране и настройка	EBCM
+983	cs_CZ	Elektronický brzdový řídicí modul - Konfigurace a setup	EBCM
+983	da_DK	Kontrolmodul for elektronisk bremse - Konfiguration & opsætning	EBCM
+983	de_DE	Elektronisches Bremskraftverteilermodul - Konfiguration & Setup	EBCM
+983	el_GR	Ηλεκτρονική μονάδα ελέγχου φρένων - Διαμόρφωση & Ρύθμιση	EBCM
+983	en_GB	Electronic Brake Control Module - Configuration & Setup	EBCM
+983	es_ES	Módulo de control electrónico de frenos - Configuración e instalación	EBCM
+983	fi_FI	Elektronisten jarrujen ohjausmoduuli - Konfigurointi & Asetukset	EBCM
+983	fr_FR	Module de Contrôle de Freinage Electronique - Configuration et paramétrage	EBCM
+983	hr_HR	Elektronički upravljački modul kočnice - Konfiguracija i postavka	EBCM
+983	hu_HU	Elektronikus fékvezérlő egység - Konfiguráció és beállítás	EBCM
+983	it_IT	Centralina Freno Elettronico - Configurazione e impostazione	EBCM
+983	ja_JP	エレクトリックブレーキ コントロールモジュール - コンフィギュレーション及びセットアップ	EBCM
+983	ko_KR	전자 브레이크 제어 모듈 - 구성 및 설정	EBCM
+983	nl_NL	Elektronische remregelmodule - Configuratie en instelling	EBCM
+983	no_NO	Elektronisk brems kontrollmodul - Konfigurasjon og innstilling	EBCM
+983	pl_PL	Elektroniczny moduł sterujący hamulców - Konfiguracja i ustawienie	EBCM
+983	pt_BR	Módulo de controle eletrônico do freio - Configuração e ajuste	EBCM
+983	pt_PT	Módulo Electrónico de Controlo dos Travões - Configuração e instalação	EBCM
+983	ro_RO	Modul control frână electronică - Configurare şi instalare	EBCM
+983	ru_RU	Электронный модуль управления тормозами - конфигурация и установка	EBCM
+983	sl_SI	Kontrolni modul elektronske zavore - Konfiguracija in nastavitev	EBCM
+983	sv_SE	Elektronisk bromsstyrenhet - Konfiguration och inställning	EBCM
+983	th_TH	มอดูลควบคุมเบรกอิเล็กทรอนิกส์ - การกำหนดค่าและการติดตั้ง	EBCM
+983	tr_TR	Elektronik Fren Kontrol Modülü - Konfigürasyon & Kurulum	EBCM
+983	zh_CN	电子制动控制模块 - 配置与设定	EBCM
+983	zh_TW	電子制動控制模組 - 配置與設定	EBCM
+994	bg_BG	Модул за управление на каросерията - Конфигуриране и настройка	BCM
+994	cs_CZ	Modul řízení karosérie - Konfigurace a setup	BCM
+994	da_DK	Karosserielektronikmodul - Konfiguration & opsætning	BCM
+994	de_DE	Karosserieelektronikmodul - Konfiguration & Setup	BCM
+994	el_GR	Μονάδα ελέγχου αμαξώματος - Διαμόρφωση & Ρύθμιση	BCM
+994	en_GB	Body Control Module - Configuration & Setup	BCM
+994	es_ES	Módulo de control de la carrocería - Configuración e instalación	BCM
+994	fi_FI	Korin ohjausmoduuli - Konfigurointi & Asetukset	BCM
+994	fr_FR	Module de commande de carrosserie - Configuration et paramétrage	BCM
+994	hr_HR	Upravljački modul karoserije - Konfiguracija i postavka	BCM
+994	hu_HU	Karosszéria vezérlőmodul - Konfiguráció és beállítás	BCM
+994	it_IT	Centralina carrozzeria - Configurazione e impostazione	BCM
+994	ja_JP	ボディ コントロールモジュール - コンフィギュレーション及びセットアップ	BCM
+994	ko_KR	차체 제어 모듈 - 구성 및 설정	BCM
+994	nl_NL	Regelmodule carrosserie - Configuratie en instelling	BCM
+994	no_NO	Karosseri kontrollmodul - Konfigurasjon og innstilling	BCM
+994	pl_PL	Moduł sterujący nadwozia - Konfiguracja i ustawienie	BCM
+994	pt_BR	Módulo de controle da carroceria - Configuração e ajuste	BCM
+994	pt_PT	Módulo de controlo da carroçaria - Configuração e instalação	BCM
+994	ro_RO	Modul control caroserie - Configurare şi instalare	BCM
+994	ru_RU	Модуль управления кузовным оборудованием - конфигурация и установка	BCM
+994	sl_SI	Krmilni modul karoserije - Konfiguracija in nastavitev	BCM
+994	sv_SE	Karosstyrenhet - Konfiguration och inställning	BCM
+994	th_TH	มอดูลควบคุมตัวถัง - การกำหนดค่าและการติดตั้ง	BCM
+994	tr_TR	Karoseri Kontrol Modülü - Konfigürasyon & Kurulum	BCM
+994	zh_CN	车身控制模块 - 配置与设定	BCM
+994	zh_TW	車身控制模組 - 配置與設定	BCM
+5129	bg_BG	Модул за управление на предни фарове - Конфигуриране и настройка	HCM
+5129	cs_CZ	Řídicí jednotka světlometů - Konfigurace a setup	HCM
+5129	da_DK	Forlygtestyremodul - Konfiguration & opsætning	HCM
+5129	de_DE	Steuergerät Scheinwerfer - Konfiguration & Setup	HCM
+5129	el_GR	Μονάδα ελέγχου προβολέων - Διαμόρφωση & Ρύθμιση	HCM
+5129	en_GB	Headlamp Control Module - Configuration & Setup	HCM
+5129	es_ES	Módulo de control de los faros - Configuración e instalación	HCM
+5129	fi_FI	Valonheitinten ohjausmoduuli - Konfigurointi & Asetukset	HCM
+5129	fr_FR	Module de commande de phare - Configuration et paramétrage	HCM
+5129	hr_HR	Upravljački modul prednjih svjetala - Konfiguracija i postavka	HCM
+5129	hu_HU	Fényszóró vezérlőmodul - Konfiguráció és beállítás	HCM
+5129	it_IT	Centralina proiettori - Configurazione e impostazione	HCM
+5129	ja_JP	ヘッドライト コントロールモジュール - コンフィギュレーション及びセットアップ	HCM
+5129	ko_KR	헤드램프 제어 모듈 - 구성 및 설정	HCM
+5129	nl_NL	Koplampregelmodule - Configuratie en instelling	HCM
+5129	no_NO	Hovedlykt kontrollmodul - Konfigurasjon og innstilling	HCM
+5129	pl_PL	Moduł sterujący reflektorów - Konfiguracja i ustawienie	HCM
+5129	pt_BR	Módulo de controle do farol dianteiro - Configuração e ajuste	HCM
+5129	pt_PT	Módulo de controlo dos faróis - Configuração e instalação	HCM
+5129	ro_RO	Modul control faruri - Configurare şi instalare	HCM
+5129	ru_RU	Модуль управления фарами - конфигурация и установка	HCM
+5129	sl_SI	Krmilni modul žarometov - Konfiguracija in nastavitev	HCM
+5129	sv_SE	Strålkastarstyrenhet - Konfiguration och inställning	HCM
+5129	th_TH	มอดูลควบคุมไฟหน้า - การกำหนดค่าและการติดตั้ง	HCM
+5129	tr_TR	Ön Far Kontrol Modülü - Konfigürasyon & Kurulum	HCM
+5129	zh_CN	前大灯控制模块 - 配置与设定	HCM
+5129	zh_TW	前大燈控制模組 - 配置與設定	HCM
+5816	bg_BG	Модул за управление на окачване - Конфигуриране и настройка	SADS
+5816	cs_CZ	Řídicí jednotka zavěšení kol - Konfigurace a setup	SADS
+5816	da_DK	Ophængsstyremodul - Konfiguration & opsætning	SADS
+5816	de_DE	Steuergerät Radaufhängung - Konfiguration & Setup	SADS
+5816	el_GR	Μονάδα ελέγχου ανάρτησης - Διαμόρφωση & Ρύθμιση	SADS
+5816	en_GB	Suspension Control Module - Configuration & Setup	SADS
+5816	es_ES	Módulo de control de la suspensión - Configuración e instalación	SADS
+5816	fi_FI	Ripustuksen ohjausmoduuli - Konfigurointi & Asetukset	SADS
+5816	fr_FR	Module de commande de suspension - Configuration et paramétrage	SADS
+5816	hr_HR	Upravljački modul ovjesa - Konfiguracija i postavka	SADS
+5816	hu_HU	Felfüggesztés vezérlőmodul - Konfiguráció és beállítás	SADS
+5816	it_IT	Centralina sospensioni - Configurazione e impostazione	SADS
+5816	ja_JP	サスペンション コントロールモジュール - コンフィギュレーション及びセットアップ	SADS
+5816	ko_KR	서스펜션 제어 모듈 - 구성 및 설정	SADS
+5816	nl_NL	Regelmodule wielophanging - Configuratie en instelling	SADS
+5816	no_NO	Oppheng kontrollmodul - Konfigurasjon og innstilling	SADS
+5816	pl_PL	Moduł sterujący zawieszenia - Konfiguracja i ustawienie	SADS
+5816	pt_BR	Módulo de controle da suspensão - Configuração e ajuste	SADS
+5816	pt_PT	Módulo de controlo da suspensão - Configuração e instalação	SADS
+5816	ro_RO	Modul control suspensii - Configurare şi instalare	SADS
+5816	ru_RU	Модуль управления подвеской - конфигурация и установка	SADS
+5816	sl_SI	Krmilni modul vzmetenja - Konfiguracija in nastavitev	SADS
+5816	sv_SE	Styrenhet upphängning - Konfiguration och inställning	SADS
+5816	th_TH	มอดูลควบคุมกันสะเทือน - การกำหนดค่าและการติดตั้ง	SADS
+5816	tr_TR	Süspansiyon Kontrol Modülü - Konfigürasyon & Kurulum	SADS
+5816	zh_CN	悬架控制模块 - 配置与设定	SADS
+5816	zh_TW	懸架控制模組 - 配置與設定	SADS
+8083	bg_BG	Модул за управление на цифров радиоприемник - Конфигуриране и настройка	DAB
+8083	cs_CZ	Řídicí jednotka digitálního radiopřijímače - Konfigurace a setup	DAB
+8083	da_DK	Digital radiomodtager - Styremodul - Konfiguration & opsætning	DAB
+8083	de_DE	Digital Radio Empfänger Steuergerät - Konfiguration & Setup	DAB
+8083	el_GR	Μονάδα ελέγχου ψηφιακού δέκτη ραδιοφώνου - Διαμόρφωση & Ρύθμιση	DAB
+8083	en_GB	Digital Radio Receiver Control Module - Configuration & Setup	DAB
+8083	es_ES	Módulo de control del receptor de radio digital - Configuración e instalación	DAB
+8083	fi_FI	Digitaalisen radiovastaanottimen ohjausmoduuli - Konfigurointi & Asetukset	DAB
+8083	fr_FR	Module de commande du récepteur radio numérique - Configuration et paramétrage	DAB
+8083	hr_HR	Upravljački modul digitalnog radio prijamnika - Konfiguracija i postavka	DAB
+8083	hu_HU	Digitális rádióvevő vezérlőmodul - Konfiguráció és beállítás	DAB
+8083	it_IT	Centralina ricevitore radio digitale - Configurazione e impostazione	DAB
+8083	ja_JP	デジタルラジオレシーバー コントロールモジュール - コンフィギュレーション及びセットアップ	DAB
+8083	ko_KR	디지털 라디오 수신기 제어 모듈 - 구성 및 설정	DAB
+8083	nl_NL	Regelmodule digitale radio-ontvanger - Configuratie en instelling	DAB
+8083	no_NO	Digital radiomottaker kontrollmodul - Konfigurasjon og innstilling	DAB
+8083	pl_PL	Moduł sterujący radioodbiornika cyfrowego - Konfiguracja i ustawienie	DAB
+8083	pt_BR	Módulo de controle do receptor de rádio digital - Configuração e ajuste	DAB
+8083	pt_PT	Módulo de controlo do receptor de rádio digital - Configuração e instalação	DAB
+8083	ro_RO	Modul control receptor radio digital - Configurare şi instalare	DAB
+8083	ru_RU	Модуль управления цифровым радиоприемником - конфигурация и установка	DAB
+8083	sl_SI	Krmilni modul digitalnega radio sprejemnika - Konfiguracija in nastavitev	DAB
+8083	sv_SE	Styrenhet digital radiomottagare - Konfiguration och inställning	DAB
+8083	th_TH	มอดูลควบคุมเครื่องรับสัญญาณวิทยุดิจิตอล - การกำหนดค่าและการติดตั้ง	DAB
+8083	tr_TR	Dijital Radyo Alıcısı Kontrol Modülü - Konfigürasyon & Kurulum	DAB
+8083	zh_CN	数字收音机接收器控制模块 - 配置与设定	DAB
+8083	zh_TW	數字收音機接收器控制模組 - 配置與設定	DAB
+8088	bg_BG	Модул за управление на ръчна спирачка - Конфигуриране и настройка	EPB
+8088	cs_CZ	Řídicí jednotka ruční brzdy - Konfigurace a setup	EPB
+8088	da_DK	Håndbremsestyremodul - Konfiguration & opsætning	EPB
+8088	de_DE	Steuergerät Feststellbremse - Konfiguration & Setup	EPB
+8088	el_GR	Μονάδα ελέγχου πέδησης στάθμευσης - Διαμόρφωση & Ρύθμιση	EPB
+8088	en_GB	Parking Brake Control Module - Configuration & Setup	EPB
+8088	es_ES	Módulo de control del freno de estacionamiento - Configuración e instalación	EPB
+8088	fi_FI	Jarrujen ohjausmoduuli - Konfigurointi & Asetukset	EPB
+8088	fr_FR	Module de Contrôle de Frein stationnement - Configuration et paramétrage	EPB
+8088	hr_HR	Upravljački modul ručne kočnice - Konfiguracija i postavka	EPB
+8088	hu_HU	Kézifék vezérlő egység - Konfiguráció és beállítás	EPB
+8088	it_IT	Centralina Freno di stazionamento - Configurazione e impostazione	EPB
+8088	ja_JP	パーキングブレーキ コントロールモジュール - コンフィギュレーション及びセットアップ	EPB
+8088	ko_KR	주차 브레이크 제어 모듈 - 구성 및 설정	EPB
+8088	nl_NL	Parkeerremregelmodule - Configuratie en instelling	EPB
+8088	no_NO	Parkeringsbrems kontrollmodul - Konfigurasjon og innstilling	EPB
+8088	pl_PL	Moduł sterujący hamulca postojowego - Konfiguracja i ustawienie	EPB
+8088	pt_BR	Módulo de controle do freio de estacionamento - Configuração e ajuste	EPB
+8088	pt_PT	Módulo de Controlo do travão de estacionamento - Configuração e instalação	EPB
+8088	ro_RO	Modul control frână de parcare - Configurare şi instalare	EPB
+8088	ru_RU	Модуль управления стояночным тормозом - конфигурация и установка	EPB
+8088	sl_SI	Kontrolni modul ročne zavore - Konfiguracija in nastavitev	EPB
+8088	sv_SE	Styrenhet parkeringsbroms - Konfiguration och inställning	EPB
+8088	th_TH	มอดูลควบคุมเบรกจอด - การกำหนดค่าและการติดตั้ง	EPB
+8088	tr_TR	El Freni Kontrol Modülü - Konfigürasyon & Kurulum	EPB
+8088	zh_CN	驻车制动控制模块 - 配置与设定	EPB
+8088	zh_TW	駐車制動控制模組 - 配置與設定	EPB
+8089	bg_BG	Сензорен и диагностичен модул на надуваеми ограничители - Конфигуриране и настройка	SDM
+8089	cs_CZ	Snímací a diagnostický modul nafukovacího zádržného systému - Konfigurace a setup	SDM
+8089	da_DK	Airbagføler- og diagnosemodul - Konfiguration & opsætning	SDM
+8089	de_DE	Sensor- und Diagnosemodul Aufblasbare Rückhaltesysteme - Konfiguration & Setup	SDM
+8089	el_GR	Μονάδα εντοπισμού και διαγνωστικού ελέγχου πλευστού συστήματος συγκράτησης - Διαμόρφωση & Ρύθμιση	SDM
+8089	en_GB	Inflatable Restraint Sensing and Diagnostic Module - Configuration & Setup	SDM
+8089	es_ES	Módulo de detección y diagnóstico del sistema de seguridad inflable - Configuración e instalación	SDM
+8089	fi_FI	Täyteen puhallettava rajoituksen tunnistava ja diagnosoiva moduuli - Konfigurointi & Asetukset	SDM
+8089	fr_FR	Module de détection de retenue gonflable et de diagnostic - Configuration et paramétrage	SDM
+8089	hr_HR	Osjetilni i dijagnostički modul zračnih jastuka - Konfiguracija i postavka	SDM
+8089	hu_HU	Légzsák érzékelő és diagnosztikai modul - Konfiguráció és beállítás	SDM
+8089	it_IT	Centralina rilevamento e diagnostica dispositivi di sicurezza a trattenuta gonfiabili - Configurazione e impostazione	SDM
+8089	ja_JP	膨張式拘束装置感知および診断モジュール - コンフィギュレーション及びセットアップ	SDM
+8089	ko_KR	팽창식 에어백 감지 및 진단 모듈 - 구성 및 설정	SDM
+8089	nl_NL	Sensor- en diagnosemodule airbags - Configuratie en instelling	SDM
+8089	no_NO	Oppblåsbart sikkerhetssystem føler og diagnosemodul - Konfigurasjon og innstilling	SDM
+8089	pl_PL	Moduł czujnikowy i diagnostyczny poduszek powietrznych - Konfiguracja i ustawienie	SDM
+8089	pt_BR	Módulo sensor e de diagnóstico da restrição inflável - Configuração e ajuste	SDM
+8089	pt_PT	Módulo de sensores e diagnóstico sistema de retenção - Configuração e instalação	SDM
+8089	ro_RO	Modul diagnostic şi detecţie airbag - Configurare şi instalare	SDM
+8089	ru_RU	Сенсорно-диагностический модуль надувной системы безопасности - конфигурация и установка	SDM
+8089	sl_SI	Zaznavanje napihljivega zadrževanja in diagnostični modul - Konfiguracija in nastavitev	SDM
+8089	sv_SE	Sensor- och diagnosenhet uppblåsbart säkerhetssystem - Konfiguration och inställning	SDM
+8089	th_TH	มอดูลการตรวจจับและการวินิจฉัยของระบบถุงลมนิรภัยและเข็มขัดนิรภัยแบบพองตัวได้ - การกำหนดค่าและการติดตั้ง	SDM
+8089	tr_TR	Şişirilebilir Emniyet Algılama ve Diyagnostik Modülü - Konfigürasyon & Kurulum	SDM
+8089	zh_CN	气囊保护传感和故障诊断控制模块 - 配置与设定	SDM
+8089	zh_TW	氣囊保護傳感和故障診斷模組 - 配置與設定	SDM
+8090	bg_BG	Модул за управление на вдигаща се врата - Конфигуриране и настройка	PTM
+8090	cs_CZ	Řídicí jednotka výklopné zádě - Konfigurace a setup	PTM
+8090	da_DK	Bagklapstyremodul - Konfiguration & opsætning	PTM
+8090	de_DE	Steuergerät Heckklappe oben angeschlagen - Konfiguration & Setup	PTM
+8090	el_GR	Μονάδα ελέγχου ανυψούμενης πίσω πόρτας - Διαμόρφωση & Ρύθμιση	PTM
+8090	en_GB	Liftgate Control Module - Configuration & Setup	PTM
+8090	es_ES	Módulo de control de la puerta levadiza - Configuración e instalación	PTM
+8090	fi_FI	Nostoportin ohjausmoduuli - Konfigurointi & Asetukset	PTM
+8090	fr_FR	Module de commande du hayon - Configuration et paramétrage	PTM
+8090	hr_HR	Upravljački modul zaklopnih vrata - Konfiguracija i postavka	PTM
+8090	hu_HU	Ötödik ajtó vezérlőmodul - Konfiguráció és beállítás	PTM
+8090	it_IT	Centralina portellone - Configurazione e impostazione	PTM
+8090	ja_JP	リフトゲート コントロールモジュール - コンフィギュレーション及びセットアップ	PTM
+8090	ko_KR	리프트게이트 제어 모듈 - 구성 및 설정	PTM
+8090	nl_NL	Achterklepregelmodule - Configuratie en instelling	PTM
+8090	no_NO	Bakluke kontrollmodul - Konfigurasjon og innstilling	PTM
+8090	pl_PL	Moduł sterujący klapy podnoszonej - Konfiguracja i ustawienie	PTM
+8090	pt_BR	Módulo de controle da porta do compartimento de bagagem - Configuração e ajuste	PTM
+8090	pt_PT	Módulo de controlo da porta traseira - Configuração e instalação	PTM
+8090	ro_RO	Modul control poartă ridicare - Configurare şi instalare	PTM
+8090	ru_RU	Модуль управления грузоподъемной задней дверью кузова - конфигурация и установка	PTM
+8090	sl_SI	Krmilni modul dvižnih vrat - Konfiguracija in nastavitev	PTM
+8090	sv_SE	Styrenhet baklucka - Konfiguration och inställning	PTM
+8090	th_TH	มอดูลควบคุมประตูยก - การกำหนดค่าและการติดตั้ง	PTM
+8090	tr_TR	Düşey Açılır Kapak Kontrol Modülü - Konfigürasyon & Kurulum	PTM
+8090	zh_CN	掀开式门控制模块 - 配置与设定	PTM
+8090	zh_TW	掀開式門控制模組 - 配置與設定	PTM
+8137	bg_BG	Сензорен модул за ускорение по много оси - Конфигуриране и настройка	IMU
+8137	cs_CZ	Modul snímače zrychlení v různých osách - Konfigurace a setup	IMU
+8137	da_DK	Flerakset accelerationsstyremodul - Konfiguration & opsætning	IMU
+8137	de_DE	Modul Mehrachsenbeschleunigungssensor - Konfiguration & Setup	IMU
+8137	el_GR	Μονάδα αισθητήρα επιτάχυνσης πολλών αξόνων - Διαμόρφωση & Ρύθμιση	IMU
+8137	en_GB	Multi-axis Acceleration Sensor Module - Configuration & Setup	IMU
+8137	es_ES	Módulo del sensor de aceleración multieje - Configuración e instalación	IMU
+8137	fi_FI	Moniakselisen kiihdytystunnistimen moduuli - Konfigurointi & Asetukset	IMU
+8137	fr_FR	Module de capteurs d'accélération multiaxiale - Configuration et paramétrage	IMU
+8137	hr_HR	Modul osjetnika višeosnog ubrzanja - Konfiguracija i postavka	IMU
+8137	hu_HU	Több tengelyes gyorsítás érzékelő modul - Konfiguráció és beállítás	IMU
+8137	it_IT	Centralina sensore accelerazione multiasse - Configurazione e impostazione	IMU
+8137	ja_JP	マルチアクシス加速センサーモジュール - コンフィギュレーション及びセットアップ	IMU
+8137	ko_KR	다축 가속 센서 모듈 - 구성 및 설정	IMU
+8137	nl_NL	Meerassige acceleratiesensormodule - Configuratie en instelling	IMU
+8137	no_NO	Multiakse akselerasjonsføler modul - Konfigurasjon og innstilling	IMU
+8137	pl_PL	Moduł czujnikowy przyspieszenia wieloosiowego - Konfiguracja i ustawienie	IMU
+8137	pt_BR	Módulo do sensor de aceleração multi-eixos - Configuração e ajuste	IMU
+8137	pt_PT	Módulo sensor de aceleração multi-eixo - Configuração e instalação	IMU
+8137	ro_RO	Modul senzor acceleraţie multiaxă - Configurare şi instalare	IMU
+8137	ru_RU	Модуль датчика многоосного ускорения - конфигурация и установка	IMU
+8137	sl_SI	Modul večosnega senzorja pospeševanja - Konfiguracija in nastavitev	IMU
+8137	sv_SE	Accelerationssensorenhet flera axlar - Konfiguration och inställning	IMU
+8137	th_TH	มอดูลเซ็นเซอร์การเร่งความเร็วแบบหลายแกน - การกำหนดค่าและการติดตั้ง	IMU
+8137	tr_TR	Çok-akslı İvme Sensörü Modülü - Konfigürasyon & Kurulum	IMU
+8137	zh_CN	多轴加速传感器模块 - 配置与设定	IMU
+8137	zh_TW	多軸加速傳感器模組 - 配置與設定	IMU
+8138	bg_BG	Сензор за ъгъл на управление - Конфигуриране и настройка	SAS
+8138	cs_CZ	Snímač úhlu natočení volantu - Konfigurace a setup	SAS
+8138	da_DK	Ratvinkelføler - Konfiguration & opsætning	SAS
+8138	de_DE	Lenkwinkelsensor - Konfiguration & Setup	SAS
+8138	el_GR	Αισθητήρας γωνίας διεύθυνσης - Διαμόρφωση & Ρύθμιση	SAS
+8138	en_GB	Steering Angle Sensor - Configuration & Setup	SAS
+8138	es_ES	Sensor del ángulo de dirección - Configuración e instalación	SAS
+8138	fi_FI	Ohjauskulman tunnistin - Konfigurointi & Asetukset	SAS
+8138	fr_FR	Capteur d'angle de braquage - Configuration et paramétrage	SAS
+8138	hr_HR	Osjetnik kuta upravljača - Konfiguracija i postavka	SAS
+8138	hu_HU	Kormányszög érzékelő - Konfiguráció és beállítás	SAS
+8138	it_IT	Sensore angolo volante - Configurazione e impostazione	SAS
+8138	ja_JP	ステアリングアングルセンサー - コンフィギュレーション及びセットアップ	SAS
+8138	ko_KR	스티어링 앵글 센서 - 구성 및 설정	SAS
+8138	nl_NL	Stuurhoeksensor - Configuratie en instelling	SAS
+8138	no_NO	Rattvinkelføler - Konfigurasjon og innstilling	SAS
+8138	pl_PL	Czujnik kąta obrotu kierownicy - Konfiguracja i ustawienie	SAS
+8138	pt_BR	Sensor de ângulo da direção - Configuração e ajuste	SAS
+8138	pt_PT	Sensor do ângulo da direcção - Configuração e instalação	SAS
+8138	ro_RO	Senzor unghi de viraj - Configurare şi instalare	SAS
+8138	ru_RU	Датчик угла поворота управляемых колес - конфигурация и установка	SAS
+8138	sl_SI	Senzor kota volana - Konfiguracija in nastavitev	SAS
+8138	sv_SE	Styrvinkelsensor - Konfiguration och inställning	SAS
+8138	th_TH	เซ็นเซอร์มุมพวงมาลัย - การกำหนดค่าและการติดตั้ง	SAS
+8138	tr_TR	Direksiyon Açısı Sensörü - Konfigürasyon & Kurulum	SAS
+8138	zh_CN	转向角传感器 - 配置与设定	SAS
+8138	zh_TW	轉向角傳感器 - 配置與設定	SAS
+8139	bg_BG	Модул за управление на мобилен телефон - Конфигуриране и настройка	UHP
+8139	cs_CZ	Řídicí jednotka mobilního telefonu - Konfigurace a setup	UHP
+8139	da_DK	Mobiltelefonstyremodul - Konfiguration & opsætning	UHP
+8139	de_DE	Steuergerät Mobiltelefon - Konfiguration & Setup	UHP
+8139	el_GR	Μονάδα ελέγχου κινητού τηλεφώνου - Διαμόρφωση & Ρύθμιση	UHP
+8139	en_GB	Mobile Telephone Control Module - Configuration & Setup	UHP
+8139	es_ES	Módulo de control del teléfono móvil - Configuración e instalación	UHP
+8139	fi_FI	Kännykän ohjausmoduuli - Konfigurointi & Asetukset	UHP
+8139	fr_FR	Module de commande de téléphone mobile - Configuration et paramétrage	UHP
+8139	hr_HR	Upravljački modul mobilnog telefona - Konfiguracija i postavka	UHP
+8139	hu_HU	Mobiltelefon vezérlőmodul - Konfiguráció és beállítás	UHP
+8139	it_IT	centralina telefono cellulare - Configurazione e impostazione	UHP
+8139	ja_JP	携帯電話 コントロールモジュール - コンフィギュレーション及びセットアップ	UHP
+8139	ko_KR	이동 전화 제어 모듈 - 구성 및 설정	UHP
+8139	nl_NL	Regelmodule mobiele telefoon - Configuratie en instelling	UHP
+8139	no_NO	Mobiltelefon kontrollmodul - Konfigurasjon og innstilling	UHP
+8139	pl_PL	Moduł sterujący telefonu komórkowego - Konfiguracja i ustawienie	UHP
+8139	pt_BR	Módulo de controle de telefone móvel - Configuração e ajuste	UHP
+8139	pt_PT	Módulo de controlo do telemóvel - Configuração e instalação	UHP
+8139	ro_RO	Modul control telefon mobil - Configurare şi instalare	UHP
+8139	ru_RU	Модуль управления мобильным телефоном - конфигурация и установка	UHP
+8139	sl_SI	Krmilni modul mobilnega telefona - Konfiguracija in nastavitev	UHP
+8139	sv_SE	Styrenhet mobiltelefon - Konfiguration och inställning	UHP
+8139	th_TH	มอดูลควบคุมโทรศัพท์เคลื่อนที่ - การกำหนดค่าและการติดตั้ง	UHP
+8139	tr_TR	Mobil Telefon Kontrol Modülü - Konfigürasyon & Kurulum	UHP
+8139	zh_CN	移动电话控制模块 - 配置与设定	UHP
+8139	zh_TW	移動電話控制模組 - 配置與設定	UHP
+9130	bg_BG	Модул за управление на скоростна кутия - Конфигуриране и настройка	TCM
+9130	cs_CZ	Řídicí jednotka převodovky - Konfigurace a setup	TCM
+9130	da_DK	Transmissionsstyremodul - Konfiguration & opsætning	TCM
+9130	de_DE	Getriebesteuergerät - Konfiguration & Setup	TCM
+9130	el_GR	Μονάδα ελέγχου κιβωτίου ταχυτήτων - Διαμόρφωση & Ρύθμιση	TCM
+9130	en_GB	Transmission Control Module - Configuration & Setup	TCM
+9130	es_ES	Módulo de control de la caja de cambios - Configuración e instalación	TCM
+9130	fi_FI	Vaihteiston ohjausmoduuli - Konfigurointi & Asetukset	TCM
+9130	fr_FR	Module de commande de transmission - Configuration et paramétrage	TCM
+9130	hr_HR	Upravljački modul mjenjača - Konfiguracija i postavka	TCM
+9130	hu_HU	Sebességváltó vezérlőmodul - Konfiguráció és beállítás	TCM
+9130	it_IT	Centralina cambio automatico - Configurazione e impostazione	TCM
+9130	ja_JP	トランスミッション コントロールモジュール - コンフィギュレーション及びセットアップ	TCM
+9130	ko_KR	변속기 제어 모듈 - 구성 및 설정	TCM
+9130	nl_NL	Transmissieregelmodule - Configuratie en instelling	TCM
+9130	no_NO	Girkasse kontrollmodul - Konfigurasjon og innstilling	TCM
+9130	pl_PL	Moduł sterujący skrzyni biegów - Konfiguracja i ustawienie	TCM
+9130	pt_BR	Módulo de controle da transmissão - Configuração e ajuste	TCM
+9130	pt_PT	Módulo de Controlo da Transmissão - Configuração e instalação	TCM
+9130	ro_RO	Modul control transmisie - Configurare şi instalare	TCM
+9130	ru_RU	Модуль управления коробкой передач - конфигурация и установка	TCM
+9130	sl_SI	Krmilni modul menjalnika - Konfiguracija in nastavitev	TCM
+9130	sv_SE	Styrenhet växellåda - Konfiguration och inställning	TCM
+9130	th_TH	มอดูลควบคุมระบบเกียร์ - การกำหนดค่าและการติดตั้ง	TCM
+9130	tr_TR	Şanzıman Kontrol Modülü - Konfigürasyon & Kurulum	TCM
+9130	zh_CN	变速箱控制模块 - 配置与设定	TCM
+9130	zh_TW	變速箱控制模組 - 配置與設定	TCM
+9131	bg_BG	Модул за управление на блокировката на кормилната колона - Конфигуриране и настройка	SCL
+9131	cs_CZ	Řídicí jednotka zámku sloupku řízení - Konfigurace a setup	SCL
+9131	da_DK	Ratlåsstyremodul - Konfiguration & opsætning	SCL
+9131	de_DE	Steuergerät Lenksäulenschloss - Konfiguration & Setup	SCL
+9131	el_GR	Μονάδα ελέγχου κλειδώματος κολόνας τιμονιού - Διαμόρφωση & Ρύθμιση	SCL
+9131	en_GB	Steering Column Lock Control Module - Configuration & Setup	SCL
+9131	es_ES	Módulo de control del bloqueo de la columna de la dirección - Configuración e instalación	SCL
+9131	fi_FI	Ohjauspylvään lukituksen ohjausmoduuli - Konfigurointi & Asetukset	SCL
+9131	fr_FR	Module de commande de verrouillage de la colonne de direction - Configuration et paramétrage	SCL
+9131	hr_HR	Upravljački modul brave stupa upravljača - Konfiguracija i postavka	SCL
+9131	hu_HU	Kormányzár vezérlőmodul - Konfiguráció és beállítás	SCL
+9131	it_IT	Centralina bloccasterzo - Configurazione e impostazione	SCL
+9131	ja_JP	ステアリングコラムロック コントロールモジュール - コンフィギュレーション及びセットアップ	SCL
+9131	ko_KR	스티어링 컬럼 록 제어 모듈 - 구성 및 설정	SCL
+9131	nl_NL	Regelmodule stuurkolomslot - Configuratie en instelling	SCL
+9131	no_NO	Rattlås kontrollmodul - Konfigurasjon og innstilling	SCL
+9131	pl_PL	Moduł sterujący blokady kolumny kierownicy - Konfiguracja i ustawienie	SCL
+9131	pt_BR	Módulo de controle do travamento da coluna da direção - Configuração e ajuste	SCL
+9131	pt_PT	Módulo de controlo do bloqueio da coluna da direcção - Configuração e instalação	SCL
+9131	ro_RO	Modul control blocare coloană de direcţie - Configurare şi instalare	SCL
+9131	ru_RU	Модуль управления замком рулевой колонки - конфигурация и установка	SCL
+9131	sl_SI	Krmilni modul zaklepa volanskega droga - Konfiguracija in nastavitev	SCL
+9131	sv_SE	Styrenhet rattlås - Konfiguration och inställning	SCL
+9131	th_TH	มอดูลควบคุมล็อกแกนพวงมาลัย - การกำหนดค่าและการติดตั้ง	SCL
+9131	tr_TR	Direksiyon Kolonu Kilit Kontrol Modülü - Konfigürasyon & Kurulum	SCL
+9131	zh_CN	转向柱锁控制模块 - 配置与设定	SCL
+9131	zh_TW	轉向柱鎖控制模組 - 配置與設定	SCL
+9132	bg_BG	Модул за дистанционно управление на нагревател и климатик - Конфигуриране и настройка	ECC
+9132	cs_CZ	Řídicí jednotka dálkového topení a klimatizace - Konfigurace a setup	ECC
+9132	da_DK	Fjernbetjent varmeapparat og klimaanlægsstyremodul - Konfiguration & opsætning	ECC
+9132	de_DE	Steuergerät Heizung und Klimaanlage fernbetätigt - Konfiguration & Setup	ECC
+9132	el_GR	Μονάδα τηλεχειριστηρίου καλοριφέρ και κλιματισμού - Διαμόρφωση & Ρύθμιση	ECC
+9132	en_GB	Remote Heater and Air Conditioning Control Module - Configuration & Setup	ECC
+9132	es_ES	Módulo de control remoto de la calefacción y el aire acondicionado - Configuración e instalación	ECC
+9132	fi_FI	Etälämmittimen ja ilmastointilaitteen ohjausmoduuli - Konfigurointi & Asetukset	ECC
+9132	fr_FR	Module de commande à distance de chauffage et air conditionné - Configuration et paramétrage	ECC
+9132	hr_HR	Upravljački modul daljinskog grijača i klima uređaja - Konfiguracija i postavka	ECC
+9132	hu_HU	Fűtés és légkondicionáló távvezérlőmodul - Konfiguráció és beállítás	ECC
+9132	it_IT	Centralina riscaldamento e aria condizionate telecomandati - Configurazione e impostazione	ECC
+9132	ja_JP	リモートヒーターおよびエアコン コントロールモジュール - コンフィギュレーション及びセットアップ	ECC
+9132	ko_KR	원격 히터 및 에어컨 제어 모듈 - 구성 및 설정	ECC
+9132	nl_NL	Regelmodule externe verwarming en airconditioning - Configuratie en instelling	ECC
+9132	no_NO	Fjernstyring varmer og klimaanlegg kontrollmodul - Konfigurasjon og innstilling	ECC
+9132	pl_PL	Zdalny moduł sterujący ogrzewania i klimatyzacji - Konfiguracja i ustawienie	ECC
+9132	pt_BR	Módulo do controle remoto do aquecedor e do ar condicionado - Configuração e ajuste	ECC
+9132	pt_PT	Módulo de controlo do aquecedor remoto e do ar condicionado - Configuração e instalação	ECC
+9132	ro_RO	Modul control de la distanţă radiator şi aer condiţionat - Configurare şi instalare	ECC
+9132	ru_RU	Модуль управления нагревателем и кондиционером с пульта ДУ - конфигурация и установка	ECC
+9132	sl_SI	Krmilni modul gretja na daljavo in klimatske naprave - Konfiguracija in nastavitev	ECC
+9132	sv_SE	Styrenhet fjärrkontroll värme och luftkonditionering - Konfiguration och inställning	ECC
+9132	th_TH	มอดูลควบคุมรีโมตฮีตเตอร์และระบบปรับอากาศ - การกำหนดค่าและการติดตั้ง	ECC
+9132	tr_TR	Uzaktan Isıtıcı ve Klima Kontrol Modülü - Konfigürasyon & Kurulum	ECC
+9132	zh_CN	遥控加热器和空调控制模块 - 配置与设定	ECC
+9132	zh_TW	遙控加熱器與音響控制模組 - 配置與設定	ECC
+14464	bg_BG	Контролен модул за разширена асистенция при паркиране - Програмиране	APA
+14464	cs_CZ	Řídicí modul pokročilého parkovacího asistenta - Programování	APA
+14464	da_DK	Styremodul for avanceret parkeringshjælp - Programmering	APA
+14464	de_DE	Steuergerät Einparkhilfe Aufgewertet - Programmierung	APA
+14464	el_GR	Προηγμένη μονάδα ελέγχου υποβοήθησης στάθμευσης - Προγραμματισμός	APA
+14464	en_GB	Advanced Parking Assist Control Module - Programming	APA
+14464	es_ES	Módulo de control de ayuda de aparcamiento avanzada - Programación	APA
+14464	fi_FI	Pitkälle kehitetyn pysäköintiavustajan ohjausmoduuli - Ohjelmointi	APA
+14464	fr_FR	Module de commande d'aide avancée au stationnement - Programmation	APA
+14464	hr_HR	Upravljački modul napredne pomoći pri parkiranju - Programiranje	APA
+14464	hu_HU	Intelligens parkolássegítő vezérlő modul - Programozás	APA
+14464	it_IT	Centralina sistema avanzato di ausilio al parcheggio - Programmazione	APA
+14464	ja_JP	アドバンスパーキングアシストコントロールモジュール - プログラミング	APA
+14464	ko_KR	고급 주차 보조 컨트롤 모듈 - 프로그래밍	APA
+14464	nl_NL	Geavanceerde parkeerhulpregelmodule - Programmeren	APA
+14464	no_NO	Kontrollmodul for avansert parkeringshjelp - Programmering	APA
+14464	pl_PL	Moduł sterujący zaawansowanego układu pomocy przy parkowaniu - Programowanie	APA
+14464	pt_BR	Módulo de controle de auxílio para estacionamento avançado - Programação	APA
+14464	pt_PT	Módulo de comando de estacionamento assistido avançado - Programação	APA
+14464	ro_RO	Modul de control asistenţă avansată la parcare - Programare	APA
+14464	ru_RU	Модуль управления облегчением сложной парковки - программирование	APA
+14464	sl_SI	Napredni krmilni modul za pomoč pri parkiranju - Programiranje	APA
+14464	sv_SE	Avancerad parkeringshjälp styrenhet - Programmering	APA
+14464	th_TH	โมดูลควบคุมระบบช่วยจอดขั้นสูง - การตั้งโปรแกรม	APA
+14464	tr_TR	İleri Park Yardım Kontrol Modülü - Programlama	APA
+14464	zh_CN	高级驻车辅助控制模块 - 编程	APA
+14464	zh_TW	進階駐車輔助控制模組 - 程式設定	APA
+14465	bg_BG	Контролен модул за разширена асистенция при паркиране - Конфигуриране и настройка	APA
+14465	cs_CZ	Řídicí modul pokročilého parkovacího asistenta - Konfigurace a setup	APA
+14465	da_DK	Styremodul for avanceret parkeringshjælp - Konfiguration & opsætning	APA
+14465	de_DE	Steuergerät Einparkhilfe Aufgewertet - Konfiguration & Setup	APA
+14465	el_GR	Προηγμένη μονάδα ελέγχου υποβοήθησης στάθμευσης - Διαμόρφωση & Ρύθμιση	APA
+14465	en_GB	Advanced Parking Assist Control Module - Configuration & Setup	APA
+14465	es_ES	Módulo de control de ayuda de aparcamiento avanzada - Configuración e instalación	APA
+14465	fi_FI	Pitkälle kehitetyn pysäköintiavustajan ohjausmoduuli - Konfigurointi & Asetukset	APA
+14465	fr_FR	Module de commande d'aide avancée au stationnement - Configuration et paramétrage	APA
+14465	hr_HR	Upravljački modul napredne pomoći pri parkiranju - Konfiguracija i postavka	APA
+14465	hu_HU	Intelligens parkolássegítő vezérlő modul - Konfiguráció és beállítás	APA
+14465	it_IT	Centralina sistema avanzato di ausilio al parcheggio - Configurazione e impostazione	APA
+14465	ja_JP	アドバンスパーキングアシストコントロールモジュール - コンフィギュレーション及びセットアップ	APA
+14465	ko_KR	고급 주차 보조 컨트롤 모듈 - 구성 및 설정	APA
+14465	nl_NL	Geavanceerde parkeerhulpregelmodule - Configuratie en instelling	APA
+14465	no_NO	Kontrollmodul for avansert parkeringshjelp - Konfigurasjon og innstilling	APA
+14465	pl_PL	Moduł sterujący zaawansowanego układu pomocy przy parkowaniu - Konfiguracja i ustawienie	APA
+14465	pt_BR	Módulo de controle de auxílio para estacionamento avançado - Configuração e ajuste	APA
+14465	pt_PT	Módulo de comando de estacionamento assistido avançado - Configuração e instalação	APA
+14465	ro_RO	Modul de control asistenţă avansată la parcare - Configurare şi instalare	APA
+14465	ru_RU	Модуль управления облегчением сложной парковки - конфигурация и установка	APA
+14465	sl_SI	Napredni krmilni modul za pomoč pri parkiranju - Konfiguracija in nastavitev	APA
+14465	sv_SE	Avancerad parkeringshjälp styrenhet - Konfiguration och inställning	APA
+14465	th_TH	โมดูลควบคุมระบบช่วยจอดขั้นสูง - การกำหนดค่าและการติดตั้ง	APA
+14465	tr_TR	İleri Park Yardım Kontrol Modülü - Konfigürasyon & Kurulum	APA
+14465	zh_CN	高级驻车辅助控制模块 - 配置与设定	APA
+14465	zh_TW	進階駐車輔助控制模組 - 配置與設定	APA
+26164	bg_BG	Заучаване на имобилайзер	IMMO
+26164	cs_CZ	Učení imobilizéru	IMMO
+26164	da_DK	Indlæring af startspærre	IMMO
+26164	de_DE	Wegfahrsperre Lernvorgang	IMMO
+26164	el_GR	Εκμάθηση συστήματος ακινητοποίησης	IMMO
+26164	en_GB	Immobilizer Learn	IMMO
+26164	es_ES	Aprendizaje de inmovilizador	IMMO
+26164	fi_FI	Ajonestolaitteen ohjaustoiminto	IMMO
+26164	fr_FR	Apprentissage de l'équipement d'immobilisation	IMMO
+26164	hr_HR	Programiranje imobilizatora	IMMO
+26164	hu_HU	Indításgátló tanulása	IMMO
+26164	it_IT	Acquisizione immobilizzatore	IMMO
+26164	ja_JP	イモビライザー学習	IMMO
+26164	ko_KR	이모빌라이저 학습	IMMO
+26164	nl_NL	Startonderbreker inleren	IMMO
+26164	no_NO	Startsperre innlæring	IMMO
+26164	pl_PL	Wuczanie immobilizera	IMMO
+26164	pt_BR	Aprendizado do imobilizador	IMMO
+26164	pt_PT	Programar o imobilizador	IMMO
+26164	ro_RO	Memorare sistem de imobilizare	IMMO
+26164	ru_RU	Обучение иммобилизатора	IMMO
+26164	sl_SI	Odčitavanje imobilizatorja	IMMO
+26164	sv_SE	Programmering av startspärr	IMMO
+26164	th_TH	อ่านค่าอิมโมบิไลเซอร์	IMMO
+26164	tr_TR	Durdurucu Alıştırması	IMMO
+26164	zh_CN	锁禁器学习	IMMO
+26164	zh_TW	制動器讀認	IMMO
+90675	bg_BG	Head-Up модул на дисплей - Програмиране	HUD
+90675	cs_CZ	Head-Up Modul displeje - Programování	HUD
+90675	da_DK	Head-Up Displaymodul - Programmering	HUD
+90675	de_DE	Head-Up Displaymodul - Programmierung	HUD
+90675	el_GR	Head-Up Μονάδα οθόνης - Προγραμματισμός	HUD
+90675	en_GB	Head-Up Display Module - Programming	HUD
+90675	es_ES	Módulo de pantalla Head-Up - Programación	HUD
+90675	fi_FI	Head-Up Näyttömoduuli - Ohjelmointi	HUD
+90675	fr_FR	Module d'affichage Head-Up - Programmation	HUD
+90675	hr_HR	Head-Up modul zaslona - Programiranje	HUD
+90675	hu_HU	Head-Up kijelző modul - Programozás	HUD
+90675	it_IT	Modulo display Head-Up - Programmazione	HUD
+90675	ja_JP	Head-Upディスプレイモジュール - プログラミング	HUD
+90675	ko_KR	Head-Up 디스플레이 모듈 - 프로그래밍	HUD
+90675	nl_NL	Head-Up Weergavemodule - Programmeren	HUD
+90675	no_NO	Head-UpDisplaymodul - Programmering	HUD
+90675	pl_PL	Head-Up Moduł wyświetlacza - Programowanie	HUD
+90675	pt_BR	Head-Up Módulo do display - Programação	HUD
+90675	pt_PT	Head-Up Módulo do visor - Programação	HUD
+90675	ro_RO	Head-UpModul afişaj - Programare	HUD
+90675	ru_RU	Модуль отображения Head-Up - программирование	HUD
+90675	sl_SI	Head-Up Prikazovalni modul - Programiranje	HUD
+90675	sv_SE	Head-Up Displaymodul - Programmering	HUD
+90675	th_TH	Head-Up โมดูลจอภาพ - การตั้งโปรแกรม	HUD
+90675	tr_TR	Head-UpEkran Modülü - Programlama	HUD
+90675	zh_CN	平视显示器模块 - 编程	HUD
+90675	zh_TW	平視顯示幕模組 - 程式設定	HUD
+93928	bg_BG	Модул за управление на камерата за посока на автомобила - Конфигуриране и настройка	LDW
+93928	cs_CZ	Řídicí jednotka směrové kamery vozidla - Konfigurace a setup	LDW
+93928	da_DK	Styremodul for bilretningskamera - Konfiguration & opsætning	LDW
+93928	de_DE	Steuergerät Fahrzeugrichtungskamera - Konfiguration & Setup	LDW
+93928	el_GR	Μονάδα ελέγχου κάμερας κατεύθυνσης οχήματος - Διαμόρφωση & Ρύθμιση	LDW
+93928	en_GB	Vehicle Direction Camera Control Module - Configuration & Setup	LDW
+93928	es_ES	Módulo de control de la cámara de dirección - Configuración e instalación	LDW
+93928	fi_FI	Ajoneuvon suuntakameran ohjausmoduuli - Konfigurointi & Asetukset	LDW
+93928	fr_FR	Module de commande de la caméra de direction du véhicule - Configuration et paramétrage	LDW
+93928	hr_HR	Upravljački modul kamere za držanje smjera vozila - Konfiguracija i postavka	LDW
+93928	hu_HU	Gépjármű irány kamera vezérlő modul - Konfiguráció és beállítás	LDW
+93928	it_IT	Centralina telecamera direzione veicolo - Configurazione e impostazione	LDW
+93928	ja_JP	車両方向カメラ コントロールモジュール - コンフィギュレーション及びセットアップ	LDW
+93928	ko_KR	차량 방향 카메라 제어 모듈 - 구성 및 설정	LDW
+93928	nl_NL	Regelmodule voertuigrichtingscamera - Configuratie en instelling	LDW
+93928	no_NO	Bilretningskamera kontrollmodul - Konfigurasjon og innstilling	LDW
+93928	pl_PL	Moduł sterujący kamery kierunkowej pojazdu - Konfiguracja i ustawienie	LDW
+93928	pt_BR	Módulo de controle da câmera de direção do veículo - Configuração e ajuste	LDW
+93928	pt_PT	módulo de controlo de direcção de câmara do veículo - Configuração e instalação	LDW
+93928	ro_RO	Modul control cameră direcţie vehicul - Configurare şi instalare	LDW
+93928	ru_RU	Модуль управления камерой вида в направлении движения автомобиля - конфигурация и установка	LDW
+93928	sl_SI	Krmilni modul kamere smeri vozila - Konfiguracija in nastavitev	LDW
+93928	sv_SE	Styrenhet bilriktningskamera - Konfiguration och inställning	LDW
+93928	th_TH	มอดูลควบคุมกล้องตรวจจับทิศทางของรถ - การกำหนดค่าและการติดตั้ง	LDW
+93928	tr_TR	Araç Yönlendirme Kamerası Kontrol Modülü - Konfigürasyon & Kurulum	LDW
+93928	zh_CN	车辆方向摄像机控制模块 - 配置与设定	LDW
+93928	zh_TW	車輛方向攝像機控制模組 - 配置與設定	LDW
+103924	bg_BG	Контролен модул за нагряване на задна седалка - Програмиране	HVSM_R
+103924	cs_CZ	Řídicí modul vyhřívání zadních sedadel - Programování	HVSM_R
+103924	da_DK	Styremodul for bagsædevarme - Programmering	HVSM_R
+103924	de_DE	Steuergerät Rücksitzheizung - Programmierung	HVSM_R
+103924	el_GR	Μονάδα ελέγχου θέρμανσης πίσω καθίσματος - Προγραμματισμός	HVSM_R
+103924	en_GB	Rear Seat Heating Control Module - Programming	HVSM_R
+103924	es_ES	Módulo de control de la calefacción de asientos traseros - Programación	HVSM_R
+103924	fi_FI	Takaistuimen lämmityksen ohjausmoduuli - Ohjelmointi	HVSM_R
+103924	fr_FR	Module de commande de chauffage de siège arrière - Programmation	HVSM_R
+103924	hr_HR	Upravljački modul grijanja stražnjeg sjedala - Programiranje	HVSM_R
+103924	hu_HU	Hátsó ülés fűtés vezérlő modul - Programozás	HVSM_R
+103924	it_IT	Centralina riscaldamento sedile posteriore - Programmazione	HVSM_R
+103924	ja_JP	リアシートヒーター制御モジュール - プログラミング	HVSM_R
+103924	ko_KR	뒷좌석 히팅 제어 모듈 - 프로그래밍	HVSM_R
+103924	nl_NL	Regelmodule achterbankverwarming - Programmeren	HVSM_R
+103924	no_NO	Baksetevarmer kontrollmodul - Programmering	HVSM_R
+103924	pl_PL	Moduł sterujący ogrzewania tylnego siedzenia - Programowanie	HVSM_R
+103924	pt_BR	Módulo de controle do aquecimento do assento traseiro - Programação	HVSM_R
+103924	pt_PT	Módulo de controlo do aquecimento do banco traseiro - Programação	HVSM_R
+103924	ro_RO	Modul control încălzire scaun spate - Programare	HVSM_R
+103924	ru_RU	Модуль управления нагревом заднего сиденья - программирование	HVSM_R
+103924	sl_SI	Krmilni modul ogrevanja zadnjega sedeža - Programiranje	HVSM_R
+103924	sv_SE	Baksätesvärme styrenhet - Programmering	HVSM_R
+103924	th_TH	โมดูลควบคุมการทำความร้อนเบาะนั่งด้านหลัง - การตั้งโปรแกรม	HVSM_R
+103924	tr_TR	Arka Koltuk Isıtma Kontrol Modülü - Programlama	HVSM_R
+103924	zh_CN	后座椅加热控制模块 - 编程	HVSM_R
+103924	zh_TW	後座椅加熱控制模組 - 程式設定	HVSM_R
+105354	bg_BG	_Улавяне на идентификационни данни за ECU от целия автомобил - Конфигуриране и настройка	VCAP
+105354	cs_CZ	_Sběr identifikačních dat ECU z celého vozidla - Konfigurace a setup	VCAP
+105354	da_DK	_Optagelse af ECU identifikationsdata for hele bilen - Konfiguration & opsætning	VCAP
+105354	de_DE	_Fahrzeugweite Erfassung von ECU Kennungsdaten - Konfiguration & Setup	VCAP
+105354	el_GR	Ευρεία καταγραφή δεδομένων αναγνώρισης ECU οχήματος - Διαμόρφωση & Ρύθμιση	VCAP
+105354	en_GB	_Vehicle wide Capture of ECU Identification Data - Configuration & Setup	VCAP
+105354	es_ES	_Captura de datos de identificación de ECU en todo el vehículo - Configuración e instalación	VCAP
+105354	fi_FI	_Ajoneuvokohtainen tunnustietojen ECU kaappaus - Konfigurointi & Asetukset	VCAP
+105354	fr_FR	_Véhicule large, capture de données d'identification ECU - Configuration et paramétrage	VCAP
+105354	hr_HR	_Vozilo sa spremanjem ECU identifikacijskih podataka - Konfiguracija i postavka	VCAP
+105354	hu_HU	_ECU azonosító adatok teljes járműszélességű befogása - Konfiguráció és beállítás	VCAP
+105354	it_IT	_Ampia acquisizione dati identificazione ECU - Configurazione e impostazione	VCAP
+105354	ja_JP	_車両ECUIDデータのワイドキャプチャ - コンフィギュレーション及びセットアップ	VCAP
+105354	ko_KR	_차량 전반에 걸친 ECU 식별 데이터 캡쳐 - 구성 및 설정	VCAP
+105354	nl_NL	_Voertuigbreed vastleggen van ECU-identificatiegegevens - Configuratie en instelling	VCAP
+105354	no_NO	_Bred innsamling av ECU identifikasjonsdata for bil - Konfigurasjon og innstilling	VCAP
+105354	pl_PL	_Wychwytywanie z całego pojazdu danych identyfikacyjnych ECU - Konfiguracja i ustawienie	VCAP
+105354	pt_BR	_Captura ampla do veículo de dados de identificação da ECU - Configuração e ajuste	VCAP
+105354	pt_PT	_Grande captura de dados de identificação da ECU - Configuração e instalação	VCAP
+105354	ro_RO	_Captură la scară largă vehicul pentru date de identificare ECU - Configurare şi instalare	VCAP
+105354	ru_RU	_Сбор идентифицирующих данных ECU всего автомобиля - конфигурация и установка	VCAP
+105354	sl_SI	_Široko zajemanje vozila identifikacijskih podatkov ECU - Konfiguracija in nastavitev	VCAP
+105354	sv_SE	_Registrering av ECU identifieringsdata för hela bilen - Konfiguration och inställning	VCAP
+105354	th_TH	_การตรวจจับข้อมูลการระบุเอกลักษณ์ ECU ของรถในมุมกว้าง - การกำหนดค่าและการติดตั้ง	VCAP
+105354	tr_TR	_Araç geniş ECU Tanımlama Verileri Yakalaması - Konfigürasyon & Kurulum	VCAP
+105354	zh_CN	车辆 ECU 识别和数据获取 - 配置与设定	VCAP
+105354	zh_TW	車輛 ECU 識別和數據獲取 - 配置與設定	VCAP
+105432	bg_BG	Модул за управление на каросерията - Подгответе управляващия модул за демонтаж	BCM
+105432	cs_CZ	Modul řízení karosérie - Příprava řídicího modulu na demontáž	BCM
+105432	da_DK	Karosserielektronikmodul - Forbered styremodul for afmontering	BCM
+105432	de_DE	Karosserieelektronikmodul - Steuergerät für den Ausbau vorbereiten	BCM
+105432	el_GR	Μονάδα ελέγχου αμαξώματος - Προετοιμασία μονάδας ελέγχου για αφαίρεση	BCM
+105432	en_GB	Body Control Module - Prepare Control Module for Removal	BCM
+105432	es_ES	Módulo de control de la carrocería - Prepare el módulo de control para desinstalación	BCM
+105432	fi_FI	Korin ohjausmoduuli - Valmistele ohjausmoduuli irrottamista varten	BCM
+105432	fr_FR	Module de commande de carrosserie - Préparer le module de commande pour la dépose	BCM
+105432	hr_HR	Upravljački modul karoserije - Priprema upravljačkog modula za skidanje	BCM
+105432	hu_HU	Karosszéria vezérlőmodul - Vezérlőegység előkészítése az eltávolításra	BCM
+105432	it_IT	Centralina carrozzeria - Preparare il modulo di controllo per lo smontaggio	BCM
+105432	ja_JP	ボディ コントロールモジュール - 解除のためｺﾝﾄﾛｰﾙﾓｼﾞｭｰﾙを用意	BCM
+105432	ko_KR	차체 제어 모듈 - 분리를 위한 제어 모듈 준비	BCM
+105432	nl_NL	Regelmodule carrosserie - Bereid regelmodule voor op verwijderen	BCM
+105432	no_NO	Karosseri kontrollmodul - Klargjør kontrollmodul for demontering	BCM
+105432	pl_PL	Moduł sterujący nadwozia - Przygotowanie Modułu sterującego do Demontażu	BCM
+105432	pt_BR	Módulo de controle da carroceria - Preparação do módulo de controle para remoção	BCM
+105432	pt_PT	Módulo de controlo da carroçaria - Preparar o módulo de controlo para desmontagem	BCM
+105432	ro_RO	Modul control caroserie - Pregătiţi modulul de comandă pentru demontare	BCM
+105432	ru_RU	Модуль управления кузовным оборудованием - Подготовьте модуль управления для демонтажа	BCM
+105432	sl_SI	Krmilni modul karoserije - Priprava krmilnega modula na demontažo	BCM
+105432	sv_SE	Karosstyrenhet - Förbered styrenheten för demontering	BCM
+105432	th_TH	มอดูลควบคุมตัวถัง - เตรียมโมดูลควบคุมสำหรับถอดออก	BCM
+105432	tr_TR	Karoseri Kontrol Modülü - Kontrol Modülünün Sökme işlemi için hazırlanması	BCM
+105432	zh_CN	车身控制模块 - 准备控制模块，以便删除	BCM
+105432	zh_TW	車身控制模組 - 準備好控制模組以便拆卸	BCM
+105433	bg_BG	Модул за управление на електронни спирачки - Подгответе управляващия модул за демонтаж	EBCM
+105433	cs_CZ	Elektronický brzdový řídicí modul - Příprava řídicího modulu na demontáž	EBCM
+105433	da_DK	Kontrolmodul for elektronisk bremse - Forbered styremodul for afmontering	EBCM
+105433	de_DE	Elektronisches Bremskraftverteilermodul - Steuergerät für den Ausbau vorbereiten	EBCM
+105433	el_GR	Ηλεκτρονική μονάδα ελέγχου φρένων - Προετοιμασία μονάδας ελέγχου για αφαίρεση	EBCM
+105433	en_GB	Electronic Brake Control Module - Prepare Control Module for Removal	EBCM
+105433	es_ES	Módulo de control electrónico de frenos - Prepare el módulo de control para desinstalación	EBCM
+105433	fi_FI	Elektronisten jarrujen ohjausmoduuli - Valmistele ohjausmoduuli irrottamista varten	EBCM
+105433	fr_FR	Module de Contrôle de Freinage Electronique - Préparer le module de commande pour la dépose	EBCM
+105433	hr_HR	Elektronički upravljački modul kočnice - Priprema upravljačkog modula za skidanje	EBCM
+105433	hu_HU	Elektronikus fékvezérlő egység - Vezérlőegység előkészítése az eltávolításra	EBCM
+105433	it_IT	Centralina Freno Elettronico - Preparare il modulo di controllo per lo smontaggio	EBCM
+105433	ja_JP	エレクトリックブレーキ コントロールモジュール - 解除のためｺﾝﾄﾛｰﾙﾓｼﾞｭｰﾙを用意	EBCM
+105433	ko_KR	전자 브레이크 제어 모듈 - 분리를 위한 제어 모듈 준비	EBCM
+105433	nl_NL	Elektronische remregelmodule - Bereid regelmodule voor op verwijderen	EBCM
+105433	no_NO	Elektronisk brems kontrollmodul - Klargjør kontrollmodul for demontering	EBCM
+105433	pl_PL	Elektroniczny moduł sterujący hamulców - Przygotowanie Modułu sterującego do Demontażu	EBCM
+105433	pt_BR	Módulo de controle eletrônico do freio - Preparação do módulo de controle para remoção	EBCM
+105433	pt_PT	Módulo Electrónico de Controlo dos Travões - Preparar o módulo de controlo para desmontagem	EBCM
+105433	ro_RO	Modul control frână electronică - Pregătiţi modulul de comandă pentru demontare	EBCM
+105433	ru_RU	Электронный модуль управления тормозами - Подготовьте модуль управления для демонтажа	EBCM
+105433	sl_SI	Kontrolni modul elektronske zavore - Priprava krmilnega modula na demontažo	EBCM
+105433	sv_SE	Elektronisk bromsstyrenhet - Förbered styrenheten för demontering	EBCM
+105433	th_TH	มอดูลควบคุมเบรกอิเล็กทรอนิกส์ - เตรียมโมดูลควบคุมสำหรับถอดออก	EBCM
+105433	tr_TR	Elektronik Fren Kontrol Modülü - Kontrol Modülünün Sökme işlemi için hazırlanması	EBCM
+105433	zh_CN	电子制动控制模块 - 准备控制模块，以便删除	EBCM
+105433	zh_TW	電子制動控制模組 - 準備好控制模組以便拆卸	EBCM
+105434	bg_BG	Модул за дистанционно управление на нагревател и климатик - Подгответе управляващия модул за демонтаж	ECC
+105434	cs_CZ	Řídicí jednotka dálkového topení a klimatizace - Příprava řídicího modulu na demontáž	ECC
+105434	da_DK	Fjernbetjent varmeapparat og klimaanlægsstyremodul - Forbered styremodul for afmontering	ECC
+105434	de_DE	Steuergerät Heizung und Klimaanlage fernbetätigt - Steuergerät für den Ausbau vorbereiten	ECC
+105434	el_GR	Μονάδα τηλεχειριστηρίου καλοριφέρ και κλιματισμού - Προετοιμασία μονάδας ελέγχου για αφαίρεση	ECC
+105434	en_GB	Remote Heater and Air Conditioning Control Module - Prepare Control Module for Removal	ECC
+105434	es_ES	Módulo de control remoto de la calefacción y el aire acondicionado - Prepare el módulo de control para desinstalación	ECC
+105434	fi_FI	Etälämmittimen ja ilmastointilaitteen ohjausmoduuli - Valmistele ohjausmoduuli irrottamista varten	ECC
+105434	fr_FR	Module de commande à distance de chauffage et air conditionné - Préparer le module de commande pour la dépose	ECC
+105434	hr_HR	Upravljački modul daljinskog grijača i klima uređaja - Priprema upravljačkog modula za skidanje	ECC
+105434	hu_HU	Fűtés és légkondicionáló távvezérlőmodul - Vezérlőegység előkészítése az eltávolításra	ECC
+105434	it_IT	Centralina riscaldamento e aria condizionate telecomandati - Preparare il modulo di controllo per lo smontaggio	ECC
+105434	ja_JP	リモートヒーターおよびエアコン コントロールモジュール - 解除のためｺﾝﾄﾛｰﾙﾓｼﾞｭｰﾙを用意	ECC
+105434	ko_KR	원격 히터 및 에어컨 제어 모듈 - 분리를 위한 제어 모듈 준비	ECC
+105434	nl_NL	Regelmodule externe verwarming en airconditioning - Bereid regelmodule voor op verwijderen	ECC
+105434	no_NO	Fjernstyring varmer og klimaanlegg kontrollmodul - Klargjør kontrollmodul for demontering	ECC
+105434	pl_PL	Zdalny moduł sterujący ogrzewania i klimatyzacji - Przygotowanie Modułu sterującego do Demontażu	ECC
+105434	pt_BR	Módulo do controle remoto do aquecedor e do ar condicionado - Preparação do módulo de controle para remoção	ECC
+105434	pt_PT	Módulo de controlo do aquecedor remoto e do ar condicionado - Preparar o módulo de controlo para desmontagem	ECC
+105434	ro_RO	Modul control de la distanţă radiator şi aer condiţionat - Pregătiţi modulul de comandă pentru demontare	ECC
+105434	ru_RU	Модуль управления нагревателем и кондиционером с пульта ДУ - Подготовьте модуль управления для демонтажа	ECC
+105434	sl_SI	Krmilni modul gretja na daljavo in klimatske naprave - Priprava krmilnega modula na demontažo	ECC
+105434	sv_SE	Styrenhet fjärrkontroll värme och luftkonditionering - Förbered styrenheten för demontering	ECC
+105434	th_TH	มอดูลควบคุมรีโมตฮีตเตอร์และระบบปรับอากาศ - เตรียมโมดูลควบคุมสำหรับถอดออก	ECC
+105434	tr_TR	Uzaktan Isıtıcı ve Klima Kontrol Modülü - Kontrol Modülünün Sökme işlemi için hazırlanması	ECC
+105434	zh_CN	遥控加热器和空调控制模块 - 准备控制模块，以便删除	ECC
+105434	zh_TW	遙控加熱器與音響控制模組 - 準備好控制模組以便拆卸	ECC
+105435	bg_BG	Модул за управление на двигателя - Подгответе управляващия модул за демонтаж	ECM
+105435	cs_CZ	Řídicí jednotka motoru - Příprava řídicího modulu na demontáž	ECM
+105435	da_DK	Motorstyremodul - Forbered styremodul for afmontering	ECM
+105435	de_DE	Motorsteuergerät - Steuergerät für den Ausbau vorbereiten	ECM
+105435	el_GR	Μονάδα ελέγχου κινητήρα - Προετοιμασία μονάδας ελέγχου για αφαίρεση	ECM
+105435	en_GB	Engine Control Module - Prepare Control Module for Removal	ECM
+105435	es_ES	Módulo de control del motor - Prepare el módulo de control para desinstalación	ECM
+105435	fi_FI	Moottorin ohjausmoduuli - Valmistele ohjausmoduuli irrottamista varten	ECM
+105435	fr_FR	Module de commande du moteur - Préparer le module de commande pour la dépose	ECM
+105435	hr_HR	Upravljački modul motora - Priprema upravljačkog modula za skidanje	ECM
+105435	hu_HU	Motor vezérlőmodul - Vezérlőegység előkészítése az eltávolításra	ECM
+105435	it_IT	Centralina motore - Preparare il modulo di controllo per lo smontaggio	ECM
+105435	ja_JP	エンジン コントロールモジュール - 解除のためｺﾝﾄﾛｰﾙﾓｼﾞｭｰﾙを用意	ECM
+105435	ko_KR	엔진 제어 모듈 - 분리를 위한 제어 모듈 준비	ECM
+105435	nl_NL	Motorregelmodule - Bereid regelmodule voor op verwijderen	ECM
+105435	no_NO	Motor kontrollmodul - Klargjør kontrollmodul for demontering	ECM
+105435	pl_PL	Moduł sterujący silnika - Przygotowanie Modułu sterującego do Demontażu	ECM
+105435	pt_BR	Módulo de controle do motor - Preparação do módulo de controle para remoção	ECM
+105435	pt_PT	Módulo de controlo do motor - Preparar o módulo de controlo para desmontagem	ECM
+105435	ro_RO	Modul control motor - Pregătiţi modulul de comandă pentru demontare	ECM
+105435	ru_RU	Модуль управления двигателем - Подготовьте модуль управления для демонтажа	ECM
+105435	sl_SI	Krmilni modul motorja - Priprava krmilnega modula na demontažo	ECM
+105435	sv_SE	Motorstyrenhet - Förbered styrenheten för demontering	ECM
+105435	th_TH	มอดูลควบคุมเครื่องยนต์ - เตรียมโมดูลควบคุมสำหรับถอดออก	ECM
+105435	tr_TR	Motor Far Kontrol Modülü - Kontrol Modülünün Sökme işlemi için hazırlanması	ECM
+105435	zh_CN	发动机控制模块 - 准备控制模块，以便删除	ECM
+105435	zh_TW	引擎控制模組 - 準備好控制模組以便拆卸	ECM
+105436	bg_BG	Арматурно табло - Подгответе управляващия модул за демонтаж	IPC
+105436	cs_CZ	Sdružený přístroj - Příprava řídicího modulu na demontáž	IPC
+105436	da_DK	Instrumentgruppe - Forbered styremodul for afmontering	IPC
+105436	de_DE	Kombiinstrument - Steuergerät für den Ausbau vorbereiten	IPC
+105436	el_GR	Σύμπλεγμα οργάνων - Προετοιμασία μονάδας ελέγχου για αφαίρεση	IPC
+105436	en_GB	Instrument Cluster - Prepare Control Module for Removal	IPC
+105436	es_ES	Cuadro de instrumentos - Prepare el módulo de control para desinstalación	IPC
+105436	fi_FI	Kojelaudan mittaristo - Valmistele ohjausmoduuli irrottamista varten	IPC
+105436	fr_FR	Instrument groupe énergétique - Préparer le module de commande pour la dépose	IPC
+105436	hr_HR	Sklop instrumenata - Priprema upravljačkog modula za skidanje	IPC
+105436	hu_HU	Kombinált kijelző - Vezérlőegység előkészítése az eltávolításra	IPC
+105436	it_IT	Quadro strumenti - Preparare il modulo di controllo per lo smontaggio	IPC
+105436	ja_JP	インスツルメントクラスタ - 解除のためｺﾝﾄﾛｰﾙﾓｼﾞｭｰﾙを用意	IPC
+105436	ko_KR	계기 클러스터 - 분리를 위한 제어 모듈 준비	IPC
+105436	nl_NL	Instrumentengroep - Bereid regelmodule voor op verwijderen	IPC
+105436	no_NO	Instrumentgruppe - Klargjør kontrollmodul for demontering	IPC
+105436	pl_PL	Zestaw wskaźników - Przygotowanie Modułu sterującego do Demontażu	IPC
+105436	pt_BR	Conjunto de instrumentos - Preparação do módulo de controle para remoção	IPC
+105436	pt_PT	Painel de instrumentos - Preparar o módulo de controlo para desmontagem	IPC
+105436	ro_RO	Tablou de bord - Pregătiţi modulul de comandă pentru demontare	IPC
+105436	ru_RU	Комбинация приборов - Подготовьте модуль управления для демонтажа	IPC
+105436	sl_SI	Skupina instrumentov - Priprava krmilnega modula na demontažo	IPC
+105436	sv_SE	Instrumentgrupp - Förbered styrenheten för demontering	IPC
+105436	th_TH	ชุดแผงหน้าปัด - เตรียมโมดูลควบคุมสำหรับถอดออก	IPC
+105436	tr_TR	Gösterge Kümesi - Kontrol Modülünün Sökme işlemi için hazırlanması	IPC
+105436	zh_CN	仪表组 - 准备控制模块，以便删除	IPC
+105436	zh_TW	儀表組 - 準備好控制模組以便拆卸	IPC
+105437	bg_BG	Модул за управление на блокировката на кормилната колона - Подгответе управляващия модул за демонтаж	SCL
+105437	cs_CZ	Řídicí jednotka zámku sloupku řízení - Příprava řídicího modulu na demontáž	SCL
+105437	da_DK	Ratlåsstyremodul - Forbered styremodul for afmontering	SCL
+105437	de_DE	Steuergerät Lenksäulenschloss - Steuergerät für den Ausbau vorbereiten	SCL
+105437	el_GR	Μονάδα ελέγχου κλειδώματος κολόνας τιμονιού - Προετοιμασία μονάδας ελέγχου για αφαίρεση	SCL
+105437	en_GB	Steering Column Lock Control Module - Prepare Control Module for Removal	SCL
+105437	es_ES	Módulo de control del bloqueo de la columna de la dirección - Prepare el módulo de control para desinstalación	SCL
+105437	fi_FI	Ohjauspylvään lukituksen ohjausmoduuli - Valmistele ohjausmoduuli irrottamista varten	SCL
+105437	fr_FR	Module de commande de verrouillage de la colonne de direction - Préparer le module de commande pour la dépose	SCL
+105437	hr_HR	Upravljački modul brave stupa upravljača - Priprema upravljačkog modula za skidanje	SCL
+105437	hu_HU	Kormányzár vezérlőmodul - Vezérlőegység előkészítése az eltávolításra	SCL
+105437	it_IT	Centralina bloccasterzo - Preparare il modulo di controllo per lo smontaggio	SCL
+105437	ja_JP	ステアリングコラムロック コントロールモジュール - 解除のためｺﾝﾄﾛｰﾙﾓｼﾞｭｰﾙを用意	SCL
+105437	ko_KR	스티어링 컬럼 록 제어 모듈 - 분리를 위한 제어 모듈 준비	SCL
+105437	nl_NL	Regelmodule stuurkolomslot - Bereid regelmodule voor op verwijderen	SCL
+105437	no_NO	Rattlås kontrollmodul - Klargjør kontrollmodul for demontering	SCL
+105437	pl_PL	Moduł sterujący blokady kolumny kierownicy - Przygotowanie Modułu sterującego do Demontażu	SCL
+105437	pt_BR	Módulo de controle do travamento da coluna da direção - Preparação do módulo de controle para remoção	SCL
+105437	pt_PT	Módulo de controlo do bloqueio da coluna da direcção - Preparar o módulo de controlo para desmontagem	SCL
+105437	ro_RO	Modul control blocare coloană de direcţie - Pregătiţi modulul de comandă pentru demontare	SCL
+105437	ru_RU	Модуль управления замком рулевой колонки - Подготовьте модуль управления для демонтажа	SCL
+105437	sl_SI	Krmilni modul zaklepa volanskega droga - Priprava krmilnega modula na demontažo	SCL
+105437	sv_SE	Styrenhet rattlås - Förbered styrenheten för demontering	SCL
+105437	th_TH	มอดูลควบคุมล็อกแกนพวงมาลัย - เตรียมโมดูลควบคุมสำหรับถอดออก	SCL
+105437	tr_TR	Direksiyon Kolonu Kilit Kontrol Modülü - Kontrol Modülünün Sökme işlemi için hazırlanması	SCL
+105437	zh_CN	转向柱锁控制模块 - 准备控制模块，以便删除	SCL
+105437	zh_TW	轉向柱鎖控制模組 - 準備好控制模組以便拆卸	SCL
+105438	bg_BG	Сензорен и диагностичен модул на надуваеми ограничители - Подгответе управляващия модул за демонтаж	SDM
+105438	cs_CZ	Snímací a diagnostický modul nafukovacího zádržného systému - Příprava řídicího modulu na demontáž	SDM
+105438	da_DK	Airbagføler- og diagnosemodul - Forbered styremodul for afmontering	SDM
+105438	de_DE	Sensor- und Diagnosemodul Aufblasbare Rückhaltesysteme - Steuergerät für den Ausbau vorbereiten	SDM
+105438	el_GR	Μονάδα εντοπισμού και διαγνωστικού ελέγχου πλευστού συστήματος συγκράτησης - Προετοιμασία μονάδας ελέγχου για αφαίρεση	SDM
+105438	en_GB	Inflatable Restraint Sensing and Diagnostic Module - Prepare Control Module for Removal	SDM
+105438	es_ES	Módulo de detección y diagnóstico del sistema de seguridad inflable - Prepare el módulo de control para desinstalación	SDM
+105438	fi_FI	Täyteen puhallettava rajoituksen tunnistava ja diagnosoiva moduuli - Valmistele ohjausmoduuli irrottamista varten	SDM
+105438	fr_FR	Module de détection de retenue gonflable et de diagnostic - Préparer le module de commande pour la dépose	SDM
+105438	hr_HR	Osjetilni i dijagnostički modul zračnih jastuka - Priprema upravljačkog modula za skidanje	SDM
+105438	hu_HU	Légzsák érzékelő és diagnosztikai modul - Vezérlőegység előkészítése az eltávolításra	SDM
+105438	it_IT	Centralina rilevamento e diagnostica dispositivi di sicurezza a trattenuta gonfiabili - Preparare il modulo di controllo per lo smontaggio	SDM
+105438	ja_JP	膨張式拘束装置感知および診断モジュール - 解除のためｺﾝﾄﾛｰﾙﾓｼﾞｭｰﾙを用意	SDM
+105438	ko_KR	팽창식 에어백 감지 및 진단 모듈 - 분리를 위한 제어 모듈 준비	SDM
+105438	nl_NL	Sensor- en diagnosemodule airbags - Bereid regelmodule voor op verwijderen	SDM
+105438	no_NO	Oppblåsbart sikkerhetssystem føler og diagnosemodul - Klargjør kontrollmodul for demontering	SDM
+105438	pl_PL	Moduł czujnikowy i diagnostyczny poduszek powietrznych - Przygotowanie Modułu sterującego do Demontażu	SDM
+105438	pt_BR	Módulo sensor e de diagnóstico da restrição inflável - Preparação do módulo de controle para remoção	SDM
+105438	pt_PT	Módulo de sensores e diagnóstico sistema de retenção - Preparar o módulo de controlo para desmontagem	SDM
+105438	ro_RO	Modul diagnostic şi detecţie airbag - Pregătiţi modulul de comandă pentru demontare	SDM
+105438	ru_RU	Сенсорно-диагностический модуль надувной системы безопасности - Подготовьте модуль управления для демонтажа	SDM
+105438	sl_SI	Zaznavanje napihljivega zadrževanja in diagnostični modul - Priprava krmilnega modula na demontažo	SDM
+105438	sv_SE	Sensor- och diagnosenhet uppblåsbart säkerhetssystem - Förbered styrenheten för demontering	SDM
+105438	th_TH	มอดูลการตรวจจับและการวินิจฉัยของระบบถุงลมนิรภัยและเข็มขัดนิรภัยแบบพองตัวได้ - เตรียมโมดูลควบคุมสำหรับถอดออก	SDM
+105438	tr_TR	Şişirilebilir Emniyet Algılama ve Diyagnostik Modülü - Kontrol Modülünün Sökme işlemi için hazırlanması	SDM
+105438	zh_CN	气囊保护传感和故障诊断控制模块 - 准备控制模块，以便删除	SDM
+105438	zh_TW	氣囊保護傳感和故障診斷模組 - 準備好控制模組以便拆卸	SDM
+219249	bg_BG	Радио - Подгответе сменения контролен модул за програмиране	RADIO
+219249	cs_CZ	Rádio - příprava vyměněného řídicího modulu na programování	RADIO
+219249	da_DK	Radio - Forbered udskiftet styremodul til programmering	RADIO
+219249	de_DE	Radio - Ausgetauschtes Steuergerät für die Programmierung vorbereiten	RADIO
+219249	el_GR	Ραδιόφωνο - Προετοιμασία αλλαγμένης μονάδας ελέγχου για προγραμματισμό	RADIO
+219249	en_GB	Radio - Prepare Swapped Control Module for programming	RADIO
+219249	es_ES	Radio - Preparar módulo de control intercambiado para programación	RADIO
+219249	fi_FI	Radio - Valmistele vaihdetun ohjausmoduulin ohjelmointi	RADIO
+219249	fr_FR	Radio - Prépaper le module de commande échangé en vue de la programmation	RADIO
+219249	hr_HR	Radio - priprema zamijenjenog upravljačkog modula za programiranje	RADIO
+219249	hu_HU	Rádió - Készítse elő a cserés vezérlő modult a programozáshoz	RADIO
+219249	it_IT	Radio - Preparare centralina cambiata per programmazione	RADIO
+219249	ja_JP	ラジオ - プログラミング用に交換済みコントロールモジュールを準備してください	RADIO
+219249	ko_KR	라디오 - 프로그래밍할 수 있도록 교체했던 제어 모듈 준비	RADIO
+219249	nl_NL	Radio - bereid omgewisselde regelmodule voor programmering voor	RADIO
+219249	no_NO	Radio - Klargjør utskiftet kontrollmodul for programmering	RADIO
+219249	pl_PL	Radio - Przygotować zamieniany moduł sterujący do zaprogramowania	RADIO
+219249	pt_BR	Rádio - Preparação do módulo de controle trocado para programação	RADIO
+219249	pt_PT	Rádio - Prepare o módulo de controlo trocado para programação	RADIO
+219249	ro_RO	Radio - Pregătire modul de comandă înlocuit pentru programare	RADIO
+219249	ru_RU	Радио - подготовьте заменяемый модуль управления для программирования	RADIO
+219249	sl_SI	Radio - Pripravite menjano krmilno enoto za programiranje	RADIO
+219249	sv_SE	Radio - Förbered den utbytta kontrollmodulen för programmering	RADIO
+219249	th_TH	วิทยุ - เตรียมการสลับโมดูลควบคุมสำหรับการตั้งโปรแกรม	RADIO
+219249	tr_TR	Radyo - Programlama için yer değiştiren kontrol modülünü hazırlayın	RADIO
+219249	zh_CN	收音机 - 准备切换设定控制模块	RADIO
+219249	zh_TW	收音機 - 為替換的控制模組進行程式設定的準備	RADIO
+222233	bg_BG	Контролен модул за електрическо сервоуправление - Програмиране	EPS
+222233	cs_CZ	Řídicí modul elektrického posilovače řízení - Programování	EPS
+222233	da_DK	Styremodul for elektrisk servostyring - Programmering	EPS
+222233	de_DE	Steuergerät Elektrische Servolenkung - Programmierung	EPS
+222233	el_GR	Μονάδα ελέγχου ηλεκτρικά υποβοηθούμενης διεύθυνσης - Προγραμματισμός	EPS
+222233	en_GB	Electric Power Steering Control Module - Programming	EPS
+222233	es_ES	Módulo de control de la dirección asistida eléctrica - Programación	EPS
+222233	fi_FI	Sähköinen ohjaustehostimen ohjausmoduuli - Ohjelmointi	EPS
+222233	fr_FR	Module de commande de servodirection - Programmation	EPS
+222233	hr_HR	Upravljački modul električnog servoupravljača - Programiranje	EPS
+222233	hu_HU	Elektromos szervokormány vezérlő modul - Programozás	EPS
+222233	it_IT	Centralina servosterzo elettronico - Programmazione	EPS
+222233	ja_JP	電気式パワーステアリングコントロールモジュール - プログラミング	EPS
+222233	ko_KR	전기식 파워 스티어링 제어 모듈 - 프로그래밍	EPS
+222233	nl_NL	Regelmodule elektrische stuurbekrachtiging - Programmeren	EPS
+222233	no_NO	Elektronisk servostyring kontrollmodul - Programmering	EPS
+222233	pl_PL	Moduł sterujący elektrycznego wspomagania układu kierowniczego - Programowanie	EPS
+222233	pt_BR	Módulo de comando elétrico da direção hidráulica - Programação	EPS
+222233	pt_PT	Módulo de Controlo da Direcção Assistida Eléctrica - Programação	EPS
+222233	ro_RO	Modul de comandă servodirecţie electrică - Programare	EPS
+222233	ru_RU	Модуль управления рулевым управлением с электроприводом - программирование	EPS
+222233	sl_SI	Krmilna enota servokrmiljenja (EPS) - Programiranje	EPS
+222233	sv_SE	Kontrollmodul för elektrisk servostyrning - Programmering	EPS
+222233	th_TH	โมดูลควบคุมพวงมาลัยเพาเวอร์ไฟฟ้า - การตั้งโปรแกรม	EPS
+222233	tr_TR	Elektrikli Servo Direksiyon Kontrol Modülü - Programlama	EPS
+222233	zh_CN	电子动力转向控制模块 - 编程	EPS
+222233	zh_TW	電動轉向控制模組 - 程式設定	EPS
+637978	bg_BG	Контролен модул за електрическо сервоуправление - Конфигуриране и настройка	EPS
+637978	cs_CZ	Řídicí modul elektrického posilovače řízení - Konfigurace a setup	EPS
+637978	da_DK	Styremodul for elektrisk servostyring - Konfiguration & opsætning	EPS
+637978	de_DE	Steuergerät Elektrische Servolenkung - Konfiguration & Setup	EPS
+637978	el_GR	Μονάδα ελέγχου ηλεκτρικά υποβοηθούμενης διεύθυνσης - Διαμόρφωση & Ρύθμιση	EPS
+637978	en_GB	Electric Power Steering Control Module - Configuration & Setup	EPS
+637978	es_ES	Módulo de control de la dirección asistida eléctrica - Configuración e instalación	EPS
+637978	fi_FI	Sähköinen ohjaustehostimen ohjausmoduuli - Konfigurointi & Asetukset	EPS
+637978	fr_FR	Module de commande de servodirection - Configuration et paramétrage	EPS
+637978	hr_HR	Upravljački modul električnog servoupravljača - Konfiguracija i postavka	EPS
+637978	hu_HU	Elektromos szervokormány vezérlő modul - Konfiguráció és beállítás	EPS
+637978	it_IT	Centralina servosterzo elettronico - Configurazione e impostazione	EPS
+637978	ja_JP	電気式パワーステアリングコントロールモジュール - コンフィギュレーション及びセットアップ	EPS
+637978	ko_KR	전기식 파워 스티어링 제어 모듈 - 구성 및 설정	EPS
+637978	nl_NL	Regelmodule elektrische stuurbekrachtiging - Configuratie en instelling	EPS
+637978	no_NO	Elektronisk servostyring kontrollmodul - Konfigurasjon og innstilling	EPS
+637978	pl_PL	Moduł sterujący elektrycznego wspomagania układu kierowniczego - Konfiguracja i ustawienie	EPS
+637978	pt_BR	Módulo de comando elétrico da direção hidráulica - Configuração e ajuste	EPS
+637978	pt_PT	Módulo de Controlo da Direcção Assistida Eléctrica - Configuração e instalação	EPS
+637978	ro_RO	Modul de comandă servodirecţie electrică - Configurare şi instalare	EPS
+637978	ru_RU	Модуль управления рулевым управлением с электроприводом - конфигурация и установка	EPS
+637978	sl_SI	Krmilna enota servokrmiljenja (EPS) - Konfiguracija in nastavitev	EPS
+637978	sv_SE	Kontrollmodul för elektrisk servostyrning - Konfiguration och inställning	EPS
+637978	th_TH	โมดูลควบคุมพวงมาลัยเพาเวอร์ไฟฟ้า - การกำหนดค่าและการติดตั้ง	EPS
+637978	tr_TR	Elektrikli Servo Direksiyon Kontrol Modülü - Konfigürasyon & Kurulum	EPS
+637978	zh_CN	电子动力转向控制模块 - 配置与设定	EPS
+637978	zh_TW	電動轉向控制模組 - 配置與設定	EPS
+637979	bg_BG	Контролен модул за електрическо сервоуправление - Подгответе управляващия модул за демонтаж	EPS
+637979	cs_CZ	Řídicí modul elektrického posilovače řízení - Příprava řídicího modulu na demontáž	EPS
+637979	da_DK	Styremodul for elektrisk servostyring - Forbered styremodul for afmontering	EPS
+637979	de_DE	Steuergerät Elektrische Servolenkung - Steuergerät für den Ausbau vorbereiten	EPS
+637979	el_GR	Μονάδα ελέγχου ηλεκτρικά υποβοηθούμενης διεύθυνσης - Προετοιμασία μονάδας ελέγχου για αφαίρεση	EPS
+637979	en_GB	Electric Power Steering Control Module - Prepare Control Module for Removal	EPS
+637979	es_ES	Módulo de control de la dirección asistida eléctrica - Prepare el módulo de control para desinstalación	EPS
+637979	fi_FI	Sähköinen ohjaustehostimen ohjausmoduuli - Valmistele ohjausmoduuli irrottamista varten	EPS
+637979	fr_FR	Module de commande de servodirection - Préparer le module de commande pour la dépose	EPS
+637979	hr_HR	Upravljački modul električnog servoupravljača - Priprema upravljačkog modula za skidanje	EPS
+637979	hu_HU	Elektromos szervokormány vezérlő modul - Vezérlőegység előkészítése az eltávolításra	EPS
+637979	it_IT	Centralina servosterzo elettronico - Preparare il modulo di controllo per lo smontaggio	EPS
+637979	ja_JP	電気式パワーステアリングコントロールモジュール - 解除のためｺﾝﾄﾛｰﾙﾓｼﾞｭｰﾙを用意	EPS
+637979	ko_KR	전기식 파워 스티어링 제어 모듈 - 분리를 위한 제어 모듈 준비	EPS
+637979	nl_NL	Regelmodule elektrische stuurbekrachtiging - Bereid regelmodule voor op verwijderen	EPS
+637979	no_NO	Elektronisk servostyring kontrollmodul - Klargjør kontrollmodul for demontering	EPS
+637979	pl_PL	Moduł sterujący elektrycznego wspomagania układu kierowniczego - Przygotowanie Modułu sterującego do Demontażu	EPS
+637979	pt_BR	Módulo de comando elétrico da direção hidráulica - Preparação do módulo de controle para remoção	EPS
+637979	pt_PT	Módulo de Controlo da Direcção Assistida Eléctrica - Preparar o módulo de controlo para desmontagem	EPS
+637979	ro_RO	Modul de comandă servodirecţie electrică - Pregătiţi modulul de comandă pentru demontare	EPS
+637979	ru_RU	Модуль управления рулевым управлением с электроприводом - Подготовьте модуль управления для демонтажа	EPS
+637979	sl_SI	Krmilna enota servokrmiljenja (EPS) - Priprava krmilnega modula na demontažo	EPS
+637979	sv_SE	Kontrollmodul för elektrisk servostyrning - Förbered styrenheten för demontering	EPS
+637979	th_TH	โมดูลควบคุมพวงมาลัยเพาเวอร์ไฟฟ้า - เตรียมโมดูลควบคุมสำหรับถอดออก	EPS
+637979	tr_TR	Elektrikli Servo Direksiyon Kontrol Modülü - Kontrol Modülünün Sökme işlemi için hazırlanması	EPS
+637979	zh_CN	电子动力转向控制模块 - 准备控制模块，以便删除	EPS
+637979	zh_TW	電動轉向控制模組 - 準備好控制模組以便拆卸	EPS
+653241	bg_BG	Комуникационен интерфейс за мобилен телефон - Програмиране	ONSTAR
+653241	cs_CZ	Komunikační rozhraní mobilního telefonu - Programování	ONSTAR
+653241	da_DK	Kommunikationsgrænseflade for mobiltelefoner - Programmering	ONSTAR
+653241	de_DE	Mobiltelefon Kommunikationsschnittstelle - Programmierung	ONSTAR
+653241	el_GR	Διεπαφή επικοινωνιών κινητού τηλεφώνου - Προγραμματισμός	ONSTAR
+653241	en_GB	Mobile Telephone Communications Interface - Programming	ONSTAR
+653241	es_ES	Interfaz de comunicaciones del teléfono móvil - Programación	ONSTAR
+653241	fi_FI	Kännykän tietoliikenneliitäntä - Ohjelmointi	ONSTAR
+653241	fr_FR	Interface de communications de téléphonie mobile - Programmation	ONSTAR
+653241	hr_HR	Komunikacijsko sučelje za mobilni telefon - Programiranje	ONSTAR
+653241	hu_HU	Mobiltelefonos kommunikációs interfész - Programozás	ONSTAR
+653241	it_IT	Interfaccia comunicazioni telefono cellulare - Programmazione	ONSTAR
+653241	ja_JP	携帯電話通信インターフェイス　−　プログラミング - プログラミング	ONSTAR
+653241	ko_KR	휴대 전화 통신 인터페이스 - 프로그래밍	ONSTAR
+653241	nl_NL	Communicatie-interface mobiele telefoon - Programmeren	ONSTAR
+653241	no_NO	Mobiltelefon kommunikasjonsgrensesnitt - Programmering	ONSTAR
+653241	pl_PL	Interfejs komunikacji z telefonem komórkowym - Programowanie	ONSTAR
+653241	pt_BR	Interface de comunicações para telefonia móvel - Programação	ONSTAR
+653241	pt_PT	Interface de comunicações telefónicas móveis - Programação	ONSTAR
+653241	ro_RO	Interfaţă comunicaţii telefon mobil - Programare	ONSTAR
+653241	ru_RU	Коммуникационный интерфейс мобильного телефона - программирование	ONSTAR
+653241	sl_SI	Komunikacijski vmesnik mobilnega telefona - Programiranje	ONSTAR
+653241	sv_SE	Kommunikationsgränssnitt mobiltelefon - Programmering	ONSTAR
+653241	th_TH	อินเตอร์เฟซการสื่อสารผ่านทางโทรศัพท์เคลื่อนที่ - การตั้งโปรแกรม	ONSTAR
+653241	tr_TR	Mobil Telefon İletişimleri Arayüzeyi - Programlama	ONSTAR
+653241	zh_CN	移动电话通信界面 - 编程	ONSTAR
+653241	zh_TW	移動電話通訊界面 - 程式設定	ONSTAR
+725923	bg_BG	Заден аудио управляващ модул - Програмиране	RSA
+725923	cs_CZ	Řídicí modulu audia vzadu - Programování	RSA
+725923	da_DK	Audio-styremodul bag - Programmering	RSA
+725923	de_DE	Audiosteuergerät hinten - Programmierung	RSA
+725923	el_GR	Ηλεκτρονική μονάδα ελέγχου ηχοσυστήματος πίσω καθισμάτων - Προγραμματισμός	RSA
+725923	en_GB	Rear Audio Control Module - Programming	RSA
+725923	es_ES	Módulo de control de audio trasero - Programación	RSA
+725923	fi_FI	Takaosan audio-ohjausmoduuli - Ohjelmointi	RSA
+725923	fr_FR	Module de commande audio arrière - Programmation	RSA
+725923	hr_HR	Upravljački modul stražnjeg audio uređaja - Programiranje	RSA
+725923	hu_HU	Hátsó audiovezérlő modul - Programozás	RSA
+725923	it_IT	Centralina audio posteriore - Programmazione	RSA
+725923	ja_JP	リアオーディオコントロールモジュール - プログラミング	RSA
+725923	ko_KR	리어 오디오 컨트롤모듈 - 프로그래밍	RSA
+725923	nl_NL	Regelmodule audio achterin - Programmeren	RSA
+725923	no_NO	Bakre lydkontrollmodul - Programmering	RSA
+725923	pl_PL	Tylny moduł sterowania audio - Programowanie	RSA
+725923	pt_BR	Módulo de controle de áudio traseiro - Programação	RSA
+725923	pt_PT	Módulo de Controlo Áudio Traseiro - Programação	RSA
+725923	ro_RO	Modul de comandă audio spate - Programare	RSA
+725923	ru_RU	Задний блок управления аудиосистемой - программирование	RSA
+725923	sl_SI	Krmilni modul za avdio zadaj - Programiranje	RSA
+725923	sv_SE	Bakre audio-styrenhet - Programmering	RSA
+725923	th_TH	มอดูลควบคุมระบบเสียงด้านหลัง - การตั้งโปรแกรม	RSA
+725923	tr_TR	Arka Ses Kontrol Modülü - Programlama	RSA
+725923	zh_CN	后音响控制组件 - 编程	RSA
+725923	zh_TW	後音響控制模組 - 程式設定	RSA
+1050732	bg_BG	Електрохидравлична система за сервоуправление - Конфигуриране и настройка	EHPS
+1050732	cs_CZ	SystÃ©m elektrohydraulickÃ©ho posilovaÄe ÅÃ­zenÃ­ - Konfigurace a setup	EHPS
+1050732	da_DK	Elektrohydraulisk servostyringssystem - Konfiguration & opsætning	EHPS
+1050732	de_DE	Elektrohydraulische Servolenkung - Konfiguration & Setup	EHPS
+1050732	el_GR	Ηλεκτροϋδραυλικά υποβοηθούμενο σύστημα διεύθυνσης - Διαμόρφωση & Ρύθμιση	EHPS
+1050732	en_GB	Electro-Hydraulik Power Steering System - Configuration & Setup	EHPS
+1050732	es_ES	Sistema de direcciÃ³n asistida electrohidrÃ¡ulica - Configuración e instalación	EHPS
+1050732	fi_FI	SÃ¤hkÃ¶hydraulinen ohjaustehostinjÃ¤rjestelmÃ¤ - Konfigurointi & Asetukset	EHPS
+1050732	fr_FR	SystÃ¨me de direction assistÃ©e Ã©lectrohydraulique - Configuration et paramétrage	EHPS
+1050732	hr_HR	Sustav elektrohidrauliÄnog servoupravljaÄa - Konfiguracija i postavka	EHPS
+1050732	hu_HU	Elektrohidraulikus szervokormÃ¡ny rendszer - Konfiguráció és beállítás	EHPS
+1050732	it_IT	Sistema servosterzo elettroidraulico - Configurazione e impostazione	EHPS
+1050732	ja_JP	電気油圧式パワーステアリングシステム - コンフィギュレーション及びセットアップ	EHPS
+1050732	ko_KR	전자유압식 파워 스티어링 시스템 - 구성 및 설정	EHPS
+1050732	nl_NL	Elektro-hydraulisch stuurbekrachtigingssysteem - Configuratie en instelling	EHPS
+1050732	no_NO	Elektrohydraulisk servo-styringssystem - Konfigurasjon og innstilling	EHPS
+1050732	pl_PL	UkÅad kierowniczy ze wspomaganiem elektro-hydraulicznym - Konfiguracja i ustawienie	EHPS
+1050732	pt_BR	Sistema de direÃ§Ã£o eletroidrÃ¡ulico - Configuração e ajuste	EHPS
+1050732	pt_PT	Sistema de DirecÃ§Ã£o Assistida ElÃ©ctrico-hidrÃ¡ulica - Configuração e instalação	EHPS
+1050732	ro_RO	Sistem servodirecÅ£ie electrohidraulic - Configurare şi instalare	EHPS
+1050732	ru_RU	Система рулевого управления с электрогидравлическим усилителем - конфигурация и установка	EHPS
+1050732	sl_SI	Elektro-hidravliÄni sistem servovolana - Konfiguracija in nastavitev	EHPS
+1050732	sv_SE	Elektrohydrauliskt servostyrningssystem - Konfiguration och inställning	EHPS
+1050732	th_TH	ระบบพวงมาลัยแบบไฟฟ้า-ไฮดรอลิก - การกำหนดค่าและการติดตั้ง	EHPS
+1050732	tr_TR	Elektro-Hidrolik Servo Direksiyon Sistemi - Konfigürasyon & Kurulum	EHPS
+1050732	zh_CN	电子液压动力转向系统 - 配置与设定	EHPS
+1050732	zh_TW	點液壓電動轉向系統 - 配置與設定	EHPS
+1065783	bg_BG	LPG управляващ модул - Програмиране	ICM
+1065783	cs_CZ	ÅÃ­dicÃ­ modul LPG - Programování	ICM
+1065783	da_DK	LPG Styremodul - Programmering	ICM
+1065783	de_DE	LPG SteuergerÃ¤t - Programmierung	ICM
+1065783	el_GR	Μονάδα ελέγχου LPG - Προγραμματισμός	ICM
+1065783	en_GB	LPG Control Module - Programming	ICM
+1065783	es_ES	MÃ³dulo de control LPG - Programación	ICM
+1065783	fi_FI	LPG Ohjausmoduuli - Ohjelmointi	ICM
+1065783	fr_FR	LPG Module de commande (Electronic Control Module) - Programmation	ICM
+1065783	hr_HR	LPG upravljaÄki modul - Programiranje	ICM
+1065783	hu_HU	LPG vezÃ©rlÅ modul - Programozás	ICM
+1065783	it_IT	LPG Centralina - Programmazione	ICM
+1065783	ja_JP	LPGコントロールモジュール - プログラミング	ICM
+1065783	ko_KR	LPG 제어 모듈 - 프로그래밍	ICM
+1065783	nl_NL	LPG-regelmodule - Programmeren	ICM
+1065783	no_NO	LPG Kontrollmodul - Programmering	ICM
+1065783	pl_PL	ModuÅ sterujÄcy LPG - Programowanie	ICM
+1065783	pt_BR	MÃ³dulo de controle de LPG - Programação	ICM
+1065783	pt_PT	MÃ³dulo de Controlo LPG - Programação	ICM
+1065783	ro_RO	LPG Modul de control electronic - Programare	ICM
+1065783	ru_RU	Модуль управления LPG - программирование	ICM
+1065783	sl_SI	LPG krmilni modul - Programiranje	ICM
+1065783	sv_SE	LPG-styrenhet - Programmering	ICM
+1065783	th_TH	โมดูลควบคุม LPG - การตั้งโปรแกรม	ICM
+1065783	tr_TR	LPG Kontrol ModÃ¼lÃ¼ - Programlama	ICM
+1065783	zh_CN	LPG 控制组件 - 编程	ICM
+1065783	zh_TW	LPG 控制模組 - 程式設定	ICM
+1100413	bg_BG	Радио - Конфигуриране и настройка	RADIO
+1100413	cs_CZ	Rádio - Konfigurace a setup	RADIO
+1100413	da_DK	Radio - Konfiguration & opsætning	RADIO
+1100413	de_DE	Radio - Konfiguration & Setup	RADIO
+1100413	el_GR	Ραδιόφωνο - Διαμόρφωση & Ρύθμιση	RADIO
+1100413	en_GB	Radio - Configuration & Setup	RADIO
+1100413	es_ES	Radio - Configuración e instalación	RADIO
+1100413	fi_FI	Radio - Konfigurointi & Asetukset	RADIO
+1100413	fr_FR	Radio - Configuration et paramétrage	RADIO
+1100413	hr_HR	Radio - Konfiguracija i postavka	RADIO
+1100413	hu_HU	Rádió - Konfiguráció és beállítás	RADIO
+1100413	it_IT	Radio - Configurazione e impostazione	RADIO
+1100413	ja_JP	ラジオ - コンフィギュレーション及びセットアップ	RADIO
+1100413	ko_KR	라디오 - 구성 및 설정	RADIO
+1100413	nl_NL	Radio - Configuratie en instelling	RADIO
+1100413	no_NO	Radio - Konfigurasjon og innstilling	RADIO
+1100413	pl_PL	Radio - Konfiguracja i ustawienie	RADIO
+1100413	pt_BR	Rádio - Configuração e ajuste	RADIO
+1100413	pt_PT	Rádio - Configuração e instalação	RADIO
+1100413	ro_RO	Radio - Configurare şi instalare	RADIO
+1100413	ru_RU	Радио - конфигурация и установка	RADIO
+1100413	sl_SI	Radio - Konfiguracija in nastavitev	RADIO
+1100413	sv_SE	Radio - Konfiguration och inställning	RADIO
+1100413	th_TH	วิทยุ - การกำหนดค่าและการติดตั้ง	RADIO
+1100413	tr_TR	Radyo - Konfigürasyon & Kurulum	RADIO
+1100413	zh_CN	收音机 - 配置与设定	RADIO
+1100413	zh_TW	收音機 - 配置與設定	RADIO
+1743425	bg_BG	Електрическа плъзгаща врата - Програмиране	PSD
+1743425	cs_CZ	Elektricky ovládané posuvné dveře - Programování	PSD
+1743425	da_DK	El-skydedør - Programmering	PSD
+1743425	de_DE	Elektrische Schiebetür - Programmierung	PSD
+1743425	el_GR	Ηλεκτρική συρόμενη πόρτα - Προγραμματισμός	PSD
+1743425	en_GB	Power Sliding Door - Programming	PSD
+1743425	es_ES	Puerta corredera eléctrica - Programación	PSD
+1743425	fi_FI	Teholiukuovi - Ohjelmointi	PSD
+1743425	fr_FR	Porte coulissante électrique - Programmation	PSD
+1743425	hr_HR	Električna klizna vrata - Programiranje	PSD
+1743425	hu_HU	Motoros tolóajtó - Programozás	PSD
+1743425	it_IT	Portiera elettrica scorrevole - Programmazione	PSD
+1743425	ja_JP	電動スライドドア - プログラミング	PSD
+1743425	ko_KR	파워 슬라이딩 도어 - 프로그래밍	PSD
+1743425	nl_NL	Elektrische schuifdeur - Programmeren	PSD
+1743425	no_NO	Elektrisk skyvedør - Programmering	PSD
+1743425	pl_PL	Wspomagane elektrycznie drzwi przesuwne - Programowanie	PSD
+1743425	pt_BR	Porta corrediça elétrica - Programação	PSD
+1743425	pt_PT	Porta corrediça eléctrica - Programação	PSD
+1743425	ro_RO	Portieră glisantă cu acţionare electrică - Programare	PSD
+1743425	ru_RU	Сдвижная дверь с сервоприводом - программирование	PSD
+1743425	sl_SI	Električna drsna vrata - Programiranje	PSD
+1743425	sv_SE	Elmanövrerad skjutdörr - Programmering	PSD
+1743425	th_TH	ประตูเลื่อนไฟฟ้า - การตั้งโปรแกรม	PSD
+1743425	tr_TR	Elektrikli Sürgülü Kapı - Programlama	PSD
+1743425	zh_CN	电动滑门 - 编程	PSD
+1743425	zh_TW	電動滑門 - 程式設定	PSD

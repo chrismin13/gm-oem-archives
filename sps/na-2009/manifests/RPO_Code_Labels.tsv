@@ -1,0 +1,541 @@
+RPO_Label_Id	Language_Code	Label
+-1	1031	Databyte                                                                                            
+-1	1033	Data Byte                                                                                           
+-1	1034	Datos byte                                                                                          
+-1	1036	Octet de données                                                                                    
+-1	1040	Byte dei dati.                                                                                      
+-1	1041	ﾃﾞｰﾀ ﾊﾞｲﾄ                                                                                           
+-1	1042	데이터 바이트                                                                                       
+-1	1043	Databyte                                                                                            
+-1	2052	数据位元组                                                                                          
+0	1031	Definierte Bits                                                                                     
+0	1033	Defined Bits                                                                                        
+0	1034	Bits definidos                                                                                      
+0	1036	Bits définis                                                                                        
+0	1040	Bits definiti.                                                                                      
+0	1041	確定 ﾋﾞｯﾄ                                                                                           
+0	1042	정의된 비트                                                                                         
+0	1043	Gedefinieerde bits                                                                                  
+0	2052	定义位数                                                                                            
+1	1031	Steuerung                                                                                           
+1	1033	Controller                                                                                          
+1	1034	Controlador                                                                                         
+1	1036	Contrôleur                                                                                          
+1	1040	Centralina                                                                                          
+1	1041	ｺﾝﾄﾛｰﾗｰ                                                                                             
+1	1042	제어기                                                                                              
+1	1043	Controller                                                                                          
+1	2052	控制器                                                                                              
+2	1031	Getriebe                                                                                            
+2	1033	Transmission                                                                                        
+2	1034	Transmisión                                                                                         
+2	1036	Transmission                                                                                        
+2	1040	Cambio                                                                                              
+2	1041	ﾄﾗﾝｽﾐｯｼｮﾝ                                                                                           
+2	1042	변속 장치                                                                                           
+2	1043	Transmissie                                                                                         
+2	2052	变速器                                                                                              
+3	1031	Abgassystem                                                                                         
+3	1033	Emission System                                                                                     
+3	1034	Sistema de emisiones                                                                                
+3	1036	Recyc. vap. carburant                                                                               
+3	1040	Sistema emissioni                                                                                   
+3	1041	排気系 ｼｽﾃﾑ                                                                                         
+3	1042	배기 배출 시스템                                                                                    
+3	1043	Emissieregeling                                                                                     
+3	2052	排放系统                                                                                            
+4	1031	Getriebe / Abgasnorm                                                                                
+4	1033	Trans / Emission                                                                                    
+4	1034	Transm/emisiones                                                                                    
+4	1036	Trans / Émission                                                                                    
+4	1040	Cambio/Emissioni                                                                                    
+4	1041	ﾄﾗﾝｽﾐｯｼｮﾝ / 排気系                                                                                  
+4	1042	변속기 / 배기 배출                                                                                  
+4	1043	Transm. / emissie                                                                                   
+4	2052	变速驱动桥/排放                                                                                     
+5	1031	Kraftstoffbehälter                                                                                  
+5	1033	Fuel Tank                                                                                           
+5	1034	Tanque de combustible                                                                               
+5	1036	Réservoir de carb                                                                                   
+5	1040	Serbatoio carburante                                                                                
+5	1041	ﾌｭｰｴﾙ ﾀﾝｸ                                                                                           
+5	1042	연료 탱크                                                                                           
+5	1043	Brandstoftank                                                                                       
+5	2052	燃油箱                                                                                              
+6	1031	Karosserieausführung                                                                                
+6	1033	Body Style                                                                                          
+6	1034	Estilo de Carrocería                                                                                
+6	1036	Style de carrosserie                                                                                
+6	1040	Stile di carrozzeria                                                                                
+6	1041	ﾎﾞﾃﾞｨ ｽﾀｲﾙ                                                                                          
+6	1042	보디 유형                                                                                           
+6	1043	Carrosseriestijl                                                                                    
+6	2052	车身型式                                                                                            
+7	1031	ECM-TEILENUMMER                                                                                     
+7	1033	ECM Part Number                                                                                     
+7	1034	Número de parte ECM                                                                                 
+7	1036	NUMÉRO DE PIÈCE ECM                                                                                 
+7	1040	ECM NUMERO PARTE                                                                                    
+7	1041	ECM ﾊﾟｰﾂﾅﾝﾊﾞｰ                                                                                       
+7	1042	ECM 부품 번호                                                                                       
+7	1043	ECM MET OND.NR.                                                                                     
+7	2052	ECM 零件号                                                                                          
+8	1031	Land                                                                                                
+8	1033	Country                                                                                             
+8	1034	País                                                                                                
+8	1036	Pays                                                                                                
+8	1040	Paese                                                                                               
+8	1041	国コード                                                                                            
+8	1042	국가                                                                                                
+8	1043	Land                                                                                                
+8	2052	国家                                                                                                
+9	1031	SIR System                                                                                          
+9	1033	SIR System                                                                                          
+9	1034	Sistema SIR                                                                                         
+9	1036	Système SIR                                                                                         
+9	1040	Sistema SIR                                                                                         
+9	1041	SIR ｼｽﾃﾑ                                                                                            
+9	1042	SIR 시스템                                                                                          
+9	1043	SIR Systeem                                                                                         
+9	2052	SIR 系统                                                                                            
+10	1031	Fahrzeugtyp                                                                                         
+10	1033	Vehicle Type                                                                                        
+10	1034	Tipo de Vehículo                                                                                    
+10	1036	Type de véhicule                                                                                    
+10	1040	Tipo di veicolo                                                                                     
+10	1041	車両ﾀｲﾌﾟ                                                                                            
+10	1042	차량 유형                                                                                           
+10	1043	Voertuigtype                                                                                        
+10	2052	车辆类型                                                                                            
+11	1031	Optionen Fahrzeug                                                                                   
+11	1033	Vehicle Options                                                                                     
+11	1034	Opciones vehículo                                                                                   
+11	1036	Options du véhicule                                                                                 
+11	1040	Opzioni veicolo                                                                                     
+11	1041	車両ｵﾌﾟｼｮﾝ                                                                                          
+11	1042	차량 옵션                                                                                           
+11	1043	Voertuigopties                                                                                      
+11	2052	车辆选装件                                                                                          
+12	1031	Audio System                                                                                        
+12	1033	Audio System                                                                                        
+12	1034	SISTEMA AUDIO                                                                                       
+12	1036	Système audio                                                                                       
+12	1040	Impianto audio                                                                                      
+12	1041	ｵｰﾃﾞｨｵ ｼｽﾃﾑ                                                                                         
+12	1042	오디오 시스템                                                                                       
+12	1043	Audiosysteem                                                                                        
+12	2052	音响系统                                                                                            
+13	1031	Getriebe / Karosserie                                                                               
+13	1033	Trans / Body                                                                                        
+13	1034	TRANSM/CARROCERÍA                                                                                   
+13	1036	Boîte v./Car.                                                                                       
+13	1040	Cambio/carrozzeria                                                                                  
+13	1041	ﾄﾗﾝｽﾐｯｼｮﾝ / ﾎﾞﾃﾞｨ                                                                                   
+13	1042	변속기 / 보디                                                                                       
+13	1043	Transm. / carrosserie                                                                               
+13	2052	变速器/车身                                                                                         
+14	1031	HVAC-System                                                                                         
+14	1033	HVAC System                                                                                         
+14	1034	SISTEMA DE HVAC                                                                                     
+14	1036	Sys chauf/clim                                                                                      
+14	1040	Sistema HVAC                                                                                        
+14	1041	HVAC ｼｽﾃﾑ                                                                                           
+14	1042	HVAC 시스템                                                                                         
+14	1043	HVAC-systeem                                                                                        
+14	2052	HVAC系统                                                                                            
+15	1031	Reifengröße                                                                                         
+15	1033	Tire Size                                                                                           
+15	1034	Tamaño de la llanta                                                                                 
+15	1036	Taille de pneu                                                                                      
+15	1040	Dimensione pneumatico.                                                                              
+15	1041	ﾀｲﾔ ｻｲｽﾞ                                                                                            
+15	1042	타이어 크기                                                                                         
+15	1043	Bandenmaat                                                                                          
+15	2052	轮胎尺寸                                                                                            
+16	1031	BCM Typ                                                                                             
+16	1033	BCM Type                                                                                            
+16	1034	Tipo de BCM                                                                                         
+16	1036	Type BCM                                                                                            
+16	1040	Tipo BCM                                                                                            
+16	1041	BCM ﾀｲﾌﾟ                                                                                            
+16	1042	BCM 타입                                                                                            
+16	1043	BCM type                                                                                            
+16	2052	BCM 类型                                                                                            
+17	1031	Kühlgebläsegeschw.keit                                                                              
+17	1033	Cooling Fan Speed                                                                                   
+17	1034	Veloc ventil enfriam                                                                                
+17	1036	Vit. du vent. refr.                                                                                 
+17	1040	Velocità ventola di raffreddamento.                                                                 
+17	1041	冷却ﾌｧﾝ速度                                                                                         
+17	1042	냉각 팬 속도                                                                                        
+17	1043	Ventilatorsnelheid                                                                                  
+17	2052	冷却风扇速度                                                                                        
+18	1031	Kalibrierungswahl                                                                                   
+18	1033	CALIBRATION SELECTION                                                                               
+18	1034	Selec. calibración                                                                                  
+18	1036	Sélection d'étal.                                                                                   
+18	1040	Selezione taratura.                                                                                 
+18	1041	ｷｬﾘﾌﾞﾚｰｼｮﾝ 選択                                                                                     
+18	1042	교정 선택                                                                                           
+18	1043	Kalibratieselectie                                                                                  
+18	2052	校准选项                                                                                            
+19	1031	BPM Kalibrierungswahl                                                                               
+19	1033	BPM Calibration Selection                                                                           
+19	1034	Sel calibración BPM                                                                                 
+19	1036	Sélection d'étal. BPM                                                                               
+19	1040	Selezione taratura BPM.                                                                             
+19	1041	BPM ｷｬﾘﾌﾞﾚｰｼｮﾝ 選択                                                                                 
+19	1042	BPM 교정 선택                                                                                       
+19	1043	BPM kalibratiesel.                                                                                  
+19	2052	BPM校准选项                                                                                         
+20	1031	Aut. Niveausteuerung                                                                                
+20	1033	Auto Level Control                                                                                  
+20	1034	Control nivel automá                                                                                
+20	1036	Commande niveau auto.                                                                               
+20	1040	Controllo automatico di livello                                                                     
+20	1041	ｵｰﾄ ﾚﾍﾞﾙ ｺﾝﾄﾛｰﾙ                                                                                     
+20	1042	자동 레벨 제어                                                                                      
+20	1043	Autom. niveaucontr.                                                                                 
+20	2052	自动水平控制                                                                                        
+21	1031	ABS-System                                                                                          
+21	1033	ABS System                                                                                          
+21	1034	Sistema ABS                                                                                         
+21	1036	Système ABS                                                                                         
+21	1040	Impianto ABS                                                                                        
+21	1041	ABS ｼｽﾃﾑ                                                                                            
+21	1042	ABS 시스템                                                                                          
+21	1043	ABS-systeem                                                                                         
+21	2052	ABS系统                                                                                             
+22	1031	OnStar Version                                                                                      
+22	1033	OnStar Version                                                                                      
+22	1034	Versión OnStar                                                                                      
+22	1036	Version OnStar                                                                                      
+22	1040	Versione OnStar                                                                                     
+22	1041	OnStar ﾊﾞｰｼﾞｮﾝ                                                                                      
+22	1042	OnStar 버전                                                                                         
+22	1043	OnStar versie                                                                                       
+22	2052	OnStar版本                                                                                          
+23	1031	Akt. Verteilergetr.                                                                                 
+23	1033	Active Transfer Case                                                                                
+23	1034	Caja transf activa                                                                                  
+23	1036	Boîte trans. active                                                                                 
+23	1040	Scatola di rinvio attiva                                                                            
+23	1041	作動 ﾄﾗﾝｽﾌｧｰ ｹｰｽ                                                                                    
+23	1042	활성 트랜스퍼 케이스                                                                                
+23	1043	Actieve tussenbak                                                                                   
+23	2052	激活分动箱                                                                                          
+24	1031	Kombi-Instrument                                                                                    
+24	1033	Instrument Panel                                                                                    
+24	1034	Panel de Instrumentos                                                                               
+24	1036	Ensemble d'instr.                                                                                   
+24	1040	Pannello strumenti                                                                                  
+24	1041	ｲﾝｽﾄﾙﾒﾝﾄ ﾊﾟﾈﾙ                                                                                       
+24	1042	계기판                                                                                              
+24	1043	Instrumentenpaneel                                                                                  
+24	2052	仪表板                                                                                              
+25	1031	Spiegeltyp                                                                                          
+25	1033	Mirror Type                                                                                         
+25	1034	Tipo de espejo                                                                                      
+25	1036	Type de miroir                                                                                      
+25	1040	Tipo specchietto                                                                                    
+25	1041	ﾐﾗｰ ﾀｲﾌﾟ                                                                                            
+25	1042	미러 타입                                                                                           
+25	1043	Spiegeltype                                                                                         
+25	2052	后视镜类型                                                                                          
+26	1031	Autom. Beleucht.Kontr.                                                                              
+26	1033	Auto Light Control                                                                                  
+26	1034	Control Luz Auto                                                                                    
+26	1036	Commande lampe auto.                                                                                
+26	1040	Controllo luce automatica                                                                           
+26	1041	ｵｰﾄ ﾗｲﾄ ｺﾝﾄﾛｰﾙ                                                                                      
+26	1042	오토 라이트 컨트롤                                                                                  
+26	1043	Autom. verlichtingscontr.                                                                           
+26	2052	自动灯控                                                                                            
+27	1031	ALC/Fog Lights                                                                                      
+27	1033	ALC/Fog Lights                                                                                      
+27	1034	Luces Niebla/ALC                                                                                    
+27	1036	ALC/Lumières brouill.                                                                               
+27	1040	ALC/Luci fendinebbia                                                                                
+27	1041	ALC/ﾌｫｸﾞ ﾗｲﾄ                                                                                        
+27	1042	ALC/안개등                                                                                          
+27	1043	ALC/Fog Lights                                                                                      
+27	2052	ALC/雾灯                                                                                            
+28	1031	Redline                                                                                             
+28	1033	Redline                                                                                             
+28	1034	Redline                                                                                             
+28	1036	Redline                                                                                             
+28	1040	Linea rossa                                                                                         
+28	1041	Redline                                                                                             
+28	1042	Redline                                                                                             
+28	1043	Redline                                                                                             
+28	2052	Redline                                                                                             
+29	1031	OnStar Option                                                                                       
+29	1033	OnStar Option                                                                                       
+29	1034	Opción OnStar                                                                                       
+29	1036	Option OnStar                                                                                       
+29	1040	Opzione OnStar                                                                                      
+29	1041	OnStar ｵﾌﾟｼｮﾝ                                                                                       
+29	1042	OnStar 옵션                                                                                         
+29	1043	OnStar optie                                                                                        
+29	2052	OnStar 选项                                                                                         
+30	1031	Getriebe / Abgasnorm                                                                                
+30	1033	Trans / Emission                                                                                    
+30	1034	Transm/emisiones                                                                                    
+30	1036	Trans / Émission                                                                                    
+30	1040	Cambio/Emissioni                                                                                    
+30	1041	ﾄﾗﾝｽﾐｯｼｮﾝ / 排気系                                                                                  
+30	1042	변속기 / 배기 배출                                                                                  
+30	1043	Transm. / emissie                                                                                   
+30	2052	变速驱动桥/排放                                                                                     
+31	1031	Getriebe / Land                                                                                     
+31	1033	Trans / Country                                                                                     
+31	1034	Trans / País                                                                                        
+31	1036	Trans / Pays                                                                                        
+31	1040	Cambio / Country                                                                                    
+31	1041	ﾄﾗﾝｽﾐｯｼｮﾝ/国                                                                                        
+31	1042	변속기 / 국가                                                                                       
+31	1043	Transmissie / Land                                                                                  
+31	2052	变速器/国家                                                                                         
+32	1031	Getriebe / ABS                                                                                      
+32	1033	Trans / ABS                                                                                         
+32	1034	Trans / ABS                                                                                         
+32	1036	Trans / ABS                                                                                         
+32	1040	Cambio / ABS                                                                                        
+32	1041	ﾄﾗﾝｽﾐｯｼｮﾝ/ABS                                                                                       
+32	1042	변속기 / ABS                                                                                        
+32	1043	Transmissie / ABS                                                                                   
+32	2052	变速器/ABS                                                                                          
+33	1031	Sitz Option                                                                                         
+33	1033	Seat Option                                                                                         
+33	1034	Opcion asiento                                                                                      
+33	1036	Option du siège                                                                                     
+33	1040	Opzione sedile                                                                                      
+33	1041	ｼｰﾄ ｵﾌﾟｼｮﾝ                                                                                          
+33	1042	시트 옵션                                                                                           
+33	1043	Zetel Optie                                                                                         
+33	2052	座椅选装件                                                                                          
+34	1031	Reifen Option                                                                                       
+34	1033	Tire Option                                                                                         
+34	1034	Opcion llanta                                                                                       
+34	1036	Option de roue                                                                                      
+34	1040	Opzione pneumatico                                                                                  
+34	1041	ﾀｲﾔ ｵﾌﾟｼｮﾝ                                                                                          
+34	1042	타이어 옵션                                                                                         
+34	1043	Banden Optie                                                                                        
+34	2052	轮胎选装件                                                                                          
+35	1031	Sitz Option                                                                                         
+35	1033	Seat Option                                                                                         
+35	1034	Opcion asiento                                                                                      
+35	1036	Option du siège                                                                                     
+35	1040	Opzione sedile                                                                                      
+35	1041	ｼｰﾄ ｵﾌﾟｼｮﾝ                                                                                          
+35	1042	시트 옵션                                                                                           
+35	1043	Zetel Optie                                                                                         
+35	2052	座椅选装件                                                                                          
+36	1031	Motor                                                                                               
+36	1033	Engine                                                                                              
+36	1034	Motor                                                                                               
+36	1036	Moteur                                                                                              
+36	1040	Motore                                                                                              
+36	1041	ｴﾝｼﾞﾝ                                                                                               
+36	1042	엔진                                                                                                
+36	1043	Motor                                                                                               
+36	2052	发动机                                                                                              
+37	1031	Test SM                                                                                             
+37	1033	Test SM                                                                                             
+37	1034	Test SM                                                                                             
+37	1036	Essai SM                                                                                            
+37	1040	Test SM                                                                                             
+37	1041	ﾃｽﾄ SM                                                                                              
+37	1042	SM 테스트                                                                                           
+37	1043	Test SM                                                                                             
+37	2052	测试SM                                                                                              
+38	1031	DIC Type                                                                                            
+38	1033	DIC Type                                                                                            
+38	1034	Tipo DIC                                                                                            
+38	1036	Type DIC                                                                                            
+38	1040	Tipo DIC                                                                                            
+38	1041	DIC ﾀｲﾌﾟ                                                                                            
+38	1042	DIC 타입                                                                                            
+38	1043	DIC Type                                                                                            
+38	2052	DIC类型                                                                                             
+39	1031	Zulässiges Gesamtgewicht                                                                            
+39	1033	Gross Vehicle Weight                                                                                
+39	1034	Peso en bruto de vehiculo                                                                           
+39	1036	Poids brut de véhicule                                                                              
+39	1040	Peso lordo veicolo                                                                                  
+39	1041	総車両重量                                                                                          
+39	1042	차량 총중량                                                                                         
+39	1043	Bruto gewicht voertuig                                                                              
+39	2052	大型车辆重量                                                                                        
+40	1031	EBCM System                                                                                         
+40	1033	EBCM System                                                                                         
+40	1034	Sistema EBCM                                                                                        
+40	1036	Système EBCM                                                                                        
+40	1040	Sistema EBCM                                                                                        
+40	1041	EBCM ｼｽﾃﾑ                                                                                           
+40	1042	EBCM 시스템                                                                                         
+40	1043	EBCM Systeem                                                                                        
+40	2052	EBCM系统                                                                                            
+41	1031	Fahrzeug Optionen Aussenseite                                                                       
+41	1033	Exterior Vehicle Options                                                                            
+41	1034	Opciones de exterior de vehiculo                                                                    
+41	1036	Options de véhicule extérieur                                                                       
+41	1040	Opzioni veicolo esteriore                                                                           
+41	1041	????????                                                                                            
+41	1042	외부 차량 옵션                                                                                      
+41	1043	Voertuig opties buitenkant                                                                          
+41	2052	车辆外面选项                                                                                        
+42	1031	Fahrzeug  Start Optionen                                                                            
+42	1033	Vehicle Start Options                                                                               
+42	1034	Opciones de arranque de vehículo                                                                    
+42	1036	Option de démarrage du véhicule                                                                     
+42	1040	Opzioni inizio veicolo                                                                              
+42	1041	??????????                                                                                          
+42	1042	차량 시동 옵션                                                                                      
+42	1043	Voertuig Start Opties                                                                               
+42	2052	车辆起动选项                                                                                        
+43	1031	MD Bruto Fahrzeug Gewicht                                                                           
+43	1033	MD Gross Vehicle Weight                                                                             
+43	1034	Peso bruto MD del vehículo                                                                          
+43	1036	MD poid brut du véhicule                                                                            
+43	1040	MD Peso lordo veicolo                                                                               
+43	1041	MD ?????                                                                                            
+43	1042	MD 차량 총중량                                                                                      
+43	1043	MD Bruto Gewicht voertuig                                                                           
+43	2052	MD车辆总重量                                                                                        
+44	1031	Sicherheitssystem.                                                                                  
+44	1033	Security System.                                                                                    
+44	1034	Sistema seguridad.                                                                                  
+44	1036	Système de sécurité                                                                                 
+44	1040	Sistema di Sicurezza.                                                                               
+44	1041	ｾｷｭﾘﾃｨ ｼｽﾃﾑ                                                                                         
+44	1042	안전 시스템.                                                                                        
+44	1043	Beveiligingssysteem.                                                                                
+44	2052	安全系统.                                                                                           
+45	1031	Brennstoffsystem                                                                                    
+45	1033	Fuel System                                                                                         
+45	1034	Sistema combustible                                                                                 
+45	1036	Système carburant                                                                                   
+45	1040	Sistema Carb.                                                                                       
+45	1041	ﾌｭｰｴﾙ ｼｽﾃﾑ                                                                                          
+45	1042	연료 시스템                                                                                         
+45	1043	Fuel System                                                                                         
+45	2052	燃油系统                                                                                            
+46	1031	Scheinwerferansteuerung                                                                             
+46	1033	Headlamp Control                                                                                    
+46	1034	Control faros                                                                                       
+46	1036	Commande de phare                                                                                   
+46	1040	Controllo fari                                                                                      
+46	1041	ﾍｯﾄﾞﾗﾝﾌﾟ ｺﾝﾄﾛｰﾙ                                                                                     
+46	1042	전조등 제어                                                                                         
+46	1043	Besturing Koplampen                                                                                 
+46	2052	前大灯控制                                                                                          
+47	1031	Verfahrensauswahl.                                                                                  
+47	1033	Procedure selection.                                                                                
+47	1034	Selección de procedimiento.                                                                         
+47	1036	Sélection de procédure                                                                              
+47	1040	Selezione procedura.                                                                                
+47	1041	謇矩????ｸ謚?                                                                                        
+47	1042	절차 선택.                                                                                          
+47	1043	Procedureselectie.                                                                                  
+47	2052	程序选择。                                                                                          
+48	1031	Zwei-Wege Optionen                                                                                  
+48	1033	Two Way Options                                                                                     
+48	1034	Opciones de dos vías                                                                                
+48	1036	Options deux voies                                                                                  
+48	1040	Opzioni due vie                                                                                     
+48	1041	?ｾゑｽｰ?ｽｳ?ｽｪ?ｽｲ ?ｽｵ?ｾ鯉ｾ滂ｽｼ?ｽｮ?ｾ?                                                                  
+48	1042	2웨이 옵션                                                                                          
+48	1043	Tweewegopties                                                                                       
+48	2052	双向选项                                                                                            
+49	1031	SUV Zwei-Wege Optionen                                                                              
+49	1033	SUV Two Way Options                                                                                 
+49	1034	Opciones de dos vías SUV                                                                            
+49	1036	Options deux voies VUS                                                                              
+49	1040	Opzioni SUV due vie                                                                                 
+49	1041	SUV ?ｾゑｽｰ?ｽｳ?ｽｪ?ｽｲ ?ｽｵ?ｾ鯉ｾ滂ｽｼ?ｽｮ?ｾ?                                                              
+49	1042	SUV 2웨이 옵션                                                                                      
+49	1043	SUV-tweewegopties                                                                                   
+49	2052	SUV双向选项                                                                                         
+50	1031	Betriebsregion                                                                                      
+50	1033	Region of Operation                                                                                 
+50	1034	Región de funcionamiento                                                                            
+50	1036	Région d'exploitation                                                                               
+50	1040	Zona di operazione                                                                                  
+50	1041	謫?菴懊?ｮ鬆伜沺                                                                                     
+50	1042	작동 영역                                                                                           
+50	1043	Werkingsregio                                                                                       
+50	2052	运行区域                                                                                            
+51	1031	Klima für den Betrieb                                                                               
+51	1033	Climate of Operation                                                                                
+51	1034	Clima de operación                                                                                  
+51	1036	Climat d'utilisation                                                                                
+51	1040	Clima di funzionamento                                                                              
+51	1041	動作のｸﾗｲﾒｰﾄ                                                                                        
+51	1042	작동 실내 온도                                                                                      
+51	1043	Lokaal klimaat                                                                                      
+51	2052	气候操作                                                                                            
+52	1031	Regleroptionen                                                                                      
+52	1033	Controller Options                                                                                  
+52	1034	Opciones del controlador                                                                            
+52	1036	Options de contrôleur                                                                               
+52	1040	Opzioni controller                                                                                  
+52	1041	ｺﾝﾄﾛｰﾗｰ ｵﾌﾟｼｮﾝ                                                                                      
+52	1042	컨트롤러 옵션                                                                                       
+52	1043	Opties regeleenheid                                                                                 
+52	2052	控制器选项                                                                                          
+53	1031	Hardware STEUERGERÄT BATTERIEENERGIE (BECM)                                                         
+53	1033	BECM Hardware                                                                                       
+53	1034	Hardware del BECM                                                                                   
+53	1036	Matériel de BECM                                                                                    
+53	1040	HARDWARE BECM                                                                                       
+53	1041	BECM ﾊｰﾄﾞｳｪｱ                                                                                        
+53	1042	BECM 하드웨어                                                                                       
+53	1043	BECM-hardware                                                                                       
+53	2052	BECM硬件                                                                                            
+54	1031	Optionen der Fahrzeugidentifizierungsnummer-Sequenz                                                 
+54	1033	VIN sequence options                                                                                
+54	1034	Opciones de secuencia de VIN                                                                        
+54	1036	Options de séquence NIV                                                                             
+54	1040	Opzioni di sequenza VIN                                                                             
+54	1041	VIN ｼｰｹﾝｽ ｵﾌﾟｼｮﾝ                                                                                    
+54	1042	VIN 시퀀스 옵션                                                                                     
+54	1043	Opties VIN-reeksen                                                                                  
+54	2052	VIN 顺序选项                                                                                        
+55	1031	Verteilergetriebe-Übersetzung                                                                       
+55	1033	Transfer Case Ratio                                                                                 
+55	1034	Relación de caja de transferencia                                                                   
+55	1036	Rapport de boîte de transfert                                                                       
+55	1040	Rapporto scatola di rinvio cambio                                                                   
+55	1041	ﾄﾗﾝｽﾌｧｰ ｹｰｽ ﾚｼｵ                                                                                     
+55	1042	트랜스퍼 케이스 비율                                                                                
+55	1043	Overbrengingsverhouding tussenbak                                                                   
+55	2052	分动箱转矩分配比                                                                                    
+56	1031	Bitte Funktion auswählen                                                                            
+56	1033	Please select function                                                                              
+56	1034	Seleccione la función                                                                               
+56	1036	Prière de sélectionner cette fonction                                                               
+56	1040	Prego selezionare la funzione                                                                       
+56	1041	機能\を選択してください                                                                              
+56	1042	기능을 선택하십시오.                                                                                
+56	1043	Selecteer functie                                                                                   
+56	2052	请选择功能                                                                                          
+57	1031	Anhängervorbereitung                                                                                
+57	1033	Trailer Provisions                                                                                  
+57	1034	Suministros para remolque                                                                           
+57	1036	Options de remorque                                                                                 
+57	1040	Predisposizioni per rimorchi                                                                        
+57	1041	ﾄﾚｰﾗｰ設備                                                                                           
+57	1042	트레일러 프로비젼                                                                                   
+57	1043	Voorzieningen aanhanger                                                                             
+57	2052	拖车装置                                                                                            
+58	1031	Das Endmodell des Getriebesteuergeräts auswählen                                                    
+58	1033	Select TCM End Model                                                                                
+58	1034	Seleccione Modelo final de TCM                                                                      
+58	1036	Sélectionner le dernier modèle de module de commande de transmission                                
+58	1040	Selezionare modello TCM                                                                             
+58	1041	TCM ｴﾝﾄﾞ ﾓﾃﾞﾙを選択する                                                                             
+58	1042	TCM 엔드 모델 선택                                                                                  
+58	1043	Selecteer TCM-eindmodel                                                                             
+58	2052	选择TCM最终型号                                                                                     
