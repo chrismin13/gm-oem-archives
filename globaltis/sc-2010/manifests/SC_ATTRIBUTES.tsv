@@ -1,0 +1,116 @@
+ATTRID	LOCALE	DESCRIPTION
+1	cs	Znak
+1	da	Mærke
+1	de	Badge
+1	el	Σήμα
+1	en	Badge
+1	es	Distintivo
+1	fi	Merkki
+1	fr	Badge
+1	hu	Jelkép
+1	it	Emblema
+1	ja	バッジ
+1	ko	배지
+1	nl	Badge
+1	no	Identitetsmerke
+1	pl	Etykieta
+1	pt	Identificador
+1	pt_BR	Sinal
+1	ru	Средство идентификации
+1	sv	Märke
+1	th	ยี่ห้อ
+1	tr	Kimlik Kartı
+1	zh_CN	标牌
+1	zh_TW	銘徽
+2	cs	Model
+2	da	model
+2	de	Modell
+2	el	Τύπος
+2	en	Model
+2	es	Modelo
+2	fi	Malli
+2	fr	Modèle
+2	hu	Modell
+2	it	modello
+2	ja	モデル
+2	ko	모델
+2	nl	Model
+2	no	Modell
+2	pl	Model
+2	pt	Modelo
+2	pt_BR	Modelo
+2	ru	Модель
+2	sv	Modell
+2	th	รุ่น
+2	tr	Model
+2	zh_CN	车型
+2	zh_TW	車型
+3	cs	Země registrace
+3	da	Indregisteringsland
+3	de	Zulassungsland
+3	el	Κράτος αδείας
+3	en	Country of Registration
+3	es	País de matriculación
+3	fi	Rekisteröintimaa
+3	fr	Pays d´immatriculation
+3	hu	Forgalmi engedélyt kibocsájtó ország
+3	it	Paese d´immatricolazione
+3	ja	登録国
+3	ko	등록 국가
+3	nl	Land van goedkeuring
+3	no	Registeringsland
+3	pl	Kraj dopuszczający do ruchu
+3	pt	País de matrícula
+3	pt_BR	Country of Registration
+3	ru	Country of Registration
+3	sv	Registeringsland
+3	th	ประเทศที่จดทะเบียน
+3	tr	Ruhsatı veren ülke
+3	zh_CN	注册国家
+3	zh_TW	註冊國家
+101	cs	Znak :
+101	da	Badge :
+101	de	Badge :
+101	el	Badge :
+101	en	Badge :
+101	es	Distintivo :
+101	fi	Merkki :
+101	fr	Badge :
+101	hu	Badge :
+101	it	Emblema :
+101	ja	Badge :
+101	ko	Badge :
+101	nl	Badge :
+101	no	Identitetsmerke :
+101	pl	Badge :
+101	pt	Identificador :
+101	pt_BR	Sinal :
+101	ru	Badge :
+101	sv	Badge :
+101	th	Badge :
+101	tr	Badge :
+101	zh_CN	Badge :
+101	zh_TW	Badge :
+1001	cs	Znak :
+1001	da	Badge :
+1001	de	Badge :
+1001	el	Badge :
+1001	en	Badge :
+1001	es	Distintivo :
+1001	fi	Merkki :
+1001	fr	Badge :
+1001	hu	Badge :
+1001	it	Emblema :
+1001	ja	Badge :
+1001	ko	Badge :
+1001	nl	Badge :
+1001	no	Identitetsmerke :
+1001	pl	Badge :
+1001	pt	Identificador :
+1001	pt_BR	Sinal :
+1001	ru	Badge :
+1001	sv	Badge :
+1001	th	Badge :
+1001	tr	Badge :
+1001	zh_CN	Badge :
+1001	zh_TW	Badge :

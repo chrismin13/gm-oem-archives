@@ -1,0 +1,19 @@
+DOMAIN_ID	DOMAIN_NAME	DOMAIN_LABEL	LANGUAGE_DEPENDENT
+0	Domain	-1	FALSE
+1	Locale	-1	FALSE
+2	Make	-1	FALSE
+3	ModelYear	-1	FALSE
+4	VIN ModelYear	-1	FALSE
+5	VIN WMI	-1	FALSE
+6	Model	-1	FALSE
+7	Engine	-1	FALSE
+8	Transmission	-1	FALSE
+9	Vehicle	-1	FALSE
+10	SCDS Make	-1	FALSE
+11	SCDS Vehicle	-1	FALSE
+12	SCDS Model Code	-1	FALSE
+13	SCDS Transmission	-1	FALSE
+14	SCDS Vehicle Configuration	-1	FALSE
+15	DDB Special Constraint	-1	FALSE
+16	DDB Electronic System	-1	FALSE
+17	DDB Special Constraint Group	-1	FALSE

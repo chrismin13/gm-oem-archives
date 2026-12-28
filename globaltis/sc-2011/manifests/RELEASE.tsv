@@ -1,0 +1,89 @@
+RELEASE_ID	RELEASE_DATE	DESCRIPTION	VERSION
+01.0	2007-12-18 00:00:00.0	uk: Make Tech2View available for Opel and IMT users	45
+01.0	2009-01-08 10:47:41.0	Data update: 08-Jan-09 - w/o descriptions, incl. Opel (Insignia), SGM (Buick Regal), GMDat (J300)	7
+01.5	2009-01-12 00:00:00.0	uk: Delete the Opel_base* groups, some updates for internal groups	82
+01.5	2009-01-13 15:35:19.0	Data update: 13-Jan-09 - w/o descriptions, incl. Opel (Insignia), SGM (Buick Regal), GMDat (J300)	8
+1.0	2008-09-02 08:59:31.0	Initial Official Delivery (last data delivery: 01-Sep-08)	10
+10.5	2008-09-30 07:21:52.0	Initial Official Delivery (last data delivery: 22-Sep-08)	2
+10.5	2008-09-30 11:43:50.0	Initial Official Delivery (last data delivery: 29-Sep-08) - w/o descriptions	2
+11.0	2008-10-15 09:14:38.0	Data update: 13-Oct-08 - w/o descriptions, incl. Opel (Insignia), SGM (Buick Regal) 	3
+11.5	2008-11-07 11:27:54.0	Data update: 07-Nov-08 - w/o descriptions, incl. Opel (Insignia), SGM (Buick Regal) 	4
+11.5	2008-11-12 06:43:03.0	Data update: 07-Nov-08 - w/o descriptions, incl. Opel (Insignia), SGM (Buick Regal) 	4
+12.5	2008-11-26 10:05:38.0	Data update: 26-Nov-08 - w/o descriptions, incl. Opel (Insignia), SGM (Buick Regal), GMDat (J300)	5
+12.5	2008-11-28 14:54:18.0	Data update: 26-Nov-08 - w/o descriptions, incl. Opel (Insignia), SGM (Buick Regal), GMDat (J300)	5
+13.0	2008-12-09 09:31:13.0	Data update: 09-Dec-08 - w/o descriptions, incl. Opel (Insignia), SGM (Buick Regal), GMDat (J300)	6
+48.0	2010-12-05 00:00:00.0	aa: gave GDS 2 access to GM internal groups	137
+Configuration	2007-05-09 00:00:00.0	switch SI\\LT\\FTS\\VC\\VCR database-changed by eoos	55
+Configuration	2007-12-04 00:00:00.0	la:updated Dlls-Vcs_GMA.dll,Vcs_HOD.dll,Vcs_GME.dll, 04-Dec-2007	3.00.96-121
+Configuration	2011-06-22 00:00:00.0	Add en_IE to scout languages (req. from T.Feix/L.Apostu, 21-Jun-11)	24.0
+Configuration	2011-09-09 00:00:00.0	uk: introduce Logfile Mail Filter  (implemented by issue 13277, Sep-Release)	36.0
+ServiceCode	2009-05-26 00:00:00.0	uk: new Entries, carry-over (mail from jw, 25-May-09)	2.45
+ServiceCode	2009-08-11 00:00:00.0	mt: move 8AG C* from NAO to GMB (sk, 11-Aug-09)	2.50
+ServiceCode	2009-08-12 00:00:00.0	mt: change NULL to empty_blob due to ORCL2TB (os, 12-Aug-09)	2.50
+ServiceCode	2009-09-21 00:00:00.0	uk: add WMI W0LS for GAI (J.Guertler, 16-Sep-09)	2.53
+ServiceCode	2009-09-22 00:00:00.0	uk: add WMI 8LAT for DAT, all other 8LA* still tied to GMB (J.Wolff, 22-Sep-09)	2.53
+ServiceCode	2009-11-02 00:00:00.0	uk: YS3G* has to be supported for SID_GAI, all the other for SID_SAB (M.Baum, 02-Nov-09)	2.54
+ServiceCode	2009-11-13 00:00:00.0	uk: correction of VDS data for SID_SAB in ModelYear 2010	2.55
+ServiceCode	2009-11-17 00:00:00.0	uk: Add support for Opel Movano-B (request by M.Baum, 17-Nov-09)	2.56
+ServiceCode	2009-12-08 00:00:00.0	uk: Workaround for SC Issue (missed 2nd question)	2.57
+ServiceCode	2009-12-09 00:00:00.0	uk: Workaround for SC Issue	2.57
+ServiceCode	2010-01-07 00:00:00.0	mw: Add support for ASTRA-J@XUF (request by S.Kloos, 07-Jan-10)	2.58
+ServiceCode	2010-01-11 00:00:00.0	uk: Add support for MA6B* - Chevy Beat (request by S.Kloos, 07-Jan-10)	2.59
+ServiceCode	2010-01-12 00:00:00.0	uk: Add support for GMB Vehicles - 8AGS* (request by D.Scholz, 12-Jan-10)	2.59
+ServiceCode	2010-01-14 00:00:00.0	uk: Change WMI W0A into W04 (request by D.Puzzuoli, 13-Jan-10)	2.59
+ServiceCode	2010-01-27 00:00:00.0	uk: Enhance support of 6G1ZK4 for both NAO (Chevrolet) and GME (Holden). (request by G.Barnes, 27-Jan-10)	2.60
+ServiceCode	2010-02-22 00:00:00.0	uk: rollback of workaround (version 2.57); fixed by February Release	2.61
+ServiceCode	2010-02-22 00:00:00.0	uk: support for VIDAMCO vehicles (request by J.Wolff, 19-Feb-10)	2.61
+ServiceCode	2010-03-09 00:00:00.0	uk: support for KLAP* (request by J.Wolff, 09-Mar-10)	2.62
+ServiceCode	2010-05-04 00:00:00.0	uk: support of 3GG for NAO (request by D.Kosky, 03-May-10)	2.63
+ServiceCode	2010-05-20 00:00:00.0	uk: support of 6G1ZK8*, 6G1ZL*, 6G1ZX1* for NAO (request by J.Liu, 20-May-10)	2.64
+ServiceCode	2010-06-22 00:00:00.0	uk: KL1Y* for GlobalA (request by J.Wolff, 21-Jun-10)	2.65
+ServiceCode	2010-06-23 00:00:00.0	uk: Carry over of GMDat Codes (request by J.Wolff, 23-Jun-10)	2.65
+ServiceCode	2010-06-24 00:00:00.0	uk: Support Isuzu vehicles for Holden (request by A.Gess, 24-Jun-10)	2.65
+ServiceCode	2010-06-29 00:00:00.0	ms: Add 9GA  MF* for GlobalA (request by J.Wolff, 29-Jun-10)	2.66
+ServiceCode	2010-07-07 00:00:00.0	ms: Add XWB and KL3 M* for GlobalA (request by J.Wolff, 07-Jul-10)	2.67
+ServiceCode	2010-07-21 00:00:00.0	uk: Add LSGU* for GlobalA (request by D.Scholz, 20-Jul-10)	2.68
+ServiceCode	2010-08-05 00:00:00.0	ms: Add YS3 G* for GlobalA (request by V.Roth, 05-Aug-10)	2.69
+ServiceCode	2010-08-11 00:00:00.0	ms: Add 2GN for NAO (request by D.Puzzuoli, 11-Aug-10)	2.69
+ServiceCode	2010-08-19 00:00:00.0	ms: Add YS3 F* for Saab (request by J.Guertler, 19-Aug-10)	2.70
+ServiceCode	2010-09-08 00:00:00.0	uk: Add 1G0 R* (Ampera) for Global-A (request by M.Baum, 08-Sep-10)	2.70
+ServiceCode	2010-09-09 00:00:00.0	uk: Add KLAD*, KLAC* for Global-A (request by A.Gess, 09-Sep-10)	2.70
+ServiceCode	2010-09-14 00:00:00.0	uk: Add W0LL*, KL3C*, KL3D*, XUFL* for several ModelYears for GME/DAT (request by J.Wolff, 14-Sep-10)	2.72
+ServiceCode	2010-09-15 00:00:00.0	uk: Add 6G1PD*/6G1PE* for GlobalA (request by J.Liu, 15-Sep-10)	2.72
+ServiceCode	2010-09-20 00:00:00.0	uk: Add MMM, Badge Chevrolet for GAI (request by J.Wolff, 20-Sep-10)	2.74
+ServiceCode	2010-09-20 00:00:00.0	uk: Change ADMF* from NAO to GMA (request by R.Warwas, 17-Sep-10)	2.73
+ServiceCode	2010-10-14 00:00:00.0	cs: Add LSGS* for 2011 for GME/DAT (request by J.Wolff, 14-Oct-10)	2.75
+ServiceCode	2010-10-27 00:00:00.0	cs: Add 8Z1M* for GME/DAT (request by Th.Koch, 27-Oct-10)	2.76
+ServiceCode	2010-11-25 00:00:00.0	cs: Add KLAT* for GME/Dat (request by A.Gess, 25-Nov-10)	2.78
+ServiceCode	2010-11-26 00:00:00.0	cs: Add KLAT* and KL1T* 2011 for GME/GlobalA (request by A.Gess, 26-Nov-10)	2.79
+ServiceCode	2011-01-04 00:00:00.0	uk: Add 3G0 for NAO (request by A.Raybuck, 04-Jan-11)	2.80
+ServiceCode	2011-01-19 00:00:00.0	uk: Add 2GK for NAO (request by A.Talerico, 18-Jan-11)	2.81
+ServiceCode	2011-01-26 00:00:00.0	jf: Add MMM for GlobalA, GMDat, Isuzu (request by A.Gess 26-Jan-11)	2.82
+ServiceCode	2011-01-27 00:00:00.0	jf: Add 8AG ST* for GMB (request by M.Seufert 27-Jan-11)	2.83
+ServiceCode	2011-02-02 00:00:00.0	cs: Add 6G1 EK*, EL*, EP*, EX*, and 6G1 MK*, ML*, MP*, MZ* for Holden Export (request by A.Gess, 02-Feb-11)	2.84
+ServiceCode	2011-02-10 00:00:00.0	jf: Add 4UZ for NAO vehicles. This WMI will be used for Freightliner Custom Chassis Corporation vehicles. (request by A.Raybuck, 09-Feb-11)	2.85
+ServiceCode	2011-03-16 00:00:00.0	cs: Split of LSG J* and 9BG; add MM 1* for GlobalA (request by A.Gess, 16-Mar-11)	2.86
+ServiceCode	2011-03-18 00:00:00.0	cs: Add KLA Y* and KL7 for GlobalA (request by A.Gess, 18-Mar-11)	2.86
+ServiceCode	2011-03-29 00:00:00.0	jf: mark difference to GMB more precisely 1* -> 14* (request by MSeufert, 29-Mar-11)	2.87
+ServiceCode	2011-03-31 00:00:00.0	cs: add 6G1 E* and M* for MY 2012 (request by AGess, 31-Mar-11)	2.87
+ServiceCode	2011-04-13 00:00:00.0	cs: Split of XWB (request by Th.Koch, 13-Apr-11)	2.88
+ServiceCode	2011-04-15 00:00:00.0	cs: Add KL1 G* and KLA G* for GlobalA (request by FChelladurai, 15-Apr-11)	2.88
+ServiceCode	2011-05-11 00:00:00.0	cs: Add 9BGP* for GlobalA (request by M.Seufert, 11-May-11)	2.89
+ServiceCode	2011-05-11 00:00:00.0	uk: Workaround for error in Model handling	2.89
+ServiceCode	2011-05-19 00:00:00.0	cs: redefinition of ServiceCodes for Opel Antara (request by A.Gess, 19-May-11)	2.90
+ServiceCode	2011-05-20 00:00:00.0	cs: Add 3G1 T* for 2012 (request by Th.Koch, 20-May-11)	2.91
+ServiceCode	2011-05-20 00:00:00.0	uk: redefinition of ServiceCodes for GMSA Chevrolet Utility, VINPattern: ADMC* (request by R.Warwas, 04-May-11, verified by A.Raybuck, 19-May-11)	2.90
+ServiceCode	2011-05-27 00:00:00.0	cs: Add LSG S* for 2012 (request by Th.Koch, 27-May-11)	2.92
+ServiceCode	2011-06-06 00:00:00.0	jf: Add KL1 split for new year (request by AGess, 06-Jun-11)	2.93
+ServiceCode	2011-06-14 00:00:00.0	cs: Add YS3 F* and G* for 2012 (request by MRadnaiKrenko, 14-Jun-11)	2.94
+ServiceCode	2011-06-15 00:00:00.0	cs: Add KL3 T* for GlobalA (request by AGess, 15-Jun-11)	2.94
+ServiceCode	2011-07-13 00:00:00.0	cs: Add KL1 7* for GlobalA (request by FChelladurai, 13-Jul-11)	2.95
+ServiceCode	2011-07-13 00:00:00.0	cs: KL1 JJ* 2012 for GlobalA (request by AGess, 13-Jul-11)	2.95
+ServiceCode	2011-07-28 00:00:00.0	cs: KL1 JD*, JJ* and JM* 2012 (request by AGess, 26-Jul-11)	2.96
+ServiceCode	2011-09-01 00:00:00.0	cs: KL1 CD6*, CJ6* and CM6* for 2012 (request by ThKoch, 01-Sep-11)	2.97
+ServiceCode	2011-09-15 00:00:00.0	jf: 8Z1 P* for GlobalA (request by MSeufert, 15-Sep-11)	2.98
+ServiceCode	2011-10-10 00:00:00.0	cs: 9BG 15*, MMU 14*, MMU 15* for GlobalA (request by MSeufert, 10-Oct-11)	2.99
+ServiceCode	2011-10-10 00:00:00.0	cs: KL8 for GlobalA (request by ThKoch, 10-Oct-11)	2.99
+ServiceCode	2011-10-24 00:00:00.0	cs: Carryover for c14x for 2012 (request by REyrich, 24-Oct-11)	3.00
+ServiceCode	2011-10-26 00:00:00.0	cs: add MA6 A* for GMIndia (request by ThLeichner, 26-Oct-11)	3.00
+ServiceCode	2011-11-16 00:00:00.0	uk: Change ServiceCode for LSG L* to SID_DAT (request by A.Gess, 15-Nov-11)	3.01

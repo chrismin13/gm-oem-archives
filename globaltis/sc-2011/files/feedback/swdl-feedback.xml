@@ -1,0 +1,2800 @@
+<Feedback Version="0.0">
+
+    <FeedbackHeader>
+
+        <FeedbackType FeedbackTypeID="swdl-feedback">
+
+
+
+<Label Locale="bg" Label="Онлайн обратна връзка за Software Download" />
+<Label Locale="zh_CN" Label="关于软件下载的在线反馈" />
+<Label Locale="zh_TW" Label="在線回饋軟體下載" />
+<Label Locale="cs" Label="Zpětná vazba online pro stažení softwaru" />
+<Label Locale="da" Label="Online feedback for download af software" />
+<Label Locale="de" Label="TIS2Web - Online Feedback für Software Download" />
+<Label Locale="el" Label="Ηλεκτρονική απόκριση για λήψη λογισμικού" />
+<Label Locale="en" Label="Online Feedback for Software Download" />
+<Label Locale="es" Label="Comentarios online para la descarga de software" />
+<Label Locale="fi" Label="Online-palaute ohjelmiston lataamisesta" />
+<Label Locale="fr" Label="Réaction en ligne relative au téléchargement du logiciel" />
+<Label Locale="hr" Label="Povratna informacija preko mreže za kopiranje softvera" />
+<Label Locale="hu" Label="Online visszacsatolás a szoftverletöltéshez" />
+<Label Locale="it" Label="Feedback Online per il download di software" />
+<Label Locale="ja" Label="ソフトウエアのダウンロードに関するオンラインフィードバック" />
+<Label Locale="ko" Label="소프트웨어 다운로드용 온라인 피드백" />
+<Label Locale="nl" Label="Online-feedback voor software laden" />
+<Label Locale="no" Label="Online-tilbakemelding for programvare-nedlasting" />
+<Label Locale="pl" Label="Informacje zwrotne online dotyczące Ładowania Oprogramowania" />
+<Label Locale="pt_BR" Label="Comentários on-line para download de software" />
+<Label Locale="pt" Label="Resposta online para transferência de software" />
+<Label Locale="ro" Label="Feedback online pentru Descărcare software" />
+<Label Locale="ru" Label="Оперативная обратная связь для загрузки программного обеспечения" />
+<Label Locale="sl" Label="Spletne povratne informacije za prenos programske opreme" />
+<Label Locale="sv" Label="Feedback online för nedladdning av programvara" />
+<Label Locale="th" Label="ข้อคิดเห็นแบบออนไลน์เกี่ยวกับการดาวน์โหลดซอฟท์แวร์" />
+<Label Locale="tr" Label="Yazılım Yüklemesi için Çevrim-İçi Geri Besleme" />
+<Label Locale="vi" Label="Online Feedback for Software Download" />
+
+
+
+
+
+
+
+        </FeedbackType>
+
+        <FeedbackForm Locale="bg" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="zh_CN" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="zh_TW" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="cs" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="da" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="de" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="el" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="en" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="es" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="fi" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="fr" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="hr" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="hu" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="it" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="ja" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="ko" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="nl" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="no" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="pl" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="pt_BR" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="pt" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="ro" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="ru" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="sl" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="sv" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="th" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="tr" Version="0.0" Date="2010-06-01"/>
+        <FeedbackForm Locale="vi" Version="0.0" Date="2010-06-01"/>
+
+        <FeedbackProcessing EMail="tis@de.gm.com"/>
+
+        <Settings>
+           <Label Locale="bg" Label="Текущи настройки" Bold="true" />
+           <Label Locale="zh_CN" Label="当前设置" Bold="true" />
+           <Label Locale="zh_TW" Label="現行設定" Bold="true" />
+           <Label Locale="cs" Label="Aktuální nastavení" Bold="true" />
+           <Label Locale="da" Label="Aktuelle indstillinger" Bold="true" />
+           <Label Locale="de" Label="Aktuelle Einstellungen" Bold="true" />
+           <Label Locale="el" Label="Τρέχουσες ρυθμίσεις" Bold="true" />
+           <Label Locale="en" Label="Current Settings" Bold="true" />
+           <Label Locale="es" Label="Preferencias actuales" Bold="true" />
+           <Label Locale="fi" Label="Nykyiset asetukset" Bold="true" />
+           <Label Locale="fr" Label="Paramètres actuels" Bold="true" />
+           <Label Locale="hr" Label="Tekuće postavke" Bold="true" />
+           <Label Locale="hu" Label="Jelenlegi beállítások" Bold="true" />
+           <Label Locale="it" Label="Impostazioni attuali" Bold="true" />
+           <Label Locale="ja" Label="現行設定" Bold="true" />
+           <Label Locale="ko" Label="현재 설정 상태" Bold="true" />
+           <Label Locale="nl" Label="Huidige instellingen" Bold="true" />
+           <Label Locale="no" Label="Gjeldende innstillinger" Bold="true" />
+           <Label Locale="pl" Label="Bieżące ustawienia" Bold="true" />
+           <Label Locale="pt_BR" Label="Configurações atuais" Bold="true" />
+           <Label Locale="pt" Label="Definições Actuais" Bold="true" />
+           <Label Locale="ro" Label="Setări curente" Bold="true" />
+           <Label Locale="ru" Label="Текущие параметры настройки" Bold="true" />
+           <Label Locale="sl" Label="Trenutne nastavitve" Bold="true" />
+           <Label Locale="sv" Label="Aktuella inställningar" Bold="true" />
+           <Label Locale="th" Label="การตั้งค่าปัจจุบัน" Bold="true" />
+           <Label Locale="tr" Label="Mevcut Ayarlar" Bold="true" />
+           <Label Locale="vi" Label="Current Settings" Bold="true" />
+
+            <Group>
+              <Setting ItemID="Country" />
+              <Setting ItemID="Locale" />
+	      <Setting ItemID="ApplicationVersion" />
+	      <Setting ItemID="Server" />
+      </Group>
+           <Group>
+		   <Setting ItemID="ModuleVersion-VC" />
+		   <Setting ItemID="DatabaseVersion-VC" />
+		   <Setting ItemID="ModuleVersion-SI" />
+		   <Setting ItemID="DatabaseVersion-SI" />
+			  <Setting ItemID="ModuleVersion-LT" />              
+              <Setting ItemID="DatabaseVersion-LT" />
+           </Group>
+           <Group>
+              <Setting ItemID="SalesMake" />
+              <Setting ItemID="VIN" />
+              <Setting ItemID="Model" />
+              <Setting ItemID="ModelYear" />
+              <Setting ItemID="Engine" />
+              <Setting ItemID="Transmission" />
+           </Group> 
+
+        </Settings>
+
+    </FeedbackHeader>
+
+    <FeedbackBody>
+
+        <FeedbackGroup ID="SDL-CD">
+
+
+
+<Label Locale="bg" Label="Текущо устройство" />
+<Label Locale="zh_CN" Label="当前设备" />
+<Label Locale="zh_TW" Label="現行裝置" />
+<Label Locale="cs" Label="Aktuální zařízení" />
+<Label Locale="da" Label="Aktuel enhed" />
+<Label Locale="de" Label="Angeschlossene Diagnosetester" />
+<Label Locale="el" Label="Τρέχουσα συσκευή" />
+<Label Locale="en" Label="Current Device" />
+<Label Locale="es" Label="Dispositivo actual" />
+<Label Locale="fi" Label="Nykyinen laite" />
+<Label Locale="fr" Label="Périphérique actuel" />
+<Label Locale="hr" Label="Trenutni uređaj" />
+<Label Locale="hu" Label="Jelenlegi eszköz" />
+<Label Locale="it" Label="Dispositivo attuale" />
+<Label Locale="ja" Label="現行のデバイス" />
+<Label Locale="ko" Label="현재 사용 장치" />
+<Label Locale="nl" Label="Huidig apparaat" />
+<Label Locale="no" Label="Gjeldende enhet" />
+<Label Locale="pl" Label="Bieżące urządzenie" />
+<Label Locale="pt_BR" Label="Dispositivo atual" />
+<Label Locale="pt" Label="Dispositivo Actual" />
+<Label Locale="ro" Label="Dispozitiv curent" />
+<Label Locale="ru" Label="Текущее устройство" />
+<Label Locale="sl" Label="Trenutna naprava" />
+<Label Locale="sv" Label="Aktuell enhet" />
+<Label Locale="th" Label="อุปกรณ์ที่ใช้อยู่ ณ ปัจจุบัน" />
+<Label Locale="tr" Label="Mevcut Cihaz" />
+<Label Locale="vi" Label="Current Device" />
+
+
+
+
+
+
+
+            <FeedbackElement ID="SDL-CD-NAME">
+
+
+
+<Label Locale="bg" Label="Име:" />
+<Label Locale="zh_CN" Label="名称：" />
+<Label Locale="zh_TW" Label="名稱：" />
+<Label Locale="cs" Label="Název:" />
+<Label Locale="da" Label="Navn:" />
+<Label Locale="de" Label="Name:" />
+<Label Locale="el" Label="Όνομα:" />
+<Label Locale="en" Label="Name:" />
+<Label Locale="es" Label="Nombre:" />
+<Label Locale="fi" Label="Nimi:" />
+<Label Locale="fr" Label="Nom :" />
+<Label Locale="hr" Label="Naziv:" />
+<Label Locale="hu" Label="Név:" />
+<Label Locale="it" Label="Nome:" />
+<Label Locale="ja" Label="名前:" />
+<Label Locale="ko" Label="이름:" />
+<Label Locale="nl" Label="Naam:" />
+<Label Locale="no" Label="Navn:" />
+<Label Locale="pl" Label="Nazwa:" />
+<Label Locale="pt_BR" Label="Nome:" />
+<Label Locale="pt" Label="Nome:" />
+<Label Locale="ro" Label="Nume:" />
+<Label Locale="ru" Label="Наименование:" />
+<Label Locale="sl" Label="Ime:" />
+<Label Locale="sv" Label="Namn:" />
+<Label Locale="th" Label="ชื่อ:" />
+<Label Locale="tr" Label="Adı:" />
+<Label Locale="vi" Label="Name:" />
+
+
+
+
+
+
+
+                <SelectionObject>
+
+                    <Option ID="SDL-CD-TECH1">
+
+
+
+<Label Locale="bg" Label="Tech 1" />
+<Label Locale="zh_CN" Label="Tech 1" />
+<Label Locale="zh_TW" Label="Tech 1" />
+<Label Locale="cs" Label="TECH 1" />
+<Label Locale="da" Label="TECH 1" />
+<Label Locale="de" Label="Tech 1" />
+<Label Locale="el" Label="Tech 1" />
+<Label Locale="en" Label="Tech 1" />
+<Label Locale="es" Label="TECH 1" />
+<Label Locale="fi" Label="Tech 1" />
+<Label Locale="fr" Label="TECH 1" />
+<Label Locale="hr" Label="Tech 1" />
+<Label Locale="hu" Label="TECH 1" />
+<Label Locale="it" Label="Tech 1" />
+<Label Locale="ja" Label="Tech1" />
+<Label Locale="ko" Label="Tech 1" />
+<Label Locale="nl" Label="TECH 1" />
+<Label Locale="no" Label="Tech 1" />
+<Label Locale="pl" Label="TECH 1" />
+<Label Locale="pt_BR" Label="Tech 1" />
+<Label Locale="pt" Label="TECH 1" />
+<Label Locale="ro" Label="Tech 1" />
+<Label Locale="ru" Label="Tech 1" />
+<Label Locale="sl" Label="Tech 1" />
+<Label Locale="sv" Label="Tech 1" />
+<Label Locale="th" Label="Tech 1" />
+<Label Locale="tr" Label="Tech 1" />
+<Label Locale="vi" Label="Tech 1" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CD-TECH2">
+
+
+
+<Label Locale="bg" Label="Tech 2" />
+<Label Locale="zh_CN" Label="Tech 2" />
+<Label Locale="zh_TW" Label="Tech 2" />
+<Label Locale="cs" Label="TECH 2" />
+<Label Locale="da" Label="TECH 2" />
+<Label Locale="de" Label="Tech 2" />
+<Label Locale="el" Label="Tech 2" />
+<Label Locale="en" Label="Tech 2" />
+<Label Locale="es" Label="TECH 2" />
+<Label Locale="fi" Label="Tech 2" />
+<Label Locale="fr" Label="TECH 2" />
+<Label Locale="hr" Label="Tech 2" />
+<Label Locale="hu" Label="TECH 2" />
+<Label Locale="it" Label="Tech 2" />
+<Label Locale="ja" Label="Tech2" />
+<Label Locale="ko" Label="Tech 2" />
+<Label Locale="nl" Label="TECH 2" />
+<Label Locale="no" Label="Tech 2" />
+<Label Locale="pl" Label="TECH 2" />
+<Label Locale="pt_BR" Label="Tech 2" />
+<Label Locale="pt" Label="TECH 2" />
+<Label Locale="ro" Label="Tech 2" />
+<Label Locale="ru" Label="Tech 2" />
+<Label Locale="sl" Label="Tech 2" />
+<Label Locale="sv" Label="Tech 2" />
+<Label Locale="th" Label="Tech 2" />
+<Label Locale="tr" Label="Tech 2" />
+<Label Locale="vi" Label="Tech 2" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CD-OTHER">
+
+
+
+<Label Locale="bg" Label="Друго ... (вижте Допълнителни коментари)" />
+<Label Locale="zh_CN" Label="其他 …… （参见附加评论）" />
+<Label Locale="zh_TW" Label="其他……（參閱「附加說明」）" />
+<Label Locale="cs" Label="Ostatní ... (viz doplňkové poznámky)" />
+<Label Locale="da" Label="Andet ... (se Yderligere kommentarer)" />
+<Label Locale="de" Label="Andere ... (siehe weitere Kommentare)" />
+<Label Locale="el" Label="Άλλο... (ανατρέξτε στα Πρόσθετα σχόλια)" />
+<Label Locale="en" Label="Other ... (see Additional Comments)" />
+<Label Locale="es" Label="Otros... (Ver Comentarios adicionales)" />
+<Label Locale="fi" Label="Muuta ... (ks. lisäkommentit)" />
+<Label Locale="fr" Label="Autre... (voir Autres commentaires)" />
+<Label Locale="hr" Label="Drugo ... (pogledajte dodatne komentare)" />
+<Label Locale="hu" Label="Más ... (lásd Kiegészítő megjegyzések)" />
+<Label Locale="it" Label="Altro ... (vedere Altri commenti)" />
+<Label Locale="ja" Label="その他 ... (「追加コメント」を参照)" />
+<Label Locale="ko" Label="기타(추가 의견 참조)" />
+<Label Locale="nl" Label="Overige ... (zie aanvullende opmerkingen)" />
+<Label Locale="no" Label="Andre ... (se tilleggskommentarer)" />
+<Label Locale="pl" Label="Inne ... (patrz: Komentarz dodatkowy)" />
+<Label Locale="pt_BR" Label="Outros... (consulte Comentários adicionais)" />
+<Label Locale="pt" Label="Outros ... (veja Comentários Adicionais)" />
+<Label Locale="ro" Label="Altele... (a se vedea Comentarii suplimentare)" />
+<Label Locale="ru" Label="Прочее... (см. Дополнительные примечания)" />
+<Label Locale="sl" Label="Drugo ... (glejte dodatne komentarje)" />
+<Label Locale="sv" Label="Andra ... (se Ytterligare kommentarer)" />
+<Label Locale="th" Label="อื่นๆ ... (ดูหมายเหตุเพิ่มเติม)" />
+<Label Locale="tr" Label="Diğer ... (bkz. Ek Görüşler)" />
+<Label Locale="vi" Label="Other ... (see Additional Comments)" />
+
+
+
+
+
+
+
+                    </Option>
+
+                </SelectionObject>
+
+            </FeedbackElement>
+
+            <FeedbackElement ID="SDL-CD-MEMORY">
+
+
+
+<Label Locale="bg" Label="Размер на паметта:" />
+<Label Locale="zh_CN" Label="内存大小：" />
+<Label Locale="zh_TW" Label="記憶體大小：" />
+<Label Locale="cs" Label="Velikost paměti:" />
+<Label Locale="da" Label="Hukommelse:" />
+<Label Locale="de" Label="Grösse der Speicherkarte:" />
+<Label Locale="el" Label="Μέγεθος μνήμης:" />
+<Label Locale="en" Label="Memory Size:" />
+<Label Locale="es" Label="Tamaño de memoria:" />
+<Label Locale="fi" Label="Muistin koko:" />
+<Label Locale="fr" Label="Taille de la mémoire :" />
+<Label Locale="hr" Label="Veličina memorije:" />
+<Label Locale="hu" Label="Memória mérete:" />
+<Label Locale="it" Label="Dimensioni memoria:" />
+<Label Locale="ja" Label="メモリーサイズ:" />
+<Label Locale="ko" Label="메모리 크기:" />
+<Label Locale="nl" Label="Geheugenomvang:" />
+<Label Locale="no" Label="Minnestørrelse:" />
+<Label Locale="pl" Label="Rozmiar pamięci:" />
+<Label Locale="pt_BR" Label="Tamanho da memória:" />
+<Label Locale="pt" Label="Tamanho da Memória:" />
+<Label Locale="ro" Label="Dimensiune memorie:" />
+<Label Locale="ru" Label="Емкость памяти:" />
+<Label Locale="sl" Label="Velikost pomnilnika:" />
+<Label Locale="sv" Label="Minne:" />
+<Label Locale="th" Label="ขนาดของหน่วยความจำซ+" />
+<Label Locale="tr" Label="Bellek Büyüklüğü:" />
+<Label Locale="vi" Label="Memory Size:" />
+
+
+
+
+
+
+
+                <SelectionObject>
+
+                    <Option ID="SDL-CD-1MB">
+
+
+
+<Label Locale="bg" Label="1 MB (MSC)" />
+<Label Locale="zh_CN" Label="1 MB（MSC）" />
+<Label Locale="zh_TW" Label="1 MB （MSC）" />
+<Label Locale="cs" Label="1 MB (MSC)" />
+<Label Locale="da" Label="1 MB (MSC)" />
+<Label Locale="de" Label="1 MB (MSC)" />
+<Label Locale="el" Label="1 MB (MSC)" />
+<Label Locale="en" Label="1 MB (MSC)" />
+<Label Locale="es" Label="1 MB (MSC)" />
+<Label Locale="fi" Label="1 Mt (MSC)" />
+<Label Locale="fr" Label="1 Mo (MSC)" />
+<Label Locale="hr" Label="1 MB (MSC)" />
+<Label Locale="hu" Label="1 MB (MSC)" />
+<Label Locale="it" Label="1 MB (MSC)" />
+<Label Locale="ja" Label="1 MB (MSC)" />
+<Label Locale="ko" Label="1MB(MSC)" />
+<Label Locale="nl" Label="1 MB (MSC)" />
+<Label Locale="no" Label="1 MB (MSC)" />
+<Label Locale="pl" Label="1 MB (MSC)" />
+<Label Locale="pt_BR" Label="1 MB (MSC)" />
+<Label Locale="pt" Label="1 MB (MSC)" />
+<Label Locale="ro" Label="1 MO (MSC)" />
+<Label Locale="ru" Label="1 Мбайт (MSC)" />
+<Label Locale="sl" Label="1 MB (MSC)" />
+<Label Locale="sv" Label="1 MB (MSC)" />
+<Label Locale="th" Label="1 เมกะไบท์ (MSC)" />
+<Label Locale="tr" Label="1 MB (MSC)" />
+<Label Locale="vi" Label="1 MB (MSC)" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CD-10MB">
+
+
+
+<Label Locale="bg" Label="10 MB (PCMCIA)" />
+<Label Locale="zh_CN" Label="10 MB （PCMCIA）" />
+<Label Locale="zh_TW" Label="10 MB （PCMCIA）" />
+<Label Locale="cs" Label="10 MB (PCMCIA)" />
+<Label Locale="da" Label="10 MB (PMCIA)" />
+<Label Locale="de" Label="10 MB (PCMCIA)" />
+<Label Locale="el" Label="10 MB (PCMCIA)" />
+<Label Locale="en" Label="10 MB (PCMCIA)" />
+<Label Locale="es" Label="10 MB (PCMCIA)" />
+<Label Locale="fi" Label="10 Mt (PCMCIA)" />
+<Label Locale="fr" Label="10 Mo (PCMCIA)" />
+<Label Locale="hr" Label="10 MB (PCMCIA)" />
+<Label Locale="hu" Label="10 MB (PCMCIA)" />
+<Label Locale="it" Label="10 MB (PCMCIA)" />
+<Label Locale="ja" Label="10 MB (PCMCIA)" />
+<Label Locale="ko" Label="10MB(PCMCIA)" />
+<Label Locale="nl" Label="10 MB (PCMCIA)" />
+<Label Locale="no" Label="10 MB (PCMCIA)" />
+<Label Locale="pl" Label="10 MB (PCMCIA)" />
+<Label Locale="pt_BR" Label="10 MB (PCMCIA)" />
+<Label Locale="pt" Label="10 MB (PCMCIA)" />
+<Label Locale="ro" Label="10 MO (PCMCIA)" />
+<Label Locale="ru" Label="10 Мбайт (PCMCIA)" />
+<Label Locale="sl" Label="10 MB (PCMCIA)" />
+<Label Locale="sv" Label="10 MB (PCMCIA)" />
+<Label Locale="th" Label="10 เมกะไบท์ (PCMCIA)" />
+<Label Locale="tr" Label="10 MB (PCMCIA)" />
+<Label Locale="vi" Label="10 MB (PCMCIA)" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CD-32MB">
+
+
+
+<Label Locale="bg" Label="32 MB (PCMCIA)" />
+<Label Locale="zh_CN" Label="32 MB （PCMCIA）" />
+<Label Locale="zh_TW" Label="32 MB （PCMCIA）" />
+<Label Locale="cs" Label="32 MB (PCMCIA)" />
+<Label Locale="da" Label="32 MB (PMCIA)" />
+<Label Locale="de" Label="32 MB (PCMCIA)" />
+<Label Locale="el" Label="32 MB (PCMCIA)" />
+<Label Locale="en" Label="32 MB (PCMCIA)" />
+<Label Locale="es" Label="32 MB (PCMCIA)" />
+<Label Locale="fi" Label="32 Mt (PCMCIA)" />
+<Label Locale="fr" Label="32 Mo (PCMCIA)" />
+<Label Locale="hr" Label="32 MB (PCMCIA)" />
+<Label Locale="hu" Label="32 MB (PCMCIA)" />
+<Label Locale="it" Label="32 MB (PCMCIA)" />
+<Label Locale="ja" Label="32 MB (PCMCIA)" />
+<Label Locale="ko" Label="32MB(PCMCIA)" />
+<Label Locale="nl" Label="32 MB (PCMCIA)" />
+<Label Locale="no" Label="32 MB (PCMCIA)" />
+<Label Locale="pl" Label="32 MB (PCMCIA)" />
+<Label Locale="pt_BR" Label="32 MB (PCMCIA)" />
+<Label Locale="pt" Label="32 MB (PCMCIA)" />
+<Label Locale="ro" Label="32 MO (PCMCIA)" />
+<Label Locale="ru" Label="32 Мбайт (PCMCIA)" />
+<Label Locale="sl" Label="32 MB (PCMCIA)" />
+<Label Locale="sv" Label="32 MB (PCMCIA)" />
+<Label Locale="th" Label="32 เมกะไบท์ (PCMCIA)" />
+<Label Locale="tr" Label="32 MB (PCMCIA)" />
+<Label Locale="vi" Label="32 MB (PCMCIA)" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CD-XXMB">
+
+
+
+<Label Locale="bg" Label="Друго ... (вижте Допълнителни коментари)" />
+<Label Locale="zh_CN" Label="其他 …… （参见附加评论）" />
+<Label Locale="zh_TW" Label="其他……（參閱「附加說明」）" />
+<Label Locale="cs" Label="Ostatní ... (viz doplňkové poznámky)" />
+<Label Locale="da" Label="Andet ... (se Yderligere kommentarer)" />
+<Label Locale="de" Label="Andere ... (siehe weitere Kommentare)" />
+<Label Locale="el" Label="Άλλο... (ανατρέξτε στα Πρόσθετα σχόλια)" />
+<Label Locale="en" Label="Other ... (see Additional Comments)" />
+<Label Locale="es" Label="Otros... (Ver Comentarios adicionales)" />
+<Label Locale="fi" Label="Muuta ... (ks. lisäkommentit)" />
+<Label Locale="fr" Label="Autre... (voir Autres commentaires)" />
+<Label Locale="hr" Label="Drugo ... (pogledajte dodatne komentare)" />
+<Label Locale="hu" Label="Más ... (lásd Kiegészítő megjegyzések)" />
+<Label Locale="it" Label="Altro ... (vedere Altri commenti)" />
+<Label Locale="ja" Label="その他 ... (「追加コメント」を参照)" />
+<Label Locale="ko" Label="기타(추가 의견 참조)" />
+<Label Locale="nl" Label="Overige ... (zie aanvullende opmerkingen)" />
+<Label Locale="no" Label="Andre ... (se tilleggskommentarer)" />
+<Label Locale="pl" Label="Inne ... (patrz: Komentarz dodatkowy)" />
+<Label Locale="pt_BR" Label="Outros... (consulte Comentários adicionais)" />
+<Label Locale="pt" Label="Outros ... (veja Comentários Adicionais)" />
+<Label Locale="ro" Label="Altele... (a se vedea Comentarii suplimentare)" />
+<Label Locale="ru" Label="Прочее... (см. Дополнительные примечания)" />
+<Label Locale="sl" Label="Drugo ... (glejte dodatne komentarje)" />
+<Label Locale="sv" Label="Andra ... (se Ytterligare kommentarer)" />
+<Label Locale="th" Label="อื่นๆ ... (ดูหมายเหตุเพิ่มเติม)" />
+<Label Locale="tr" Label="Diğer ... (bkz. Ek Görüşler)" />
+<Label Locale="vi" Label="Other ... (see Additional Comments)" />
+
+
+
+
+
+
+
+                    </Option>
+
+                </SelectionObject>
+
+            </FeedbackElement>
+
+        </FeedbackGroup>
+
+        <FeedbackGroup ID="SDL-CS">
+
+
+
+<Label Locale="bg" Label="Настоящ софтуер на устройството" />
+<Label Locale="zh_CN" Label="当前设备上的软件" />
+<Label Locale="zh_TW" Label="裝置上的現行軟體" />
+<Label Locale="cs" Label="Aktuální software na zařízení" />
+<Label Locale="da" Label="Aktuel software på enheden" />
+<Label Locale="de" Label="Aktuelle Version auf dem Tester" />
+<Label Locale="el" Label="Τρέχον λογισμικό στη συσκευή" />
+<Label Locale="en" Label="Current Software on the Device" />
+<Label Locale="es" Label="Software actual instalado en el dispositivo" />
+<Label Locale="fi" Label="Laitteen nykyinen ohjelmisto" />
+<Label Locale="fr" Label="Logiciels présents sur le périphérique" />
+<Label Locale="hr" Label="Tekući softver na uređaju" />
+<Label Locale="hu" Label="Jelenlegi szoftver az eszközön" />
+<Label Locale="it" Label="Software attuale sul dispositivo" />
+<Label Locale="ja" Label="デバイスの現行ソフトウェア" />
+<Label Locale="ko" Label="현재 장치에 사용 중인 소프트웨어" />
+<Label Locale="nl" Label="Huidige software op het apparaat" />
+<Label Locale="no" Label="Gjeldende programvare på enheten" />
+<Label Locale="pl" Label="Bieżące oprogramowanie na urządzeniu" />
+<Label Locale="pt_BR" Label="Software atual no dispositivo" />
+<Label Locale="pt" Label="Software Actual no Dispositivo" />
+<Label Locale="ro" Label="Software curent pe dispozitiv" />
+<Label Locale="ru" Label="Текущее программное обеспечение устройства" />
+<Label Locale="sl" Label="Trenutna programska oprema naprave" />
+<Label Locale="sv" Label="Aktuellt program på enheten" />
+<Label Locale="th" Label="ซอฟต์แวร์ของอุปกรณ์ที่ใช้อยู่ ณ ปัจจุบัน" />
+<Label Locale="tr" Label="Cihazdaki Mevcut Yazılım" />
+<Label Locale="vi" Label="Current Software on the Device" />
+
+
+
+
+
+
+
+            <FeedbackElement ID="SDL-CS-ORG">
+
+
+
+<Label Locale="bg" Label="Организация на продажбата:" />
+<Label Locale="zh_CN" Label="销售组织：" />
+<Label Locale="zh_TW" Label="銷售組織：" />
+<Label Locale="cs" Label="Prodejní organizace:" />
+<Label Locale="da" Label="Salgsorganisation:" />
+<Label Locale="de" Label="Vertriebsorganisation:" />
+<Label Locale="el" Label="Οργανισμός πωλήσεων:" />
+<Label Locale="en" Label="Sales Organization:" />
+<Label Locale="es" Label="Organización de ventas:" />
+<Label Locale="fi" Label="Myyntiorganisaatio:" />
+<Label Locale="fr" Label="Organisation commerciale :" />
+<Label Locale="hr" Label="Prodajna organizacija:" />
+<Label Locale="hu" Label="Disztribútor::" />
+<Label Locale="it" Label="Organizzazione di vendita:" />
+<Label Locale="ja" Label="販売会社:" />
+<Label Locale="ko" Label="판매업체:" />
+<Label Locale="nl" Label="Verkooporganisatie:" />
+<Label Locale="no" Label="Salgsorganisasjon:" />
+<Label Locale="pl" Label="Jednostka prowadząca sprzedaż:" />
+<Label Locale="pt_BR" Label="Organização de vendas:" />
+<Label Locale="pt" Label="Organização de Vendas:" />
+<Label Locale="ro" Label="Agenţie de vânzări:" />
+<Label Locale="ru" Label="Торговая организация:" />
+<Label Locale="sl" Label="Prodajno podjetje:" />
+<Label Locale="sv" Label="Försäljningsorganisation:" />
+<Label Locale="th" Label="บริษัทตัวแทนจำหน่าย:" />
+<Label Locale="tr" Label="Satış Organizasyonu:" />
+<Label Locale="vi" Label="Sales Organization:" />
+
+
+
+
+
+
+
+                <SelectionObject>
+
+                    <Option ID="SDL-CS-CHEVROLET">
+
+
+
+<Label Locale="bg" Label="Chevrolet YGM" />
+<Label Locale="zh_CN" Label="雪佛兰 YGM" />
+<Label Locale="zh_TW" Label="雪佛蘭YGM" />
+<Label Locale="cs" Label="Chevrolet YGM" />
+<Label Locale="da" Label="Chevrolet YGM" />
+<Label Locale="de" Label="Chevrolet YGM" />
+<Label Locale="el" Label="Chevrolet YGM" />
+<Label Locale="en" Label="Chevrolet YGM" />
+<Label Locale="es" Label="Chevrolet YGM" />
+<Label Locale="fi" Label="Chevrolet YGM" />
+<Label Locale="fr" Label="Chevrolet YGM" />
+<Label Locale="hr" Label="Chevrolet YGM" />
+<Label Locale="hu" Label="Chevrolet YGM" />
+<Label Locale="it" Label="Chevrolet YGM" />
+<Label Locale="ja" Label="シボレーYGM" />
+<Label Locale="ko" Label="Chevrolet YGM" />
+<Label Locale="nl" Label="Chevrolet YGM" />
+<Label Locale="no" Label="Chevrolet YGM" />
+<Label Locale="pl" Label="Chevrolet YGM" />
+<Label Locale="pt_BR" Label="Chevrolet YGM" />
+<Label Locale="pt" Label="Chevrolet YGM" />
+<Label Locale="ro" Label="Chevrolet YGM" />
+<Label Locale="ru" Label="Chevrolet YGM" />
+<Label Locale="sl" Label="Chevrolet YGM" />
+<Label Locale="sv" Label="Chevrolet YGM" />
+<Label Locale="th" Label="Chevrolet YGM" />
+<Label Locale="tr" Label="Chevrolet YGM" />
+<Label Locale="vi" Label="Chevrolet YGM" />
+
+
+
+
+
+
+
+		    </Option>
+
+		    <Option ID="SDL-CS-CHINA">
+
+
+
+<Label Locale="bg" Label="Китай" />
+<Label Locale="zh_CN" Label="中国" />
+<Label Locale="zh_TW" Label="中國" />
+<Label Locale="cs" Label="Čína" />
+<Label Locale="da" Label="Kina" />
+<Label Locale="de" Label="China" />
+<Label Locale="el" Label="Κίνα" />
+<Label Locale="en" Label="China" />
+<Label Locale="es" Label="China" />
+<Label Locale="fi" Label="Kiina" />
+<Label Locale="fr" Label="Chine" />
+<Label Locale="hr" Label="Kina" />
+<Label Locale="hu" Label="Kína" />
+<Label Locale="it" Label="Cina" />
+<Label Locale="ja" Label="中国" />
+<Label Locale="ko" Label="중국" />
+<Label Locale="nl" Label="China" />
+<Label Locale="no" Label="Kina" />
+<Label Locale="pl" Label="Chiny" />
+<Label Locale="pt_BR" Label="China" />
+<Label Locale="pt" Label="China" />
+<Label Locale="ro" Label="China" />
+<Label Locale="ru" Label="Китай" />
+<Label Locale="sl" Label="Kitajska" />
+<Label Locale="sv" Label="Kina" />
+<Label Locale="th" Label="China" />
+<Label Locale="tr" Label="Çin" />
+<Label Locale="vi" Label="China" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CS-CadillacGME">
+
+
+
+<Label Locale="bg" Label="Cadillac (GME)" />
+<Label Locale="zh_CN" Label="Cadillac (GME)" />
+<Label Locale="zh_TW" Label="Cadillac (GME)" />
+<Label Locale="cs" Label="Cadillac (GME)" />
+<Label Locale="da" Label="Cadillac (GME)" />
+<Label Locale="de" Label="Cadillac (GME)" />
+<Label Locale="el" Label="Cadillac (GME)" />
+<Label Locale="en" Label="Cadillac (GME)" />
+<Label Locale="es" Label="Cadillac (GME)" />
+<Label Locale="fi" Label="Cadillac (GME)" />
+<Label Locale="fr" Label="Cadillac (GME)" />
+<Label Locale="hr" Label="Cadillac (GME)" />
+<Label Locale="hu" Label="Cadillac (GME)" />
+<Label Locale="it" Label="Cadillac (GME)" />
+<Label Locale="ja" Label="Cadillac (GME)" />
+<Label Locale="ko" Label="Cadillac (GME)" />
+<Label Locale="nl" Label="Cadillac (GME)" />
+<Label Locale="no" Label="Cadillac (GME)" />
+<Label Locale="pl" Label="Cadillac (GME)" />
+<Label Locale="pt_BR" Label="Cadillac (GME)" />
+<Label Locale="pt" Label="Cadillac (GME)" />
+<Label Locale="ro" Label="Cadillac (GME)" />
+<Label Locale="ru" Label="Cadillac (GME)" />
+<Label Locale="sl" Label="Cadillac (GME)" />
+<Label Locale="sv" Label="Cadillac (GME)" />
+<Label Locale="th" Label="Cadillac (GME)" />
+<Label Locale="tr" Label="Cadillac (GME)" />
+<Label Locale="vi" Label="Cadillac (GME)" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CS-HOLDEN">
+
+
+
+<Label Locale="bg" Label="Holden Export" />
+<Label Locale="zh_CN" Label="控股出口" />
+<Label Locale="zh_TW" Label="Holden出口" />
+<Label Locale="cs" Label="Holden Export" />
+<Label Locale="da" Label="Holden Export" />
+<Label Locale="de" Label="Holden Export" />
+<Label Locale="el" Label="Holden Export" />
+<Label Locale="en" Label="Holden Export" />
+<Label Locale="es" Label="Holden Export" />
+<Label Locale="fi" Label="Holden Export" />
+<Label Locale="fr" Label="Holden Export" />
+<Label Locale="hr" Label="Holden Export" />
+<Label Locale="hu" Label="Holden Export" />
+<Label Locale="it" Label="Holden Export" />
+<Label Locale="ja" Label="ホールデン輸出" />
+<Label Locale="ko" Label="Holden Export" />
+<Label Locale="nl" Label="Holden Export" />
+<Label Locale="no" Label="Holden Export" />
+<Label Locale="pl" Label="Holden Export" />
+<Label Locale="pt_BR" Label="Holden Export" />
+<Label Locale="pt" Label="Holden Export" />
+<Label Locale="ro" Label="Holden Export" />
+<Label Locale="ru" Label="Holden Export" />
+<Label Locale="sl" Label="Holden Export" />
+<Label Locale="sv" Label="Holden Export" />
+<Label Locale="th" Label="Holden Export" />
+<Label Locale="tr" Label="Holden Export" />
+<Label Locale="vi" Label="Holden Export" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CS-NAO">
+
+
+
+<Label Locale="bg" Label="North American Operations" />
+<Label Locale="zh_CN" Label="北美业务" />
+<Label Locale="zh_TW" Label="北美營運" />
+<Label Locale="cs" Label="Severoamerické pobočky" />
+<Label Locale="da" Label="North American Operations" />
+<Label Locale="de" Label="Nord-Amerikanische Organisation" />
+<Label Locale="el" Label="North American Operations" />
+<Label Locale="en" Label="North American Operations" />
+<Label Locale="es" Label="Operaciones de Norteamérica" />
+<Label Locale="fi" Label="North American Operations" />
+<Label Locale="fr" Label="Opérations Amérique du Nord" />
+<Label Locale="hr" Label="North American Operations" />
+<Label Locale="hu" Label="North American Operations" />
+<Label Locale="it" Label="North American Operations" />
+<Label Locale="ja" Label="北米市場" />
+<Label Locale="ko" Label="북미 영업 사업부" />
+<Label Locale="nl" Label="North American Operations" />
+<Label Locale="no" Label="Aktiviteter i Nord-Amerika" />
+<Label Locale="pl" Label="North American Operations" />
+<Label Locale="pt_BR" Label="Operações na América do Norte" />
+<Label Locale="pt" Label="Operações Norte-americanas" />
+<Label Locale="ro" Label="Operaţiuni America de Nord" />
+<Label Locale="ru" Label="North American Operations" />
+<Label Locale="sl" Label="North American Operations" />
+<Label Locale="sv" Label="North American Operations" />
+<Label Locale="th" Label="North American Operations" />
+<Label Locale="tr" Label="North American Operations" />
+<Label Locale="vi" Label="North American Operations" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CS-OPEL">
+
+
+
+<Label Locale="bg" Label="Opel/Vauxhall" />
+<Label Locale="zh_CN" Label="欧宝（Opel）/ Vauxhall" />
+<Label Locale="zh_TW" Label="歐寶Opel/Vauxhall" />
+<Label Locale="cs" Label="Opel/Vauxhall" />
+<Label Locale="da" Label="Opel/Vauxhall" />
+<Label Locale="de" Label="Opel/Vauxhall" />
+<Label Locale="el" Label="Opel/Vauxhall" />
+<Label Locale="en" Label="Opel/Vauxhall" />
+<Label Locale="es" Label="Opel/Vauxhall" />
+<Label Locale="fi" Label="Opel/Vauxhall" />
+<Label Locale="fr" Label="Opel/Vauxhall" />
+<Label Locale="hr" Label="Opel/Vauxhall" />
+<Label Locale="hu" Label="Opel/Vauxhall" />
+<Label Locale="it" Label="Opel/Vauxhall" />
+<Label Locale="ja" Label="Opel/Vauxhall" />
+<Label Locale="ko" Label="Opel/Vauxhall" />
+<Label Locale="nl" Label="Opel/Vauxhall" />
+<Label Locale="no" Label="Opel/Vauxhall" />
+<Label Locale="pl" Label="Opel/Vauxhall" />
+<Label Locale="pt_BR" Label="Opel/Vauxhall" />
+<Label Locale="pt" Label="Opel/Vauxhall" />
+<Label Locale="ro" Label="Opel/Vauxhall" />
+<Label Locale="ru" Label="Opel/Vauxhall" />
+<Label Locale="sl" Label="Opel/Vauxhall" />
+<Label Locale="sv" Label="Opel/Vauxhall" />
+<Label Locale="th" Label="Opel/Vauxhall" />
+<Label Locale="tr" Label="Opel/Vauxhall" />
+<Label Locale="vi" Label="Opel/Vauxhall" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CS-TOYOTA">
+
+
+
+<Label Locale="bg" Label="Toyota Motor Corporation" />
+<Label Locale="zh_CN" Label="丰田汽车公司" />
+<Label Locale="zh_TW" Label="豐田汽車公司" />
+<Label Locale="cs" Label="Toyota Motor Corporation" />
+<Label Locale="da" Label="Toyota Motor Corporation" />
+<Label Locale="de" Label="Toyota Motor Corporation" />
+<Label Locale="el" Label="Toyota Motor Corporation" />
+<Label Locale="en" Label="Toyota Motor Corporation" />
+<Label Locale="es" Label="Toyota Motor Corporation" />
+<Label Locale="fi" Label="Toyota Motor Corporation" />
+<Label Locale="fr" Label="Toyota Motor Corporation" />
+<Label Locale="hr" Label="Toyota Motor Corporation" />
+<Label Locale="hu" Label="Toyota Motor Corporation" />
+<Label Locale="it" Label="Toyota Motor Corporation" />
+<Label Locale="ja" Label="トヨタ自動車" />
+<Label Locale="ko" Label="Toyota Motor Corporation" />
+<Label Locale="nl" Label="Toyota Motor Corporation" />
+<Label Locale="no" Label="Toyota Motor Corporation" />
+<Label Locale="pl" Label="Toyota Motor Corporation" />
+<Label Locale="pt_BR" Label="Toyota Motor Corporation" />
+<Label Locale="pt" Label="Toyota Motor Corporation" />
+<Label Locale="ro" Label="Toyota Motor Corporation" />
+<Label Locale="ru" Label="Toyota Motor Corporation" />
+<Label Locale="sl" Label="Korporacija Toyota Motor" />
+<Label Locale="sv" Label="Toyota Motor Corporation" />
+<Label Locale="th" Label="Toyota Motor Corporation" />
+<Label Locale="tr" Label="Toyota Motor Corporation" />
+<Label Locale="vi" Label="Toyota Motor Corporation" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CS-OTHER">
+
+
+
+<Label Locale="bg" Label="Друго ... (вижте Допълнителни коментари)" />
+<Label Locale="zh_CN" Label="其他 …… （参见附加评论）" />
+<Label Locale="zh_TW" Label="其他……（參閱「附加說明」）" />
+<Label Locale="cs" Label="Ostatní ... (viz doplňkové poznámky)" />
+<Label Locale="da" Label="Andet ... (se Yderligere kommentarer)" />
+<Label Locale="de" Label="Andere ... (siehe weitere Kommentare)" />
+<Label Locale="el" Label="Άλλο... (ανατρέξτε στα Πρόσθετα σχόλια)" />
+<Label Locale="en" Label="Other ... (see Additional Comments)" />
+<Label Locale="es" Label="Otros... (Ver Comentarios adicionales)" />
+<Label Locale="fi" Label="Muuta ... (ks. lisäkommentit)" />
+<Label Locale="fr" Label="Autre... (voir Autres commentaires)" />
+<Label Locale="hr" Label="Drugo ... (pogledajte dodatne komentare)" />
+<Label Locale="hu" Label="Más ... (lásd Kiegészítő megjegyzések)" />
+<Label Locale="it" Label="Altro ... (vedere Altri commenti)" />
+<Label Locale="ja" Label="その他 ... (「追加コメント」を参照)" />
+<Label Locale="ko" Label="기타(추가 의견 참조)" />
+<Label Locale="nl" Label="Overige ... (zie aanvullende opmerkingen)" />
+<Label Locale="no" Label="Andre ... (se tilleggskommentarer)" />
+<Label Locale="pl" Label="Inne ... (patrz: Komentarz dodatkowy)" />
+<Label Locale="pt_BR" Label="Outros... (consulte Comentários adicionais)" />
+<Label Locale="pt" Label="Outros ... (veja Comentários Adicionais)" />
+<Label Locale="ro" Label="Altele... (a se vedea Comentarii suplimentare)" />
+<Label Locale="ru" Label="Прочее... (см. Дополнительные примечания)" />
+<Label Locale="sl" Label="Drugo ... (glejte dodatne komentarje)" />
+<Label Locale="sv" Label="Andra ... (se Ytterligare kommentarer)" />
+<Label Locale="th" Label="อื่นๆ ... (ดูหมายเหตุเพิ่มเติม)" />
+<Label Locale="tr" Label="Diğer ... (bkz. Ek Görüşler)" />
+<Label Locale="vi" Label="Other ... (see Additional Comments)" />
+
+
+
+
+
+
+
+                    </Option>
+
+                </SelectionObject>
+
+            </FeedbackElement>
+
+            <FeedbackElement ID="SDL-CS-VERSION">
+
+
+
+<Label Locale="bg" Label="Версия:" />
+<Label Locale="zh_CN" Label="版本：" />
+<Label Locale="zh_TW" Label="版本：" />
+<Label Locale="cs" Label="Verze:" />
+<Label Locale="da" Label="Version:" />
+<Label Locale="de" Label="Version:" />
+<Label Locale="el" Label="Έκδοση:" />
+<Label Locale="en" Label="Version:" />
+<Label Locale="es" Label="Versión:" />
+<Label Locale="fi" Label="Versio:" />
+<Label Locale="fr" Label="Version :" />
+<Label Locale="hr" Label="Inačica:" />
+<Label Locale="hu" Label="Változat:" />
+<Label Locale="it" Label="Versione:" />
+<Label Locale="ja" Label="バージョン:" />
+<Label Locale="ko" Label="버전:" />
+<Label Locale="nl" Label="Versie:" />
+<Label Locale="no" Label="Versjon:" />
+<Label Locale="pl" Label="Wersja:" />
+<Label Locale="pt_BR" Label="Versão" />
+<Label Locale="pt" Label="Versão:" />
+<Label Locale="ro" Label="Versiune:" />
+<Label Locale="ru" Label="Версия:" />
+<Label Locale="sl" Label="Različica:" />
+<Label Locale="sv" Label="Version:" />
+<Label Locale="th" Label="รุ่น:" />
+<Label Locale="tr" Label="Sürüm:" />
+<Label Locale="vi" Label="Version:" />
+
+
+
+
+
+
+
+                <TextObject Columns="60"/>
+
+            </FeedbackElement>
+
+            <FeedbackElement ID="SDL-CS-LANGUAGE">
+
+
+
+<Label Locale="bg" Label="Език:" />
+<Label Locale="zh_CN" Label="语言：" />
+<Label Locale="zh_TW" Label="語言：" />
+<Label Locale="cs" Label="Jazyk:" />
+<Label Locale="da" Label="Sprog:" />
+<Label Locale="de" Label="Sprache:" />
+<Label Locale="el" Label="Γλώσσα:" />
+<Label Locale="en" Label="Language:" />
+<Label Locale="es" Label="Idioma:" />
+<Label Locale="fi" Label="Kieli:" />
+<Label Locale="fr" Label="Langue :" />
+<Label Locale="hr" Label="Jezik:" />
+<Label Locale="hu" Label="Nyelv:" />
+<Label Locale="it" Label="Lingua:" />
+<Label Locale="ja" Label="言語:" />
+<Label Locale="ko" Label="언어:" />
+<Label Locale="nl" Label="Taal:" />
+<Label Locale="no" Label="Språk:" />
+<Label Locale="pl" Label="Język:" />
+<Label Locale="pt_BR" Label="Idioma:" />
+<Label Locale="pt" Label="Idioma:" />
+<Label Locale="ro" Label="Limbă:" />
+<Label Locale="ru" Label="Язык:" />
+<Label Locale="sl" Label="Jezik:" />
+<Label Locale="sv" Label="Språk:" />
+<Label Locale="th" Label="ภาษา:" />
+<Label Locale="tr" Label="Dil:" />
+<Label Locale="vi" Label="Language:" />
+
+
+
+
+
+
+
+                <SelectionObject>
+
+                    <Option ID="SDL-CS-nl_NL">
+
+
+
+<Label Locale="bg" Label="Холандски" />
+<Label Locale="zh_CN" Label="荷兰文" />
+<Label Locale="zh_TW" Label="荷蘭文" />
+<Label Locale="cs" Label="Holandština" />
+<Label Locale="da" Label="Hollandsk" />
+<Label Locale="de" Label="Niederländisch" />
+<Label Locale="el" Label="Ολλανδικά" />
+<Label Locale="en" Label="Dutch" />
+<Label Locale="es" Label="Holandés" />
+<Label Locale="fi" Label="Hollanti" />
+<Label Locale="fr" Label="Néerlandais" />
+<Label Locale="hr" Label="Nizozemski" />
+<Label Locale="hu" Label="Holland" />
+<Label Locale="it" Label="Olandese" />
+<Label Locale="ja" Label="オランダ語" />
+<Label Locale="ko" Label="네덜란드어" />
+<Label Locale="nl" Label="Nederlands" />
+<Label Locale="no" Label="Nederlandsk" />
+<Label Locale="pl" Label="holenderski" />
+<Label Locale="pt_BR" Label="Holandês" />
+<Label Locale="pt" Label="Neerlandês" />
+<Label Locale="ro" Label="Olandeză" />
+<Label Locale="ru" Label="Голландский" />
+<Label Locale="sl" Label="nizozemščina" />
+<Label Locale="sv" Label="Holländska" />
+<Label Locale="th" Label="ภาษาดัตช์" />
+<Label Locale="tr" Label="Hollandaca " />
+<Label Locale="vi" Label="Dutch" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CS-en_GB">
+
+
+
+<Label Locale="bg" Label="Английски" />
+<Label Locale="zh_CN" Label="英文" />
+<Label Locale="zh_TW" Label="英文" />
+<Label Locale="cs" Label="Angličtina" />
+<Label Locale="da" Label="Engelsk" />
+<Label Locale="de" Label="Englisch" />
+<Label Locale="el" Label="Αγγλικά" />
+<Label Locale="en" Label="English" />
+<Label Locale="es" Label="Inglés" />
+<Label Locale="fi" Label="Englanti" />
+<Label Locale="fr" Label="Anglais " />
+<Label Locale="hr" Label="Engleski" />
+<Label Locale="hu" Label="Angol" />
+<Label Locale="it" Label="Inglese" />
+<Label Locale="ja" Label="英語" />
+<Label Locale="ko" Label="영어" />
+<Label Locale="nl" Label="Engels" />
+<Label Locale="no" Label="Engelsk" />
+<Label Locale="pl" Label="angielski" />
+<Label Locale="pt_BR" Label="Inglês" />
+<Label Locale="pt" Label="Inglês" />
+<Label Locale="ro" Label="Engleză" />
+<Label Locale="ru" Label="Английский" />
+<Label Locale="sl" Label="angleščina" />
+<Label Locale="sv" Label="Engelska" />
+<Label Locale="th" Label="ภาษาอังกฤษ" />
+<Label Locale="tr" Label="İngilizce " />
+<Label Locale="vi" Label="English" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CS-fr_FR">
+
+
+
+<Label Locale="bg" Label="Френски" />
+<Label Locale="zh_CN" Label="法文" />
+<Label Locale="zh_TW" Label="法文" />
+<Label Locale="cs" Label="Francouzština" />
+<Label Locale="da" Label="Fransk" />
+<Label Locale="de" Label="Französisch" />
+<Label Locale="el" Label="Γαλλικά" />
+<Label Locale="en" Label="French" />
+<Label Locale="es" Label="Francés" />
+<Label Locale="fi" Label="Ranska" />
+<Label Locale="fr" Label="Français" />
+<Label Locale="hr" Label="Francuski" />
+<Label Locale="hu" Label="Francia" />
+<Label Locale="it" Label="Francese" />
+<Label Locale="ja" Label="フランス語" />
+<Label Locale="ko" Label="프랑스어" />
+<Label Locale="nl" Label="Frans" />
+<Label Locale="no" Label="Fransk" />
+<Label Locale="pl" Label="francuski" />
+<Label Locale="pt_BR" Label="Francês" />
+<Label Locale="pt" Label="Francês" />
+<Label Locale="ro" Label="Franceză" />
+<Label Locale="ru" Label="Французский" />
+<Label Locale="sl" Label="francoščina" />
+<Label Locale="sv" Label="Franska" />
+<Label Locale="th" Label="ภาษาฝรั่งเศส" />
+<Label Locale="tr" Label="Fransızca " />
+<Label Locale="vi" Label="French" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CS-fr_CA">
+
+
+
+<Label Locale="bg" Label="Канадски френски" />
+<Label Locale="zh_CN" Label="加拿大法语" />
+<Label Locale="zh_TW" Label="加拿大法語" />
+<Label Locale="cs" Label="Kanadská francouzština" />
+<Label Locale="da" Label="Canadisk fransk" />
+<Label Locale="de" Label="Französisch (Kanada)" />
+<Label Locale="el" Label="Γαλλο-καναδική" />
+<Label Locale="en" Label="French Canadian" />
+<Label Locale="es" Label="Francés de Canadá" />
+<Label Locale="fi" Label="Kanadan ranska" />
+<Label Locale="fr" Label="Canadien français" />
+<Label Locale="hr" Label="Kanadski francuski" />
+<Label Locale="hu" Label="Francia kanadai" />
+<Label Locale="it" Label="Franco-canadese" />
+<Label Locale="ja" Label="カナダフランス語" />
+<Label Locale="ko" Label="프랑스어 캐나다어" />
+<Label Locale="nl" Label="Frans-Canadees" />
+<Label Locale="no" Label="Fransk-kanadisk" />
+<Label Locale="pl" Label="francuski kanadyjski" />
+<Label Locale="pt_BR" Label="Francês (Canadá)" />
+<Label Locale="pt" Label="Francês do Canadá" />
+<Label Locale="ro" Label="Franceza canadiană" />
+<Label Locale="ru" Label="Канадский французский" />
+<Label Locale="sl" Label="Kanadska francoščina" />
+<Label Locale="sv" Label="Kanadensisk franska" />
+<Label Locale="th" Label="French Canadian" />
+<Label Locale="tr" Label="Fransız Kanadası" />
+<Label Locale="vi" Label="French Canadian" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CS-de_DE">
+
+
+
+<Label Locale="bg" Label="Немски" />
+<Label Locale="zh_CN" Label="德文" />
+<Label Locale="zh_TW" Label="德文" />
+<Label Locale="cs" Label="Němčina" />
+<Label Locale="da" Label="Tysk" />
+<Label Locale="de" Label="Deutsch" />
+<Label Locale="el" Label="Γερμανικά" />
+<Label Locale="en" Label="German" />
+<Label Locale="es" Label="Alemán" />
+<Label Locale="fi" Label="Saksa" />
+<Label Locale="fr" Label="Allemand " />
+<Label Locale="hr" Label="Njemački" />
+<Label Locale="hu" Label="Német" />
+<Label Locale="it" Label="Tedesco" />
+<Label Locale="ja" Label="ドイツ語" />
+<Label Locale="ko" Label="독일어" />
+<Label Locale="nl" Label="Duits" />
+<Label Locale="no" Label="Tysk" />
+<Label Locale="pl" Label="niemiecki" />
+<Label Locale="pt_BR" Label="Alemão" />
+<Label Locale="pt" Label="Alemão" />
+<Label Locale="ro" Label="Germană" />
+<Label Locale="ru" Label="Немецкий" />
+<Label Locale="sl" Label="nemščina" />
+<Label Locale="sv" Label="Tyska" />
+<Label Locale="th" Label="ภาษาเยอรมัน" />
+<Label Locale="tr" Label="Almanca" />
+<Label Locale="vi" Label="German" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CS-it_IT">
+
+
+
+<Label Locale="bg" Label="Италиански" />
+<Label Locale="zh_CN" Label="意大利文" />
+<Label Locale="zh_TW" Label="義大利文" />
+<Label Locale="cs" Label="Italština" />
+<Label Locale="da" Label="Italiensk" />
+<Label Locale="de" Label="Italienisch" />
+<Label Locale="el" Label="Ιταλικά" />
+<Label Locale="en" Label="Italian" />
+<Label Locale="es" Label="Italiano" />
+<Label Locale="fi" Label="Italia" />
+<Label Locale="fr" Label="Italien" />
+<Label Locale="hr" Label="Talijanski" />
+<Label Locale="hu" Label="Olasz" />
+<Label Locale="it" Label="Italiano" />
+<Label Locale="ja" Label="イタリア語" />
+<Label Locale="ko" Label="이태리어" />
+<Label Locale="nl" Label="Italiaans" />
+<Label Locale="no" Label="Italiensk" />
+<Label Locale="pl" Label="włoski" />
+<Label Locale="pt_BR" Label="Italiano" />
+<Label Locale="pt" Label="Italiano" />
+<Label Locale="ro" Label="Italiană" />
+<Label Locale="ru" Label="Итальянский" />
+<Label Locale="sl" Label="italijanščina" />
+<Label Locale="sv" Label="Italienska" />
+<Label Locale="th" Label="ภาษาอิตาลี" />
+<Label Locale="tr" Label="İtalyanca " />
+<Label Locale="vi" Label="Italian" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CS-ja_JP">
+
+
+
+<Label Locale="bg" Label="Японски" />
+<Label Locale="zh_CN" Label="日文" />
+<Label Locale="zh_TW" Label="日文" />
+<Label Locale="cs" Label="Japonština" />
+<Label Locale="da" Label="Japansk" />
+<Label Locale="de" Label="Japanisch" />
+<Label Locale="el" Label="Ιαπωνικά" />
+<Label Locale="en" Label="Japanese" />
+<Label Locale="es" Label="Japonés" />
+<Label Locale="fi" Label="Japani" />
+<Label Locale="fr" Label="Japonais " />
+<Label Locale="hr" Label="Japanski" />
+<Label Locale="hu" Label="Japán" />
+<Label Locale="it" Label="Giapponese" />
+<Label Locale="ja" Label="日本語" />
+<Label Locale="ko" Label="일본어" />
+<Label Locale="nl" Label="Japans" />
+<Label Locale="no" Label="Japansk" />
+<Label Locale="pl" Label="japoński" />
+<Label Locale="pt_BR" Label="Japonês" />
+<Label Locale="pt" Label="Japonês" />
+<Label Locale="ro" Label="Japoneză" />
+<Label Locale="ru" Label="Японский" />
+<Label Locale="sl" Label="japonščina" />
+<Label Locale="sv" Label="Japanska" />
+<Label Locale="th" Label="ภาษาญี่ปุ่น" />
+<Label Locale="tr" Label="Japonca " />
+<Label Locale="vi" Label="Japanese" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CS-ko_KR">
+
+
+
+<Label Locale="bg" Label="Опростен китайски" />
+<Label Locale="zh_CN" Label="简体中文" />
+<Label Locale="zh_TW" Label="簡體中文" />
+<Label Locale="cs" Label="Zjednodušená čínština" />
+<Label Locale="da" Label="Kinesisk (forenklet)" />
+<Label Locale="de" Label="Chinesisch (Vereinf.)" />
+<Label Locale="el" Label="Απλοποιημένα Κινέζικα" />
+<Label Locale="en" Label="Simplified Chinese" />
+<Label Locale="es" Label="Chino abreviado" />
+<Label Locale="fi" Label="Yksinkertaistettu kiina" />
+<Label Locale="fr" Label="Chinois simplifié " />
+<Label Locale="hr" Label="Pojednostavljeni kineski" />
+<Label Locale="hu" Label="Egyszerú kínai" />
+<Label Locale="it" Label="Cinese semplificato" />
+<Label Locale="ja" Label="簡体中国語" />
+<Label Locale="ko" Label="간체 중국어" />
+<Label Locale="nl" Label="Vereenvoudigd Chinees" />
+<Label Locale="no" Label="Forenklet kinesisk" />
+<Label Locale="pl" Label="chiński uproszczony" />
+<Label Locale="pt_BR" Label="Chinês simplificado" />
+<Label Locale="pt" Label="Chinês simplificado" />
+<Label Locale="ro" Label="Chineză simplificată" />
+<Label Locale="ru" Label="Упрощенный китайский" />
+<Label Locale="sl" Label="poenostavljena kitajščina" />
+<Label Locale="sv" Label="Förenklad kinesiska" />
+<Label Locale="th" Label="ภาษาจีนแบบง่าย" />
+<Label Locale="tr" Label="Basitleştirilmiş Çince " />
+<Label Locale="vi" Label="Simplified Chinese" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CS-es_ES">
+
+
+
+<Label Locale="bg" Label="Испански" />
+<Label Locale="zh_CN" Label="西班牙文" />
+<Label Locale="zh_TW" Label="西班牙文" />
+<Label Locale="cs" Label="Španělština" />
+<Label Locale="da" Label="Spansk" />
+<Label Locale="de" Label="Spanisch" />
+<Label Locale="el" Label="Ισπανικά" />
+<Label Locale="en" Label="Spanish" />
+<Label Locale="es" Label="Español" />
+<Label Locale="fi" Label="Espanja" />
+<Label Locale="fr" Label="Espagnol " />
+<Label Locale="hr" Label="Španjolski" />
+<Label Locale="hu" Label="Spanyol" />
+<Label Locale="it" Label="Spagnolo" />
+<Label Locale="ja" Label="スペイン語" />
+<Label Locale="ko" Label="스페인어" />
+<Label Locale="nl" Label="Spaans" />
+<Label Locale="no" Label="Spansk" />
+<Label Locale="pl" Label="hiszpański" />
+<Label Locale="pt_BR" Label="Espanhol" />
+<Label Locale="pt" Label="Espanhol" />
+<Label Locale="ro" Label="Spaniolă" />
+<Label Locale="ru" Label="Испанский" />
+<Label Locale="sl" Label="španščina" />
+<Label Locale="sv" Label="Spanska" />
+<Label Locale="th" Label="ภาษาสเปน" />
+<Label Locale="tr" Label="İspanyolca " />
+<Label Locale="vi" Label="Spanish" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CS-th_TH">
+
+
+
+<Label Locale="bg" Label="Тайски" />
+<Label Locale="zh_CN" Label="泰文" />
+<Label Locale="zh_TW" Label="泰文" />
+<Label Locale="cs" Label="Thajština" />
+<Label Locale="da" Label="Thai" />
+<Label Locale="de" Label="Thailändisch" />
+<Label Locale="el" Label="Ταϋλανδέζικα" />
+<Label Locale="en" Label="Thai" />
+<Label Locale="es" Label="Tai" />
+<Label Locale="fi" Label="Thai" />
+<Label Locale="fr" Label="Thailandais" />
+<Label Locale="hr" Label="Tajlandski" />
+<Label Locale="hu" Label="Tájföldi" />
+<Label Locale="it" Label="Thailandese" />
+<Label Locale="ja" Label="タイ語" />
+<Label Locale="ko" Label="태국어" />
+<Label Locale="nl" Label="Thais" />
+<Label Locale="no" Label="Thailandsk" />
+<Label Locale="pl" Label="tajski" />
+<Label Locale="pt_BR" Label="Tailandês" />
+<Label Locale="pt" Label="Tailandês" />
+<Label Locale="ro" Label="Thailandeză" />
+<Label Locale="ru" Label="Тайский" />
+<Label Locale="sl" Label="tajščina" />
+<Label Locale="sv" Label="Thailändska" />
+<Label Locale="th" Label="ภาษาไทย" />
+<Label Locale="tr" Label="Tayca" />
+<Label Locale="vi" Label="Thai" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-CS-UNKNOWN">
+
+
+
+<Label Locale="bg" Label="Друго ... (вижте Допълнителни коментари)" />
+<Label Locale="zh_CN" Label="其他 …… （参见附加评论）" />
+<Label Locale="zh_TW" Label="其他……（參閱「附加說明」）" />
+<Label Locale="cs" Label="Ostatní ... (viz doplňkové poznámky)" />
+<Label Locale="da" Label="Andet ... (se Yderligere kommentarer)" />
+<Label Locale="de" Label="Andere ... (siehe weitere Kommentare)" />
+<Label Locale="el" Label="Άλλο... (ανατρέξτε στα Πρόσθετα σχόλια)" />
+<Label Locale="en" Label="Other ... (see Additional Comments)" />
+<Label Locale="es" Label="Otros... (Ver Comentarios adicionales)" />
+<Label Locale="fi" Label="Muuta ... (ks. lisäkommentit)" />
+<Label Locale="fr" Label="Autre... (voir Autres commentaires)" />
+<Label Locale="hr" Label="Drugo ... (pogledajte dodatne komentare)" />
+<Label Locale="hu" Label="Más ... (lásd Kiegészítő megjegyzések)" />
+<Label Locale="it" Label="Altro ... (vedere Altri commenti)" />
+<Label Locale="ja" Label="その他 ... (「追加コメント」を参照)" />
+<Label Locale="ko" Label="기타(추가 의견 참조)" />
+<Label Locale="nl" Label="Overige ... (zie aanvullende opmerkingen)" />
+<Label Locale="no" Label="Andre ... (se tilleggskommentarer)" />
+<Label Locale="pl" Label="Inne ... (patrz: Komentarz dodatkowy)" />
+<Label Locale="pt_BR" Label="Outros... (consulte Comentários adicionais)" />
+<Label Locale="pt" Label="Outros ... (veja Comentários Adicionais)" />
+<Label Locale="ro" Label="Altele... (a se vedea Comentarii suplimentare)" />
+<Label Locale="ru" Label="Прочее... (см. Дополнительные примечания)" />
+<Label Locale="sl" Label="Drugo ... (glejte dodatne komentarje)" />
+<Label Locale="sv" Label="Andra ... (se Ytterligare kommentarer)" />
+<Label Locale="th" Label="อื่นๆ ... (ดูหมายเหตุเพิ่มเติม)" />
+<Label Locale="tr" Label="Diğer ... (bkz. Ek Görüşler)" />
+<Label Locale="vi" Label="Other ... (see Additional Comments)" />
+
+
+
+
+
+
+
+                    </Option>
+
+                </SelectionObject>
+
+            </FeedbackElement>
+
+        </FeedbackGroup>
+
+        <HTMLObject>
+
+            <!--
+
+           <hr>
+
+-->
+
+        </HTMLObject>
+
+        <FeedbackGroup ID="SDL-01x">
+
+
+
+<Label Locale="bg" Label="1. Проблеми с устройството" />
+<Label Locale="zh_CN" Label="1. 设备问题" />
+<Label Locale="zh_TW" Label="1. 裝置問題" />
+<Label Locale="cs" Label="1. Problémy se zařízením" />
+<Label Locale="da" Label="1. Problemer med enheden" />
+<Label Locale="de" Label="1. Geräteprobleme" />
+<Label Locale="el" Label="1. Προβλήματα συσκευής" />
+<Label Locale="en" Label="1. Device Problems" />
+<Label Locale="es" Label="1. Problemas del dispositivo" />
+<Label Locale="fi" Label="1. Laiteongelmat" />
+<Label Locale="fr" Label="1. Problèmes de périphérique" />
+<Label Locale="hr" Label="1. Problemi s uređajem" />
+<Label Locale="hu" Label="1- Eszköz hibák" />
+<Label Locale="it" Label="1. Problemi di dispositivo" />
+<Label Locale="ja" Label="1. デバイスの問題" />
+<Label Locale="ko" Label="1. 장치 문제" />
+<Label Locale="nl" Label="1. Apparaatproblemen" />
+<Label Locale="no" Label="1. Problemer med enheten" />
+<Label Locale="pl" Label="1. Problemy z urządzeniem" />
+<Label Locale="pt_BR" Label="1. Problemas de dispositivo" />
+<Label Locale="pt" Label="1. Problemas do Dispositivo" />
+<Label Locale="ro" Label="1. Probleme dispozitiv" />
+<Label Locale="ru" Label="1. Проблемы с устройством" />
+<Label Locale="sl" Label="1. Težave z napravami" />
+<Label Locale="sv" Label="1. Enhetsproblem" />
+<Label Locale="th" Label="1. ปัญหาเกี่ยวกับอุปกรณ์" />
+<Label Locale="tr" Label="1. Cihazla ilgili Problemler" />
+<Label Locale="vi" Label="1. Device Problems" />
+
+
+
+
+
+
+
+            <FeedbackElement ID="SDL-01">
+
+                <SelectionObject>
+
+                    <Option ID="SDL-01-A">
+
+
+
+<Label Locale="bg" Label="Устройството не се появява" />
+<Label Locale="zh_CN" Label="设备未显示" />
+<Label Locale="zh_TW" Label="裝置未顯示" />
+<Label Locale="cs" Label="Zařízení se nezobrazuje" />
+<Label Locale="da" Label="Enheden vises ikke" />
+<Label Locale="de" Label="Gerät wird nicht angezeigt" />
+<Label Locale="el" Label="Η συσκευή δεν εμφανίζεται" />
+<Label Locale="en" Label="Device not displayed" />
+<Label Locale="es" Label="Dispositivo no visualizado" />
+<Label Locale="fi" Label="Laitetta ei näytössä" />
+<Label Locale="fr" Label="Le périphérique ne s'affiche pas" />
+<Label Locale="hr" Label="Uređaj nije prikazan" />
+<Label Locale="hu" Label="Az eszköz nem jelenik meg" />
+<Label Locale="it" Label="Dispositivo non visualizzato" />
+<Label Locale="ja" Label="デバイスが表示されない" />
+<Label Locale="ko" Label="장치가 표시되지 않습니다." />
+<Label Locale="nl" Label="Apparaat niet weergegeven" />
+<Label Locale="no" Label="Enhet ikke vist" />
+<Label Locale="pl" Label="Urządzenie nie wyświetlone" />
+<Label Locale="pt_BR" Label="Dispositivo não exibido" />
+<Label Locale="pt" Label="Dispositivo não exibido" />
+<Label Locale="ro" Label="Dispozitiv neafişat" />
+<Label Locale="ru" Label="Устройство не отображается" />
+<Label Locale="sl" Label="Naprava ni prikazana" />
+<Label Locale="sv" Label="Enheten visas inte" />
+<Label Locale="th" Label="ไม่แสดงอุปกรณ์" />
+<Label Locale="tr" Label="Cihaz görüntülenmedi" />
+<Label Locale="vi" Label="Device not displayed" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-01-B">
+
+
+
+<Label Locale="bg" Label="Устройството се появява, но е неизбираемо" />
+<Label Locale="zh_CN" Label="“设备显示，但是不可选择”" />
+<Label Locale="zh_TW" Label="裝置已顯示，但無法選取" />
+<Label Locale="cs" Label="Zařízení se zobrazí, ale nelze je zvolit" />
+<Label Locale="da" Label="Enheden vises, men kan ikke vælges" />
+<Label Locale="de" Label="Gerät wird angezeigt, ist aber nicht anwählbar" />
+<Label Locale="el" Label="Η συσκευή εμφανίζεται, αλλά δεν είναι δυνατή η επιλογή της" />
+<Label Locale="en" Label="Device displayed, but not selectable" />
+<Label Locale="es" Label="Dispositivo visualizado, pero no seleccionable" />
+<Label Locale="fi" Label="Laite on näytössä, mutta ei valittavissa" />
+<Label Locale="fr" Label="Périphérique affiché, mais impossible à sélectionner" />
+<Label Locale="hr" Label="Uređaj je prikazan, ali se ne može odabrati" />
+<Label Locale="hu" Label="Az eszköz megjelenik, de nem jelölhető ki" />
+<Label Locale="it" Label="Dispositivo visualizzato ma non selezionabile" />
+<Label Locale="ja" Label="「デバイスは表示されるが、選択できない」" />
+<Label Locale="ko" Label="장치가 표시되었으나 선택할 수 없습니다." />
+<Label Locale="nl" Label="Apparaat weergegeven, maar niet selecteerbaar" />
+<Label Locale="no" Label="Enhet vist, men kan ikke velges" />
+<Label Locale="pl" Label="Urządzenie wyświetlone, lecz nie można go wybrać" />
+<Label Locale="pt_BR" Label="Dispositivo exibido, mas não selecionável" />
+<Label Locale="pt" Label="Dispositivo exibido mas não seleccionável" />
+<Label Locale="ro" Label="Dispozitiv afişat, dar neselectabil" />
+<Label Locale="ru" Label="Устройство отображается, но не может быть выбрано" />
+<Label Locale="sl" Label="Naprava je prikazana, a je ni mogoče izbrati" />
+<Label Locale="sv" Label="Enheten visas, men är inte valbar" />
+<Label Locale="th" Label="แสดงอุปกรณ์ แต่ไม่สามารถเลือกได้" />
+<Label Locale="tr" Label="Cihaz görüntülendi ancak seçilemiyor" />
+<Label Locale="vi" Label="Device displayed, but not selectable" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-01-C">
+
+
+
+<Label Locale="bg" Label="Избираемо е неизвестно устройство" />
+<Label Locale="zh_CN" Label="未知设备可选择" />
+<Label Locale="zh_TW" Label="不明裝置可選取" />
+<Label Locale="cs" Label="Lze zvolit neznámé zařízení" />
+<Label Locale="da" Label="Ukendt enhed kan vælges" />
+<Label Locale="de" Label="Unbekanntes Gerät ist anwählbar" />
+<Label Locale="el" Label="Η επιλεγμένη συσκευή είναι άγνωστη" />
+<Label Locale="en" Label="Unknown Device selectable" />
+<Label Locale="es" Label="Dispositivo desconocido seleccionable" />
+<Label Locale="fi" Label="Tuntematon laite valittavissa" />
+<Label Locale="fr" Label="Périphérique inconnu sélectionnable" />
+<Label Locale="hr" Label="Može se odabrati nepoznat uređaj" />
+<Label Locale="hu" Label="Ismeretlen eszköz választható" />
+<Label Locale="it" Label="Dispositivo selezionabile sconosciuto" />
+<Label Locale="ja" Label="不明なデバイスが選択可能" />
+<Label Locale="ko" Label="미지의 장치를 선택할 수 있습니다." />
+<Label Locale="nl" Label="Onbekend apparaat selecteerbaar" />
+<Label Locale="no" Label="Ukjent enhet kan velges" />
+<Label Locale="pl" Label="Można wybrać nieznane urządzenie" />
+<Label Locale="pt_BR" Label="Dispositivo desconhecido selecionável" />
+<Label Locale="pt" Label="Dispositivo Desconhecido seleccionável" />
+<Label Locale="ro" Label="Dispozitiv necunoscut selectabil" />
+<Label Locale="ru" Label="Может быть выбрано неизвестное устройство" />
+<Label Locale="sl" Label="Neznana naprava, ki jo je mogoče izbrati" />
+<Label Locale="sv" Label="Okänd enhet valbar" />
+<Label Locale="th" Label="อุปกรณ์ที่ไม่รู้จักที่สามารถเลือกได้" />
+<Label Locale="tr" Label="Bilinmeyen cihaz seçilebiliyor" />
+<Label Locale="vi" Label="Unknown Device selectable" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-01-D">
+
+
+
+<Label Locale="bg" Label="Устройството не се поддържа, но е избираемо" />
+<Label Locale="zh_CN" Label="设备不支持但可选择" />
+<Label Locale="zh_TW" Label="裝置不被支援但可選取" />
+<Label Locale="cs" Label="Zařízení není podporováno, ale lze je zvolit" />
+<Label Locale="da" Label="Enheden understøttes ikke, men kan vælges" />
+<Label Locale="de" Label="Nicht unterstütztes Gerät ist anwählbar" />
+<Label Locale="el" Label="Η συσκευή δεν υποστηρίζεται, αλλά είναι δυνατή η επιλογή της" />
+<Label Locale="en" Label="Device not supported but selectable" />
+<Label Locale="es" Label="Dispositivo no compatible, pero seleccionable" />
+<Label Locale="fi" Label="Laitetta ei tueta, mutta se on valittavissa" />
+<Label Locale="fr" Label="Périphérique non pris en charge, mais sélectionnable" />
+<Label Locale="hr" Label="Uređaj nije podržan, ali se može odabrati" />
+<Label Locale="hu" Label="Az eszköz nincs támogatva, mégis kijelölhető" />
+<Label Locale="it" Label="Dispositivo non supportato ma selezionabile" />
+<Label Locale="ja" Label="デバイスはサポートされないが選択可能" />
+<Label Locale="ko" Label="장치가 지원되지 않지만 선택할 수 있습니다." />
+<Label Locale="nl" Label="Apparaat niet ondersteund maar selecteerbaar" />
+<Label Locale="no" Label="Enhet ikke støttet, men kan velges" />
+<Label Locale="pl" Label="Urządzenie obsługiwane, lecz nie można go wybrać" />
+<Label Locale="pt_BR" Label="Dispositivo não suportado, mas selecionável" />
+<Label Locale="pt" Label="Dispositivo não suportado seleccionável" />
+<Label Locale="ro" Label="Dispozitiv neacceptat, dar selectabil" />
+<Label Locale="ru" Label="Устройство не поддерживается, но может быть выбрано" />
+<Label Locale="sl" Label="Naprava ni podprta, ampak jo je mogoče izbrati" />
+<Label Locale="sv" Label="Enheten stöds inte men är valbar" />
+<Label Locale="th" Label="อุปกรณ์ที่ไม่สนับสนุนแต่สามารถเลือกได้" />
+<Label Locale="tr" Label="Cihaz destelenmemiş ancak seçilebiliyor" />
+<Label Locale="vi" Label="Device not supported but selectable" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-01-E">
+
+
+
+<Label Locale="bg" Label="Не е възможна комуникация с устройството" />
+<Label Locale="zh_CN" Label="无法与设备通讯交流" />
+<Label Locale="zh_TW" Label="無法和裝置進行通訊" />
+<Label Locale="cs" Label="Komunikace se zařízením není možná" />
+<Label Locale="da" Label="Kommunikation med enheden ikke mulig" />
+<Label Locale="de" Label="Keine Kommunikation mit dem Gerät möglich" />
+<Label Locale="el" Label="Δεν είναι δυνατή η επικοινωνία με τη συσκευή" />
+<Label Locale="en" Label="No Communication with Device possible" />
+<Label Locale="es" Label="No es posible comunicar con el dispositivo" />
+<Label Locale="fi" Label="Laitteeseen ei saada yhteyttä" />
+<Label Locale="fr" Label="Communication avec le périphérique impossible" />
+<Label Locale="hr" Label="Nije moguća komunikacija s uređajem" />
+<Label Locale="hu" Label="Nincs kapcsolat az eszközzel" />
+<Label Locale="it" Label="Non è possibile stabilire una comunicazione con il dispositivo" />
+<Label Locale="ja" Label="デバイスとの通信が不可能" />
+<Label Locale="ko" Label="장치와의 통신이 불가능합니다." />
+<Label Locale="nl" Label="Geen communicatie met apparaat mogelijk" />
+<Label Locale="no" Label="Ingen kommunikasjon med enheten mulig" />
+<Label Locale="pl" Label="Brak komunikacji z urządzeniem" />
+<Label Locale="pt_BR" Label="Impossível comunicar-se com o dispositivo" />
+<Label Locale="pt" Label="Possível Ausência de Comunicação com o Dispositivo" />
+<Label Locale="ro" Label="Imposibilă comunicarea cu dispozitivul" />
+<Label Locale="ru" Label="Невозможно установить связь с устройством" />
+<Label Locale="sl" Label="Komunikacija z napravo ni možna" />
+<Label Locale="sv" Label="Ingen kommunikation med enheten möjlig" />
+<Label Locale="th" Label="ไม่มีการรับส่งข้อมูลกับอุปกรณ์" />
+<Label Locale="tr" Label="Cihazla iletişim olanağı yok" />
+<Label Locale="vi" Label="No Communication with Device possible" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-01-F">
+
+
+
+<Label Locale="bg" Label="Комуникацията с устройството винаги се разпада" />
+<Label Locale="zh_CN" Label="与设备的通讯总是中断" />
+<Label Locale="zh_TW" Label="和裝置的通訊總會中斷" />
+<Label Locale="cs" Label="Komunikace se zařízením se neustále přerušuje" />
+<Label Locale="da" Label="Kommunikation med enheden afbrydes altid" />
+<Label Locale="de" Label="Kommunikation mit dem Gerät wird ständig abgebrochen" />
+<Label Locale="el" Label="Η επικοινωνία με τη συσκευή διακόπτεται συνεχώς" />
+<Label Locale="en" Label="Communication with Device always breaks" />
+<Label Locale="es" Label="La comunicación con el dispositivo se interrumpe constantemente" />
+<Label Locale="fi" Label="Yhteys laitteeseen katkeaa aina" />
+<Label Locale="fr" Label="Coupure systématique de la communication avec le périphérique" />
+<Label Locale="hr" Label="Komunikacija s uređajem uvijek puca" />
+<Label Locale="hu" Label="Az eszközzel való kapcsolat mindig megszakad" />
+<Label Locale="it" Label="La comunicazione con il dispositivo si interrompe sempre" />
+<Label Locale="ja" Label="デバイスとの通信が常に中断される" />
+<Label Locale="ko" Label="장치와의 통신이 항상 차단됩니다." />
+<Label Locale="nl" Label="Communicatie met apparaat wordt altijd verbroken" />
+<Label Locale="no" Label="Kommunikasjonen med enheten blir alltid brutt" />
+<Label Locale="pl" Label="Komunikacja z urządzeniem zawsze przerywa się" />
+<Label Locale="pt_BR" Label="A comunicação com o dispositivo se interrompe sempre" />
+<Label Locale="pt" Label="A Comunicação com o Dispositivo é sempre interrompida" />
+<Label Locale="ro" Label="Comunicarea cu dispozitivul se întrerupe întotdeauna" />
+<Label Locale="ru" Label="Постоянно обрывается связь с устройством" />
+<Label Locale="sl" Label="Komunikacija z napravo se vedno prekine" />
+<Label Locale="sv" Label="Kommunikationen med enheten avbryts alltid" />
+<Label Locale="th" Label="การรับส่งข้อมูลกับอุปกรณ์มักจะขาดช่วงเป็นระยะๆ" />
+<Label Locale="tr" Label="Cihazla iletişim daima kesiliyor" />
+<Label Locale="vi" Label="Communication with Device always breaks" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-01-G">
+
+
+
+<Label Locale="bg" Label="Друго ... (вижте Допълнителни коментари)" />
+<Label Locale="zh_CN" Label="其他 …… （参见附加评论）" />
+<Label Locale="zh_TW" Label="其他……（參閱「附加說明」）" />
+<Label Locale="cs" Label="Ostatní ... (viz doplňkové poznámky)" />
+<Label Locale="da" Label="Andet ... (se Yderligere kommentarer)" />
+<Label Locale="de" Label="Andere ... (siehe weitere Kommentare)" />
+<Label Locale="el" Label="Άλλο... (ανατρέξτε στα Πρόσθετα σχόλια)" />
+<Label Locale="en" Label="Other ... (see Additional Comments)" />
+<Label Locale="es" Label="Otros... (Ver Comentarios adicionales)" />
+<Label Locale="fi" Label="Muuta ... (ks. lisäkommentit)" />
+<Label Locale="fr" Label="Autre... (voir Autres commentaires)" />
+<Label Locale="hr" Label="Drugo ... (pogledajte dodatne komentare)" />
+<Label Locale="hu" Label="Más ... (lásd Kiegészítő megjegyzések)" />
+<Label Locale="it" Label="Altro ... (vedere Altri commenti)" />
+<Label Locale="ja" Label="その他 ... (「追加コメント」を参照)" />
+<Label Locale="ko" Label="기타(추가 의견 참조)" />
+<Label Locale="nl" Label="Overige ... (zie aanvullende opmerkingen)" />
+<Label Locale="no" Label="Andre ... (se tilleggskommentarer)" />
+<Label Locale="pl" Label="Inne ... (patrz: Komentarz dodatkowy)" />
+<Label Locale="pt_BR" Label="Outros... (consulte Comentários adicionais)" />
+<Label Locale="pt" Label="Outros ... (veja Comentários Adicionais)" />
+<Label Locale="ro" Label="Altele... (a se vedea Comentarii suplimentare)" />
+<Label Locale="ru" Label="Прочее... (см. Дополнительные примечания)" />
+<Label Locale="sl" Label="Drugo ... (glejte dodatne komentarje)" />
+<Label Locale="sv" Label="Andra ... (se Ytterligare kommentarer)" />
+<Label Locale="th" Label="อื่นๆ ... (ดูหมายเหตุเพิ่มเติม)" />
+<Label Locale="tr" Label="Diğer ... (bkz. Ek Görüşler)" />
+<Label Locale="vi" Label="Other ... (see Additional Comments)" />
+
+
+
+
+
+
+
+                    </Option>
+
+                </SelectionObject>
+
+            </FeedbackElement>
+
+        </FeedbackGroup>
+
+        <FeedbackGroup ID="SDL-02x">
+
+
+
+<Label Locale="bg" Label="2. Проблеми с данните" />
+<Label Locale="zh_CN" Label="2. 数据问题" />
+<Label Locale="zh_TW" Label="2. 資料問題" />
+<Label Locale="cs" Label="2. Problémy s daty" />
+<Label Locale="da" Label="2. Dataproblemer" />
+<Label Locale="de" Label="2. Datenprobleme" />
+<Label Locale="el" Label="2. Προβλήματα δεδομένων" />
+<Label Locale="en" Label="2. Data Problems" />
+<Label Locale="es" Label="2. Problemas de datos" />
+<Label Locale="fi" Label="2. Dataongelmat" />
+<Label Locale="fr" Label="2. Problèmes de données" />
+<Label Locale="hr" Label="2. Problemi s podacima" />
+<Label Locale="hu" Label="2. Adatokkal kapcsolatos problémák" />
+<Label Locale="it" Label="2. Problemi di dati" />
+<Label Locale="ja" Label="2. データの問題" />
+<Label Locale="ko" Label="2. 데이터 문제" />
+<Label Locale="nl" Label="2. Gegevensproblemen" />
+<Label Locale="no" Label="2. Dataproblemer" />
+<Label Locale="pl" Label="2. Problemy z danymi" />
+<Label Locale="pt_BR" Label="2. Problemas de dados" />
+<Label Locale="pt" Label="2. Problemas de Dados" />
+<Label Locale="ro" Label="2. Probleme date" />
+<Label Locale="ru" Label="2. Проблемы с данными" />
+<Label Locale="sl" Label="2. Težave s podatki" />
+<Label Locale="sv" Label="2. Dataproblem" />
+<Label Locale="th" Label="2. ปัญหาเกี่ยวกับข้อมูล" />
+<Label Locale="tr" Label="2. Veri ile ilgili Problemler" />
+<Label Locale="vi" Label="2. Data Problems" />
+
+
+
+
+
+
+
+            <FeedbackElement ID="SDL-02">
+
+                <SelectionObject>
+
+                    <Option ID="SDL-02-A">
+
+
+
+<Label Locale="bg" Label="Не е наличен софтуер за настоящия размер на паметта" />
+<Label Locale="zh_CN" Label="无可用软件供当前内存大小使用" />
+<Label Locale="zh_TW" Label="針對現行記憶體大小沒有可用的軟體" />
+<Label Locale="cs" Label="Pro aktuální velikost paměti není k dispozici software" />
+<Label Locale="da" Label="Ingen software tilgængelig for aktuel hukommelse" />
+<Label Locale="de" Label="Keine Softwareversion für aktuelle Kartengröße" />
+<Label Locale="el" Label="Δεν υπάρχει διαθέσιμο λογισμικό για το τρέχον μέγεθος μνήμης" />
+<Label Locale="en" Label="No Software for current memory size available" />
+<Label Locale="es" Label="No hay software disponible para el tamaño de memoria actual" />
+<Label Locale="fi" Label="Nykyiselle muistikoolle ei ole saatavana ohjelmistoa" />
+<Label Locale="fr" Label="Pas de logiciel disponible pour la taille de mémoire existante" />
+<Label Locale="hr" Label="Nema raspoloživog softvera za trenutnu veličinu memorije" />
+<Label Locale="hu" Label="Nincs a jelenlegi memória-mérethez illő szoftver" />
+<Label Locale="it" Label="Nessun software disponibile per la dimensione attuale della memoria" />
+<Label Locale="ja" Label="現行メモリーサイズに適したソフトウェアが利用できない" />
+<Label Locale="ko" Label="현재 메모리 크기에 적합한 소프트웨어를 이용할 수 없습니다." />
+<Label Locale="nl" Label="Geen software voor huidige geheugenomvang beschikbaar" />
+<Label Locale="no" Label="Ingen programvare for gjeldende minnestørrelse tilgjengelig" />
+<Label Locale="pl" Label="Niedostępne jest oprogramowanie przy obecnej pamięci" />
+<Label Locale="pt_BR" Label="Nenhum software disponível para o tamanho de memória atual" />
+<Label Locale="pt" Label="Não existe Software disponível para o tamanho da memória actual" />
+<Label Locale="ro" Label="Niciun software disponibil pentru dimensiunea de memorie curentă" />
+<Label Locale="ru" Label="Недоступно программное обеспечение для текущей емкости памяти" />
+<Label Locale="sl" Label="Za trenutno velikost pomnilnika ni na voljo programske opreme" />
+<Label Locale="sv" Label="Inget program tillgängligt för den aktuella minnesstorleken" />
+<Label Locale="th" Label="ไม่มีซอฟต์แวร์ที่หน่วยความจำปัจจุบันที่มีอยู่จะสามารถใช้งานได้" />
+<Label Locale="tr" Label="Mevcut bellek büyüklüğü için Yazılım yok" />
+<Label Locale="vi" Label="No Software for current memory size available" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-02-B">
+
+
+
+<Label Locale="bg" Label="Не е наличен софтуер за настоящата Организация на продажбата" />
+<Label Locale="zh_CN" Label="无可用软件供当前销售组织使用" />
+<Label Locale="zh_TW" Label="針對現行「銷售組織」沒有可用的軟體" />
+<Label Locale="cs" Label="Pro aktuální prodejní organizaci není k dispozici software" />
+<Label Locale="da" Label="Ingen software tilgængelig for aktuel salgsorganisation" />
+<Label Locale="de" Label="Keine Softwareversion für aktuelle Vertriebsorganisation verfügbar" />
+<Label Locale="el" Label="Δεν υπάρχει διαθέσιμο λογισμικό για τον τρέχοντα οργανισμό πωλήσεων" />
+<Label Locale="en" Label="No Software for current Sales Organization available" />
+<Label Locale="es" Label="No hay software disponible para la organización de ventas actual" />
+<Label Locale="fi" Label="Nykyiselle myyntiorganisaatiolle ei ole saatavana ohjelmistoa" />
+<Label Locale="fr" Label="Pas de logiciel pour l'organisation commerciale actuelle" />
+<Label Locale="hr" Label="Nema raspoloživog softvera za tekuću prodajnu organizaciju" />
+<Label Locale="hu" Label="Nincs a jelenlegi disztribútorhoz illő szoftver" />
+<Label Locale="it" Label="Nessun software disponibile per l'attuale Organizzazione di vendita" />
+<Label Locale="ja" Label="現行販売会社のソフトウェアが利用できない" />
+<Label Locale="ko" Label="현재 판매 조직에 적합한 소프트웨어를 이용할 수 없습니다." />
+<Label Locale="nl" Label="Geen software voor huidige verkooporganisatie beschikbaar" />
+<Label Locale="no" Label="Ingen programvare for gjeldende salgsorganisasjon tilgjengelig" />
+<Label Locale="pl" Label="Niedostępne jest oprogramowanie w bieżącej jednostce prowadzącej sprzedaż" />
+<Label Locale="pt_BR" Label="Nenhum software disponível para a organização de vendas atual" />
+<Label Locale="pt" Label="Não Existe Software disponível para a Organização de Vendas actual" />
+<Label Locale="ro" Label="Niciun software disponibil pentru agenţia de vânzări curentă" />
+<Label Locale="ru" Label="Недоступно программное обеспечение для текущей торговой организации" />
+<Label Locale="sl" Label="Za trenutno prodajno podjetje ni na voljo programske opreme" />
+<Label Locale="sv" Label="Inget program tillgängligt för den aktuella försäljningsorganisationen" />
+<Label Locale="th" Label="ไม่มีซอฟต์แวร์สำหรับตัวแทนจำหน่ายปัจจุบันที่สามารถใช้งานได้" />
+<Label Locale="tr" Label="Mevcut Satış Organizasyonu için Yazılım yok" />
+<Label Locale="vi" Label="No Software for current Sales Organization available" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-02-C">
+
+
+
+<Label Locale="bg" Label="Настоящият език не е наличен в най-новия софтуер" />
+<Label Locale="zh_CN" Label="当前语言不可用于最新软件" />
+<Label Locale="zh_TW" Label="針對最新軟體沒有可用的目前語系" />
+<Label Locale="cs" Label="Pro nejnovější software není k dispozici aktuální jazyk" />
+<Label Locale="da" Label="Aktuelt sprog ikke tilgængeligt for nyeste software" />
+<Label Locale="de" Label="Aktuell genutzte Sprache für neueste Softwareversion nicht verfügbar" />
+<Label Locale="el" Label="Η τρέχουσα γλώσσα δεν είναι διαθέσιμη για τη νεότερη έκδοση λογισμικού" />
+<Label Locale="en" Label="Current Language not available for newest Software" />
+<Label Locale="es" Label="La nueva versión de software no está disponible en el idioma actual" />
+<Label Locale="fi" Label="Nykyistä kieltä ei ole saatavana uusimpiin ohjelmistoversioihin" />
+<Label Locale="fr" Label="Langue actuelle non disponible pour la dernière version du logiciel" />
+<Label Locale="hr" Label="Tekući jezik nije raspoloživ za najnoviji softver" />
+<Label Locale="hu" Label="Jelenlegi nyelvhez nincs legújabb szoftver" />
+<Label Locale="it" Label="Lingua attuale non disponibile per la versione software più recente" />
+<Label Locale="ja" Label="最新ソフトウェアで現行言語が利用できない" />
+<Label Locale="ko" Label="현재 사용 중인 언어는 최신 소프트웨어에 이용할 수 없습니다." />
+<Label Locale="nl" Label="Huidige taal niet beschikbaar voor nieuwste software" />
+<Label Locale="no" Label="Gjeldende språk ikke tilgjengelig for den nyeste programvaren" />
+<Label Locale="pl" Label="Bieżący język nie jest dostępny w najnowszym oprogramowaniu" />
+<Label Locale="pt_BR" Label="O idioma atual não está disponível na versão mais recente do software" />
+<Label Locale="pt" Label="Idioma Actual não disponível para o Software mais recente" />
+<Label Locale="ro" Label="Limba curentă indisponibilă pentru cel mai recent software" />
+<Label Locale="ru" Label="Текущий язык недоступен для новейшего программного обеспечения" />
+<Label Locale="sl" Label="Za najnovejšo programsko opremo trenutni jezik ni na voljo" />
+<Label Locale="sv" Label="Det aktuella språket är inte tillgängligt för det nyaste programmet" />
+<Label Locale="th" Label="ภาษาที่เลือก ณ ปัจจุบันไม่สามารถใช้งานได้กับซอฟต์แวร์รุ่นใหม่ล่าสุด" />
+<Label Locale="tr" Label="Mevcut dil en yeni Yazılım için uygun değil" />
+<Label Locale="vi" Label="Current Language not available for newest Software" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-02-D">
+
+
+
+<Label Locale="bg" Label="Настоящият софтуер не е наличен (настоящият софтуер е по-нов от всички показани версии)" />
+<Label Locale="zh_CN" Label="当前软件不可用（当前软件比所有显示的版本都新）" />
+<Label Locale="zh_TW" Label="現行軟體無法使用（現行軟體比顯示的所有版本都新）" />
+<Label Locale="cs" Label="Aktuální software není k dispozici (aktuální software je novější než všechny zobrazené verze)" />
+<Label Locale="da" Label="Aktuel software ikke tilgængelig (den aktuelle software er nyere end alle viste versioner)" />
+<Label Locale="de" Label="Aktuellere Softwareversion nicht verfügbar (vorhandene Software neuer als alle angezeigten Versionen)" />
+<Label Locale="el" Label="Το τρέχον λογισμικό δεν είναι διαθέσιμο (το τρέχον λογισμικό είναι νεότερο από όλες τις εκδόσεις που εμφανίζονται)" />
+<Label Locale="en" Label="Current Software not available (current Software newer than all displayed versions)" />
+<Label Locale="es" Label="El software actual no está disponible (el software actual es más reciente que todas las versiones mostradas)" />
+<Label Locale="fi" Label="Nykyinen ohjelmisto ei ole käytettävissä (nykyinen ohjelmisto kaikkia näytön versioita uudempi)" />
+<Label Locale="fr" Label="Logiciel actuel non disponible (logiciel actuel plus récent que toutes les versions affichées)" />
+<Label Locale="hr" Label="Tekući jezik nije raspoloživ (tekući softver noviji od svih prikazanih inačica)" />
+<Label Locale="hu" Label="Nincs kurrens szoftver (jelenlegi szoftver újabb mint az összes kijelzett változat)" />
+<Label Locale="it" Label="Software attuale non disponibile (software attuale più recente di tutte le versioni visualizzate)" />
+<Label Locale="ja" Label="現行ソフトウェアが利用できない(現行ソフトウェアが表示されるバージョンよりも新しい)" />
+<Label Locale="ko" Label="현재 사용 중인 소프트웨어는 이용할 수 없습니다(표시된 버전보다 최신 버전인 현재 사용 중인 소프트웨어)." />
+<Label Locale="nl" Label="Huidige software niet beschikbaar (huidige software nieuwer dan alle weergegeven versies)" />
+<Label Locale="no" Label="Gjeldende programvare ikke tilgjengelig (gjeldende programvare nyere enn alle viste versjoner)" />
+<Label Locale="pl" Label="Bieżące oprogramowanie nie dostępne (bieżące oprogramowanie nowsze niż wszystkie wyświetlone wersje)" />
+<Label Locale="pt_BR" Label="O software atual não está disponível (software atual mais recente que todas as versões exibidas)" />
+<Label Locale="pt" Label="Software Actual não disponível (Software actual mais recente que todas as versões exibidas)" />
+<Label Locale="ro" Label="Software curent nedisponibil (software curent mai nou decât toate versiunile afişate)" />
+<Label Locale="ru" Label="Текущее программное обеспечение недоступно (текущее программное обеспечение новее, чем все отображаемые версии)" />
+<Label Locale="sl" Label="Trenutna programska oprema ni na voljo (trenutna programska oprema, ki je novejša od vseh prikazanih različic)" />
+<Label Locale="sv" Label="Aktuellt program är inte tillgängligt (aktuellt program nyare än alla visade versioner)" />
+<Label Locale="th" Label="ซอฟต์แวร์ปัจจุบันไม่สามารถใช้งานได้ (ซอฟต์แวร์ปัจจุบันใหม่กว่ารุ่นที่แสดงขึ้นทั้งหมด)" />
+<Label Locale="tr" Label="Mevcut Yazılım yok (mevcut Yazılım görüntülenen diğer tüm sürümlerden daha yeni)" />
+<Label Locale="vi" Label="Current Software not available (current Software newer than all displayed versions)" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-02-E">
+
+
+
+<Label Locale="bg" Label="Друго ... (вижте Допълнителни коментари)" />
+<Label Locale="zh_CN" Label="其他 …… （参见附加评论）" />
+<Label Locale="zh_TW" Label="其他……（參閱「附加說明」）" />
+<Label Locale="cs" Label="Ostatní ... (viz doplňkové poznámky)" />
+<Label Locale="da" Label="Andet ... (se Yderligere kommentarer)" />
+<Label Locale="de" Label="Andere ... (siehe weitere Kommentare)" />
+<Label Locale="el" Label="Άλλο... (ανατρέξτε στα Πρόσθετα σχόλια)" />
+<Label Locale="en" Label="Other ... (see Additional Comments)" />
+<Label Locale="es" Label="Otros... (Ver Comentarios adicionales)" />
+<Label Locale="fi" Label="Muuta ... (ks. lisäkommentit)" />
+<Label Locale="fr" Label="Autre... (voir Autres commentaires)" />
+<Label Locale="hr" Label="Drugo ... (pogledajte dodatne komentare)" />
+<Label Locale="hu" Label="Más ... (lásd Kiegészítő megjegyzések)" />
+<Label Locale="it" Label="Altro ... (vedere Altri commenti)" />
+<Label Locale="ja" Label="その他 ... (「追加コメント」を参照)" />
+<Label Locale="ko" Label="기타(추가 의견 참조)" />
+<Label Locale="nl" Label="Overige ... (zie aanvullende opmerkingen)" />
+<Label Locale="no" Label="Andre ... (se tilleggskommentarer)" />
+<Label Locale="pl" Label="Inne ... (patrz: Komentarz dodatkowy)" />
+<Label Locale="pt_BR" Label="Outros... (consulte Comentários adicionais)" />
+<Label Locale="pt" Label="Outros ... (veja Comentários Adicionais)" />
+<Label Locale="ro" Label="Altele... (a se vedea Comentarii suplimentare)" />
+<Label Locale="ru" Label="Прочее... (см. Дополнительные примечания)" />
+<Label Locale="sl" Label="Drugo ... (glejte dodatne komentarje)" />
+<Label Locale="sv" Label="Andra ... (se Ytterligare kommentarer)" />
+<Label Locale="th" Label="อื่นๆ ... (ดูหมายเหตุเพิ่มเติม)" />
+<Label Locale="tr" Label="Diğer ... (bkz. Ek Görüşler)" />
+<Label Locale="vi" Label="Other ... (see Additional Comments)" />
+
+
+
+
+
+
+
+                    </Option>
+
+                </SelectionObject>
+
+            </FeedbackElement>
+
+        </FeedbackGroup>
+
+        <FeedbackGroup ID="SDL-03x">
+
+
+
+<Label Locale="bg" Label="3. Проблеми с приложението" />
+<Label Locale="zh_CN" Label="3. 应用程序问题" />
+<Label Locale="zh_TW" Label="3. 應用程式問題" />
+<Label Locale="cs" Label="3. Problémy s aplikací" />
+<Label Locale="da" Label="3. Problemer ved anvendelse" />
+<Label Locale="de" Label="3. Probleme bei der Anwendung" />
+<Label Locale="el" Label="3. Προβλήματα εφαρμογής" />
+<Label Locale="en" Label="3. Application Problems" />
+<Label Locale="es" Label="3. Problemas de la aplicación" />
+<Label Locale="fi" Label="3. Sovellusongelmat" />
+<Label Locale="fr" Label="3. Problèmes d'application" />
+<Label Locale="hr" Label="3. Problemi s aplikacijom" />
+<Label Locale="hu" Label="3. Alkalmazásokkal kapcsolatos problémák" />
+<Label Locale="it" Label="3. Problemi di applicazione" />
+<Label Locale="ja" Label="3. アプリケーションの問題" />
+<Label Locale="ko" Label="3. 애플리케이션 문제" />
+<Label Locale="nl" Label="3. Toepassingsproblemen" />
+<Label Locale="no" Label="3. Problemer med brukerprogrammet" />
+<Label Locale="pl" Label="3. Problemy z aplikacją" />
+<Label Locale="pt_BR" Label="3. Problemas de aplicação" />
+<Label Locale="pt" Label="3. Problemas de Aplicação" />
+<Label Locale="ro" Label="3. Probleme aplicaţie" />
+<Label Locale="ru" Label="3. Проблемы с программой" />
+<Label Locale="sl" Label="3. Težave z aplikacijami" />
+<Label Locale="sv" Label="3. Programproblem" />
+<Label Locale="th" Label="3. ปัญหาเกี่ยวกับโปรแกรมการใช้งาน" />
+<Label Locale="tr" Label="3. Uygulama ile ilgili Problemler" />
+<Label Locale="vi" Label="3. Application Problems" />
+
+
+
+
+
+
+
+            <FeedbackElement ID="SDL-03">
+
+                <SelectionObject>
+
+                    <Option ID="SDL-03-A">
+
+
+
+<Label Locale="bg" Label="Стандартният режим не работи успешно" />
+<Label Locale="zh_CN" Label="标准模式操作不成功" />
+<Label Locale="zh_TW" Label="標準模式未成功運作" />
+<Label Locale="cs" Label="Standardní režim nefunguje správně" />
+<Label Locale="da" Label="Standardindstilling virker ikke korrekt" />
+<Label Locale="de" Label="Standardmodus arbeitet nicht zuverlässig" />
+<Label Locale="el" Label="Η τυπική λειτουργία δεν λειτουργεί ικανοποιητικά" />
+<Label Locale="en" Label="Standard Mode does not work successful" />
+<Label Locale="es" Label="El modo estándar no funciona correctamente" />
+<Label Locale="fi" Label="Vakiotila ei toimi oikein" />
+<Label Locale="fr" Label="Le mode standard ne fonctionne pas correctement" />
+<Label Locale="hr" Label="Standardni način rada ne radi uspješno" />
+<Label Locale="hu" Label="Szabvány módusz nem jól működik" />
+<Label Locale="it" Label="La modalità standard non funziona molto bene" />
+<Label Locale="ja" Label="スタンダードモードが作動しない" />
+<Label Locale="ko" Label="표준 모드가 원활하게 작동하지 않습니다." />
+<Label Locale="nl" Label="Standaardmodus werkt niet goed" />
+<Label Locale="no" Label="Standardmodus virker ikke tilfredsstillende" />
+<Label Locale="pl" Label="Tryb standardowy nie działa pomyślnie" />
+<Label Locale="pt_BR" Label="O modo padrão não funciona corretamente" />
+<Label Locale="pt" Label="O Modo Standard não funciona correctamente" />
+<Label Locale="ro" Label="Modul Standard nu funcţionează corect" />
+<Label Locale="ru" Label="Ненормальное функционирование в стандартном режиме" />
+<Label Locale="sl" Label="Standardni način ne deluje" />
+<Label Locale="sv" Label="Standardläge fungerar inte korrekt" />
+<Label Locale="th" Label="โหมดมาตรฐานไม่สามารถทำงานได้จนเสร็จสมบูรณ์" />
+<Label Locale="tr" Label="Standart Mod iyi çalışmıyor" />
+<Label Locale="vi" Label="Standard Mode does not work successful" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-03-B">
+
+
+
+<Label Locale="bg" Label="Софтуерът не може да се избере" />
+<Label Locale="zh_CN" Label="软件不可选择" />
+<Label Locale="zh_TW" Label="軟體無法選取" />
+<Label Locale="cs" Label="Nelze zvolit software" />
+<Label Locale="da" Label="Softwaren kan ikke foretage valg" />
+<Label Locale="de" Label="Version kann nicht ausgewählt werden" />
+<Label Locale="el" Label="Δεν είναι δυνατή η επιλογή του λογισμικού" />
+<Label Locale="en" Label="Software unable to select" />
+<Label Locale="es" Label="No se puede seleccionar el software" />
+<Label Locale="fi" Label="Ohjelmistoa ei voi valita" />
+<Label Locale="fr" Label="Le logiciel ne peut pas sélectionner" />
+<Label Locale="hr" Label="Ne može se odabrati softver" />
+<Label Locale="hu" Label="Szoftverrel nem lehet kijelölni" />
+<Label Locale="it" Label="Impossibile effettuare selezioni tramite software" />
+<Label Locale="ja" Label="ソフトウェアが選択できない" />
+<Label Locale="ko" Label="소프트웨어를 선택할 수 없습니다." />
+<Label Locale="nl" Label="Software kan niet worden geselecteerd" />
+<Label Locale="no" Label="Programvare ikke i stand til å velge" />
+<Label Locale="pl" Label="Oprogramowania nie można wybrać" />
+<Label Locale="pt_BR" Label="Impossível selecionar software" />
+<Label Locale="pt" Label="Não é possível seleccionar o Software" />
+<Label Locale="ro" Label="Imposibil de selectat software" />
+<Label Locale="ru" Label="Программное обеспечение не может сделать выбор" />
+<Label Locale="sl" Label="Ni možno izbrati programske opreme" />
+<Label Locale="sv" Label="Programmet kan inte välja" />
+<Label Locale="th" Label="ไม่สามารถเลือกซอฟต์แวร์ได้" />
+<Label Locale="tr" Label="Yazılım seçemiyor" />
+<Label Locale="vi" Label="Software unable to select" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-03-C">
+
+
+
+<Label Locale="bg" Label="Свалянето започва, дори ако не е свързано устройство" />
+<Label Locale="zh_CN" Label="即使没有设备连接下载也会开始" />
+<Label Locale="zh_TW" Label="即使裝置未連接，下載仍啟動" />
+<Label Locale="cs" Label="Stahování se spouští, přestože zařízení není připojené" />
+<Label Locale="da" Label="Download starter, selvom der ikke er tilsluttet nogen enhed" />
+<Label Locale="de" Label="Übertragung wird auch ohne angeschlossenen Tester begonnen" />
+<Label Locale="el" Label="Η μεταφόρτωση ξεκινά ακόμη και αν δεν υπάρχει συνδεδεμένη συσκευή" />
+<Label Locale="en" Label="Download starts even if no device is connected" />
+<Label Locale="es" Label="La descarga comienza aunque no haya ningún dispositivo conectado" />
+<Label Locale="fi" Label="Lataaminen alkaa, vaikka mitään laitetta ei ole yhdistetty" />
+<Label Locale="fr" Label="Le téléchargement démarre même si aucun périphérique n'est connecté" />
+<Label Locale="hr" Label="Kopiranje počinje čak i ako nije spojen uređaj" />
+<Label Locale="hu" Label="A letöltés akkor is elindul, ha nincs eszköz csatlakoztatva" />
+<Label Locale="it" Label="Il download inizia anche se nessun dispositivo è collegato" />
+<Label Locale="ja" Label="デバイスが接続されていなくてもダウンロードが開始される" />
+<Label Locale="ko" Label="장치가 연결되지 않아도 다운로드가 시작됩니다." />
+<Label Locale="nl" Label="Het laden start zelfs als er geen apparaat aangesloten is" />
+<Label Locale="no" Label="Nedlastingen starter selv om ingen enhet er tilkoplet" />
+<Label Locale="pl" Label="Ładowanie rozpoczyna się nawet gdy nie jest podłączone urządzenia" />
+<Label Locale="pt_BR" Label="A transferência inicia mesmo não havendo um dispositivo conectado" />
+<Label Locale="pt" Label="A transferência é iniciada mesmo não havendo um dispositivo seleccionado" />
+<Label Locale="ro" Label="Descărcarea porneşte chiar dacă nu s-a conectat niciun dispozitiv" />
+<Label Locale="ru" Label="Загрузка начнется, даже если устройство не подключено" />
+<Label Locale="sl" Label="Zagon prenosa, tudi ko naprava ni povezana" />
+<Label Locale="sv" Label="Nedladdning startar även om ingen enhet är ansluten" />
+<Label Locale="th" Label="เริ่มการดาวน์โหลดแม้ว่าจะไม่มีอุปกรณ์ใดเชื่อมต่ออยู่ก็ตาม" />
+<Label Locale="tr" Label="Hiçbir cihaz bağlı olmasa bile yükleme başlıyor" />
+<Label Locale="vi" Label="Download starts even if no device is connected" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-03-D">
+
+
+
+<Label Locale="bg" Label="Не е свързано устройство, но няма информация за него" />
+<Label Locale="zh_CN" Label="“无设备连接，但没有相关信息”" />
+<Label Locale="zh_TW" Label="裝置未連接，但是沒有任何相關資訊" />
+<Label Locale="cs" Label="Zařízení není připojeno, ale nejsou o něm k dispozici žádné informace" />
+<Label Locale="da" Label="Ingen enhed tilsluttet, men der informeres ikke om det" />
+<Label Locale="de" Label="Kein Tester angeschlossen; keine Fehlermeldung hierüber" />
+<Label Locale="el" Label="Δεν έχει συνδεθεί συσκευή, αλλά δεν εμφανίζονται πληροφορίες για αυτό" />
+<Label Locale="en" Label="No device connected, but no information about it" />
+<Label Locale="es" Label="No hay ningún dispositivo conectado, pero no aparece ninguna información" />
+<Label Locale="fi" Label="Mitään laitetta ei ole yhdistetty, mutta asiasta ei ilmoitusta" />
+<Label Locale="fr" Label="Aucun périphérique connecté, mais pas d'informations à son sujet" />
+<Label Locale="hr" Label="Nije spojen uređaj, ali o tome nema informacija" />
+<Label Locale="hu" Label="Eszköz nincs csatlakoztatva, de ezt nem jelzi" />
+<Label Locale="it" Label="Nessun dispositivo collegato ma nessuna informazione in merito" />
+<Label Locale="ja" Label="「デバイスが接続されていないがそれに関するインフォメーションがない」" />
+<Label Locale="ko" Label="장치가 연결되지 않았을 뿐더러 해당 장치에 대한 정보도 없습니다." />
+<Label Locale="nl" Label="Geen apparaat aangesloten, maar geen informatie hierover" />
+<Label Locale="no" Label="Ingen enhet tilkoplet, men ingen informasjon om det" />
+<Label Locale="pl" Label="Urządzenie nie podłączone, lecz nie pojawia się o tym informacja" />
+<Label Locale="pt_BR" Label="Nenhum dispositivo conectado, mas nenhuma informação sobre ele" />
+<Label Locale="pt" Label="Não existe um dispositivo ligado mas não aparece informação acerca dele" />
+<Label Locale="ro" Label="Niciun dispozitiv conectat, dar nicio informaţie despre acesta" />
+<Label Locale="ru" Label="Устройство не подключено, но об этом нет информации" />
+<Label Locale="sl" Label="Nobena naprava ni povezana, a o tem ni nikakršnih podatkov" />
+<Label Locale="sv" Label="Ingen enhet ansluten, men ingen information lämnas om det" />
+<Label Locale="th" Label="ไม่มีอุปกรณ์ใดเชื่อมต่ออยู่ แต่ไม่มีข้อมูลแจ้ง" />
+<Label Locale="tr" Label="Hiçbir cihaz bağlı değil, fakat ilgili bilgi yok" />
+<Label Locale="vi" Label="No device connected, but no information about it" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-03-E">
+
+
+
+<Label Locale="bg" Label="Потребителските настройки не се запазват" />
+<Label Locale="zh_CN" Label="用户设置没有保存" />
+<Label Locale="zh_TW" Label="用戶設定未儲存" />
+<Label Locale="cs" Label="Uživatelská nastavení nejsou uložená" />
+<Label Locale="da" Label="Brugerindstillinger gemmes ikke" />
+<Label Locale="de" Label="Nutzereinstellungen wurden nicht gesichert" />
+<Label Locale="el" Label="Οι ρυθμίσεις του χρήστη δεν αποθηκεύτηκαν" />
+<Label Locale="en" Label="User settings are not saved" />
+<Label Locale="es" Label="No se han guardado las preferencias de usuario" />
+<Label Locale="fi" Label="Käyttäjäasetukset eivät tallennu" />
+<Label Locale="fr" Label="Les paramètres utilisateurs ne sont pas enregistrés" />
+<Label Locale="hr" Label="Korisničke postavke nisu spremljene" />
+<Label Locale="hu" Label="Felhasználói beállítások nem kerülnek mentésre" />
+<Label Locale="it" Label="Le impostazioni dell'utente non sono salvate" />
+<Label Locale="ja" Label="ユーザー設定が保存されない" />
+<Label Locale="ko" Label="사용자 설정이 저장되지 않았습니다." />
+<Label Locale="nl" Label="Gebruikersinstellingen worden niet opgeslagen" />
+<Label Locale="no" Label="Brukerinnstillinger blir ikke lagret" />
+<Label Locale="pl" Label="Ustawienia użytkownika nie są zachowywane" />
+<Label Locale="pt_BR" Label="As configurações do usuário não estão salvas" />
+<Label Locale="pt" Label="As definições do utilizador não são guardadas" />
+<Label Locale="ro" Label="Setările de utilizator nu s-au salvat" />
+<Label Locale="ru" Label="Установки пользователя не сохранены" />
+<Label Locale="sl" Label="Uporabnikove nastavitve niso shranjene" />
+<Label Locale="sv" Label="Användarinställningarna sparas inte" />
+<Label Locale="th" Label="ไม่ได้บันทึกการตั้งค่าของผู้ใช้" />
+<Label Locale="tr" Label="Kullanıcı ayarları belleğe alınmamış" />
+<Label Locale="vi" Label="User settings are not saved" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-03-F">
+
+
+
+<Label Locale="bg" Label="Въвеждането на потребителски настройки невъзможно" />
+<Label Locale="zh_CN" Label="无法进入用户设置" />
+<Label Locale="zh_TW" Label="無法進入用戶設定" />
+<Label Locale="cs" Label="Nelze zadat uživatelská nastavení" />
+<Label Locale="da" Label="Brugerindstillinger kan ikke bekræftes" />
+<Label Locale="de" Label="Nicht möglich, die Nutzereinstellungen zu öffnen" />
+<Label Locale="el" Label="Δεν είναι δυνατή η εισαγωγή ρυθμίσεων του χρήστη" />
+<Label Locale="en" Label="Unable to enter user settings" />
+<Label Locale="es" Label="Ho ha sido posible introducir las preferencias de usuario" />
+<Label Locale="fi" Label="Käyttäjäasetuksiin ei voi siirtyä" />
+<Label Locale="fr" Label="Impossible d'entrer les paramètres utilisateur" />
+<Label Locale="hr" Label="Ne mogu se unijeti korisničke postavke" />
+<Label Locale="hu" Label="Nem lehet bevinni felhasználói beállításokat" />
+<Label Locale="it" Label="Impossibile accedere alle impostazioni utente" />
+<Label Locale="ja" Label="ユーザー設定が入力できない" />
+<Label Locale="ko" Label="사용자 설정을 입력할 수 없습니다." />
+<Label Locale="nl" Label="Kan gebruikersinstellingen niet invoeren" />
+<Label Locale="no" Label="Ikke i stand til å taste inn brukerinnstillinger" />
+<Label Locale="pl" Label="Nie można wprowadzić ustawień użytkownika" />
+<Label Locale="pt_BR" Label="Impossível inserir as configurações do usuário" />
+<Label Locale="pt" Label="Não foi possível introduzir definições do utilizador" />
+<Label Locale="ro" Label="Imposibil de introdus setări de utilizator" />
+<Label Locale="ru" Label="Не удается ввести установки пользователя" />
+<Label Locale="sl" Label="Ni možno vnesti uporabnikovih nastavitev" />
+<Label Locale="sv" Label="Kan inte komma åt användarinställningarna" />
+<Label Locale="th" Label="ไม่สามารถป้อนการตั้งค่าของผู้ใช้ได้" />
+<Label Locale="tr" Label="Kullanıcı ayarlarına girilemiyor" />
+<Label Locale="vi" Label="Unable to enter user settings" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-03-G">
+
+
+
+<Label Locale="bg" Label="Използването на кеширани данни невъзможно (софтуерът ще се сваля от сървъра всеки път наново)" />
+<Label Locale="zh_CN" Label="无法使用高速缓存数据（软件每次都要重新从服务器下载）" />
+<Label Locale="zh_TW" Label="無法使用快取資料 （每次軟體會從伺服器重新被下載）" />
+<Label Locale="cs" Label="Nelze použít data v cache (software se vždy znovu stahuje ze serveru)" />
+<Label Locale="da" Label="Data fra cache kan ikke anvendes (softwaren hentes fra serveren igen hver gang)" />
+<Label Locale="de" Label="Nicht möglich, auf die Daten im Zwischenspeicher zurückzugreifen (Version wird jedes Mal erneut vom Server geladen)" />
+<Label Locale="el" Label="Δεν είναι δυνατή η χρήση δεδομένων προσωρινής αποθήκευσης (Το λογισμικό μεταφορτώνεται συνεχώς από τον διακομιστή κάθε φορά)" />
+<Label Locale="en" Label="Unable to use cached data (Software will be downloaded from server everytime again)" />
+<Label Locale="es" Label="No ha sido posible utilizar los datos del caché (el software se descargará del servidor cada vez)" />
+<Label Locale="fi" Label="Välimuistin tietoja ei voida käyttää (ohjelmisto ladataan aina uudelleen palvelimelta)" />
+<Label Locale="fr" Label="Impossible d'utiliser les données en cache (le logiciel est téléchargé du serveur à chaque fois)" />
+<Label Locale="hr" Label="Ne mogu se koristiti keširani podaci (spremljeni u brzu privremenu memoriju) (softver će se kopirati sa poslužitelja svaki puta ponovo)" />
+<Label Locale="hu" Label="Nem használja a háttértárban levő adatokat (Minden egyes alkalommal újra letölti a szoftvert)" />
+<Label Locale="it" Label="Impossibile utilizzare i dati cache (il software sarà scaricato nuovamente dal server)" />
+<Label Locale="ja" Label="キャッシュデータが使用できない(毎回サーバーからソフトウェアがダウンロードされる)" />
+<Label Locale="ko" Label="캐시 데이터를 사용할 수 없습니다(매번 소프트웨어가 서버에서 다시 다운로드됩니다)." />
+<Label Locale="nl" Label="Kan opgeslagen gegevens niet gebruiken (software wordt steeds opnieuw van de server geladen)" />
+<Label Locale="no" Label="Ikke i stand til å bruker data fra mellomlager (programvare blir lastet ned fra server hver gang igjen)" />
+<Label Locale="pl" Label="Nie można użyć danych z pamięci podręcznej (Oprogramowanie będzie ładowane z serwera ponownie za każdym razem)" />
+<Label Locale="pt_BR" Label="Impossível usar os dados no cache (o software será transferido do servidor novamente)" />
+<Label Locale="pt" Label="Não foi possível utilizar os dados da cache (O Software será transferido novamente sempre a partir do servidor)" />
+<Label Locale="ro" Label="Imposibil de utilizat datele din cache (software-ul se va descărca de pe server din nou, oricând)" />
+<Label Locale="ru" Label="Не удается использовать данные в кэше (Программное обеспечение будет каждый раз загружаться с сервера снова)" />
+<Label Locale="sl" Label="Ni možna uporaba podatkov v predpomnilniku (vsakokraten prenos programske opreme s strežnika)" />
+<Label Locale="sv" Label="Kan inte använda cachade data (Programmet laddas på nytt ned från servern varje gång)" />
+<Label Locale="th" Label="ไม่สามารถใช้ข้อมูลแคชได้ (ซอฟต์แวร์จะดาวน์โหลดจากเซิร์ฟเวอร์ใหม่ทุกครั้ง)" />
+<Label Locale="tr" Label="Ön belleğe alınan verileri kullanamıyor (Yazılım her zaman sunucudan tekrar yüklenebilir)" />
+<Label Locale="vi" Label="Unable to use cached data (Software will be downloaded from server everytime again)" />
+
+
+
+
+
+
+
+                    </Option>
+
+                    <Option ID="SDL-03-H">
+
+
+
+<Label Locale="bg" Label="Друго ... (вижте Допълнителни коментари)" />
+<Label Locale="zh_CN" Label="其他 …… （参见附加评论）" />
+<Label Locale="zh_TW" Label="其他……（參閱「附加說明」）" />
+<Label Locale="cs" Label="Ostatní ... (viz doplňkové poznámky)" />
+<Label Locale="da" Label="Andet ... (se Yderligere kommentarer)" />
+<Label Locale="de" Label="Andere ... (siehe weitere Kommentare)" />
+<Label Locale="el" Label="Άλλο... (ανατρέξτε στα Πρόσθετα σχόλια)" />
+<Label Locale="en" Label="Other ... (see Additional Comments)" />
+<Label Locale="es" Label="Otros... (Ver Comentarios adicionales)" />
+<Label Locale="fi" Label="Muuta ... (ks. lisäkommentit)" />
+<Label Locale="fr" Label="Autre... (voir Autres commentaires)" />
+<Label Locale="hr" Label="Drugo ... (pogledajte dodatne komentare)" />
+<Label Locale="hu" Label="Más ... (lásd Kiegészítő megjegyzések)" />
+<Label Locale="it" Label="Altro ... (vedere Altri commenti)" />
+<Label Locale="ja" Label="その他 ... (「追加コメント」を参照)" />
+<Label Locale="ko" Label="기타(추가 의견 참조)" />
+<Label Locale="nl" Label="Overige ... (zie aanvullende opmerkingen)" />
+<Label Locale="no" Label="Andre ... (se tilleggskommentarer)" />
+<Label Locale="pl" Label="Inne ... (patrz: Komentarz dodatkowy)" />
+<Label Locale="pt_BR" Label="Outros... (consulte Comentários adicionais)" />
+<Label Locale="pt" Label="Outros ... (veja Comentários Adicionais)" />
+<Label Locale="ro" Label="Altele... (a se vedea Comentarii suplimentare)" />
+<Label Locale="ru" Label="Прочее... (см. Дополнительные примечания)" />
+<Label Locale="sl" Label="Drugo ... (glejte dodatne komentarje)" />
+<Label Locale="sv" Label="Andra ... (se Ytterligare kommentarer)" />
+<Label Locale="th" Label="อื่นๆ ... (ดูหมายเหตุเพิ่มเติม)" />
+<Label Locale="tr" Label="Diğer ... (bkz. Ek Görüşler)" />
+<Label Locale="vi" Label="Other ... (see Additional Comments)" />
+
+
+
+
+
+
+
+                    </Option>
+
+                </SelectionObject>
+
+            </FeedbackElement>
+
+        </FeedbackGroup>
+
+        <FeedbackGroup ID="SDL-04x">
+
+
+
+<Label Locale="bg" Label="4. Допълнителни коментари" />
+<Label Locale="zh_CN" Label="4. 附加评论" />
+<Label Locale="zh_TW" Label="4. 附加說明" />
+<Label Locale="cs" Label="4. Doplňkové poznámky" />
+<Label Locale="da" Label="4. Yderligere kommentarer" />
+<Label Locale="de" Label="4. Weitere Kommentare" />
+<Label Locale="el" Label="4. Πρόσθετα σχόλια" />
+<Label Locale="en" Label="4. Additional Comments" />
+<Label Locale="es" Label="4. Comentarios adicionales" />
+<Label Locale="fi" Label="4. Lisäselitykset" />
+<Label Locale="fr" Label="4. Autres commentaires" />
+<Label Locale="hr" Label="4. Dodatni komentari" />
+<Label Locale="hu" Label="4. Kiegészítő megjegyzések" />
+<Label Locale="it" Label="4. Altri commenti" />
+<Label Locale="ja" Label="4. 追加コメント" />
+<Label Locale="ko" Label="4. 추가 의견" />
+<Label Locale="nl" Label="4. Aanvullende opmerkingen" />
+<Label Locale="no" Label="4. Tilleggsmerknader" />
+<Label Locale="pl" Label="4. Komentarz dodatkowy" />
+<Label Locale="pt_BR" Label="4. Comentários adicionais" />
+<Label Locale="pt" Label="4. Comentários Adicionais" />
+<Label Locale="ro" Label="4. Comentarii suplimentare" />
+<Label Locale="ru" Label="4. Дополнительные примечания" />
+<Label Locale="sl" Label="4. Dodatni komentarji" />
+<Label Locale="sv" Label="4. Ytterligare kommentarer" />
+<Label Locale="th" Label="4. หมายเหตุเพิ่มเติม" />
+<Label Locale="tr" Label="4. İlave Yorumlar" />
+<Label Locale="vi" Label="4. Additional Comments" />
+
+
+
+
+
+
+
+            <FeedbackElement ID="SDL-04">
+
+                <TextAreaObject Rows="10" Columns="80"/>
+
+            </FeedbackElement>
+
+        </FeedbackGroup>
+
+        <HTMLObject>
+
+            <!--
+
+            <p><spacer type=vertical size=200>
+
+-->
+
+        </HTMLObject>
+
+        <FeedbackGroup ID="Contact">
+
+
+
+<Label Locale="bg" Label="5. За връзка (по избор)" />
+<Label Locale="zh_CN" Label="5. 联系（选项）" />
+<Label Locale="zh_TW" Label="5. 聯絡（選配）" />
+<Label Locale="cs" Label="5. Kontakt (volitelně)" />
+<Label Locale="da" Label="5. Kontakt (valgfri)" />
+<Label Locale="de" Label="5. Kontakt (freiwillig)" />
+<Label Locale="el" Label="5. Επικοινωνία (προαιρετική)" />
+<Label Locale="en" Label="5. Contact (optional)" />
+<Label Locale="es" Label="5. Contacto (opcional)" />
+<Label Locale="fi" Label="5. Yhteystiedot (valinnainen)" />
+<Label Locale="fr" Label="5. Contact (facultatif)" />
+<Label Locale="hr" Label="5. Kontakt (opcijski)" />
+<Label Locale="hu" Label="5. Kapcsolatfelvétel (opcionális)" />
+<Label Locale="it" Label="5. Contatto (opzionale)" />
+<Label Locale="ja" Label="5. 連絡先(オプション)" />
+<Label Locale="ko" Label="5. 문의 (선택)" />
+<Label Locale="nl" Label="5. Contact (optioneel)" />
+<Label Locale="no" Label="5. Kontakt (valgfritt)" />
+<Label Locale="pl" Label="5. Kontakt (opcja)" />
+<Label Locale="pt_BR" Label="5. Contato (opcional)" />
+<Label Locale="pt" Label="5. Contacto (opcional)" />
+<Label Locale="ro" Label="5. Contact (opţional)" />
+<Label Locale="ru" Label="5. Контактная информация (необязательно)" />
+<Label Locale="sl" Label="5. Kontakt (po želji)" />
+<Label Locale="sv" Label="5. Kontakt (tillval)" />
+<Label Locale="th" Label="5. ติดต่อ (ตัวเลือก)" />
+<Label Locale="tr" Label="5. İrtibat (opsiyon)" />
+<Label Locale="vi" Label="5. Contact (optional)" />
+
+
+
+
+
+
+
+            <FeedbackElement ID="Contact-Company">
+
+
+
+<Label Locale="bg" Label="Фирма" />
+<Label Locale="zh_CN" Label="公司" />
+<Label Locale="zh_TW" Label="公司名稱" />
+<Label Locale="cs" Label="Společnost" />
+<Label Locale="da" Label="Virksomhed" />
+<Label Locale="de" Label="Firma" />
+<Label Locale="el" Label="Εταιρία" />
+<Label Locale="en" Label="Company" />
+<Label Locale="es" Label="Empresa" />
+<Label Locale="fi" Label="Yritys" />
+<Label Locale="fr" Label="Société" />
+<Label Locale="hr" Label="Company" />
+<Label Locale="hu" Label="Cég" />
+<Label Locale="it" Label="Società" />
+<Label Locale="ja" Label="会社" />
+<Label Locale="ko" Label="회사" />
+<Label Locale="nl" Label="Bedrijf" />
+<Label Locale="no" Label="Firma" />
+<Label Locale="pl" Label="Firma" />
+<Label Locale="pt_BR" Label="Companhia" />
+<Label Locale="pt" Label="Empresa" />
+<Label Locale="ro" Label="Companie" />
+<Label Locale="ru" Label="Организация" />
+<Label Locale="sl" Label="Company" />
+<Label Locale="sv" Label="Företag" />
+<Label Locale="th" Label="บริษัท" />
+<Label Locale="tr" Label="Şirket" />
+<Label Locale="vi" Label="Company" />
+
+
+
+
+
+
+
+                <TextObject Columns="30"/>
+
+            </FeedbackElement>
+
+            <FeedbackElement ID="Contact-Person">
+
+
+
+<Label Locale="bg" Label="Лице за връзка" />
+<Label Locale="zh_CN" Label="联系人" />
+<Label Locale="zh_TW" Label="聯絡人" />
+<Label Locale="cs" Label="Kontaktní osoba" />
+<Label Locale="da" Label="Kontaktperson" />
+<Label Locale="de" Label="Kontaktperson" />
+<Label Locale="el" Label="Πρόσωπο επικοινωνίας" />
+<Label Locale="en" Label="Contact Person" />
+<Label Locale="es" Label="Persona de contacto" />
+<Label Locale="fi" Label="Yhteyshenkilö" />
+<Label Locale="fr" Label="Nom du contact" />
+<Label Locale="hr" Label="Osoba za kontakt" />
+<Label Locale="hu" Label="Kapcsolati személy" />
+<Label Locale="it" Label="Referente" />
+<Label Locale="ja" Label="連絡先氏名" />
+<Label Locale="ko" Label="문의자" />
+<Label Locale="nl" Label="Contactpersoon" />
+<Label Locale="no" Label="Kontaktperson" />
+<Label Locale="pl" Label="Osoba kontaktowa" />
+<Label Locale="pt_BR" Label="Pessoa de contato" />
+<Label Locale="pt" Label="Pessoa Contacto" />
+<Label Locale="ro" Label="Persoană de contact" />
+<Label Locale="ru" Label="Ответственный за связь" />
+<Label Locale="sl" Label="Kontaktna oseba" />
+<Label Locale="sv" Label="Kontaktperson" />
+<Label Locale="th" Label="บุคคลที่สามารถติดต่อได้" />
+<Label Locale="tr" Label="İrtibat Görevlisi" />
+<Label Locale="vi" Label="Contact Person" />
+
+
+
+
+
+
+
+                <TextObject Columns="30"/>
+
+            </FeedbackElement>
+
+            <FeedbackElement ID="Contact-Telephone">
+
+
+
+<Label Locale="bg" Label="Тел." />
+<Label Locale="zh_CN" Label="电话号码" />
+<Label Locale="zh_TW" Label="電話號碼" />
+<Label Locale="cs" Label="Tel." />
+<Label Locale="da" Label="Tlf." />
+<Label Locale="de" Label="Fon" />
+<Label Locale="el" Label="Τηλ." />
+<Label Locale="en" Label="Tel." />
+<Label Locale="es" Label="Tfno." />
+<Label Locale="fi" Label="Puh." />
+<Label Locale="fr" Label="Tél." />
+<Label Locale="hr" Label="Tel." />
+<Label Locale="hu" Label="Tel." />
+<Label Locale="it" Label="Tel." />
+<Label Locale="ja" Label="電話" />
+<Label Locale="ko" Label="전화번호" />
+<Label Locale="nl" Label="Tel." />
+<Label Locale="no" Label="Tel." />
+<Label Locale="pl" Label="Tel." />
+<Label Locale="pt_BR" Label="Tel." />
+<Label Locale="pt" Label="Tel." />
+<Label Locale="ro" Label="Tel." />
+<Label Locale="ru" Label="Тел." />
+<Label Locale="sl" Label="Tel. št." />
+<Label Locale="sv" Label="Tel." />
+<Label Locale="th" Label="หมายเลขโทรศัพท์" />
+<Label Locale="tr" Label="Tel." />
+<Label Locale="vi" Label="Tel." />
+
+
+
+
+
+
+
+                <TextObject Columns="30"/>
+
+            </FeedbackElement>
+
+            <FeedbackElement ID="Contact-Fax">
+
+
+
+<Label Locale="bg" Label="Fax" />
+<Label Locale="zh_CN" Label="传真号码" />
+<Label Locale="zh_TW" Label="傳真號Fax" />
+<Label Locale="cs" Label="Fax" />
+<Label Locale="da" Label="Fax" />
+<Label Locale="de" Label="Fax" />
+<Label Locale="el" Label="Φαξ" />
+<Label Locale="en" Label="Fax" />
+<Label Locale="es" Label="Fax" />
+<Label Locale="fi" Label="Faksi" />
+<Label Locale="fr" Label="Fax" />
+<Label Locale="hr" Label="Fax" />
+<Label Locale="hu" Label="Fax" />
+<Label Locale="it" Label="Fax" />
+<Label Locale="ja" Label="ファックス" />
+<Label Locale="ko" Label="팩스 번호" />
+<Label Locale="nl" Label="Fax" />
+<Label Locale="no" Label="Faks" />
+<Label Locale="pl" Label="Fax" />
+<Label Locale="pt_BR" Label="Fax" />
+<Label Locale="pt" Label="Fax" />
+<Label Locale="ro" Label="Fax" />
+<Label Locale="ru" Label="Номер факса" />
+<Label Locale="sl" Label="Fax" />
+<Label Locale="sv" Label="Fax." />
+<Label Locale="th" Label="แฟกซ์" />
+<Label Locale="tr" Label="Faks" />
+<Label Locale="vi" Label="Fax" />
+
+
+
+
+
+
+
+                <TextObject Columns="30"/>
+
+            </FeedbackElement>
+
+            <FeedbackElement ID="Contact-EMail">
+
+
+
+<Label Locale="bg" Label="E-mail" />
+<Label Locale="zh_CN" Label="电子信箱" />
+<Label Locale="zh_TW" Label="電子信箱E-mail" />
+<Label Locale="cs" Label="E-mail" />
+<Label Locale="da" Label="E-mail" />
+<Label Locale="de" Label="E-mail" />
+<Label Locale="el" Label="Ηλεκτρονικό ταχυδρομείο" />
+<Label Locale="en" Label="E-mail" />
+<Label Locale="es" Label="Correo-e" />
+<Label Locale="fi" Label="Sähköposti" />
+<Label Locale="fr" Label="E-mail" />
+<Label Locale="hr" Label="E-mail" />
+<Label Locale="hu" Label="e-mail" />
+<Label Locale="it" Label="E-mail" />
+<Label Locale="ja" Label="電子メール" />
+<Label Locale="ko" Label="이메일 주소" />
+<Label Locale="nl" Label="E-mail" />
+<Label Locale="no" Label="E-post" />
+<Label Locale="pl" Label="E-mail" />
+<Label Locale="pt_BR" Label="E-mail" />
+<Label Locale="pt" Label="E-mail" />
+<Label Locale="ro" Label="E-mail" />
+<Label Locale="ru" Label="Адрес электронной почты" />
+<Label Locale="sl" Label="E-mail" />
+<Label Locale="sv" Label="E-post" />
+<Label Locale="th" Label="อีเมล์" />
+<Label Locale="tr" Label="E-Posta" />
+<Label Locale="vi" Label="E-mail" />
+
+
+
+
+
+
+
+                <TextObject Columns="30"/>
+
+            </FeedbackElement>
+
+        </FeedbackGroup>
+
+    </FeedbackBody>
+
+</Feedback>
+

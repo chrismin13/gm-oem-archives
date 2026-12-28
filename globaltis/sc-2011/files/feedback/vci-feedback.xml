@@ -1,0 +1,1553 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--DOCTYPE Feedback SYSTEM "../feedback.dtd" -->
+<Feedback Version="0.0">
+
+   <FeedbackHeader>
+       <FeedbackType FeedbackTypeID="gme_vci-feedback" >
+	       <Label Locale="bg" Label="GME/Saab/Chevrolet - Заявка за Конфигурационен индекс на автомобил (VCI)" />
+	       <Label Locale="zh_CN" Label="GME/Saab/Chevrolet - 关于车辆配置索引(Vehicle Configuration Index (VCI))的要求" />
+	       <Label Locale="zh_TW" Label="GME/Saab/Chevrolet - 車輛配置索引要求（VCI）" />
+	       <Label Locale="cs" Label="GME/Saab/Chevrolet - Žádost o index konfigurace vozidla (VCI)" />
+	       <Label Locale="da" Label="GME/Saab/Chevrolet - Forespørgsel om konfigurationsindeks til køretøj (VCI)" />
+	       <Label Locale="de" Label="GME/Saab/Chevrolet - VCI-Anforderung (nur unterstützte Modelle)" />
+	       <Label Locale="el" Label="GME/Saab/Chevrolet - Αίτημα για Ευρετήριο διαμόρφωσης οχήματος (VCI)" />
+	       <Label Locale="en" Label="GME/Saab/Chevrolet - Request for VCI (only supported models)" />
+	       <Label Locale="es" Label="GME/Saab/Chevrolet - Solicitud del índice de configuración del vehículo (VCI)" />
+	       <Label Locale="fi" Label="GME/Saab/Chevrolet - Ajoneuvon kokoonpanoluettelon (VCI) pyyntö" />
+	       <Label Locale="fr" Label="GME/Saab/Chevrolet - Demande de l'index de configuration véhicule (VCI)" />
+	       <Label Locale="hr" Label="GME/Saab/Chevrolet - Zahtjev za Popis za konfiguraciju vozila (VCI)" />
+	       <Label Locale="hu" Label="GME/Saab/Chevrolet - Gépjármű konfigurációs index kérelem (VCI)" />
+	       <Label Locale="it" Label="GME/Saab/Chevrolet - Richiesta Indice di configurazione del veicolo (VCI)" />
+	       <Label Locale="ja" Label="GME/Saab/Chevrolet - 車両構成インテックス（VCI）のリクエスト" />
+	       <Label Locale="ko" Label="GME/Saab/Chevrolet - 차량 구성 지수(VCI) 요청" />
+	       <Label Locale="nl" Label="GME/Saab/Chevrolet - Aanvraag voor voertuigconfiguratie-index (VCI)" />
+	       <Label Locale="no" Label="GME/Saab/Chevrolet - Forespørsel til Bilkonfigurasjonsregister (VCI)" />
+	       <Label Locale="pl" Label="GME/Saab/Chevrolet - Prośba o podanie indeksu konfiguracji pojazdu (VCI)" />
+	       <Label Locale="pt_BR" Label="GME/Saab/Chevrolet - Solicitação de índice de configuração de veículo (VCI)" />
+	       <Label Locale="pt" Label="GME/Saab/Chevrolet - Pedido de Índice de Configuração do Veículo (VCI)" />
+	       <Label Locale="ro" Label="GME/Saab/Chevrolet - Solicitare pentru indexul de configurare a vehiculului (VCI)" />
+	       <Label Locale="ru" Label="GME/Saab/Chevrolet - Запрос индекса конфигурации автомобиля (VCI)" />
+	       <Label Locale="sl" Label="GME/Saab/Chevrolet - Zahteva za indeks konfiguracije vozila (VCI)" />
+	       <Label Locale="sv" Label="GME/Saab/Chevrolet - Begäran om fordonskonfigurationsindex (VCI)" />
+	       <Label Locale="th" Label="GME/Saab/Chevrolet - การแจ้งขอดัชนีการกำหนดค่าของรถ (VCI)" />
+	       <Label Locale="tr" Label="GME/Saab/Chevrolet - Araç Konfigürasyon İndeksi (VCI) için talep" />
+	       <Label Locale="vi" Label="GME/Saab/Chevrolet - Request for VCI (only supported models)" />
+                  </FeedbackType>
+       <FeedbackForm Locale="bg" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="zh_CN" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="zh_TW" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="cs" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="da" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="de" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="el" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="en" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="es" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="fi" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="fr" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="hr" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="hu" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="it" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="ja" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="ko" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="nl" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="no" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="pl" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="pt_BR" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="pt" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="ro" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="ru" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="sl" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="sv" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="th" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="tr" Version="0.0" Date="2011-08-22" />
+       <FeedbackForm Locale="vi" Version="0.0" Date="2011-08-22" />
+       <FeedbackProcessing EMail="tis@de.gm.com" />
+       <Settings>
+	       <Label Locale="bg" Label="GME/Saab/Chevrolet - Заявка за Конфигурационен индекс на автомобил (VCI)" Bold="true" />
+	       <Label Locale="zh_CN" Label="GME/Saab/Chevrolet - 关于车辆配置索引(Vehicle Configuration Index (VCI))的要求" Bold="true" />
+	       <Label Locale="zh_TW" Label="GME/Saab/Chevrolet - 車輛配置索引要求（VCI）" Bold="true" />
+	       <Label Locale="cs" Label="GME/Saab/Chevrolet - Žádost o index konfigurace vozidla (VCI)" Bold="true" />
+	       <Label Locale="da" Label="GME/Saab/Chevrolet - Forespørgsel om konfigurationsindeks til køretøj (VCI)" Bold="true" />
+	       <Label Locale="de" Label="GME/Saab/Chevrolet - VCI-Anforderung (nur unterstützte Modelle)" Bold="true" />
+	       <Label Locale="el" Label="GME/Saab/Chevrolet - Αίτημα για Ευρετήριο διαμόρφωσης οχήματος (VCI)" Bold="true" />
+	       <Label Locale="en" Label="GME/Saab/Chevrolet - Request for VCI (only supported models)" Bold="true" />
+	       <Label Locale="es" Label="GME/Saab/Chevrolet - Solicitud del índice de configuración del vehículo (VCI)" Bold="true" />
+	       <Label Locale="fi" Label="GME/Saab/Chevrolet - Ajoneuvon kokoonpanoluettelon (VCI) pyyntö" Bold="true" />
+	       <Label Locale="fr" Label="GME/Saab/Chevrolet - Demande de l'index de configuration véhicule (VCI)" Bold="true" />
+	       <Label Locale="hr" Label="GME/Saab/Chevrolet - Zahtjev za Popis za konfiguraciju vozila (VCI)" Bold="true" />
+	       <Label Locale="hu" Label="GME/Saab/Chevrolet - Gépjármű konfigurációs index kérelem (VCI)" Bold="true" />
+	       <Label Locale="it" Label="GME/Saab/Chevrolet - Richiesta Indice di configurazione del veicolo (VCI)" Bold="true" />
+	       <Label Locale="ja" Label="GME/Saab/Chevrolet - 車両構成インテックス（VCI）のリクエスト" Bold="true" />
+	       <Label Locale="ko" Label="GME/Saab/Chevrolet - 차량 구성 지수(VCI) 요청" Bold="true" />
+	       <Label Locale="nl" Label="GME/Saab/Chevrolet - Aanvraag voor voertuigconfiguratie-index (VCI)" Bold="true" />
+	       <Label Locale="no" Label="GME/Saab/Chevrolet - Forespørsel til Bilkonfigurasjonsregister (VCI)" Bold="true" />
+	       <Label Locale="pl" Label="GME/Saab/Chevrolet - Prośba o podanie indeksu konfiguracji pojazdu (VCI)" Bold="true" />
+	       <Label Locale="pt_BR" Label="GME/Saab/Chevrolet - Solicitação de índice de configuração de veículo (VCI)" Bold="true" />
+	       <Label Locale="pt" Label="GME/Saab/Chevrolet - Pedido de Índice de Configuração do Veículo (VCI)" Bold="true" />
+	       <Label Locale="ro" Label="GME/Saab/Chevrolet - Solicitare pentru indexul de configurare a vehiculului (VCI)" Bold="true" />
+	       <Label Locale="ru" Label="GME/Saab/Chevrolet - Запрос индекса конфигурации автомобиля (VCI)" Bold="true" />
+	       <Label Locale="sl" Label="GME/Saab/Chevrolet - Zahteva za indeks konfiguracije vozila (VCI)" Bold="true" />
+	       <Label Locale="sv" Label="GME/Saab/Chevrolet - Begäran om fordonskonfigurationsindex (VCI)" Bold="true" />
+	       <Label Locale="th" Label="GME/Saab/Chevrolet - การแจ้งขอดัชนีการกำหนดค่าของรถ (VCI)" Bold="true" />
+	       <Label Locale="tr" Label="GME/Saab/Chevrolet - Araç Konfigürasyon İndeksi (VCI) için talep" Bold="true" />
+	       <Label Locale="vi" Label="GME/Saab/Chevrolet - Request for VCI (only supported models)" Bold="true" />
+                      <Group>
+              <Setting ItemID="Country" />
+              <Setting ItemID="Locale" />
+	      <Setting ItemID="ApplicationVersion" />
+	      <Setting ItemID="Server" />
+      </Group>
+           <Group>
+		   <Setting ItemID="ModuleVersion-VC" />
+		   <Setting ItemID="DatabaseVersion-VC" />
+		   <Setting ItemID="ModuleVersion-SI" />
+		   <Setting ItemID="DatabaseVersion-SI" />
+			  <Setting ItemID="ModuleVersion-LT" />              
+              <Setting ItemID="DatabaseVersion-LT" />
+           </Group>
+           <Group>
+              <Setting ItemID="SalesMake" />
+              <Setting ItemID="VIN" />
+              <Setting ItemID="Model" />
+              <Setting ItemID="ModelYear" />
+              <Setting ItemID="Engine" />
+              <Setting ItemID="Transmission" />
+	      <Setting ItemID="MajorOperation" />
+	      <Setting ItemID="ElectronicSystem" />
+		  <Setting ItemID="ElectronicSystem-Number"/>
+           </Group> 
+       </Settings>
+   </FeedbackHeader>
+
+
+   <FeedbackBody>
+		   <HTMLObject Locale="bg">   <!--<p><b>Моля, попълнете всички полета - не можем да обработваме непълни заявки </b><br>Задължителните полета (*) трябва да бъдат попълнени, преди да изпращате формуляра за обратна връзка.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="zh_CN">   <!--<p><b>请填写所有栏目 - 不完整的申请表将无法加以处理 </b><br>在寄出反馈表格之前，请填写必填栏目(*)。</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="zh_TW">   <!--<p><b>請填寫所有欄目 - 沒有填完整的要求無法處理 </b><br>必填欄目（標*號者）都必須填寫，才能發送出反饋意見表格。</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="cs">   <!--<p><b>Vyplňte prosím všechna pole - neúplné požadavky nelze zpracovat </b><br>Před odesláním formuláře musíte vyplnit povinná pole (*).</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="da">   <!--<p><b>Udfyld venligst alle felter - ufuldstændige anmodninger kan ikke behandles </b><br>Obligatoriske felter (*) skal udfyldes, før feedbackformularen returneres.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="de">   <!--<p><b>Bitte alle Felder sorgfältig ausfüllen - unvollständige Anfragen können nicht bearbeitet werden.</b><br>Vor Versenden des Formulares müssen alle mit (*) gekennzeichneten Pflichtfelder ausgefüllt sein.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="el">   <!--<p><b>Παρακαλούμε συμπληρώστε όλα τα πεδία - δεν μπορεί να γίνει επεξεργασία σε ελλιπή αιτήματα </b><br>Τα υποχρεωτικά πεδία (*) πρέπει να συμπληρώνονται πριν αποσταλεί η φόρμα σχολίων.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="en">   <!--<p><b>Please fill all fields - incomplete requests can not be processed.</b><br>Mandatory fields (*) must be filled out before sending the feedback form.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="es">   <!--<p><b>Rellene todos los campos - las solicitudes incompletas no se pueden procesar </b><br>Los campos obligatorios (*) deben rellenarse antes de enviar el formulario de comentarios.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="fi">   <!--<p><b>Täytä kaikki kentät - epätäydellisiä pyyntöjä ei voida käsitellä </b><br>Pakolliset kentät (*) on täytettävä ennen palautelomakkeen lähettämistä.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="fr">   <!--<p><b>Veuillez remplir tous les champs. Les demandes incomplètes ne seront pas traitées. </b><br>Les champs obligatoires (*) doivent être remplis avant d'envoyer le formulaire de feed-back.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="hr">   <!--<p><b>Molim da popunite sva polja - nepopunjeni zahtjevi ne mogu se obraditi </b><br>Prije slanja obrasca za povratnu informaciju, moraju se ispuniti obvezna polja (*).</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="hu">   <!--<p><b>Kérjük töltse ki az összes mezőt - a hiányos megrendeléseket nem tudjuk feldolgozni </b><br>A kötelezően kitöltendő mezőket (*) a visszacsatolási űrlap a elküldése előtt ki kell tölteni.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="it">   <!--<p><b>Compilare tutti i campi: le richieste incomplete non saranno elaborate </b><br>Compilare i campi obbligatori (*) prima di inviare il modulo di feedback.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="ja">   <!--<p><b>必ず全項目に記入してください - 不完全な請求は受理されません </b><br>フィードバックフォームを送信する前に、必須フィールド（*）に記入しなければいけません。</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="ko">   <!--<p><b>-모든 칸에 기입하십시오 - 불완전한 요청은 처리될 수 없습니다 </b><br>피드백 용지를 보내기 전에 꼭 의무적으로 기입해야 하는 칸(*)이 있습니다.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="nl">   <!--<p><b>Alle velden invullen a.u.b. - onvolledige verzoeken kunnen niet worden verwerkt </b><br>Verplichte velden (*) moeten worden ingevuld voordat het feedbackformulier wordt verstuurd.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="no">   <!--<p><b>Fyll ut alle feltene - ufullstendig forespørsel kan ikke behandles </b><br>Obligatoriske felt (*) må fylles ut før innsending av tilbakemeldingsskjemaet.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="pl">   <!--<p><b>Prosimy wypełnić wszystkie pola - niekompletne wnioski nie będą przetwarzane </b><br>Przed wysłaniem formularza z uwagami należy wypełnić pola obowiązkowe (*).</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="pt_BR">   <!--<p><b>Preencha todos os campos - Solicitações incompletas não podem ser processadas. </b><br>Os campos obrigatórios (*) devem ser preenchidos antes de enviar o formulário de comentários.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="pt">   <!--<p><b>Por favor, preencha todos os campos - não é possível processar pedidos incompletos </b><br>Os campos obrigatórios (*) devem ser preenchidos antes de enviar o formulário de retorno.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="ro">   <!--<p><b>Completaţi toate câmpurile - solicitările incomplete nu pot fi procesate </b><br>Câmpurile obligatorii (*) se vor completa înainte de trimiterea formularului de răspuns.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="ru">   <!--<p><b>Пожалуйста, заполните все поля: запросы с пропусками не могут быть обработаны </b><br>Перед отправкой бланка с замечаниями и предложениями должны быть заполнены обязательные поля (*).</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="sl">   <!--<p><b>Prosimo, izpolnite vsa polja - nepopolne zahteve ne bodo obravnavane </b><br>Obvezna polja (*) morate obvezno izpolniti, preden lahko pošljete obrazec za povratne informacije.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="sv">   <!--<p><b>Fyll i alla fält - ofullständiga framställningar kan inte behandlas </b><br>Obligatoriska fält (*) måste fyllas i innan feedbackformuläret skickas.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="th">   <!--<p><b>โปรดกรอกข้อมูลลงในทุกช่อง - ไม่สามารถประมวลผลแบบฟอร์มร้องขอที่ไม่สมบูรณ์ได้ </b><br>ก่อนที่จะส่งแบบฟอร์มแสดงข้อคิดเห็น ต้องกรอกข้อมูลลงในช่องที่บังคับให้กรอกข้อมูล (*) ทั้งหมดให้ครบถ้วน</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="tr">   <!--<p><b>Bütün alanları doldurunuz - eksik olan talepler işlenemez </b><br>Geribesleme formu gönderilmeden önce zorunlu alanlar (*) doldurulmalıdır.</p>-->          </HTMLObject> 
+		   <HTMLObject Locale="vi">   <!--<p><b>Please fill all fields - incomplete requests can not be processed.</b><br>Mandatory fields (*) must be filled out before sending the feedback form.</p>-->          </HTMLObject> 
+
+			   
+			   <!--contact data-->
+			   <FeedbackGroup ID="contact">
+
+<Label Locale="bg" Label="Контакт" Bold="true" />
+<Label Locale="zh_CN" Label="联系" Bold="true" />
+<Label Locale="zh_TW" Label="聯絡" Bold="true" />
+<Label Locale="cs" Label="Kontakt" Bold="true" />
+<Label Locale="da" Label="Kontakt" Bold="true" />
+<Label Locale="de" Label="Kontakt" Bold="true" />
+<Label Locale="el" Label="Επικοινωνία" Bold="true" />
+<Label Locale="en" Label="Contact" Bold="true" />
+<Label Locale="es" Label="Contacto" Bold="true" />
+<Label Locale="fi" Label="Yhteydenotto" Bold="true" />
+<Label Locale="fr" Label="Contact" Bold="true" />
+<Label Locale="hr" Label="Contact" Bold="true" />
+<Label Locale="hu" Label="Kapcsolatfelvétel" Bold="true" />
+<Label Locale="it" Label="Contatti" Bold="true" />
+<Label Locale="ja" Label="問い合わせ" Bold="true" />
+<Label Locale="ko" Label="문의" Bold="true" />
+<Label Locale="nl" Label="Contact" Bold="true" />
+<Label Locale="no" Label="Kontakt" Bold="true" />
+<Label Locale="pl" Label="Kontakt" Bold="true" />
+<Label Locale="pt_BR" Label="Contato" Bold="true" />
+<Label Locale="pt" Label="Contacto" Bold="true" />
+<Label Locale="ro" Label="Contact" Bold="true" />
+<Label Locale="ru" Label="Контакты" Bold="true" />
+<Label Locale="sl" Label="Contact" Bold="true" />
+<Label Locale="sv" Label="Kontakta" Bold="true" />
+<Label Locale="th" Label="ติดต่อ" Bold="true" />
+<Label Locale="tr" Label="Temas kurun" Bold="true" />
+<Label Locale="vi" Label="Contact" Bold="true" />
+<FeedbackElement ID="contact_dealercode" Mandatory="true">
+              <Label Locale="bg" Label="Код на дилъра *" />
+              <Label Locale="zh_CN" Label="经销商代码 *" />
+              <Label Locale="zh_TW" Label="經銷商代碼 *" />
+              <Label Locale="cs" Label="Kód prodejce *" />
+              <Label Locale="da" Label="Forhandlerkode *" />
+              <Label Locale="de" Label="Händlernummer *" />
+              <Label Locale="el" Label="Κωδικός εμπόρου *" />
+              <Label Locale="en" Label="Dealer Code *" />
+              <Label Locale="es" Label="Código del concesionario *" />
+              <Label Locale="fi" Label="Piirimyyjän koodi *" />
+              <Label Locale="fr" Label="Code concessionnaire *" />
+              <Label Locale="hr" Label="Kodna oznaka prodavača *" />
+              <Label Locale="hu" Label="Kereskedő kódja *" />
+              <Label Locale="it" Label="Codice Concessionario *" />
+              <Label Locale="ja" Label="ディーラーコード *" />
+              <Label Locale="ko" Label="딜러 코드 *" />
+              <Label Locale="nl" Label="Dealercode *" />
+              <Label Locale="no" Label="Forhandlerkode *" />
+              <Label Locale="pl" Label="Kod Dealera *" />
+              <Label Locale="pt_BR" Label="Código da concessionária *" />
+              <Label Locale="pt" Label="Código do Comerciante *" />
+              <Label Locale="ro" Label="Cod dealer *" />
+              <Label Locale="ru" Label="Код дилера *" />
+              <Label Locale="sl" Label="Koda trgovcu *" />
+              <Label Locale="sv" Label="Återförsäljarkod *" />
+              <Label Locale="th" Label="รหัสตัวแทนจำหน่าย *" />
+              <Label Locale="tr" Label="Satıcı Kodu *" />
+              <Label Locale="vi" Label="Dealer Code *" />
+              <TextObject Columns="15" />
+      </FeedbackElement>
+
+        <FeedbackElement ID="contact_name" Mandatory="true">
+              <Label Locale="bg" Label="Фирма *" />
+              <Label Locale="zh_CN" Label="公司 *" />
+              <Label Locale="zh_TW" Label="公司名稱 *" />
+              <Label Locale="cs" Label="Společnost *" />
+              <Label Locale="da" Label="Virksomhed *" />
+              <Label Locale="de" Label="Firma *" />
+              <Label Locale="el" Label="Εταιρία *" />
+              <Label Locale="en" Label="Company *" />
+              <Label Locale="es" Label="Empresa *" />
+              <Label Locale="fi" Label="Yritys *" />
+              <Label Locale="fr" Label="Société *" />
+              <Label Locale="hr" Label="Company *" />
+              <Label Locale="hu" Label="Cég *" />
+              <Label Locale="it" Label="Società *" />
+              <Label Locale="ja" Label="会社 *" />
+              <Label Locale="ko" Label="회사 *" />
+              <Label Locale="nl" Label="Bedrijf *" />
+              <Label Locale="no" Label="Firma *" />
+              <Label Locale="pl" Label="Firma *" />
+              <Label Locale="pt_BR" Label="Companhia *" />
+              <Label Locale="pt" Label="Empresa *" />
+              <Label Locale="ro" Label="Companie *" />
+              <Label Locale="ru" Label="Организация *" />
+              <Label Locale="sl" Label="Company *" />
+              <Label Locale="sv" Label="Företag *" />
+              <Label Locale="th" Label="บริษัท *" />
+              <Label Locale="tr" Label="Şirket *" />
+              <Label Locale="vi" Label="Company *" />
+              <TextObject Columns="40" />
+      </FeedbackElement>  
+        
+      <FeedbackElement ID="contact_person" Mandatory="true">
+              <Label Locale="bg" Label="Лице за връзка *" />
+              <Label Locale="zh_CN" Label="联系人 *" />
+              <Label Locale="zh_TW" Label="聯絡人 *" />
+              <Label Locale="cs" Label="Kontaktní osoba *" />
+              <Label Locale="da" Label="Kontaktperson *" />
+              <Label Locale="de" Label="Kontaktperson *" />
+              <Label Locale="el" Label="Πρόσωπο επικοινωνίας *" />
+              <Label Locale="en" Label="Contact Person *" />
+              <Label Locale="es" Label="Persona de contacto *" />
+              <Label Locale="fi" Label="Yhteyshenkilö *" />
+              <Label Locale="fr" Label="Nom du contact *" />
+              <Label Locale="hr" Label="Osoba za kontakt *" />
+              <Label Locale="hu" Label="Kapcsolati személy *" />
+              <Label Locale="it" Label="Referente *" />
+              <Label Locale="ja" Label="連絡先氏名 *" />
+              <Label Locale="ko" Label="문의자 *" />
+              <Label Locale="nl" Label="Contactpersoon *" />
+              <Label Locale="no" Label="Kontaktperson *" />
+              <Label Locale="pl" Label="Osoba kontaktowa *" />
+              <Label Locale="pt_BR" Label="Pessoa de contato *" />
+              <Label Locale="pt" Label="Pessoa Contacto *" />
+              <Label Locale="ro" Label="Persoană de contact *" />
+              <Label Locale="ru" Label="Ответственный за связь *" />
+              <Label Locale="sl" Label="Kontaktna oseba *" />
+              <Label Locale="sv" Label="Kontaktperson *" />
+              <Label Locale="th" Label="บุคคลที่สามารถติดต่อได้ *" />
+              <Label Locale="tr" Label="İrtibat Görevlisi *" />
+              <Label Locale="vi" Label="Contact Person *" />
+              <TextObject Columns="35" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_street" Mandatory="true">
+              <Label Locale="bg" Label="Улица *" />
+              <Label Locale="zh_CN" Label="街道 *" />
+              <Label Locale="zh_TW" Label="街道名 *" />
+              <Label Locale="cs" Label="Ulice *" />
+              <Label Locale="da" Label="Gade *" />
+              <Label Locale="de" Label="Straße *" />
+              <Label Locale="el" Label="Οδός *" />
+              <Label Locale="en" Label="Street *" />
+              <Label Locale="es" Label="Calle *" />
+              <Label Locale="fi" Label="Katu *" />
+              <Label Locale="fr" Label="Rue *" />
+              <Label Locale="hr" Label="Street *" />
+              <Label Locale="hu" Label="Utca, házszám *" />
+              <Label Locale="it" Label="Via *" />
+              <Label Locale="ja" Label="番地等 *" />
+              <Label Locale="ko" Label="주소 *" />
+              <Label Locale="nl" Label="Straatnaam *" />
+              <Label Locale="no" Label="Gate *" />
+              <Label Locale="pl" Label="Ulica *" />
+              <Label Locale="pt_BR" Label="Rua *" />
+              <Label Locale="pt" Label="Rua *" />
+              <Label Locale="ro" Label="Strada *" />
+              <Label Locale="ru" Label="Улица *" />
+              <Label Locale="sl" Label="Street *" />
+              <Label Locale="sv" Label="Gatuadress *" />
+              <Label Locale="th" Label="ถนน *" />
+              <Label Locale="tr" Label="Cadde *" />
+              <Label Locale="vi" Label="Street *" />
+              <TextObject Columns="35" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_plz" Mandatory="true">
+              <Label Locale="bg" Label="Пощенски код *" />
+              <Label Locale="zh_CN" Label="ZIP/邮政编码 *" />
+              <Label Locale="zh_TW" Label="ZIP/郵政編碼 *" />
+              <Label Locale="cs" Label="PSČ *" />
+              <Label Locale="da" Label="Postnummer *" />
+              <Label Locale="de" Label="Postleitzahl *" />
+              <Label Locale="el" Label="Ταχυδρομικός κώδικας *" />
+              <Label Locale="en" Label="ZIP/PostalCode *" />
+              <Label Locale="es" Label="ZIP/Código Postal *" />
+              <Label Locale="fi" Label="Postinumero *" />
+              <Label Locale="fr" Label="Code postal *" />
+              <Label Locale="hr" Label="ZIP/PostalCode *" />
+              <Label Locale="hu" Label="Postai irányítószám *" />
+              <Label Locale="it" Label="CAP *" />
+              <Label Locale="ja" Label="郵便番号 *" />
+              <Label Locale="ko" Label="우편번호 *" />
+              <Label Locale="nl" Label="Postcode *" />
+              <Label Locale="no" Label="Postnummer *" />
+              <Label Locale="pl" Label="Kod pocztowy *" />
+              <Label Locale="pt_BR" Label="CEP *" />
+              <Label Locale="pt" Label="ZIP/Código Postal *" />
+              <Label Locale="ro" Label="Cod poştal *" />
+              <Label Locale="ru" Label="ZIP/Почтовый индекс *" />
+              <Label Locale="sl" Label="ZIP/PostalCode *" />
+              <Label Locale="sv" Label="Postnummer *" />
+              <Label Locale="th" Label="รหัสไปรษณีย์ *" />
+              <Label Locale="tr" Label="ZIP/Posta Kodu *" />
+              <Label Locale="vi" Label="ZIP/PostalCode *" />
+              <TextObject Columns="10" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_city" Mandatory="true">
+              <Label Locale="bg" Label="Град *" />
+              <Label Locale="zh_CN" Label="城市 *" />
+              <Label Locale="zh_TW" Label="城市名 *" />
+              <Label Locale="cs" Label="Město *" />
+              <Label Locale="da" Label="By *" />
+              <Label Locale="de" Label="Ort *" />
+              <Label Locale="el" Label="Πόλη *" />
+              <Label Locale="en" Label="City *" />
+              <Label Locale="es" Label="Ciudad *" />
+              <Label Locale="fi" Label="Kaupunki *" />
+              <Label Locale="fr" Label="Ville *" />
+              <Label Locale="hr" Label="City *" />
+              <Label Locale="hu" Label="Város *" />
+              <Label Locale="it" Label="Città *" />
+              <Label Locale="ja" Label="市町村等 *" />
+              <Label Locale="ko" Label="도시명 *" />
+              <Label Locale="nl" Label="Plaats *" />
+              <Label Locale="no" Label="By *" />
+              <Label Locale="pl" Label="Miasto *" />
+              <Label Locale="pt_BR" Label="Cidade *" />
+              <Label Locale="pt" Label="Cidade *" />
+              <Label Locale="ro" Label="Oraş *" />
+              <Label Locale="ru" Label="Город *" />
+              <Label Locale="sl" Label="City *" />
+              <Label Locale="sv" Label="Postadress *" />
+              <Label Locale="th" Label="ที่ตั้ง *" />
+              <Label Locale="tr" Label="Şehir *" />
+              <Label Locale="vi" Label="City *" />
+              <TextObject Columns="30" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_country" Mandatory="true">
+              <Label Locale="bg" Label="Държава *" />
+              <Label Locale="zh_CN" Label="国家 *" />
+              <Label Locale="zh_TW" Label="國家 *" />
+              <Label Locale="cs" Label="Země  *" />
+              <Label Locale="da" Label="Land *" />
+              <Label Locale="de" Label="Land *" />
+              <Label Locale="el" Label="Χώρα *" />
+              <Label Locale="en" Label="Country *" />
+              <Label Locale="es" Label="País *" />
+              <Label Locale="fi" Label="Maa *" />
+              <Label Locale="fr" Label="Pays *" />
+              <Label Locale="hr" Label="Država *" />
+              <Label Locale="hu" Label="Ország *" />
+              <Label Locale="it" Label="Paese *" />
+              <Label Locale="ja" Label="国 *" />
+              <Label Locale="ko" Label="국가 *" />
+              <Label Locale="nl" Label="Land *" />
+              <Label Locale="no" Label="Land *" />
+              <Label Locale="pl" Label="Kraj *" />
+              <Label Locale="pt_BR" Label="País *" />
+              <Label Locale="pt" Label="País *" />
+              <Label Locale="ro" Label="Ţara *" />
+              <Label Locale="ru" Label="Страна *" />
+              <Label Locale="sl" Label="Država *" />
+              <Label Locale="sv" Label="Land *" />
+              <Label Locale="th" Label="ประเทศ *" />
+              <Label Locale="tr" Label="Ülke *" />
+              <Label Locale="vi" Label="Country *" />
+              <TextObject Columns="30" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_phone" Mandatory="true">
+              <Label Locale="bg" Label="Телефон *" />
+              <Label Locale="zh_CN" Label="电话 *" />
+              <Label Locale="zh_TW" Label="電話 *" />
+              <Label Locale="cs" Label="Telefon *" />
+              <Label Locale="da" Label="Telefon *" />
+              <Label Locale="de" Label="Telefon *" />
+              <Label Locale="el" Label="Τηλέφωνο *" />
+              <Label Locale="en" Label="Phone *" />
+              <Label Locale="es" Label="Teléfono *" />
+              <Label Locale="fi" Label="Puhelin *" />
+              <Label Locale="fr" Label="Numéro de téléphone *" />
+              <Label Locale="hr" Label="Telefon *" />
+              <Label Locale="hu" Label="Telefon *" />
+              <Label Locale="it" Label="Telefono *" />
+              <Label Locale="ja" Label="電話番号 *" />
+              <Label Locale="ko" Label="전화 *" />
+              <Label Locale="nl" Label="Telefoon *" />
+              <Label Locale="no" Label="Telefon *" />
+              <Label Locale="pl" Label="Telefon *" />
+              <Label Locale="pt_BR" Label="Tel. *" />
+              <Label Locale="pt" Label="Telefone *" />
+              <Label Locale="ro" Label="Telefon *" />
+              <Label Locale="ru" Label="Телефон *" />
+              <Label Locale="sl" Label="Telefon *" />
+              <Label Locale="sv" Label="Telefon *" />
+              <Label Locale="th" Label="หมายเลขโทรศัพท์ *" />
+              <Label Locale="tr" Label="Telefon *" />
+              <Label Locale="vi" Label="Phone *" />
+              <TextObject Columns="30" />
+          </FeedbackElement>  
+      <FeedbackElement ID="contact_fax" Mandatory="true">
+              <Label Locale="bg" Label="Fax *" />
+              <Label Locale="zh_CN" Label="传真号码 *" />
+              <Label Locale="zh_TW" Label="傳真號Fax *" />
+              <Label Locale="cs" Label="Fax *" />
+              <Label Locale="da" Label="Fax *" />
+              <Label Locale="de" Label="Fax *" />
+              <Label Locale="el" Label="Φαξ *" />
+              <Label Locale="en" Label="Fax *" />
+              <Label Locale="es" Label="Fax *" />
+              <Label Locale="fi" Label="Faksi *" />
+              <Label Locale="fr" Label="Fax *" />
+              <Label Locale="hr" Label="Fax *" />
+              <Label Locale="hu" Label="Fax *" />
+              <Label Locale="it" Label="Fax *" />
+              <Label Locale="ja" Label="ファックス *" />
+              <Label Locale="ko" Label="팩스 번호 *" />
+              <Label Locale="nl" Label="Fax *" />
+              <Label Locale="no" Label="Faks *" />
+              <Label Locale="pl" Label="Fax *" />
+              <Label Locale="pt_BR" Label="Fax *" />
+              <Label Locale="pt" Label="Fax *" />
+              <Label Locale="ro" Label="Fax *" />
+              <Label Locale="ru" Label="Номер факса *" />
+              <Label Locale="sl" Label="Fax *" />
+              <Label Locale="sv" Label="Fax. *" />
+              <Label Locale="th" Label="แฟกซ์ *" />
+              <Label Locale="tr" Label="Faks *" />
+              <Label Locale="vi" Label="Fax *" />
+              <TextObject Columns="30" />
+          </FeedbackElement>  
+      <FeedbackElement ID="contact_mail" Mandatory="true">
+              <Label Locale="bg" Label="E-mail *" />
+              <Label Locale="zh_CN" Label="电子信箱 *" />
+              <Label Locale="zh_TW" Label="電子信箱E-mail *" />
+              <Label Locale="cs" Label="E-mail *" />
+              <Label Locale="da" Label="E-mail *" />
+              <Label Locale="de" Label="E-Mail *" />
+              <Label Locale="el" Label="Ηλεκτρονικό ταχυδρομείο *" />
+              <Label Locale="en" Label="E-mail *" />
+              <Label Locale="es" Label="Correo-e *" />
+              <Label Locale="fi" Label="Sähköposti *" />
+              <Label Locale="fr" Label="E-mail *" />
+              <Label Locale="hr" Label="E-mail *" />
+              <Label Locale="hu" Label="e-mail *" />
+              <Label Locale="it" Label="E-mail *" />
+              <Label Locale="ja" Label="電子メール *" />
+              <Label Locale="ko" Label="이메일 주소 *" />
+              <Label Locale="nl" Label="E-mail *" />
+              <Label Locale="no" Label="E-post *" />
+              <Label Locale="pl" Label="E-mail *" />
+              <Label Locale="pt_BR" Label="E-mail *" />
+              <Label Locale="pt" Label="E-mail *" />
+              <Label Locale="ro" Label="E-mail *" />
+              <Label Locale="ru" Label="Адрес электронной почты *" />
+              <Label Locale="sl" Label="E-mail *" />
+              <Label Locale="sv" Label="E-post *" />
+              <Label Locale="th" Label="อีเมล์ *" />
+              <Label Locale="tr" Label="E-Posta *" />
+              <Label Locale="vi" Label="E-mail *" />
+              <TextObject Columns="35" />
+      </FeedbackElement>  
+       </FeedbackGroup> 
+			   
+       <HTMLObject Locale="bg">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="zh_CN">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="zh_TW">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="cs">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="da">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="de">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="el">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="en">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="es">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="fi">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="fr">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="hr">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="hu">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="it">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="ja">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="ko">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="nl">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="no">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="pl">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="pt_BR">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="pt">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="ro">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="ru">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="sl">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="sv">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="th">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="tr">   <!--<hr size="5" >-->          </HTMLObject> 
+       <HTMLObject Locale="vi">   <!--<hr size="5" >-->          </HTMLObject> 
+	
+
+
+
+					<FeedbackGroup ID="vin">
+	       <FeedbackElement ID="vin_enter">
+                            <Label Locale="bg" Label="VIN [17 цифри] *:" />
+                            <Label Locale="zh_CN" Label="VIN [17位数字] *:" />
+                            <Label Locale="zh_TW" Label="VIN [17 數字] *:" />
+                            <Label Locale="cs" Label="VIN [17 číslic] *:" />
+                            <Label Locale="da" Label="VIN [17 cifre] *:" />
+                            <Label Locale="de" Label="VIN [17 Stellen] *:" />
+                            <Label Locale="el" Label="VIN [17 ψηφία] *:" />
+                            <Label Locale="en" Label="VIN [17 digits] *:" />
+                            <Label Locale="es" Label="VIN [17 dígitos] *:" />
+                            <Label Locale="fi" Label="VIN [17 merkkiä] *:" />
+                            <Label Locale="fr" Label="VIN [17 chiffres] *:" />
+                            <Label Locale="hr" Label="VIN [17 znamenki] *:" />
+                            <Label Locale="hu" Label="VIN [17 számjegy] *:" />
+                            <Label Locale="it" Label="VIN [17 cifre] *:" />
+                            <Label Locale="ja" Label="VIN [17桁] *:" />
+                            <Label Locale="ko" Label="VIN [17 자리] *:" />
+                            <Label Locale="nl" Label="VIN [17 tekens] *:" />
+                            <Label Locale="no" Label="VIN [17 siffer] *:" />
+                            <Label Locale="pl" Label="VIN [17 znaków] *:" />
+                            <Label Locale="pt_BR" Label="VIN [17 dígitos] *:" />
+                            <Label Locale="pt" Label="VIN [17 dígitos] *:" />
+                            <Label Locale="ro" Label="VIN [17 cifre] *:" />
+                            <Label Locale="ru" Label="VIN [17 знаков] *:" />
+                            <Label Locale="sl" Label="VIN [17 cifer] *:" />
+                            <Label Locale="sv" Label="VIN [17 siffror] *:" />
+                            <Label Locale="th" Label="VIN [17 หลัก] *:" />
+                            <Label Locale="tr" Label="VIN [17 hane] *:" />
+                            <Label Locale="vi" Label="VIN [17 digits] *:" />
+                                                        <TextObject Columns="35" />
+						</FeedbackElement>
+
+					</FeedbackGroup>
+					<FeedbackGroup ID="Salesmake">
+
+<FeedbackElement ID="Salesmake_enter" Mandatory="true">
+          <Label Locale="bg" Label="Марка *"/>
+          <Label Locale="zh_CN" Label="销售厂商 *"/>
+          <Label Locale="zh_TW" Label="銷售牌名 *"/>
+          <Label Locale="cs" Label="Značka *"/>
+          <Label Locale="da" Label="Salgsnavn *"/>
+          <Label Locale="de" Label="Marke *"/>
+          <Label Locale="el" Label="Κατασκευαστής *"/>
+          <Label Locale="en" Label="Salesmake *"/>
+          <Label Locale="es" Label="Marca *"/>
+          <Label Locale="fi" Label="Merkki *"/>
+          <Label Locale="fr" Label="Marque *"/>
+          <Label Locale="hr" Label="Prodajna marka *"/>
+          <Label Locale="hu" Label="Létrehoz *"/>
+          <Label Locale="it" Label="Venditore *"/>
+          <Label Locale="ja" Label="ｾｰﾙｽ ﾒｰｶｰ *"/>
+          <Label Locale="ko" Label="메이커 *"/>
+          <Label Locale="nl" Label="Merk *"/>
+          <Label Locale="no" Label="Merke *"/>
+          <Label Locale="pl" Label="Marka *"/>
+          <Label Locale="pt_BR" Label="Fabricante *"/>
+          <Label Locale="pt" Label="Marca Comercial *"/>
+          <Label Locale="ro" Label="Comerciant *"/>
+          <Label Locale="ru" Label="Марка *"/>
+          <Label Locale="sl" Label="Znamka *"/>
+          <Label Locale="sv" Label="Märke *"/>
+          <Label Locale="th" Label="ชื่อการค้า (Salesmake) *"/>
+          <Label Locale="tr" Label="Marka *"/>
+          <Label Locale="vi" Label="Salesmake *"/>
+              <SelectionObject>
+                  <Option ID="Salesmake_enter_a">
+<Label Locale="bg" Label="Opel" />
+<Label Locale="zh_CN" Label="Opel" />
+<Label Locale="zh_TW" Label="Opel" />
+<Label Locale="cs" Label="Opel" />
+<Label Locale="da" Label="Opel" />
+<Label Locale="de" Label="Opel" />
+<Label Locale="el" Label="Opel" />
+<Label Locale="en" Label="Opel" />
+<Label Locale="es" Label="Opel" />
+<Label Locale="fi" Label="Opel" />
+<Label Locale="fr" Label="Opel" />
+<Label Locale="hr" Label="Opel" />
+<Label Locale="hu" Label="Opel" />
+<Label Locale="it" Label="Opel" />
+<Label Locale="ja" Label="Opel" />
+<Label Locale="ko" Label="Opel" />
+<Label Locale="nl" Label="Opel" />
+<Label Locale="no" Label="Opel" />
+<Label Locale="pl" Label="Opel" />
+<Label Locale="pt_BR" Label="Opel" />
+<Label Locale="pt" Label="Opel" />
+<Label Locale="ro" Label="Opel" />
+<Label Locale="ru" Label="Opel" />
+<Label Locale="sl" Label="Opel" />
+<Label Locale="sv" Label="Opel" />
+<Label Locale="th" Label="Opel" />
+<Label Locale="tr" Label="Opel" />
+<Label Locale="vi" Label="Opel" />
+		  </Option>
+		  <Option ID="Salesmake_enter_b">
+<Label Locale="bg" Label="Vauxhall" />
+<Label Locale="zh_CN" Label="Vauxhall" />
+<Label Locale="zh_TW" Label="Vauxhall" />
+<Label Locale="cs" Label="Vauxhall" />
+<Label Locale="da" Label="Vauxhall" />
+<Label Locale="de" Label="Vauxhall" />
+<Label Locale="el" Label="Vauxhall" />
+<Label Locale="en" Label="Vauxhall" />
+<Label Locale="es" Label="Vauxhall" />
+<Label Locale="fi" Label="Vauxhall" />
+<Label Locale="fr" Label="Vauxhall" />
+<Label Locale="hr" Label="Vauxhall" />
+<Label Locale="hu" Label="Vauxhall" />
+<Label Locale="it" Label="Vauxhall" />
+<Label Locale="ja" Label="Vauxhall" />
+<Label Locale="ko" Label="Vauxhall" />
+<Label Locale="nl" Label="Vauxhall" />
+<Label Locale="no" Label="Vauxhall" />
+<Label Locale="pl" Label="Vauxhall" />
+<Label Locale="pt_BR" Label="Vauxhall" />
+<Label Locale="pt" Label="Vauxhall" />
+<Label Locale="ro" Label="Vauxhall" />
+<Label Locale="ru" Label="Vauxhall" />
+<Label Locale="sl" Label="Vauxhall" />
+<Label Locale="sv" Label="Vauxhall" />
+<Label Locale="th" Label="Vauxhall" />
+<Label Locale="tr" Label="Vauxhall" />
+<Label Locale="vi" Label="Vauxhall" />
+                  </Option>
+                  <Option ID="Salesmake_enter_c">
+<Label Locale="bg" Label="Chevrolet (Europe)" />
+<Label Locale="zh_CN" Label="Chevrolet (Europe)" />
+<Label Locale="zh_TW" Label="Chevrolet (Europe)" />
+<Label Locale="cs" Label="Chevrolet (Europe)" />
+<Label Locale="da" Label="Chevrolet (Europe)" />
+<Label Locale="de" Label="Chevrolet (Europe)" />
+<Label Locale="el" Label="Chevrolet (Europe)" />
+<Label Locale="en" Label="Chevrolet (Europe)" />
+<Label Locale="es" Label="Chevrolet (Europe)" />
+<Label Locale="fi" Label="Chevrolet (Europe)" />
+<Label Locale="fr" Label="Chevrolet (Europe)" />
+<Label Locale="hr" Label="Chevrolet (Europe)" />
+<Label Locale="hu" Label="Chevrolet (Europe)" />
+<Label Locale="it" Label="Chevrolet (Europe)" />
+<Label Locale="ja" Label="Chevrolet (Europe)" />
+<Label Locale="ko" Label="Chevrolet (Europe)" />
+<Label Locale="nl" Label="Chevrolet (Europe)" />
+<Label Locale="no" Label="Chevrolet (Europe)" />
+<Label Locale="pl" Label="Chevrolet (Europe)" />
+<Label Locale="pt_BR" Label="Chevrolet (Europe)" />
+<Label Locale="pt" Label="Chevrolet (Europe)" />
+<Label Locale="ro" Label="Chevrolet (Europe)" />
+<Label Locale="ru" Label="Chevrolet (Europe)" />
+<Label Locale="sl" Label="Chevrolet (Europe)" />
+<Label Locale="sv" Label="Chevrolet (Europe)" />
+<Label Locale="th" Label="Chevrolet (Europe)" />
+<Label Locale="tr" Label="Chevrolet (Europe)" />
+<Label Locale="vi" Label="Chevrolet (Europe)" />
+		  </Option>
+		  <Option ID="Salesmake_enter_d">
+<Label Locale="bg" Label="Saab (Europe)" />
+<Label Locale="zh_CN" Label="Saab (Europe)" />
+<Label Locale="zh_TW" Label="Saab (Europe)" />
+<Label Locale="cs" Label="Saab (Europe)" />
+<Label Locale="da" Label="Saab (Europe)" />
+<Label Locale="de" Label="Saab (Europe)" />
+<Label Locale="el" Label="Saab (Europe)" />
+<Label Locale="en" Label="Saab (Europe)" />
+<Label Locale="es" Label="Saab (Europe)" />
+<Label Locale="fi" Label="Saab (Europe)" />
+<Label Locale="fr" Label="Saab (Europe)" />
+<Label Locale="hr" Label="Saab (Europe)" />
+<Label Locale="hu" Label="Saab (Europe)" />
+<Label Locale="it" Label="Saab (Europe)" />
+<Label Locale="ja" Label="Saab (Europe)" />
+<Label Locale="ko" Label="Saab (Europe)" />
+<Label Locale="nl" Label="Saab (Europe)" />
+<Label Locale="no" Label="Saab (Europe)" />
+<Label Locale="pl" Label="Saab (Europe)" />
+<Label Locale="pt_BR" Label="Saab (Europe)" />
+<Label Locale="pt" Label="Saab (Europe)" />
+<Label Locale="ro" Label="Saab (Europe)" />
+<Label Locale="ru" Label="Saab (Europe)" />
+<Label Locale="sl" Label="Saab (Europe)" />
+<Label Locale="sv" Label="Saab (Europe)" />
+<Label Locale="th" Label="Saab (Europe)" />
+<Label Locale="tr" Label="Saab (Europe)" />
+<Label Locale="vi" Label="Saab (Europe)" />
+                  </Option>
+              </SelectionObject>
+      </FeedbackElement>
+</FeedbackGroup>
+<FeedbackGroup ID="sps_type_select">
+		<HTMLObject Locale="bg">   <!--Моля, кажете ни кои методи за SPS програмиране вече сте изпробвали безуспешно.-->          </HTMLObject> 
+		<HTMLObject Locale="zh_CN">   <!--请告诉我们，您已试过哪种SPS编程设定方式而不成功。-->          </HTMLObject> 
+		<HTMLObject Locale="zh_TW">   <!--請通知我們有哪些SPS（維修程式設定系統）程式設定方法您已經試驗過而沒有成功。-->          </HTMLObject> 
+		<HTMLObject Locale="cs">   <!--Sdělte nám prosím, o jaké způsoby programování SPS jste se již neúspěšně pokusili.-->          </HTMLObject> 
+		<HTMLObject Locale="da">   <!--Angiv hvilke SPS-programmeringsmetoder, du allerede har forsøgt uden held.-->          </HTMLObject> 
+		<HTMLObject Locale="de">   <!--Mit welchen Programmiermethoden haben Sie bisher erfolglos versucht, dieses Steuergerät zu programmieren?-->          </HTMLObject> 
+		<HTMLObject Locale="el">   <!--Πείτε μας ποιες μεθόδους προγραμματισμού SPS δοκιμάσατε χωρίς επιτυχία.-->          </HTMLObject> 
+		<HTMLObject Locale="en">   <!--Please tell us which SPS programming methods you already tried without success.-->          </HTMLObject> 
+		<HTMLObject Locale="es">   <!--Indique que métodos de programación SPS ya ha intentado sin éxito.-->          </HTMLObject> 
+		<HTMLObject Locale="fi">   <!--Ilmoita, mitä SPS:n ohjelmointimenetelmiä olet jo yrittänyt ilman menestystä.-->          </HTMLObject> 
+		<HTMLObject Locale="fr">   <!--Veuillez nous indiquer quelles sont les méthodes de programmation SPS (système de programmation de service) que vous avez déjà essayées sans succès.-->          </HTMLObject> 
+		<HTMLObject Locale="hr">   <!--Molimo recite nam koje ste metode SPS programiranja već bezuspješno isprobali.-->          </HTMLObject> 
+		<HTMLObject Locale="hu">   <!--Kérjük, adja meg, melyik SPS programozási módokat próbálta sikertelenül.-->          </HTMLObject> 
+		<HTMLObject Locale="it">   <!--Comunicare quali metodi di programmazione SPS sono già stati utilizzati senza successo.-->          </HTMLObject> 
+		<HTMLObject Locale="ja">   <!--SPSのプログラミング法で、やってみたがうまくいかなかったものは次のうちのどれですか。-->          </HTMLObject> 
+		<HTMLObject Locale="ko">   <!--어떤 SPS 프로그래밍 방식을 사용해 보고 실패했는지 알려 주기 바랍니다.-->          </HTMLObject> 
+		<HTMLObject Locale="nl">   <!--Vertel ons welke SPS-programmeringsmethoden u al zonder succes hebt geprobeerd.-->          </HTMLObject> 
+		<HTMLObject Locale="no">   <!--Vennligst oppgi hvilke SPS-programmeringsmetoder du har allerede har prøvd uten hell.-->          </HTMLObject> 
+		<HTMLObject Locale="pl">   <!--Prosimy o przekazanie nam informacji o wypróbowanych już metodach programowania SPS zakończonych niepowodzeniem.-->          </HTMLObject> 
+		<HTMLObject Locale="pt_BR">   <!--Informe quais métodos de programação do SPS você já tentou sem sucesso.-->          </HTMLObject> 
+		<HTMLObject Locale="pt">   <!--Informe-nos sobre os métodos de programação do SPS que já tentou utilizar sem sucesso.-->          </HTMLObject> 
+		<HTMLObject Locale="ro">   <!--Vă rugăm să ne comunicaţi metodele de programare pentru SPS încercate deja şi nereuşite.-->          </HTMLObject> 
+		<HTMLObject Locale="ru">   <!--Пожалуйста, укажите, какие методы программирования SPS Вы уже испробовали, но не добились успеха.-->          </HTMLObject> 
+		<HTMLObject Locale="sl">   <!--Prosimo, obvestite nas o programskih metodah SPS (sistem programiranega servisa), ki ste jih že neuspešno preizkusili.-->          </HTMLObject> 
+		<HTMLObject Locale="sv">   <!--Meddela vilka SPS-programmeringsmetoder du har provat utan att lyckas.-->          </HTMLObject> 
+		<HTMLObject Locale="th">   <!--โปรดแจ้งให้เราทราบว่าท่านได้ลองใช้วิธีการตั้งโปรแกม SPS แบบใดไปแล้ว โดยที่ไม่สามารถทำให้สำเร็จได้-->          </HTMLObject> 
+		<HTMLObject Locale="tr">   <!--Önceden deneyip başarısız olduğunuz SPS programlama yöntemlerini söyleyiniz.-->          </HTMLObject> 
+		<HTMLObject Locale="vi">   <!--Please tell us which SPS programming methods you already tried without success.-->          </HTMLObject> 
+          <Label Locale="bg" Label="Методи за програмиране, използвани по време на това SPS програмиране"/>
+          <Label Locale="zh_CN" Label="此SPS编程设定用过的设定方式"/>
+          <Label Locale="zh_TW" Label="在SPS（維修程式設定系統）程式設定中使用的程式設定方法"/>
+          <Label Locale="cs" Label="Způsoby programování používané během programování SPS"/>
+          <Label Locale="da" Label="Programmeringsmetoder, som har været anvendt i denne SPS-programmering"/>
+          <Label Locale="de" Label="Verwendete Programmiermethoden während dieser Steuergeräteprogrammierung."/>
+          <Label Locale="el" Label="Μέθοδοι προγραμματισμού που χρησιμοποιήθηκαν κατά τη διάρκεια αυτού του προγραμματισμού SPS"/>
+          <Label Locale="en" Label="Programming Methods used during this SPS Programming"/>
+          <Label Locale="es" Label="Métodos de programación usados durante esta programación SPS"/>
+          <Label Locale="fi" Label="Tämän SPS:n ohjelmoinnin aikana käytetyt ohjelmointimenetelmät"/>
+          <Label Locale="fr" Label="Méthodes de programmation utilisées pendant cette programmation SPS"/>
+          <Label Locale="hr" Label="Metode programiranja, korištene tijekom SPS programiranja"/>
+          <Label Locale="hu" Label="SPS programozás során használt programozási módszerek"/>
+          <Label Locale="it" Label="Metodi di programmazione utilizzati nel corso dell'attuale programmazione SPS"/>
+          <Label Locale="ja" Label="本SPSプログラミングに使われたプログラミング法"/>
+          <Label Locale="ko" Label="SPS 프로그래밍 중에 사용한 프로그래밍 방식"/>
+          <Label Locale="nl" Label="Programmeringsmethoden gebruikt tijdens deze SPS-programmering"/>
+          <Label Locale="no" Label="Programmeringsmetoder som er brukt ved denne SPS-programmeringen"/>
+          <Label Locale="pl" Label="Metody programowania zastosowane podczas programowania SPS"/>
+          <Label Locale="pt_BR" Label="Métodos de programação usados durante esta programação do SPS"/>
+          <Label Locale="pt" Label="Métodos de Programação utilizados durante esta Programação do SPS"/>
+          <Label Locale="ro" Label="Metode de programare utilizate în timpul acestei programări SPS"/>
+          <Label Locale="ru" Label="Методы программирования, использованные во время данного программирования SPS"/>
+          <Label Locale="sl" Label="Metode programiranja, ki so bile uporabljene med tem programiranjem SPS"/>
+          <Label Locale="sv" Label="Programmeringsmetoder som använts under denna SPS-programmering"/>
+          <Label Locale="th" Label="วิธีการตั้งโปรแกรมที่ใช้ระหว่างการตั้งโปรแกรม SPS นี้"/>
+          <Label Locale="tr" Label="Bu SPS Programlaması esnasında kullanılan Programlama Yöntemleri"/>
+          <Label Locale="vi" Label="Programming Methods used during this SPS Programming"/>
+<FeedbackElement ID="sps_type_select_a" >
+<Label Locale="bg" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="zh_CN" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="zh_TW" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="cs" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="da" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="de" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="el" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="en" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="es" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="fi" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="fr" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="hr" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="hu" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="it" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="ja" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="ko" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="nl" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="no" Label="Tech2 Legacy Pass-Thru" /> <Label Locale="pl" Label="Tech2 Legacy Pass-Thru" /> <Label Locale="pt_BR" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="pt" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="ro" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="ru" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="sl" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="sv" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="th" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="tr" Label="Tech2 Legacy Pass-Thru" />
+<Label Locale="vi" Label="Tech2 Legacy Pass-Thru" />
+<CheckBoxObject ID="sps-base-answer1" Value="1" Name="sps-base"></CheckBoxObject>
+	  </FeedbackElement>
+
+<FeedbackElement ID="sps_type_select_b" >
+<Label Locale="bg" Label="Tech2 Remote" />
+<Label Locale="zh_CN" Label="Tech2 Remote" />
+<Label Locale="zh_TW" Label="Tech2 Remote" />
+<Label Locale="cs" Label="Tech2 Remote" />
+<Label Locale="da" Label="Tech2 Remote" />
+<Label Locale="de" Label="Tech2 Remote" />
+<Label Locale="el" Label="Tech2 Remote" />
+<Label Locale="en" Label="Tech2 Remote" />
+<Label Locale="es" Label="Tech2 Remote" />
+<Label Locale="fi" Label="Tech2 Remote" />
+<Label Locale="fr" Label="Tech2 Remote" />
+<Label Locale="hr" Label="Tech2 Remote" />
+<Label Locale="hu" Label="Tech2 Remote" />
+<Label Locale="it" Label="Tech2 Remote" />
+<Label Locale="ja" Label="Tech2 Remote" />
+<Label Locale="ko" Label="Tech2 Remote" />
+<Label Locale="nl" Label="Tech2 Remote" />
+<Label Locale="no" Label="Tech2 Remote" />
+<Label Locale="pl" Label="Tech2 Remote" />
+<Label Locale="pt_BR" Label="Tech2 Remote" />
+<Label Locale="pt" Label="Tech2 Remote" />
+<Label Locale="ro" Label="Tech2 Remote" />
+<Label Locale="ru" Label="Tech2 Remote" />
+<Label Locale="sl" Label="Tech2 Remote" />
+<Label Locale="sv" Label="Tech2 Remote" />
+<Label Locale="th" Label="Tech2 Remote" />
+<Label Locale="tr" Label="Tech2 Remote" />
+<Label Locale="vi" Label="Tech2 Remote" />
+<CheckBoxObject ID="sps-base-answer2" Value="2" Name="sps-base"></CheckBoxObject>
+	  </FeedbackElement>
+<FeedbackElement ID="sps_type_select_c" >
+<Label Locale="bg" Label="J2534 Tech2" />
+<Label Locale="zh_CN" Label="J2534 Tech2" />
+<Label Locale="zh_TW" Label="J2534 Tech2" />
+<Label Locale="cs" Label="J2534 Tech2" />
+<Label Locale="da" Label="J2534 Tech2" />
+<Label Locale="de" Label="J2534 Tech2" />
+<Label Locale="el" Label="J2534 Tech2" />
+<Label Locale="en" Label="J2534 Tech2" />
+<Label Locale="es" Label="J2534 Tech2" />
+<Label Locale="fi" Label="J2534 Tech2" />
+<Label Locale="fr" Label="J2534 Tech2" />
+<Label Locale="hr" Label="J2534 Tech2" />
+<Label Locale="hu" Label="J2534 Tech2" />
+<Label Locale="it" Label="J2534 Tech2" />
+<Label Locale="ja" Label="J2534 Tech2" />
+<Label Locale="ko" Label="J2534 Tech2" />
+<Label Locale="nl" Label="J2534 Tech2" />
+<Label Locale="no" Label="J2534 Tech2" />
+<Label Locale="pl" Label="J2534 Tech2" />
+<Label Locale="pt_BR" Label="J2534 Tech2" />
+<Label Locale="pt" Label="J2534 Tech2" />
+<Label Locale="ro" Label="J2534 Tech2" />
+<Label Locale="ru" Label="J2534 Tech2" />
+<Label Locale="sl" Label="J2534 Tech2" />
+<Label Locale="sv" Label="J2534 Tech2" />
+<Label Locale="th" Label="J2534 Tech2" />
+<Label Locale="tr" Label="J2534 Tech2" />
+<Label Locale="vi" Label="J2534 Tech2" />
+<CheckBoxObject ID="sps-base-answer3" Value="3" Name="sps-base"></CheckBoxObject>
+	  </FeedbackElement>
+                  <FeedbackElement ID="sps_type_select_d" >
+<Label Locale="bg" Label="J2534 MDI" />
+<Label Locale="zh_CN" Label="J2534 MDI" />
+<Label Locale="zh_TW" Label="J2534 MDI" />
+<Label Locale="cs" Label="J2534 MDI" />
+<Label Locale="da" Label="J2534 MDI" />
+<Label Locale="de" Label="J2534 MDI" />
+<Label Locale="el" Label="J2534 MDI" />
+<Label Locale="en" Label="J2534 MDI" />
+<Label Locale="es" Label="J2534 MDI" />
+<Label Locale="fi" Label="J2534 MDI" />
+<Label Locale="fr" Label="J2534 MDI" />
+<Label Locale="hr" Label="J2534 MDI" />
+<Label Locale="hu" Label="J2534 MDI" />
+<Label Locale="it" Label="J2534 MDI" />
+<Label Locale="ja" Label="J2534 MDI" />
+<Label Locale="ko" Label="J2534 MDI" />
+<Label Locale="nl" Label="J2534 MDI" />
+<Label Locale="no" Label="J2534 MDI" />
+<Label Locale="pl" Label="J2534 MDI" />
+<Label Locale="pt_BR" Label="J2534 MDI" />
+<Label Locale="pt" Label="J2534 MDI" />
+<Label Locale="ro" Label="J2534 MDI" />
+<Label Locale="ru" Label="J2534 MDI" />
+<Label Locale="sl" Label="J2534 MDI" />
+<Label Locale="sv" Label="J2534 MDI" />
+<Label Locale="th" Label="J2534 MDI" />
+<Label Locale="tr" Label="J2534 MDI" />
+<Label Locale="vi" Label="J2534 MDI" />
+<CheckBoxObject ID="sps-base-answer4" Value="4" Name="sps-base" ></CheckBoxObject>
+		  </FeedbackElement>
+		  
+</FeedbackGroup>
+<HTMLObject Locale="bg">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="zh_CN">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="zh_TW">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="cs">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="da">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="de">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="el">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="en">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="es">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="fi">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="fr">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="hr">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="hu">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="it">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="ja">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="ko">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="nl">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="no">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="pl">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="pt_BR">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="pt">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="ro">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="ru">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="sl">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="sv">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="th">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="tr">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="vi">   <!--<hr>-->          </HTMLObject> 
+
+
+	<FeedbackGroup ID="ECU_1">
+		<HTMLObject Locale="bg"> <!--<b>Моля, изберете ECU и посочете точния номер на грешката в TIS SPS (напр. E1234) за всяка стъпка от програмирането на ECU. В противен случай обяснете ситуацията със свои думи. За по-бърз отговор, пишете на английски.</b>--></HTMLObject>
+		<HTMLObject Locale="zh_CN"> <!--<b>请选择ECU，并给出每步ECU设定时的确切TIS SPS错误号码(例如E1234)。 否则，请用您自己的话对情况作出解释。 请使用英语，以便加快反馈。</b>--></HTMLObject>
+		<HTMLObject Locale="zh_TW"> <!--<b>請選擇ECU單元，並針對每個ECU單元程式設定步驟提供確切的TIS SPS故障代碼（例如E1234）。 否則，用您自己的話來解釋此項情況。 使用英語可加快反應。</b>--></HTMLObject>
+		<HTMLObject Locale="cs"> <!--<b>Zvolte prosím jednotku ECU a uveďte přesné číslo chyby TIS SPS (např. E1234) pro každý krok programování jednotky ECU. Jinak vysvětlete situaci svými vlastními slovy. Budeme rychleji reagovat, pokud nám napíšete anglicky.</b>--></HTMLObject>
+		<HTMLObject Locale="da"> <!--<b>Vælg ECU og angiv det nøjagtige TIS SPS-fejlnummer (f.eks. E1234) for hvert eneste ECU-programmeringstrin. Forklar ellers situationen med egne ord. Benyt engelsk for hurtigere svar.</b>--></HTMLObject>
+		<HTMLObject Locale="de"> <!--<b>Bitte geben Sie die Steuergerätenamen und die genaue TIS SPS Fehlernummer (z. B. E1234) für jeden Programmierschritt an. Oder Sie beschreiben kurz die Fehlersituation. </b>--></HTMLObject>
+		<HTMLObject Locale="el"> <!--<b>Επιλέξτε την ECU και δώστε τον ακριβή κωδικό σφάλματος TIS SPS (π.χ. E1234) για κάθε βήμα προγραμματισμού ECU. Διαφορετικά, εξηγήστε την κατάσταση με δικά σας λόγια. Χρησιμοποιήστε αγγλικά για να λάβετε απάντηση πιο γρήγορα.</b>--></HTMLObject>
+		<HTMLObject Locale="en"> <!--<b>Please select the ECU and give the exact TIS SPS error number (e.g. E1234) for each ECU programming step. Otherwise, explain the situation in your own words. Use English for faster response.</b>--></HTMLObject>
+		<HTMLObject Locale="es"> <!--<b>Seleccione la ECU e indique el número de error exacto de TIS SPS (p. ej., E1234) para cada paso de programación de la ECU. En caso contrario, explique la situación con sus palabras. Para una respuesta más rápida, utilice el inglés.</b>--></HTMLObject>
+		<HTMLObject Locale="fi"> <!--<b>Valitse ECU ja anna täsmällinen TIS SPS -virhenumero (esim. E1234) kunkin ECU:n ohjelmointivaiheen osalta. Selitä muussa tapauksessa tilanne omin sanoin. Käytä englannin kieltä vastauksen saamiseksi nopeammin.</b>--></HTMLObject>
+		<HTMLObject Locale="fr"> <!--<b>Prière de choisir l'ECU (unité de commande électronique) et indiquer le numéro d'erreur SPS TIS (système d'informations techniques) exact (par ex. E1234) pour chaque étape de programmation. Sinon, expliquez la situation en utilisant vos propres mots. Écrivez en anglais pour recevoir une réponse plus rapidement.</b>--></HTMLObject>
+		<HTMLObject Locale="hr"> <!--<b>Molimo odaberite ECU i dajte točan broj greške TIS SPS (napr. E1234), za svaki korak programiranja ECU. U suprotnom, objasnite situaciju svojim riječima. Koristite engleski zbog bržeg odgovora.</b>--></HTMLObject>
+		<HTMLObject Locale="hu"> <!--<b>Válassza ki az ECU-t, és adja meg az egyes ECU programozási lépésekhez tartozó pontos TIS SPS hibaszámot (pl. E1234). Egyébként írja le a helyzetet a saját szavaival. A gyorsabb válasz érdekében angolul írjon.</b>--></HTMLObject>
+		<HTMLObject Locale="it"> <!--<b>Selezionare la ECU e indicare l'esatto numero di errore SPS TIS (per es. E1234) per ciascuna fase di programmazione dell'ECU. Altrimenti, spiegare la situazione con parole proprie. Utilizzare la lingua inglese per avere una risposta più sollecita.</b>--></HTMLObject>
+		<HTMLObject Locale="ja"> <!--<b>ECUを選択し、それぞれのECUのプログラミング段階についての正確なTIS SPSエラー番号（例えば、E1234など）を記入してください。 あるいは、状況についての説明を記入してください。 迅速な対処のため、できれば英語でご記入ください。</b>--></HTMLObject>
+		<HTMLObject Locale="ko"> <!--<b>ECU를 선택하고 각 ECU 프로그래밍 단계에서 정확한 TIS SPS 오류 번호(예: E1234)를 입력해야 합니다. 그렇지 않으면 상황을 설명하십시오. 신속한 응답을 얻으려면 영어를 사용하십시오.</b>--></HTMLObject>
+		<HTMLObject Locale="nl"> <!--<b>Selecteer de ECU en geef het exacte TIS SPS-foutnummer (bijv. E1234) op voor elke ECU-programmeerstap. Leg anders de situatie uit in uw eigen woorden. Gebruik Engels voor een snellere reactie.</b>--></HTMLObject>
+		<HTMLObject Locale="no"> <!--<b>Velg ECU-en og og angi det nøyaktige TIS SPS-feilnummeret (f.eks. E1234) for hver ECU-programmering Eller forklar situasjonen med egne ord. Bruk engelsk for å få raskere svar.</b>--></HTMLObject>
+		<HTMLObject Locale="pl"> <!--<b>Prosimy o wybranie jednostki ECU i podanie dokładnego numeru błędu TIS SPS (np. E1234) dla każdego kroku programowania jednostki ECU. Ewentualnie opisać sytuację własnymi słowami. Aby szybciej otrzymać odpowiedź, użyć języka angielskiego.</b>--></HTMLObject>
+		<HTMLObject Locale="pt_BR"> <!--<b>Selecione a ECU e forneça o número de erro exato do SPS TIS (por exemplo, E1234) para cada passo de programação da ECU. Caso contrário, explique a situação com suas próprias palavras. Escreva em inglês para obter uma resposta mais rápida.</b>--></HTMLObject>
+		<HTMLObject Locale="pt"> <!--<b>Seleccione a ECU e forneça o número de erro TIS SPS exacto (por ex., E1234) para cada passo de programação da ECU. Caso contrário, explique a situação pelas suas próprias palavras. Para obter uma resposta mais rápida utilize o inglês.</b>--></HTMLObject>
+		<HTMLObject Locale="ro"> <!--<b>Selectaţi ECU şi furnizaţi numărul exact al erorii TIS SPS (de ex., E1234) pentru fiecare pas al programării ECU. În caz contrar, descrieţi situaţia. Folosiţi limba engleză pentru un răspuns mai rapid.</b>--></HTMLObject>
+		<HTMLObject Locale="ru"> <!--<b>Пожалуйста, выберите блок ECU и приведите точный код ошибки SPS в TIS (например, E1234) для каждого этапа программирования блока ECU. В противном случае опишите ситуацию своими словами. Чтобы получить ответ быстрее, используйте английский язык.</b>--></HTMLObject>
+		<HTMLObject Locale="sl"> <!--<b>Prosimo izberite ECU in podajte točno številko napake TIS SPS (npr. E1234) za vsak korak programiranja ECU-ja. V nasprotnem primeru situacijo razložite z lastnimi besedami. Za hitrejši odziv uporabite angleščino.</b>--></HTMLObject>
+		<HTMLObject Locale="sv"> <!--<b>Välj ECU och ange exakt TIS SPS-felnummer (t.ex. E1234) för varje ECU-programmeringssteg. Förklara annars situationen med egna ord. Använd engelska för snabbare svar.</b>--></HTMLObject>
+		<HTMLObject Locale="th"> <!--<b>โปรดเลือก ECU และระบุหมายเลขข้อผิดพลาด TIS SPS ที่ชัดเจน (เช่น E1234) สำหรับแต่ละขั้นตอนของการตั้งโปรแกรม ECU หรืออธิบายสถานการณ์ด้วยตนเอง หากต้องการให้ตอบสนองได้เร็วยิ่งขึ้น ให้ใช้ภาษาอังกฤษ</b>--></HTMLObject>
+		<HTMLObject Locale="tr"> <!--<b>ECU'yu seçin ve her bir ECU programlama adımı için doğru IS SPS hata numarasını (ör. E1234) verin. Aksi takdirde, durumu kendi sözlerinizle açıklayın. Daha çabuk yanıt almak için İngilizce kullanın.</b>--></HTMLObject>
+		<HTMLObject Locale="vi"> <!--<b>Please select the ECU and give the exact TIS SPS error number (e.g. E1234) for each ECU programming step. Otherwise, explain the situation in your own words. Use English for faster response.</b>--></HTMLObject>
+
+<FeedbackElement ID="Select_ECU_1" Mandatory="true">
+          <Label Locale="bg" Label="1.) ECU *"/>
+          <Label Locale="zh_CN" Label="1.) ECU *"/>
+          <Label Locale="zh_TW" Label="1.) ECU *"/>
+          <Label Locale="cs" Label="1.) ECU *"/>
+          <Label Locale="da" Label="1.) ECU *"/>
+          <Label Locale="de" Label="1.) ECU *"/>
+          <Label Locale="el" Label="1.) ECU *"/>
+          <Label Locale="en" Label="1.) ECU *"/>
+          <Label Locale="es" Label="1.) ECU *"/>
+          <Label Locale="fi" Label="1.) ECU *"/>
+          <Label Locale="fr" Label="1.) ECU *"/>
+          <Label Locale="hr" Label="1.) ECU *"/>
+          <Label Locale="hu" Label="1.) ECU *"/>
+          <Label Locale="it" Label="1.) ECU *"/>
+          <Label Locale="ja" Label="1.) ECU *"/>
+          <Label Locale="ko" Label="1.) ECU *"/>
+          <Label Locale="nl" Label="1.) ECU *"/>
+          <Label Locale="no" Label="1.) ECU *"/>
+          <Label Locale="pl" Label="1.) ECU *"/>
+          <Label Locale="pt_BR" Label="1.) ECU *"/>
+          <Label Locale="pt" Label="1.) ECU *"/>
+          <Label Locale="ro" Label="1.) ECU *"/>
+          <Label Locale="ru" Label="1.) ECU *"/>
+          <Label Locale="sl" Label="1.) ECU *"/>
+          <Label Locale="sv" Label="1.) ECU *"/>
+          <Label Locale="th" Label="1.) ECU *"/>
+          <Label Locale="tr" Label="1.) ECU *"/>
+          <Label Locale="vi" Label="1.) ECU *"/>
+              <TextObject Columns="25" />
+      </FeedbackElement>
+      <FeedbackElement ID="error_code_1" Mandatory="true">
+          <Label Locale="bg" Label="въведете SPS код за грешка: *"/>
+          <Label Locale="zh_CN" Label="输入SPS错误代码： *"/>
+          <Label Locale="zh_TW" Label="輸入SPS故障代碼： *"/>
+          <Label Locale="cs" Label="zadejte chybový kód SPS: *"/>
+          <Label Locale="da" Label="indtast SPS-fejlkode: *"/>
+          <Label Locale="de" Label="SPS Fehlernummer: *"/>
+          <Label Locale="el" Label="Καταχωρίστε τον κωδικό σφάλματος SPS: *"/>
+          <Label Locale="en" Label="enter SPS Error code: *"/>
+          <Label Locale="es" Label="introduzca el código de error SPS: *"/>
+          <Label Locale="fi" Label="lisää SPS-vikakoodi: *"/>
+          <Label Locale="fr" Label="Saisir le code d'erreur SPS : *"/>
+          <Label Locale="hr" Label="unesite kod SPS greške: *"/>
+          <Label Locale="hu" Label="Írja be az SPS hibakódot: *"/>
+          <Label Locale="it" Label="inserire il codice errore SPS: *"/>
+          <Label Locale="ja" Label="ここにSPSエラーコードを記入してください: *"/>
+          <Label Locale="ko" Label="SPS 에러 코드 입력: *"/>
+          <Label Locale="nl" Label="voer SPS-foutcode in: *"/>
+          <Label Locale="no" Label="skriv inn SPS-feilkode: *"/>
+          <Label Locale="pl" Label="wprowadzić Kod Błędu SPS: *"/>
+          <Label Locale="pt_BR" Label="digite o código de erro do SPS: *"/>
+          <Label Locale="pt" Label="Introduza o código de Erro SPS: *"/>
+          <Label Locale="ro" Label="introduceţi codul de eroare SPS: *"/>
+          <Label Locale="ru" Label="введите код ошибки SPS: *"/>
+          <Label Locale="sl" Label="vnesite kodo napake SPS: *"/>
+          <Label Locale="sv" Label="För in SPS felkod: *"/>
+          <Label Locale="th" Label="ป้อนรหัสแสดงข้อบกพร่องของ SPS: *"/>
+          <Label Locale="tr" Label="SPS Hata kodunu girin: *"/>
+          <Label Locale="vi" Label="enter SPS Error code: *"/>
+                                                        <TextObject Columns="55" />
+      </FeedbackElement>
+
+<FeedbackElement ID="free_errorfield_1"  Bold="true" >
+			    <Label Locale="bg" Label="Код на VCI (попълва се от GM)" />
+			    <Label Locale="zh_CN" Label="VCI代码 (由GM填写)" />
+			    <Label Locale="zh_TW" Label="VCI代碼（由GM通汽公司填寫）" />
+			    <Label Locale="cs" Label="Kód VCI (vyplní GM)" />
+			    <Label Locale="da" Label="VCI-kode (udfyldes af GM)" />
+			    <Label Locale="de" Label="VCI Code (wird von GM ausgefüllt)" />
+			    <Label Locale="el" Label="Κωδικός VCI (συμπληρωμένος από τη GM)" />
+			    <Label Locale="en" Label="VCI Code (filled out by GM)" />
+			    <Label Locale="es" Label="Código VCI (a rellenar por GM)" />
+			    <Label Locale="fi" Label="VCI-koodi (GM täyttää)" />
+			    <Label Locale="fr" Label="Code VCI (rempli par GM)" />
+			    <Label Locale="hr" Label="VCI kodna oznaka (ispunjava GM)" />
+			    <Label Locale="hu" Label="VCI kód (GM tölti ki)" />
+			    <Label Locale="it" Label="Codice VCI (indicato da GM)" />
+			    <Label Locale="ja" Label="VCIコード（GM側で記入）" />
+			    <Label Locale="ko" Label="VCI 코드(GM 작성)" />
+			    <Label Locale="nl" Label="VCI-code (ingevuld door GM)" />
+			    <Label Locale="no" Label="VCI-kode (utfylt av GM)" />
+			    <Label Locale="pl" Label="Kod VCI (wypełnia GM)" />
+			    <Label Locale="pt_BR" Label="Código VCI (preenchido pela GM)" />
+			    <Label Locale="pt" Label="Código VCI (preenchido pela GM)" />
+			    <Label Locale="ro" Label="Cod VCI (completat de GM)" />
+			    <Label Locale="ru" Label="Код VCI (заполняется в компании GM)" />
+			    <Label Locale="sl" Label="Koda VCI (izpolnil General Motors)" />
+			    <Label Locale="sv" Label="VCI-kod (fylls i av GM)" />
+			    <Label Locale="th" Label="รหัส VCI (GM เป็นผู้กรอก)" />
+			    <Label Locale="tr" Label="VCI Kodu (GM tarafından doldurulur)" />
+			    <Label Locale="vi" Label="VCI Code (filled out by GM)" />
+			    <TextObject Row="2" Columns="20" />
+      </FeedbackElement>
+
+</FeedbackGroup>
+	<HTMLObject Locale="bg">   <!--<br><b>Данни за следващ ECU (ако е необходимо):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="zh_CN">   <!--<br><b>下个ECU数据 (如果需要):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="zh_TW">   <!--<br><b>下一ECU單元的數據（如果需要）：</b>-->          </HTMLObject> 
+	<HTMLObject Locale="cs">   <!--<br><b>Informace k další ECU (v případě potřeby):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="da">   <!--<br><b>Data vedrørende næste ECU (om nødvendigt):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="de">   <!--<br><b>Daten für ein weiteres Steuergerät (falls erforderlich):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="el">   <!--<br><b>Δεδομένα για την επόμενη ECU (αν χρειάζονται):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="en">   <!--<br><b>Data for next ECU (if needed):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="es">   <!--<br><b>Datos para la próxima ECU (si fuera necesario):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="fi">   <!--<br><b>Seuraavan ECU:n tiedot (tarvittaessa):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="fr">   <!--<br><b>Données pour le prochain ECU (si besoin est) :</b>-->          </HTMLObject> 
+	<HTMLObject Locale="hr">   <!--<br><b>Podaci za sljedeću ECU (ako je potrebno):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="hu">   <!--<br><b>Következő ECU dátuma (ha szükséges):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="it">   <!--<br><b>Dati prossima ECU (secondo necessità):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="ja">   <!--<br><b>次のECU用データ（必要に応じて）</b>-->          </HTMLObject> 
+	<HTMLObject Locale="ko">   <!--<br><b>다음 ECU 데이터(필요 시):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="nl">   <!--<br><b>Gegevens voor volgende ECU (indien noodzakelijk):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="no">   <!--<br><b>Data for neste ECU (ved behov):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="pl">   <!--<br><b>Dane dla następnej jednostki ECU (jeżeli są potrzebne):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="pt_BR">   <!--<br><b>Dados para a próxima ECU (se necessário):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="pt">   <!--<br><b>Dados para a ECU (se necessário):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="ro">   <!--<br><b>Datele pentru următorul ECU (dacă este cazul):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="ru">   <!--<br><b>Данные по следующему ECU (при необходимости):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="sl">   <!--<br><b>Podatki za naslednji ECU (v primeru uporabe):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="sv">   <!--<br><b>Data för nästa ECU (vid behov):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="th">   <!--<br><b>ข้อมูลสำหรับ ECU ถัดไป (ถ้ามี):</b>-->          </HTMLObject> 
+	<HTMLObject Locale="tr">   <!--<br><b>Ir sonraki ecu için veriler (gerekirse)</b>-->          </HTMLObject> 
+	<HTMLObject Locale="vi">   <!--<br><b>Data for next ECU (if needed):</b>-->          </HTMLObject> 
+<FeedbackGroup ID="ECU_2">
+
+	<FeedbackElement ID="Select_ECU_2">
+          <Label Locale="bg" Label="2.) ECU"/>
+          <Label Locale="zh_CN" Label="2.) ECU"/>
+          <Label Locale="zh_TW" Label="2.) ECU"/>
+          <Label Locale="cs" Label="2.) ECU"/>
+          <Label Locale="da" Label="2.) ECU"/>
+          <Label Locale="de" Label="2.) ECU"/>
+          <Label Locale="el" Label="2.) ECU"/>
+          <Label Locale="en" Label="2.) ECU"/>
+          <Label Locale="es" Label="2.) ECU"/>
+          <Label Locale="fi" Label="2.) ECU"/>
+          <Label Locale="fr" Label="2.) ECU"/>
+          <Label Locale="hr" Label="2.) ECU"/>
+          <Label Locale="hu" Label="2.) ECU"/>
+          <Label Locale="it" Label="2.) ECU"/>
+          <Label Locale="ja" Label="2.) ECU"/>
+          <Label Locale="ko" Label="2.) ECU"/>
+          <Label Locale="nl" Label="2.) ECU"/>
+          <Label Locale="no" Label="2.) ECU"/>
+          <Label Locale="pl" Label="2.) ECU"/>
+          <Label Locale="pt_BR" Label="2.) ECU"/>
+          <Label Locale="pt" Label="2.) ECU"/>
+          <Label Locale="ro" Label="2.) ECU"/>
+          <Label Locale="ru" Label="2.) ECU"/>
+          <Label Locale="sl" Label="2.) ECU"/>
+          <Label Locale="sv" Label="2.) ECU"/>
+          <Label Locale="th" Label="2.) ECU"/>
+          <Label Locale="tr" Label="2.) ECU"/>
+          <Label Locale="vi" Label="2.) ECU"/>
+              <TextObject Columns="25" />
+      </FeedbackElement>
+      <FeedbackElement ID="error_code_2" >
+          <Label Locale="bg" Label="въведете SPS код за грешка:"/>
+          <Label Locale="zh_CN" Label="输入SPS错误代码："/>
+          <Label Locale="zh_TW" Label="輸入SPS故障代碼："/>
+          <Label Locale="cs" Label="zadejte chybový kód SPS:"/>
+          <Label Locale="da" Label="indtast SPS-fejlkode:"/>
+          <Label Locale="de" Label="SPS Fehlernummer:"/>
+          <Label Locale="el" Label="Καταχωρίστε τον κωδικό σφάλματος SPS:"/>
+          <Label Locale="en" Label="enter SPS Error code:"/>
+          <Label Locale="es" Label="introduzca el código de error SPS:"/>
+          <Label Locale="fi" Label="lisää SPS-vikakoodi:"/>
+          <Label Locale="fr" Label="Saisir le code d'erreur SPS :"/>
+          <Label Locale="hr" Label="unesite kod SPS greške:"/>
+          <Label Locale="hu" Label="Írja be az SPS hibakódot:"/>
+          <Label Locale="it" Label="inserire il codice errore SPS:"/>
+          <Label Locale="ja" Label="ここにSPSエラーコードを記入してください:"/>
+          <Label Locale="ko" Label="SPS 에러 코드 입력:"/>
+          <Label Locale="nl" Label="voer SPS-foutcode in:"/>
+          <Label Locale="no" Label="skriv inn SPS-feilkode:"/>
+          <Label Locale="pl" Label="wprowadzić Kod Błędu SPS:"/>
+          <Label Locale="pt_BR" Label="digite o código de erro do SPS:"/>
+          <Label Locale="pt" Label="Introduza o código de Erro SPS:"/>
+          <Label Locale="ro" Label="introduceţi codul de eroare SPS:"/>
+          <Label Locale="ru" Label="введите код ошибки SPS:"/>
+          <Label Locale="sl" Label="vnesite kodo napake SPS:"/>
+          <Label Locale="sv" Label="För in SPS felkod:"/>
+          <Label Locale="th" Label="ป้อนรหัสแสดงข้อบกพร่องของ SPS:"/>
+          <Label Locale="tr" Label="SPS Hata kodunu girin:"/>
+          <Label Locale="vi" Label="enter SPS Error code:"/>
+                                                        <TextObject Columns="55" />
+      </FeedbackElement>
+      <FeedbackElement ID="free_errorfield_2"  Bold="true" >
+			    <Label Locale="bg" Label="Код на VCI (попълва се от GM)" />
+			    <Label Locale="zh_CN" Label="VCI代码 (由GM填写)" />
+			    <Label Locale="zh_TW" Label="VCI代碼（由GM通汽公司填寫）" />
+			    <Label Locale="cs" Label="Kód VCI (vyplní GM)" />
+			    <Label Locale="da" Label="VCI-kode (udfyldes af GM)" />
+			    <Label Locale="de" Label="VCI Code (wird von GM ausgefüllt)" />
+			    <Label Locale="el" Label="Κωδικός VCI (συμπληρωμένος από τη GM)" />
+			    <Label Locale="en" Label="VCI Code (filled out by GM)" />
+			    <Label Locale="es" Label="Código VCI (a rellenar por GM)" />
+			    <Label Locale="fi" Label="VCI-koodi (GM täyttää)" />
+			    <Label Locale="fr" Label="Code VCI (rempli par GM)" />
+			    <Label Locale="hr" Label="VCI kodna oznaka (ispunjava GM)" />
+			    <Label Locale="hu" Label="VCI kód (GM tölti ki)" />
+			    <Label Locale="it" Label="Codice VCI (indicato da GM)" />
+			    <Label Locale="ja" Label="VCIコード（GM側で記入）" />
+			    <Label Locale="ko" Label="VCI 코드(GM 작성)" />
+			    <Label Locale="nl" Label="VCI-code (ingevuld door GM)" />
+			    <Label Locale="no" Label="VCI-kode (utfylt av GM)" />
+			    <Label Locale="pl" Label="Kod VCI (wypełnia GM)" />
+			    <Label Locale="pt_BR" Label="Código VCI (preenchido pela GM)" />
+			    <Label Locale="pt" Label="Código VCI (preenchido pela GM)" />
+			    <Label Locale="ro" Label="Cod VCI (completat de GM)" />
+			    <Label Locale="ru" Label="Код VCI (заполняется в компании GM)" />
+			    <Label Locale="sl" Label="Koda VCI (izpolnil General Motors)" />
+			    <Label Locale="sv" Label="VCI-kod (fylls i av GM)" />
+			    <Label Locale="th" Label="รหัส VCI (GM เป็นผู้กรอก)" />
+			    <Label Locale="tr" Label="VCI Kodu (GM tarafından doldurulur)" />
+			    <Label Locale="vi" Label="VCI Code (filled out by GM)" />
+			     <TextObject Row="2" Columns="20" />
+      </FeedbackElement>
+</FeedbackGroup>
+
+	<HTMLObject Locale="bg">   <!--<br><b>Данни за следващ ECU (ако е необходимо):</b>-->          </HTMLObject>
+	<HTMLObject Locale="zh_CN">   <!--<br><b>下个ECU数据 (如果需要):</b>-->          </HTMLObject>
+	<HTMLObject Locale="zh_TW">   <!--<br><b>下一ECU單元的數據（如果需要）：</b>-->          </HTMLObject>
+	<HTMLObject Locale="cs">   <!--<br><b>Informace k další ECU (v případě potřeby):</b>-->          </HTMLObject>
+	<HTMLObject Locale="da">   <!--<br><b>Data vedrørende næste ECU (om nødvendigt):</b>-->          </HTMLObject>
+	<HTMLObject Locale="de">   <!--<br><b>Daten für ein weiteres Steuergerät (falls erforderlich):</b>-->          </HTMLObject>
+	<HTMLObject Locale="el">   <!--<br><b>Δεδομένα για την επόμενη ECU (αν χρειάζονται):</b>-->          </HTMLObject>
+	<HTMLObject Locale="en">   <!--<br><b>Data for next ECU (if needed):</b>-->          </HTMLObject>
+	<HTMLObject Locale="es">   <!--<br><b>Datos para la próxima ECU (si fuera necesario):</b>-->          </HTMLObject>
+	<HTMLObject Locale="fi">   <!--<br><b>Seuraavan ECU:n tiedot (tarvittaessa):</b>-->          </HTMLObject>
+	<HTMLObject Locale="fr">   <!--<br><b>Données pour le prochain ECU (si besoin est) :</b>-->          </HTMLObject>
+	<HTMLObject Locale="hr">   <!--<br><b>Podaci za sljedeću ECU (ako je potrebno):</b>-->          </HTMLObject>
+	<HTMLObject Locale="hu">   <!--<br><b>Következő ECU dátuma (ha szükséges):</b>-->          </HTMLObject>
+	<HTMLObject Locale="it">   <!--<br><b>Dati prossima ECU (secondo necessità):</b>-->          </HTMLObject>
+	<HTMLObject Locale="ja">   <!--<br><b>次のECU用データ（必要に応じて）</b>-->          </HTMLObject>
+	<HTMLObject Locale="ko">   <!--<br><b>다음 ECU 데이터(필요 시):</b>-->          </HTMLObject>
+	<HTMLObject Locale="nl">   <!--<br><b>Gegevens voor volgende ECU (indien noodzakelijk):</b>-->          </HTMLObject>
+	<HTMLObject Locale="no">   <!--<br><b>Data for neste ECU (ved behov):</b>-->          </HTMLObject>
+	<HTMLObject Locale="pl">   <!--<br><b>Dane dla następnej jednostki ECU (jeżeli są potrzebne):</b>-->          </HTMLObject>
+	<HTMLObject Locale="pt_BR">   <!--<br><b>Dados para a próxima ECU (se necessário):</b>-->          </HTMLObject>
+	<HTMLObject Locale="pt">   <!--<br><b>Dados para a ECU (se necessário):</b>-->          </HTMLObject>
+	<HTMLObject Locale="ro">   <!--<br><b>Datele pentru următorul ECU (dacă este cazul):</b>-->          </HTMLObject>
+	<HTMLObject Locale="ru">   <!--<br><b>Данные по следующему ECU (при необходимости):</b>-->          </HTMLObject>
+	<HTMLObject Locale="sl">   <!--<br><b>Podatki za naslednji ECU (v primeru uporabe):</b>-->          </HTMLObject>
+	<HTMLObject Locale="sv">   <!--<br><b>Data för nästa ECU (vid behov):</b>-->          </HTMLObject>
+	<HTMLObject Locale="th">   <!--<br><b>ข้อมูลสำหรับ ECU ถัดไป (ถ้ามี):</b>-->          </HTMLObject>
+	<HTMLObject Locale="tr">   <!--<br><b>Ir sonraki ecu için veriler (gerekirse)</b>-->          </HTMLObject>
+	<HTMLObject Locale="vi">   <!--<br><b>Data for next ECU (if needed):</b>-->          </HTMLObject>
+
+<FeedbackGroup ID="ECU_3">
+
+	<FeedbackElement ID="Select_ECU_3">
+          <Label Locale="bg" Label="3.) ECU"/>
+          <Label Locale="zh_CN" Label="3.) ECU"/>
+          <Label Locale="zh_TW" Label="3.) ECU"/>
+          <Label Locale="cs" Label="3.) ECU"/>
+          <Label Locale="da" Label="3.) ECU"/>
+          <Label Locale="de" Label="3.) ECU"/>
+          <Label Locale="el" Label="3.) ECU"/>
+          <Label Locale="en" Label="3.) ECU"/>
+          <Label Locale="es" Label="3.) ECU"/>
+          <Label Locale="fi" Label="3.) ECU"/>
+          <Label Locale="fr" Label="3.) ECU"/>
+          <Label Locale="hr" Label="3.) ECU"/>
+          <Label Locale="hu" Label="3.) ECU"/>
+          <Label Locale="it" Label="3.) ECU"/>
+          <Label Locale="ja" Label="3.) ECU"/>
+          <Label Locale="ko" Label="3.) ECU"/>
+          <Label Locale="nl" Label="3.) ECU"/>
+          <Label Locale="no" Label="3.) ECU"/>
+          <Label Locale="pl" Label="3.) ECU"/>
+          <Label Locale="pt_BR" Label="3.) ECU"/>
+          <Label Locale="pt" Label="3.) ECU"/>
+          <Label Locale="ro" Label="3.) ECU"/>
+          <Label Locale="ru" Label="3.) ECU"/>
+          <Label Locale="sl" Label="3.) ECU"/>
+          <Label Locale="sv" Label="3.) ECU"/>
+          <Label Locale="th" Label="3.) ECU"/>
+          <Label Locale="tr" Label="3.) ECU"/>
+          <Label Locale="vi" Label="3.) ECU"/>
+              <TextObject Columns="25" />
+      </FeedbackElement>
+      <FeedbackElement ID="error_code_3" >
+          <Label Locale="bg" Label="въведете SPS код за грешка:"/>
+          <Label Locale="zh_CN" Label="输入SPS错误代码："/>
+          <Label Locale="zh_TW" Label="輸入SPS故障代碼："/>
+          <Label Locale="cs" Label="zadejte chybový kód SPS:"/>
+          <Label Locale="da" Label="indtast SPS-fejlkode:"/>
+          <Label Locale="de" Label="SPS Fehlernummer:"/>
+          <Label Locale="el" Label="Καταχωρίστε τον κωδικό σφάλματος SPS:"/>
+          <Label Locale="en" Label="enter SPS Error code:"/>
+          <Label Locale="es" Label="introduzca el código de error SPS:"/>
+          <Label Locale="fi" Label="lisää SPS-vikakoodi:"/>
+          <Label Locale="fr" Label="Saisir le code d'erreur SPS :"/>
+          <Label Locale="hr" Label="unesite kod SPS greške:"/>
+          <Label Locale="hu" Label="Írja be az SPS hibakódot:"/>
+          <Label Locale="it" Label="inserire il codice errore SPS:"/>
+          <Label Locale="ja" Label="ここにSPSエラーコードを記入してください:"/>
+          <Label Locale="ko" Label="SPS 에러 코드 입력:"/>
+          <Label Locale="nl" Label="voer SPS-foutcode in:"/>
+          <Label Locale="no" Label="skriv inn SPS-feilkode:"/>
+          <Label Locale="pl" Label="wprowadzić Kod Błędu SPS:"/>
+          <Label Locale="pt_BR" Label="digite o código de erro do SPS:"/>
+          <Label Locale="pt" Label="Introduza o código de Erro SPS:"/>
+          <Label Locale="ro" Label="introduceţi codul de eroare SPS:"/>
+          <Label Locale="ru" Label="введите код ошибки SPS:"/>
+          <Label Locale="sl" Label="vnesite kodo napake SPS:"/>
+          <Label Locale="sv" Label="För in SPS felkod:"/>
+          <Label Locale="th" Label="ป้อนรหัสแสดงข้อบกพร่องของ SPS:"/>
+          <Label Locale="tr" Label="SPS Hata kodunu girin:"/>
+          <Label Locale="vi" Label="enter SPS Error code:"/>
+                                                        <TextObject Columns="55" />
+      </FeedbackElement>
+      <FeedbackElement ID="free_errorfield_3"  Bold="true" >
+			    <Label Locale="bg" Label="Код на VCI (попълва се от GM)" />
+			    <Label Locale="zh_CN" Label="VCI代码 (由GM填写)" />
+			    <Label Locale="zh_TW" Label="VCI代碼（由GM通汽公司填寫）" />
+			    <Label Locale="cs" Label="Kód VCI (vyplní GM)" />
+			    <Label Locale="da" Label="VCI-kode (udfyldes af GM)" />
+			    <Label Locale="de" Label="VCI Code (wird von GM ausgefüllt)" />
+			    <Label Locale="el" Label="Κωδικός VCI (συμπληρωμένος από τη GM)" />
+			    <Label Locale="en" Label="VCI Code (filled out by GM)" />
+			    <Label Locale="es" Label="Código VCI (a rellenar por GM)" />
+			    <Label Locale="fi" Label="VCI-koodi (GM täyttää)" />
+			    <Label Locale="fr" Label="Code VCI (rempli par GM)" />
+			    <Label Locale="hr" Label="VCI kodna oznaka (ispunjava GM)" />
+			    <Label Locale="hu" Label="VCI kód (GM tölti ki)" />
+			    <Label Locale="it" Label="Codice VCI (indicato da GM)" />
+			    <Label Locale="ja" Label="VCIコード（GM側で記入）" />
+			    <Label Locale="ko" Label="VCI 코드(GM 작성)" />
+			    <Label Locale="nl" Label="VCI-code (ingevuld door GM)" />
+			    <Label Locale="no" Label="VCI-kode (utfylt av GM)" />
+			    <Label Locale="pl" Label="Kod VCI (wypełnia GM)" />
+			    <Label Locale="pt_BR" Label="Código VCI (preenchido pela GM)" />
+			    <Label Locale="pt" Label="Código VCI (preenchido pela GM)" />
+			    <Label Locale="ro" Label="Cod VCI (completat de GM)" />
+			    <Label Locale="ru" Label="Код VCI (заполняется в компании GM)" />
+			    <Label Locale="sl" Label="Koda VCI (izpolnil General Motors)" />
+			    <Label Locale="sv" Label="VCI-kod (fylls i av GM)" />
+			    <Label Locale="th" Label="รหัส VCI (GM เป็นผู้กรอก)" />
+			    <Label Locale="tr" Label="VCI Kodu (GM tarafından doldurulur)" />
+			    <Label Locale="vi" Label="VCI Code (filled out by GM)" />
+			     <TextObject Row="2" Columns="20" />
+      </FeedbackElement>
+</FeedbackGroup>
+
+<HTMLObject Locale="bg">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="zh_CN">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="zh_TW">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="cs">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="da">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="de">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="el">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="en">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="es">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="fi">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="fr">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="hr">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="hu">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="it">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="ja">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="ko">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="nl">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="no">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="pl">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="pt_BR">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="pt">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="ro">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="ru">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="sl">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="sv">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="th">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="tr">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="vi">   <!--<hr>-->          </HTMLObject> 
+
+       
+      <FeedbackGroup ID="add_comments">
+	       <Label Locale="bg" Label="Допълнителни коментари" Bold="true" />
+	       <Label Locale="zh_CN" Label="附加评论" Bold="true" />
+	       <Label Locale="zh_TW" Label="附加說明" Bold="true" />
+	       <Label Locale="cs" Label="Doplňkové poznámky" Bold="true" />
+	       <Label Locale="da" Label="Yderligere kommentarer" Bold="true" />
+	       <Label Locale="de" Label="Zusätzliche Kommentare (wenn möglich)" Bold="true" />
+	       <Label Locale="el" Label="Πρόσθετα Σχόλια" Bold="true" />
+	       <Label Locale="en" Label="Additional Comments" Bold="true" />
+	       <Label Locale="es" Label="Comentarios adicionales" Bold="true" />
+	       <Label Locale="fi" Label="Lisäselitykset" Bold="true" />
+	       <Label Locale="fr" Label="Autres commentaires" Bold="true" />
+	       <Label Locale="hr" Label="Dodatni komentari" Bold="true" />
+	       <Label Locale="hu" Label="Kiegészítő megjegyzések" Bold="true" />
+	       <Label Locale="it" Label="Altri commenti" Bold="true" />
+	       <Label Locale="ja" Label="追加コメント" Bold="true" />
+	       <Label Locale="ko" Label="보충 의견" Bold="true" />
+	       <Label Locale="nl" Label="Aanvullende opmerkingen" Bold="true" />
+	       <Label Locale="no" Label="Tilleggsmerknader" Bold="true" />
+	       <Label Locale="pl" Label="Komentarz dodatkowy" Bold="true" />
+	       <Label Locale="pt_BR" Label="Comentários adicionais" Bold="true" />
+	       <Label Locale="pt" Label="Comentários Adicionais" Bold="true" />
+	       <Label Locale="ro" Label="Comentarii suplimentare" Bold="true" />
+	       <Label Locale="ru" Label="Дополнительные примечания" Bold="true" />
+	       <Label Locale="sl" Label="Dodatni komentarji" Bold="true" />
+	       <Label Locale="sv" Label="Ytterligare kommentarer" Bold="true" />
+	       <Label Locale="th" Label="หมายเหตุเพิ่มเติม" Bold="true" />
+	       <Label Locale="tr" Label="İlave Yorumlar" Bold="true" />
+	       <Label Locale="vi" Label="Additional Comments" Bold="true" />
+						<HTMLObject Locale="bg">   <!--<p>Моля, изберете ECU и посочете точния номер на грешката в TIS SPS (напр. E1234) за всяка стъпка от програмирането на ECU. В противен случай обяснете ситуацията със свои думи. За по-бърз отговор, пишете на английски.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="zh_CN">   <!--<p>请选择ECU，并给出每步ECU设定时的确切TIS SPS错误号码(例如E1234)。 否则，请用您自己的话对情况作出解释。 请使用英语，以便加快反馈。</p>-->          </HTMLObject> 
+						<HTMLObject Locale="zh_TW">   <!--<p>請選擇ECU單元，並針對每個ECU單元程式設定步驟提供確切的TIS SPS故障代碼（例如E1234）。 否則，用您自己的話來解釋此項情況。 使用英語可加快反應。</p>-->          </HTMLObject> 
+						<HTMLObject Locale="cs">   <!--<p>Zvolte prosím jednotku ECU a uveďte přesné číslo chyby TIS SPS (např. E1234) pro každý krok programování jednotky ECU. Jinak vysvětlete situaci svými vlastními slovy. Budeme rychleji reagovat, pokud nám napíšete anglicky.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="da">   <!--<p>Vælg ECU og angiv det nøjagtige TIS SPS-fejlnummer (f.eks. E1234) for hvert eneste ECU-programmeringstrin. Forklar ellers situationen med egne ord. Benyt engelsk for hurtigere svar.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="de">   <!--<p>Bitte geben Sie die Steuergerätenamen und die genaue TIS SPS Fehlernummer (z. B. E1234) für jeden Programmierschritt an. Oder Sie beschreiben kurz die Fehlersituation. </p>-->          </HTMLObject> 
+						<HTMLObject Locale="el">   <!--<p>Επιλέξτε την ECU και δώστε τον ακριβή κωδικό σφάλματος TIS SPS (π.χ. E1234) για κάθε βήμα προγραμματισμού ECU. Διαφορετικά, εξηγήστε την κατάσταση με δικά σας λόγια. Χρησιμοποιήστε αγγλικά για να λάβετε απάντηση πιο γρήγορα.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="en">   <!--<p>Please select the ECU and give the exact TIS SPS error number (e.g. E1234) for each ECU programming step. Otherwise, explain the situation in your own words. Use English for faster response.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="es">   <!--<p>Seleccione la ECU e indique el número de error exacto de TIS SPS (p. ej., E1234) para cada paso de programación de la ECU. En caso contrario, explique la situación con sus palabras. Para una respuesta más rápida, utilice el inglés.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="fi">   <!--<p>Valitse ECU ja anna täsmällinen TIS SPS -virhenumero (esim. E1234) kunkin ECU:n ohjelmointivaiheen osalta. Selitä muussa tapauksessa tilanne omin sanoin. Käytä englannin kieltä vastauksen saamiseksi nopeammin.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="fr">   <!--<p>Prière de choisir l'ECU (unité de commande électronique) et indiquer le numéro d'erreur SPS TIS (système d'informations techniques) exact (par ex. E1234) pour chaque étape de programmation. Sinon, expliquez la situation en utilisant vos propres mots. Écrivez en anglais pour recevoir une réponse plus rapidement.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="hr">   <!--<p>Molimo odaberite ECU i dajte točan broj greške TIS SPS (napr. E1234), za svaki korak programiranja ECU. U suprotnom, objasnite situaciju svojim riječima. Koristite engleski zbog bržeg odgovora.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="hu">   <!--<p>Válassza ki az ECU-t, és adja meg az egyes ECU programozási lépésekhez tartozó pontos TIS SPS hibaszámot (pl. E1234). Egyébként írja le a helyzetet a saját szavaival. A gyorsabb válasz érdekében angolul írjon.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="it">   <!--<p>Selezionare la ECU e indicare l'esatto numero di errore SPS TIS (per es. E1234) per ciascuna fase di programmazione dell'ECU. Altrimenti, spiegare la situazione con parole proprie. Utilizzare la lingua inglese per avere una risposta più sollecita.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="ja">   <!--<p>ECUを選択し、それぞれのECUのプログラミング段階についての正確なTIS SPSエラー番号（例えば、E1234など）を記入してください。 あるいは、状況についての説明を記入してください。 迅速な対処のため、できれば英語でご記入ください。</p>-->          </HTMLObject> 
+						<HTMLObject Locale="ko">   <!--<p>ECU를 선택하고 각 ECU 프로그래밍 단계에서 정확한 TIS SPS 오류 번호(예: E1234)를 입력해야 합니다. 그렇지 않으면 상황을 설명하십시오. 신속한 응답을 얻으려면 영어를 사용하십시오.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="nl">   <!--<p>Selecteer de ECU en geef het exacte TIS SPS-foutnummer (bijv. E1234) op voor elke ECU-programmeerstap. Leg anders de situatie uit in uw eigen woorden. Gebruik Engels voor een snellere reactie.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="no">   <!--<p>Velg ECU-en og og angi det nøyaktige TIS SPS-feilnummeret (f.eks. E1234) for hver ECU-programmering Eller forklar situasjonen med egne ord. Bruk engelsk for å få raskere svar.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="pl">   <!--<p>Prosimy o wybranie jednostki ECU i podanie dokładnego numeru błędu TIS SPS (np. E1234) dla każdego kroku programowania jednostki ECU. Ewentualnie opisać sytuację własnymi słowami. Aby szybciej otrzymać odpowiedź, użyć języka angielskiego.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="pt_BR">   <!--<p>Selecione a ECU e forneça o número de erro exato do SPS TIS (por exemplo, E1234) para cada passo de programação da ECU. Caso contrário, explique a situação com suas próprias palavras. Escreva em inglês para obter uma resposta mais rápida.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="pt">   <!--<p>Seleccione a ECU e forneça o número de erro TIS SPS exacto (por ex., E1234) para cada passo de programação da ECU. Caso contrário, explique a situação pelas suas próprias palavras. Para obter uma resposta mais rápida utilize o inglês.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="ro">   <!--<p>Selectaţi ECU şi furnizaţi numărul exact al erorii TIS SPS (de ex., E1234) pentru fiecare pas al programării ECU. În caz contrar, descrieţi situaţia. Folosiţi limba engleză pentru un răspuns mai rapid.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="ru">   <!--<p>Пожалуйста, выберите блок ECU и приведите точный код ошибки SPS в TIS (например, E1234) для каждого этапа программирования блока ECU. В противном случае опишите ситуацию своими словами. Чтобы получить ответ быстрее, используйте английский язык.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="sl">   <!--<p>Prosimo izberite ECU in podajte točno številko napake TIS SPS (npr. E1234) za vsak korak programiranja ECU-ja. V nasprotnem primeru situacijo razložite z lastnimi besedami. Za hitrejši odziv uporabite angleščino.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="sv">   <!--<p>Välj ECU och ange exakt TIS SPS-felnummer (t.ex. E1234) för varje ECU-programmeringssteg. Förklara annars situationen med egna ord. Använd engelska för snabbare svar.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="th">   <!--<p>โปรดเลือก ECU และระบุหมายเลขข้อผิดพลาด TIS SPS ที่ชัดเจน (เช่น E1234) สำหรับแต่ละขั้นตอนของการตั้งโปรแกรม ECU หรืออธิบายสถานการณ์ด้วยตนเอง หากต้องการให้ตอบสนองได้เร็วยิ่งขึ้น ให้ใช้ภาษาอังกฤษ</p>-->          </HTMLObject> 
+						<HTMLObject Locale="tr">   <!--<p>ECU'yu seçin ve her bir ECU programlama adımı için doğru IS SPS hata numarasını (ör. E1234) verin. Aksi takdirde, durumu kendi sözlerinizle açıklayın. Daha çabuk yanıt almak için İngilizce kullanın.</p>-->          </HTMLObject> 
+						<HTMLObject Locale="vi">   <!--<p>Please select the ECU and give the exact TIS SPS error number (e.g. E1234) for each ECU programming step. Otherwise, explain the situation in your own words. Use English for faster response.</p>-->          </HTMLObject> 
+<FeedbackElement ID="add_comments_1"  Bold="true" >
+			    <Label Locale="bg" Label="" />
+			    <Label Locale="zh_CN" Label="" />
+			    <Label Locale="zh_TW" Label="" />
+			    <Label Locale="cs" Label="" />
+			    <Label Locale="da" Label="" />
+			    <Label Locale="de" Label="" />
+			    <Label Locale="el" Label="" />
+			    <Label Locale="en" Label="" />
+			    <Label Locale="es" Label="" />
+			    <Label Locale="fi" Label="" />
+			    <Label Locale="fr" Label="" />
+			    <Label Locale="hr" Label="" />
+			    <Label Locale="hu" Label="" />
+			    <Label Locale="it" Label="" />
+			    <Label Locale="ja" Label="" />
+			    <Label Locale="ko" Label="" />
+			    <Label Locale="nl" Label="" />
+			    <Label Locale="no" Label="" />
+			    <Label Locale="pl" Label="" />
+			    <Label Locale="pt_BR" Label="" />
+			    <Label Locale="pt" Label="" />
+			    <Label Locale="ro" Label="" />
+			    <Label Locale="ru" Label="" />
+			    <Label Locale="sl" Label="" />
+			    <Label Locale="sv" Label="" />
+			    <Label Locale="th" Label="" />
+			    <Label Locale="tr" Label="" />
+			    <Label Locale="vi" Label="" />
+			    <TextAreaObject Rows="7" Columns="65" />
+      </FeedbackElement>
+					</FeedbackGroup>
+<HTMLObject Locale="bg">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="zh_CN">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="zh_TW">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="cs">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="da">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="de">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="el">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="en">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="es">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="fi">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="fr">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="hr">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="hu">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="it">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="ja">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="ko">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="nl">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="no">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="pl">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="pt_BR">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="pt">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="ro">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="ru">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="sl">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="sv">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="th">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="tr">   <!--<hr>-->          </HTMLObject> 
+<HTMLObject Locale="vi">   <!--<hr>-->          </HTMLObject> 
+
+
+
+	<FeedbackGroup ID="VCAP">
+		<HTMLObject Locale="bg">   <!--1.) Важно: VCAP файлът <b>винаги</b> ни трябва! След като преоборудвате колата с ECU, ще трябва да създадете VCAP файл.<br>2.) Моля, изберете <b>VCAP</b> в списъка с Електронни управляващи блокове: Навигирайте до екрана на SPS <b>Поддържани контролери->Избор на контролер</b> и изберете първия елемент <b>'VCAP'</b> от таблицата.<br>3.)  Прикачете запазения архивен файл (*.xml) към имейл и го изпратете на <b>tis@gm.com</b>.<br>4.) За по-подробна информация, вижте Новини -> Service Programming System<br><br><span style='color:#FF0000'>В случай, че желаете да запазите копие от тази информация, разпечатайте я и я запазете в архива, преди да натиснете бутона 'Изпращане'.</span>-->          </HTMLObject> 
+		<HTMLObject Locale="zh_CN">   <!--1.) 重要： 我们<b>任何时候都</b>需要VCAP文件! 当您为汽车重装一个ECU后，您必须创造VCAP文件。<br>2.) 请在电子控制单元表单中选择<b>VCAP</b>： 翻阅至SPS屏幕<b>受支持控制器->选定控制器</b>并且选择表单中那第一个栏目<b>'VCAP'</b>。<br>3.)  将已储存的文档(*.xml)附到电子邮件上，并且将该电子邮件发送至<b>tis@gm.com</b>。<br>4.) 详细信息请参阅新闻 -> 服务设定系统<br><br><span style='color:#FF0000'>如果您需要保留此信息副本，请在按下“Send (发送)”键钮之前，打印此文件。</span>-->          </HTMLObject> 
+		<HTMLObject Locale="zh_TW">   <!--1.) 重要事項： 我們<b>始終</b>需要VCAP文檔！ 在您用一個ECU單元重新修理本汽車之後，您必須建立一個VCAP文檔。<br>2.) 請在本電子控制單元清單內選擇<b>VCAP</b>： 導覽到SPS屏幕<b>受支持控制器->選擇控制器</b>並在本表格內選擇最初的這一條目<b>‘VCAP’</b>。<br>3.)  把儲存的文檔（*.xml文檔）附加到一個電子郵件內，並發到<b>tis@gm.com</b>。<br>4.) 有關更詳細的資訊，請參考“新項目 -> 維修程式設定系統”（News -> Service Programming System）<br><br><span style='color:#FF0000'>在您要保持一份此資訊的情況下，請先打印並存檔，然後再按“發送”（SEND）按鍵。</span>-->          </HTMLObject> 
+		<HTMLObject Locale="cs">   <!--1.) Důležité: <b>Vždy</b> potřebujeme soubor VCAP! Po namontování jednotky ECU zpět do vozidla musíte vytvořit soubor VCAP.<br>2.) V seznamu elektronických řídicích jednotek zvolte prosím <b>VCAP</b>: Přejděte na obrazovku SPS <b>Podporované řídicí moduly->Zvolte řídicí modul</b> a v tabulce zvolte první položku <b>'VCAP'</b>.<br>3.)  Přiložte k e-mailu uložený soubor z archívu (*.xml) a e-mail odešlete na adresu <b>tis@gm.com</b>.<br>4.) Podrobné informace - viz Novinky -> Systém servisního programování<br><br><span style='color:#FF0000'>Pokud si chcete ponechat kopii těchto informací, vytiskněte si ji a uložte a až potom stiskněte tlačítko 'Odeslat'.</span>-->          </HTMLObject> 
+		<HTMLObject Locale="da">   <!--1.) Vigtigt: Vi skal <b>altid</b> have VCAP-filen! Når bilen er blevet istandsat med en ECU, skal der oprettes en VCAP-fil.<br>2.) Vælg <b>VCAP</b> på fortegnelsen over elektroniske styreenheder: Naviger til SPS-skærmen <b>Understøttede styreenheder->Vælg styreenhed</b> og vælg den aller første enhed <b>'VCAP'</b> i tabellen.<br>3.)  Vedhæft det gemte arkiv (*.xml) i en e-mail og send det til <b>tis@gm.com</b>.<br>4.) Se under Nyheder -> Serviceprogrammeringssystem for nærmere detaljer.<br><br><span style='color:#FF0000'>Hvis du vil have en kopi af disse oplysninger, skal du udskrive og lave filen, inden du trykker på knappen Send.</span>-->          </HTMLObject> 
+							<HTMLObject Locale="de">   <!--Wichtig: Wir benötigen <b>immer</b> eine Datei, in der alle Fahrzeug-relevanten Informationen gespeichert sind. Diese Datei wird mit der nachfolgenden Prozedur erstellt - bitte erst nach dem Einbau des Steuergerätes ausführen. <br>1.) Wählen Sie <b>VCAP</b> in der Liste der Steuergeräte: Gehen Sie zum SPS Bildschirm <b>Unterstützte Steuergeräte->Wahl des Steuergerätes</b> und wählen Sie den ersten Listeneintrag <b>'VCAP'</b>.<br>2.)  Speichern Sie die Datei unter dem vorgegebenen Namen und der Endung *.xml ab.<br>3.) Senden Sie eine E-Mail mit dieser Datei als Anhang an: <b>tis@gm.com</b>.<br><br>Weitergehende Informationen finden Sie unter 'News' -> Steuergeräteprogrammierung.<br><br><span style='color:#FF0000'>Falls Sie dieses Formular drucken oder speichern möchten, tun Sie dies bitte <b>bevor Sie es mit der Schaltfläche 'Senden' abschicken</b>.</span>-->          </HTMLObject> 
+		<HTMLObject Locale="el">   <!--1.) Σημαντικό: Χρειαζόμαστε <b>πάντα</b> το αρχείο VCAP! Αφού επανατοποθετήσετε ECU στο αυτοκίνητο, πρέπει να δημιουργήσετε το αρχείο VCAP.<br>2.) Επιλέξτε <b>VCAP</b> στη λίστα με τις ηλεκτρονικές μονάδες ελέγχου: Μεταβείτε στην οθόνη SPS <b>Yποστηριζόμενοι Ελεγκτές->Επιλέξτε Ελεγκτή</b> και επιλέξτε την πρώτη εγγραφή <b>'VCAP'</b> στον πίνακα.<br>3.)  Επισυνάψτε το αποθηκευμένο αρχείο (*.xml) σε ένα e-mail και στείλτε το στη διεύθυνση <b>tis@gm.com</b>.<br>4.) Για πιο λεπτομερείς πληροφορίες ανατρέξτε στα Νέα -> Σύστημα Προγραμματισμού Σέρβις<br><br><span style='color:#FF0000'>Σε περίπτωση που θέλετε να κρατήσετε ένα αντίγραφο αυτών των πληροφοριών, εκτυπώστε και αρχειοθετήστε το πριν πατήσετε το κουμπί 'Αποστολή'.</span>-->          </HTMLObject> 
+							<HTMLObject Locale="en">   <!--Important: We <b>always</b> need a data file where all vehicle related information is stored. This file can be created according to the following procedure - please start only after the ECU has been installed.<br>1.) Please select <b>VCAP</b> in the list of Electronic Control Units: Navigate to the SPS Screen <b>Supported Controllers->Select Controller</b> and select the very first entry <b>'VCAP'</b> in the table.<br>2.) Save the file with the suggested name and the extension *.xml.<br>3.) Send an e-mail with the attached file to <b>tis@gm.com</b>.<br><br>For more detailed information, refer to News -> Service Programming System<br><br><span style='color:#FF0000'>In case you want to keep a copy of this information, print or save it <b>before you press the 'Send' button</b>.</span>-->          </HTMLObject> 
+		<HTMLObject Locale="es">   <!--1.) Importante: El archivo VCAP <b>siempre</b> es necesario. Después de reinstalar una ECU en el vehículo, tiene que crear el archivo VCAP.<br>2.) Seleccione <b>VCAP</b> en la lista de unidades de control electrónicas: Navegue hasta la pantalla SPS <b>Controladores incluidos->Seleccionar controlador</b> y seleccione la primera entrada, <b>'VCAP'</b> de la tabla.<br>3.)  Adjunte el archivo guardado (*.xml) a un mensaje de correo electrónico y envíelo a <b>tis@gm.com</b>.<br>4.) Para obtener información detallada, consulte Novedades -> Sistema de programación de servicio<br><br><span style='color:#FF0000'>Si desea guardar una copia de esta información, imprima la página y guárdela antes de pulsar el botón 'Enviar'.</span>-->          </HTMLObject> 
+		<HTMLObject Locale="fi">   <!--1.) Tärkeää: Me tarvitsemme <b>aina</b> VCAP-tiedoston! Kun olet asentanut autoon ECU:n, sinun täytyy luoda VCAP-tiedosto.<br>2.) Valitse <b>VCAP</b> elektronisten ohjausmoduulien listalta: Navigoi SPS-näyttöön <b>Tuetut ohjaimet->Valitse ohjain</b> ja valitse taulukon kaikista ensimmäinen kohta <b>'VCAP'</b>.<br>3.)  Liitä tallennettu tiedosto (*.xml) sähköpostin liitteeksi ja lähetä se osoitteeseen <b>tis@gm.com</b>.<br>4.) Lisätietoja, katso Uutiset -> Huollon ohjelmointijärjestelmä<br><br><span style='color:#FF0000'>Jos haluat säilyttää kopion näistä tiedoista, tulosta ja taltioi ne ennen kuin painat 'Lähetä'-painiketta.</span>-->          </HTMLObject> 
+		<HTMLObject Locale="fr">   <!--1.) Important : Nous avons <b>toujours</b>besoin du fichier VCAP ! Après avoir remis à niveau le véhicule avec un ECU, vous devez créer un fichier VCAP.<br>2.) Veuillez sélectionner <b>VCAP</b> dans la liste des modules de commande électroniques : accédez à l'écran SPS <b>Contrôleurs supportés ->Sélectionner le contrôleur </b> et sélectionnez la toute première entrée <b>'VCAP'</b> dans le tableau.<br>3.)  Attachez l'archive enregistrée (*.xml) à un e-mail et envoyez ce dernier à l'adresse <b>tis@gm.com</b>.<br>4.) Pour des informations plus détaillées, consulter News (nouvelles) -> Système de programmation de service<br><br><span style='color:#FF0000'>Au cas où vous voudriez garder une copie de ces informations, l'imprimer et la classer avant d'appuyer sur la touche «Envoi»</span>-->          </HTMLObject> 
+		<HTMLObject Locale="hr">   <!--1.) Važno: Mi <b>uvijek</b> trebamo VCAP datoteku! Nakon što u automobil ponovno ugradite ECU, morate kreirati VCAP datoteku.<br>2.) Odaberite <b>VCAP</b> na popisu Elektroničkih upravljačkih jedinica: Prijeđite na SPS ekran <b>Podržani upravljački sklopovi->Odaberite upravljački sklop</b> i iz tablice odaberite prvu stavku <b>'VCAP'</b>.<br>3.)  Priključite spremljenu arhivu (*.xml) e-pošti i pošaljite ju na adresu <b>tis@gm.com</b>.<br>4.) Za detaljnije informacije, pogledajte Novosti -> Sustav za servisno programiranje<br><br><span style='color:#FF0000'>U slučaju da želite sačuvati kopiju ovih informacija, ispišite ih i spremite, prije nego što pritisnete gumb 'Send' (pošalji).</span>-->          </HTMLObject> 
+		<HTMLObject Locale="hu">   <!--1.) Fontos: <b>Mindig</b> szükségünk van a VCAP fájlra! Miután ECU-val helyreállította a járművet, létre kell hoznia a VCAP fájlt.<br>2.) Az Elektronikus vezérlőegységek listájából válassza a <b>VCAP</b>-ot: Az SPS képernyőre válassza a <b>Támogatott vezérlők ->Válassza ki a vezérlőt </b> parancsot, majd válassza a táblázatban a legelső <b>'VCAP'</b> belépést.<br>3.)  A mentett archívfájlt (*.xml) e-mail mellékletként küldje ez a <b>tis@gm.com</b> címre.<br>4.) Bővebb információ a Hírek -> Szerviz programozás rendszer részben található<br><br><span style='color:#FF0000'>Ha szeretne megőrizni ennek az információnak egy másolatát, nyomtassa ki és iktassa, mielőtt megnyomja a 'Küldés' (Send) gombot.</span>-->          </HTMLObject> 
+		<HTMLObject Locale="it">   <!--1.) Importante: Il file VCAP è <b>sempre</b> necessario! Dopo aver rimontato la ECU nella vettura, è necessario creare il file VCAP.<br>2.) Selezionare <b>VCAP</b> nell'elenco delle centraline elettroniche: andare alla videata SPS <b>Regolatori supportati->Selezionare regolatore</b> e selezionare la prima voce <b>'VCAP'</b> della tabella.<br>3.)  Allegare il file archivio salvato (*.xml) a un e-mail e inviarlo a <b>tis@gm.com</b>.<br>4.) Per maggiori informazioni, fare riferimento a News -> Service Programming System<br><br><span style='color:#FF0000'>Se si desidera avere una copia delle presenti informazioni, effettuare una stampa prima di premere il pulsante 'Invia'.</span>-->          </HTMLObject> 
+		<HTMLObject Locale="ja">   <!--1.) 重要: VCAPファイルは<b>必ず</b>必要です! ECUを車両に取り付けた後で、VCAPファイルを作成しなければいけません。<br>2.) エレクトロニックコントロールユニットのリスト内から、<b>VCAP</b>を選択してください: SPS画面の <b>サポートされているコントローラー->コントローラー選択</b>にナビゲートし、表中の最初のエントリ<b>'VCAP'</b>を選択してください。<br>3.)  保存したアーカイブ(*.xml)を、電子メールに添付して<b>tis@gm.com</b>宛に送信してください。<br>4.) 詳細については、「ニュース」 -> 「サービスプログラミングシステム」を参照してください。<br><br><span style='color:#FF0000'>本インフォメーションのコピーが必要な場合は、「送信」ボタンを押す前に印刷と保存を行ってください。</span>-->          </HTMLObject> 
+		<HTMLObject Locale="ko">   <!--1.) 중요: <b>반드시</b> VCAP 파일이 필요합니다! 차량에 ECU를 재장착한 후, VCAP 파일을 생성해야 합니다.<br>2.) 전자제어장치(ECU) 목록에서 <b>VCAP</b>를 선택하십시오: SPS 화면에 <b>지원되는 컨트롤러->컨트롤러 선택</b> 들어가 도표에서 첫번째 항목 <b>'VCAP'</b>을 선택하십시오.<br>3.)  저장한 아카이브 (*.xml)를 이메일에 첨주하여 <b>tis@gm.com</b>에 보내십시오.<br>4.) 더 자세한 내용은 News -> Service Programming System을 참조합니다.<br><br><span style='color:#FF0000'>이 정보를 한 부 보관하고자 할 경우, '전송' 버튼을 누르기 전에 인쇄해 보관해야 합니다.</span>-->          </HTMLObject> 
+		<HTMLObject Locale="nl">   <!--1.) Belangrijk: Wij hebben <b>altijd</b> het VCAP-bestand nodig! Nadat u de auto opnieuw voorziet van een ECU moet u een VCAP-bestand maken.<br>2.) Selecteer <b>VCAP</b> in de lijst met elektronische regeleenheden: Navigeer naar het het SPS-scherm <b>Ondersteunde controllers ->Selecteer controller</b> en selecteer de allereerste vermelding <b>'VCAP'</b> in de tabel.<br>3.)  Bevestig het opgeslagen archief (*.xml) aan een e-mail en stuur het naar <b>tis@gm.com</b>.<br>4.) Voor meer gedetailleerde informatie raadpleegt u Nieuws -> Service Programming System<br><br><span style='color:#FF0000'>Wanneer u een kopie van deze informatie wilt bewaren, drukt u het af en bewaart u het voordat u op de knop 'Verzenden' drukt.</span>-->          </HTMLObject> 
+		<HTMLObject Locale="no">   <!--1.) Viktig: Vi trenger <b>alltid</b> VCAP-filen! Etter at du har montert en ECU i bilen igjen, må du opprette VCAP-filen.<br>2.) Velg <b>VCAP</b> i listen med elektroniske kontrollenheter: Naviger til SPS-skjermbildet <b>Støttede styreenheter->Velg styreenhet</b> og velg det første alternativet <b>'VCAP'</b> i tabellen.<br>3.)  Legg ved det lagrede arkivet (*.xml) i en e-post og send denne til <b>tis@gm.com</b>..<br>4.) For mer informasjon, se Nyheter -> Serviceprogrammeringssystem<br><br><span style='color:#FF0000'>Dersom du ønsker å beholde en kopi av denne informasjonen, skrives og lagres den for du trykker 'Send'-knappen.</span>-->          </HTMLObject> 
+		<HTMLObject Locale="pl">   <!--1.) Ważne: <b>Zawsze</b> potrzebujemy pliku VCAP! Po ponownym zamontowaniu jednostki ECU w samochodzie trzeba utworzyć plik VCAP.<br>2.) Proszę wybrać <b>VCAP</b> z listy Elektronicznych jednostek sterujących: Przejść do Ekranu SPS <b>Obsługiwane kontrolery->Wybierz kontroler</b> i wybrać pierwszy wpis w tabeli <b>'VCAP'</b>.<br>3.)  Załączyć do e-maila zachowane archiwum (*.xml) i przesłać na adres <b>tis@gm.com</b>.<br>4.) Więcej szczegółowych informacji, patrz Aktualności -> Service Programming System<br><br><span style='color:#FF0000'>Jeżeli chcesz mieć kopię tej informacji, wydrukuj ją i zachowaj, zanim naciśniesz przycisk „Wyślij”.</span>-->          </HTMLObject> 
+		<HTMLObject Locale="pt_BR">   <!--1.) Importante: Precisamos <b>sempre</b> do arquivo VCAP! Depois de reinstalar uma ECU no carro, você deve criar o arquivo VCAP.<br>2.) Selecione <b>VCAP</b> na lista de ECUs: Navegue até a tela SPS <b>Controladores apoiados->Selecione Controlador</b> e selecione a primeira entrada <b>'VCAP'</b> na tabela.<br>3.)  Anexe o arquivo salvo (*.xml) a um e-mail e o envie a <b>tis@gm.com</b>.<br>4.) Para obter informações mais detalhadas, consulte Notícias -> Sistema de Programação de Serviços<br><br><span style='color:#FF0000'>Caso você deseje manter uma cópia desta informação, imprima e salve-a em arquivo antes de pressionar o botão 'Enviar'.</span>-->          </HTMLObject> 
+		<HTMLObject Locale="pt">   <!--1.) Importante: Precisamos <b>sempre</b> do ficheiro VCAP! Após colocar novamente no veículo uma ECU, tem de criar um ficheiro VCAP.<br>2.) Seleccione <b>VCAP</b> na lista de Unidades de Controlo Electrónicas: Navegue no Ecrã SPS <b>Controladores suportados->Seleccione o controlador</b> e seleccione a primeira entrada <b>'VCAP'</b> na tabela.<br>3.)  Anexe o ficheiro guardado (*.xml) a uma mensagem de correio electrónico e envie-o para <b>tis@gm.com</b>.<br>4.) Para mais informações, consulte Notícias -> Sistema de Programação de Serviço<br><br><span style='color:#FF0000'>Caso pretenda guardar uma cópia desta informação, imprima e guarde-a antes de pressionar o botão 'Enviar'.</span>-->          </HTMLObject> 
+		<HTMLObject Locale="ro">   <!--1.) Important: Avem <b>întotdeauna</b> nevoie de fişierul VCAP! După ce remontaţi ECU pe maşină, trebuie să creaţi fişierul VCAP.<br>2.) Selectaţi <b>VCAP</b> în lista unităţilor electronice de comandă: Navigaţi la ecranul SPS <b>Controlere acceptate->Selectare controler</b> şi selectaţi prima înregistrare <b>'VCAP'</b> din tabel.<br>3.)  Ataşaţi arhiva salvată (*.xml) la un e-mail şi trimiteţi-l la adresa <b>tis@gm.com</b>.<br>4.) Pentru informaţii mai detaliate, consultaţi Ştiri -> Sistem de programare pentru service<br><br><span style='color:#FF0000'>Dacă doriţi să păstraţi o copie a acestor informaţii, imprimaţi-o şi îndosariaţi-o înainte de a apăsa pe butonul „Trimitere”.</span>-->          </HTMLObject> 
+		<HTMLObject Locale="ru">   <!--1.) Важно: Нам <b>всегда</b> необходим файл VCAP! После переоснащения автомобиля блоком ECU Вы должны создать файл VCAP.<br>2.) Пожалуйста, выберите <b>VCAP</b> в перечне блоков электронного уравления: Перейдите к экрану SPS <b>Поддерживаемые контроллеры->Выбрать контроллер</b> и выберите в таблице самую первую запись <b>'VCAP'</b>.<br>3.)  Прикрепите сохраненный архив (*.xml) к электронной почте и отправьте на адрес <b>tis@gm.com</b>.<br>4.) Чтобы получить более подробную информацию, перейдите по адресу: Новости -> Система программирования сервиса<br><br><span style='color:#FF0000'>Если Вы хотите сохранить копию этих данных, распечатайте их и сформируйте файл перед тем, как нажать кнопку 'Отправить'.</span>-->          </HTMLObject> 
+		<HTMLObject Locale="sl">   <!--1.) Pomembno: <b>Vedno</b> potrebujemo datoteko VCAP! Potem ko ste na vaše vozilo ponovno namestili ECU, morate ustvariti datoteko VCAP.<br>2.) Prosimo izberite <b>VCAP</b> na seznamu elektronskih krmilnih enot: Premaknite se na zaslon SPS <b>Podprti krmilniki->Izberite krmilnik</b> in izberite prvi vnos <b>'VCAP'</b> v tabeli.<br>3.)  Pripnite shranjeni arhiv (*.xml) elektronski pošti in jo pošljite na <b>tis@gm.com</b>.<br>4.) Za podrobnejše informacije glejte Novice -> Sistem programiranega servisa<br><br><span style='color:#FF0000'>V primeru, da želite te informacije obdržati, jih natisnite in shranite pred pritiskom na gumb 'Pošlji'.</span>-->          </HTMLObject> 
+		<HTMLObject Locale="sv">   <!--1.) Viktigt: Vi behöver <b>alltid</b> VCAP-filen! Sedan du monterat en ny ECU på bilen måste du skapa VCAP-filen.<br>2.) Välj <b>VCAP</b> i listan över elektroniska styrenheter: Gå till SPS-skärmen <b>Styrenheter som stöds->Välj styrenhet</b> och välj den allra första posten <b>'VCAP'</b> i tabellen.<br>3.)  Bifoga den sparade filen (*.xml) till ett e-postmeddelande och skicka det till <b>tis@gm.com</b>.<br>4.) Mer detaljerad information finns i Nyheter -> Service Programming System<br><br><span style='color:#FF0000'>Om du vill behålla en kopia av den här informationen, skriv ut och spara den innan du trycker på 'Sänd'-knappen.</span>-->          </HTMLObject> 
+		<HTMLObject Locale="th">   <!--1.) สำคัญ: เราจำเป็นต้องใช้ไฟล์ VCAP <b>เสมอ</b>! หลังจากที่ท่านติดตั้ง ECU กลับเข้าไปแล้ว ท่านต้องสร้างไฟล์ VCAP ขึ้น<br>2.) โปรดเลือก <b>VCAP</b> ในรายการชุดควบคุมอิเล็กทรอนิกส์: เลื่อนไปที่หน้าจอ SPS <b>ตัวควบคุมที่ช่วยในการทำงาน->เลือกตัวควบคุม</b> และเลือก <b>'VCAP'</b> รายการแรกในตาราง<br>3.)  แนบบันทึกข้อมูลที่บันทึกไว้ (*.xml) เข้ากับอีเมล์และส่งไปที่ <b>tis@gm.com</b><br>4.) หากต้องการข้อมูลรายละเอียดเพิ่มเติม โปรดดู ข่าวสาร -> ระบบการตั้งโปรแกรมการให้บริการ<br><br><span style='color:#FF0000'>ในกรณีที่ท่านต้องการเก็บสำเนาข้อมูลนี้ไว้ โปรดพิมพ์และเก็บเข้าแฟ้มก่อนที่ท่านจะกดปุ่ม 'ส่ง'</span>-->          </HTMLObject> 
+		<HTMLObject Locale="tr">   <!--1.) Önemli: Ize <b>daima</b> VCAP dosyası gerekir! Bir ECU'yu aracınıza tekrar taktıktan sonra, VCAP dosyasını oluşturmanız gerekir.<br>2.) Lütfen Elektrik Kontrol Birimleri listesinden <b>VCAP</b> ı seçin: SPS Ekranına, <b>Desteklenen Kontrolörler->Kontrolörü Seçin </b> geçin ve tablodaki ilk girişi, <b>'VCAP'</b> seçin.<br>3.)  Saklanan arşivi (*.xml) bir e-postaya ekleyin ve <b>tis@gm.com</b> adresine gönderin.<br>4.) Daha detaylı bilgi için, bkz. Haberler -> Servis Programlama Sistemi<br><br><span style='color:#FF0000'>Bu bilginin bir kopyasını alıkoymak isterseniz, 'Gönder' düğmesine basmadan önce yazılı çıktı alıp dosyalayın.</span>-->          </HTMLObject> 
+							<HTMLObject Locale="vi">   <!--Important: We <b>always</b> need a data file where all vehicle related information is stored. This file can be created according to the following procedure - please start only after the ECU has been installed.<br>1.) Please select <b>VCAP</b> in the list of Electronic Control Units: Navigate to the SPS Screen <b>Supported Controllers->Select Controller</b> and select the very first entry <b>'VCAP'</b> in the table.<br>2.) Save the file with the suggested name and the extension *.xml.<br>3.) Send an e-mail with the attached file to <b>tis@gm.com</b>.<br><br>For more detailed information, refer to News -> Service Programming System<br><br><span style='color:#FF0000'>In case you want to keep a copy of this information, print or save it <b>before you press the 'Send' button</b>.</span>-->          </HTMLObject> 
+	       <Label Locale="bg" Label="Финални инструкции" Bold="true" />   
+	       <Label Locale="zh_CN" Label="最后指导" Bold="true" />   
+	       <Label Locale="zh_TW" Label="最後說明" Bold="true" />   
+	       <Label Locale="cs" Label="Závěrečné pokyny" Bold="true" />   
+	       <Label Locale="da" Label="Endelig vejledning" Bold="true" />   
+	       <Label Locale="de" Label="Abschließende Anweisungen" Bold="true" />   
+	       <Label Locale="el" Label="Τελικές οδηγίες" Bold="true" />   
+	       <Label Locale="en" Label="Final Instructions" Bold="true" />   
+	       <Label Locale="es" Label="Instrucciones finales" Bold="true" />   
+	       <Label Locale="fi" Label="Lopulliset ohjeet" Bold="true" />   
+	       <Label Locale="fr" Label="Instructions finales" Bold="true" />   
+	       <Label Locale="hr" Label="Posljednje upute" Bold="true" />   
+	       <Label Locale="hu" Label="Végső útmutatás" Bold="true" />   
+	       <Label Locale="it" Label="Istruzioni definitive" Bold="true" />   
+	       <Label Locale="ja" Label="最終インストラクション" Bold="true" />   
+	       <Label Locale="ko" Label="최종 지침" Bold="true" />   
+	       <Label Locale="nl" Label="Laatste instructies" Bold="true" />   
+	       <Label Locale="no" Label="Endelige instruksjoner" Bold="true" />   
+	       <Label Locale="pl" Label="Wskazówki końcowe" Bold="true" />   
+	       <Label Locale="pt_BR" Label="Instruções finais" Bold="true" />   
+	       <Label Locale="pt" Label="Instruções finais" Bold="true" />   
+	       <Label Locale="ro" Label="Instrucţiuni finale" Bold="true" />   
+	       <Label Locale="ru" Label="Окончательные инструкции" Bold="true" />   
+	       <Label Locale="sl" Label="Zaključna navodila" Bold="true" />   
+	       <Label Locale="sv" Label="Slutinstruktioner" Bold="true" />   
+	       <Label Locale="th" Label="คำแนะนำขั้นสุดท้าย" Bold="true" />   
+	       <Label Locale="tr" Label="Son Talimatlar" Bold="true" />   
+	       <Label Locale="vi" Label="Final Instructions" Bold="true" />   
+	       
+<FeedbackElement ID="agree_vcap"   Mandatory="true">
+			    <Label Locale="bg" Label="(*) Да, съгласен съм незабавно да изпратя VCAP файла в отделен имейл до tis@gm.com." Bold="true"/>
+			    <Label Locale="zh_CN" Label="(*) 对，我同意立即将VCAP用单独的电子邮件发送给tis@gm.com。" Bold="true"/>
+			    <Label Locale="zh_TW" Label="(*) 是，我同意在分開的電子郵件裡將此份VCAP文檔立即發送給tis@gm.com。" Bold="true"/>
+			    <Label Locale="cs" Label="(*) Ano, souhlasím s okamžitým odesláním souboru VCAP v samostatném e-mailu na adresu tis@gm.com." Bold="true"/>
+			    <Label Locale="da" Label="(*) Jeg accepterer at sende VCAP-filen straks i en særskilt e-mail til tis@gm.com." Bold="true"/>
+			    <Label Locale="de" Label="(*) Ja, ich verpflichte mich, das VCAP Archiv in einer separaten E-Mail unverzüglich an tis@gm.com zu schicken." Bold="true"/>
+			    <Label Locale="el" Label="(*) Ναι, συμφωνώ με την αποστολή του VCAP σε ξεχωριστό e-mail στο tis@gm.com αμέσως." Bold="true"/>
+			    <Label Locale="en" Label="(*) Yes, I agree to send the VCAP in a separate e-mail to tis@gm.com immediately." Bold="true"/>
+			    <Label Locale="es" Label="(*) Sí, me comprometo a enviar inmediatamente el archivo VCAP por correo electrónico a tis@gm.com." Bold="true"/>
+			    <Label Locale="fi" Label="(*) Kyllä, suostun lähettämään VCAP:n erillisessä sähköpostissa osoitteeseen tis@gm.com välittömästi." Bold="true"/>
+			    <Label Locale="fr" Label="(*) Oui, j'accepte d'envoyer immédiatement le VCAP dans un courriel séparé à tis@gm.com." Bold="true"/>
+			    <Label Locale="hr" Label="(*) Da, suglasan sam da odmah pošaljem VCAP u zasebnoj poruci e-poštom na tis@gm.com." Bold="true"/>
+			    <Label Locale="hu" Label="(*) Igen, hozzájárulok, hogy a VCAP elküldésre kerüljön egy külön e-mailben, közvetlenül a tis@gm.com címre." Bold="true"/>
+			    <Label Locale="it" Label="(*) Sì, acconsento a inviare immediatamente il VCAP in una e-mail separata a tis@gm.com." Bold="true"/>
+			    <Label Locale="ja" Label="(*) はい、別のメールにてtis@gm.comへ直ちにVCAPを送信することに同意します。" Bold="true"/>
+			    <Label Locale="ko" Label="(*) 예, 지금 바로 tis@gm.com에 별도의 이메일로 VCAP를 보내겠습니다." Bold="true"/>
+			    <Label Locale="nl" Label="(*) Ja, ik ga ermee akkoord de VCAP onmiddellijk in een afzonderlijke e-mail naar tis@gm.com te versturen." Bold="true"/>
+			    <Label Locale="no" Label="(*) Ja, jeg er inneforstått med at VCAP skal sendes i egen e-post til tis@gm.com umiddelbart." Bold="true"/>
+			    <Label Locale="pl" Label="(*) Tak, zgadzam się na niezwłoczne przesłanie VCAP osobnym e-mailem na adres tis@gm.com." Bold="true"/>
+			    <Label Locale="pt_BR" Label="(*) Sim, concordo em enviar imediatamente o VCAP em um e-mail separado a tis@gm.com." Bold="true"/>
+			    <Label Locale="pt" Label="(*) Sim, quero enviar o VCAP imediatamente num e-mail à parte para tis@gm.com." Bold="true"/>
+			    <Label Locale="ro" Label="(*) Da, sunt de acord să trimit imediat VCAP într-un mesaj de e-mail separat la tis@gm.com." Bold="true"/>
+			    <Label Locale="ru" Label="(*) Да, я согласен (согласна) немедленно отправить VCAP отдельным электронным сообщением на адрес tis@gm.com." Bold="true"/>
+			    <Label Locale="sl" Label="(*) Da, datoteko VCAP želim takoj poslati z ločeno elektronsko pošto na naslov tis@gm.com." Bold="true"/>
+			    <Label Locale="sv" Label="(*) Ja, jag ska omedelbart skicka VCAP-filen i ett separat e-postmeddelande till tis@gm.com." Bold="true"/>
+			    <Label Locale="th" Label="(*) ใช่ ฉันยอมให้ส่ง VCAP ไปยัง tis@gm.com ในทันที โดยแยกไว้ในอีเมล์อีกฉบับหนึ่ง" Bold="true"/>
+			    <Label Locale="tr" Label="(*) Evet, VCAP'yi derhal ayrı bir e-postayla tis@gm.com adresine göndermeyi kabul ediyorum." Bold="true"/>
+			    <Label Locale="vi" Label="(*) Yes, I agree to send the VCAP in a separate e-mail to tis@gm.com immediately." Bold="true"/>
+			    <CheckBoxObject ID="agree_vcap" Value="1" Name="agree_vcap"></CheckBoxObject>
+		    </FeedbackElement>
+	    </FeedbackGroup>
+       
+       </FeedbackBody>
+         
+</Feedback>
+

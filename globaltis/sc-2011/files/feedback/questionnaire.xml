@@ -1,0 +1,1334 @@
+﻿<Feedback Version="0.0">
+
+
+
+   <FeedbackHeader>
+
+       <FeedbackType FeedbackTypeID="web-questionnaire">
+
+
+
+<Label Locale="bg" Label="TIS2Web онлайн въпросник" />
+<Label Locale="zh_CN" Label="TIS在线调查问卷" />
+<Label Locale="zh_TW" Label="TIS2Web問卷" />
+<Label Locale="cs" Label="Dotazník TIS Online" />
+<Label Locale="da" Label="TIS Online spørgeskema" />
+<Label Locale="de" Label="TIS2Web Feedback" />
+<Label Locale="el" Label="Ερωτηματολόγιο του TIS2Web" />
+<Label Locale="en" Label="TIS2Web Online Questionnaire" />
+<Label Locale="es" Label="Cuestionario online TIS" />
+<Label Locale="fi" Label="TIS Online -kysely" />
+<Label Locale="fr" Label="Questionnaire en ligne TIS" />
+<Label Locale="hr" Label="TIS2Web Online upitnik" />
+<Label Locale="hu" Label="TIS Online Kérdőív" />
+<Label Locale="it" Label="Questionario TIS2Web" />
+<Label Locale="ja" Label="TISオンライン質問" />
+<Label Locale="ko" Label="TIS Online 설문" />
+<Label Locale="nl" Label="Vragenlijst TIS2Web" />
+<Label Locale="no" Label="TIS2Web spørreskjema" />
+<Label Locale="pl" Label="Kwestionariusz TIS Online" />
+<Label Locale="pt_BR" Label="Questionário do TIS2Web" />
+<Label Locale="pt" Label="Questionário TIS2Web" />
+<Label Locale="ro" Label="Chestionar online TIS2Web" />
+<Label Locale="ru" Label="Анкета TIS-Online" />
+<Label Locale="sl" Label="TIS2Web Online vprašalnik" />
+<Label Locale="sv" Label="TIS2Web frågeformulär" />
+<Label Locale="th" Label="แบบสอบถามแบบออนไลน์เกี่ยวกับ TIS" />
+<Label Locale="tr" Label="TIS Çevrimiçi Anketi" />
+<Label Locale="vi" Label="TIS2Web Online Questionnaire" />
+
+
+
+
+
+
+
+       </FeedbackType>
+
+       <FeedbackForm Locale="bg" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="zh_CN" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="zh_TW" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="cs" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="da" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="de" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="el" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="en" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="es" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="fi" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="fr" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="hr" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="hu" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="it" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="ja" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="ko" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="nl" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="no" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="pl" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="pt_BR" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="pt" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="ro" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="ru" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="sl" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="sv" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="th" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="tr" Version="0.0" Date="2003-10-14" />
+       <FeedbackForm Locale="vi" Version="0.0" Date="2003-10-14" />
+
+       <FeedbackProcessing EMail="tis@de.gm.com"/>
+
+       <Settings>
+           <Label Locale="bg" Label="Текущи настройки" Bold="true" />
+           <Label Locale="zh_CN" Label="当前设置" Bold="true" />
+           <Label Locale="zh_TW" Label="現行設定" Bold="true" />
+           <Label Locale="cs" Label="Aktuální nastavení" Bold="true" />
+           <Label Locale="da" Label="Aktuelle indstillinger" Bold="true" />
+           <Label Locale="de" Label="Aktuelle Einstellungen" Bold="true" />
+           <Label Locale="el" Label="Τρέχουσες ρυθμίσεις" Bold="true" />
+           <Label Locale="en" Label="Current Settings" Bold="true" />
+           <Label Locale="es" Label="Preferencias actuales" Bold="true" />
+           <Label Locale="fi" Label="Nykyiset asetukset" Bold="true" />
+           <Label Locale="fr" Label="Paramètres actuels" Bold="true" />
+           <Label Locale="hr" Label="Tekuće postavke" Bold="true" />
+           <Label Locale="hu" Label="Jelenlegi beállítások" Bold="true" />
+           <Label Locale="it" Label="Impostazioni attuali" Bold="true" />
+           <Label Locale="ja" Label="現行設定" Bold="true" />
+           <Label Locale="ko" Label="현재 설정 상태" Bold="true" />
+           <Label Locale="nl" Label="Huidige instellingen" Bold="true" />
+           <Label Locale="no" Label="Gjeldende innstillinger" Bold="true" />
+           <Label Locale="pl" Label="Bieżące ustawienia" Bold="true" />
+           <Label Locale="pt_BR" Label="Configurações atuais" Bold="true" />
+           <Label Locale="pt" Label="Definições Actuais" Bold="true" />
+           <Label Locale="ro" Label="Setări curente" Bold="true" />
+           <Label Locale="ru" Label="Текущие параметры настройки" Bold="true" />
+           <Label Locale="sl" Label="Trenutne nastavitve" Bold="true" />
+           <Label Locale="sv" Label="Aktuella inställningar" Bold="true" />
+           <Label Locale="th" Label="การตั้งค่าปัจจุบัน" Bold="true" />
+           <Label Locale="tr" Label="Mevcut Ayarlar" Bold="true" />
+           <Label Locale="vi" Label="Current Settings" Bold="true" />
+
+           <Group>
+              <Setting ItemID="Country" />
+              <Setting ItemID="Locale" />
+	      <Setting ItemID="ApplicationVersion" />
+	      <Setting ItemID="Server" />
+      </Group>
+           <Group>
+		   <Setting ItemID="ModuleVersion-VC" />
+		   <Setting ItemID="DatabaseVersion-VC" />
+		   <Setting ItemID="ModuleVersion-SI" />
+		   <Setting ItemID="DatabaseVersion-SI" />
+			  <Setting ItemID="ModuleVersion-LT" />              
+              <Setting ItemID="DatabaseVersion-LT" />
+           </Group>
+           <Group>
+              <Setting ItemID="SalesMake" />
+              <Setting ItemID="VIN" />
+              <Setting ItemID="Model" />
+              <Setting ItemID="ModelYear" />
+              <Setting ItemID="Engine" />
+              <Setting ItemID="Transmission" />
+	      <Setting ItemID="MajorOperation" />
+	      <Setting ItemID="ElectronicSystem" />
+		  <Setting ItemID="ElectronicSystem-Number"/>
+           </Group> 
+
+       </Settings>
+
+   </FeedbackHeader>
+
+
+
+   <FeedbackBody>
+
+
+
+        <HTMLObject Locale="bg">        <!--<p align=left>Ние ценим вашето мнение! За да ни помогнете да подобрим информационния поток от TIS2Web, ще ви помолим да отделите малко време и да попълните тази анкета. Това ще ни позволи да съберем данни, да елиминираме слабостите и да консолидираме добре приетите новости.</p> <p align=left>Редовната обратна връзка е много важна за нас, тъй като това ни позволява да наблюдаваме прогреса си в стремежа да ви осигуряваме нужната информация в кратки срокове.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="zh_CN">        <!-- <p align=left>您的反馈对我们很重要! 为了促进TIS2Web的信息流通,我们恳求您花一点宝贵时间完成这份调查. 这将会帮助我们汇集数据,攻克弱点和合并视为优良的功能.</p> <p align=left>经常性的意见反馈对我们是很重要的 ,因为它将帮助我们监控及时为您提供相关信息的进度.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="zh_TW">        <!--<p align=left>您的反饋對我們相當重要！為了改善經由TIS2Web傳送的資訊流，請您花點時間填寫本意見調查表。我們可以由此收集資料，改善缺點並加強已廣為人知的特色。</p> <p align=left>您定期的反饋對我們相當重要，因為我們可因此適時監控我們提供給您相關資訊的進展。</p>-->        </HTMLObject> 
+        <HTMLObject Locale="cs">        <!--<p align=left>Vaše zpětná vazba je pro nás velice důležitá! Za účelem zlepšení toku informací přes TIS Online bychom vás chtěli požádat, abyste si vyhradili trochu času na vyplnění dotazníku. Umožní nám to sbírat údaje, odstraňovat nedostatky a konsolidovat správně fungující vlastnosti.</p> <p align=left>Pravidelnou zpětnou vazbu nutně potřebujeme, protože nám umožní monitorovat průběh poskytování včasných a nezbytných informací.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="da">        <!--<p align=left>Din tilbagemelding er vigtig for os! Vi beder dig om at give dig god tid til at udfylde denne formular, så det bliver muligt at forbedre udvekslingen af informationer via TIS Online. Tilbagemeldinger giver os mulighed for at indsamle data, udbedre svagheder og styrke de egenskaber, der allerede modtages med tilfredshed.</p> <p align=left>Regelmæssige tilbagemeldinger er meget vigtige for os, da vi derved kan overvåge vore fremskridt med at forsyne dig med relevante oplysninger i rette tid.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="de">        <!--<p align=left>Ihre Meinung ist uns sehr wichtig! Um die Informationsverbreitung durch TIS2Web zu verbessern, möchten wir Sie bitten, diesen Fragebogen auszufüllen. Somit können wir die Schwachstellen verbessern und die bereits gut angenommenen Funktionen erkennen.</p> <p align=left>Ständiges Feedback ist wichtig für das stetige Überwachen unserer Bemühungen, Ihnen die nötigen Informationen rechtzeitig zur Verfügung zu stellen.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="el">        <!--<p align=left>Τα σχόλιά σας είναι σημαντικά για εμάς! Για να βελτιώσουμε τη ροή πληροφοριών μέσω του TIS2Web, θα θέλαμε να σας ζητήσουμε να αφιερώσετε λίγο χρόνο για τη συμπλήρωση αυτής της έρευνας. Αυτό θα μας επιτρέψει να συγκεντρώσουμε δεδομένα, να βελτιώσουμε τις αδυναμίες και να εδραιώσουμε τα θετικά χαρακτηριστικά της εφαρμογής.</p> <p align=left>Η τακτική αποστολή σχολίων είναι πολύ σημαντική για εμάς, καθώς αυτό μας επιτρέπει να παρακολουθούμε την πρόοδό μας, παρέχοντάς σας έγκαιρα τις ανάλογες πληροφορίες.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="en">        <!--<p align=left>Your feedback is important for us! In order to improve the information flow via TIS2Web, we would ask that you take some time to fill out this survey. It will enable us to gather data, improve the weaknesses and consolidate the features that are already well perceived.</p> <p align=left>Regular feedback is essential to us, as this will enable us to monitor our progress in providing you with the relevant information in a timely manner.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="es">        <!-- <p align=left>¡Su opinión es importante para nosotros! Favor de dedicar un poco de su tiempo a rellenar este cuestionario para que podamos mejorar el flujo de información vía TIS2Web. De este modo podremos recoger datos, mejorar nuestras debilidades y consolidar las características que ya han sido bien percibidas.</p> <p align=left>Un contacto regular con ustedes es fundamental para nosotros ya que nos pemitirá monitorizar nuestro progreso y nos proporcionará información relevante constantamente.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="fi">        <!--<p align=left>Palautteesi on meille tärkeää! Jotta voisimme parantaa tiedonkulkua TIS Online -järjestelmän kautta, pyydämme, että käytät muutaman minuutin tämän kyselyn täyttämiseen. Kyselyn avulla keräämme tietoja, parannamme järjestelmän heikkouksia ja vahvistamme toimintoja, joihin käyttäjät ovat jo tyytyväisiä.</p> <p align=left>Säännöllinen palaute on meille ensiarvoisen tärkeää, sillä sen avulla voimme seurata, miten hyvin välitämme käyttäjille ajankohtaista tietoa.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="fr">        <!-- <p align=left>Votre rétroaction est important pour nous! Affin d'améliorer l'écoulement de l'information par l'intermédiaire de TIS en ligne, nous demanderions que vous prenez un certain temps de compléter cet aperçu. Il nous permettra de recueillir des données, améliore les faiblesses et consolide les dispositifs qui sont déjà bons perçus.</p> <p align=left>La rétroaction régulière nous est essentielle, car ceci nous permettra de surveiller notre progrès en vous fournissant l'information appropriée d'une façon opportune.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="hr">        <!--<p align=left>Vaša povratna informacija za nas je važna! U cilju poboljšanja protoka informacija preko TIS2Weba, zamolili bismo vas da odvojite nešto vremena za popunu ove ankete. To će nam omogućiti prikupljanje podataka, popraviti naše slabosti i učvrstiti značajke, koje su već dobro zapažene.</p> <p align=left>Stalne povratne informacije nama su bitne, jer će nam omogućiti nadzor nad našim napredovanjem u osiguranju pravovremenih relevantnih informacija za vas.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="hu">        <!--<p align=left>Az Önök visszajelzése nagyon fontos számunkra! A TIS Online működésének javítása érdekében kérjük fordítsanak időt a kérdőív kitöltésére. Ez lehetővé teszi számunkra az adatgyűjtést, a problémák javítását, és a jónak tartott szolgáltatások működésének megszilárdítását.</p> <p align=left>Elengedhetetlennek tartjuk, hogy rendszeres visszajelzést kapjunk, mert így nyomon követhetővé válik a releváns információk időben Önökhöz való eljuttatásával kapcsolatos saját munkánk alakulása.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="it">        <!--<p align=left>I vostri commenti sono importanti per noi. Per migliorare il flusso di informazioni di TIS2Web, vi preghiamo di dedicare un po' di tempo alla compilazione di questo modulo. Ci consentirà di raccogliere dati, migliorare i punti deboli e consolidare le caratteristiche che sono già percepite positivamente.</p> <p align=left>Per noi è essenziale ricevere un vostro feedback regolare; in questo modo saremo in grado di monitorare i nostri miglioramenti nel fornirvi le informazioni desiderate in modo tempestivo.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="ja">        <!-- <p align=left>皆様のご意見は、私どもにとってとても大切です。TIS2Web上の情報の流れを改善するために、少々時間をとってこのアンケートに回答して頂けませんでしょうか？ これにより、データを収集し、弱点を改善し、既によく考慮された内容を強化することができます。</p> <p align=left>皆様からの大切なご意見を常に頂ければ、皆様への情報提供における進歩を監視することができます。</p>-->        </HTMLObject> 
+        <HTMLObject Locale="ko">        <!--<p align=left>고객의 피드백은 매우 중요한 정보입니다! TIS Online을 통해 정보를 보다 원활하게 전달할 수 있도록 조금만 시간을 할애하여 이 설문 조사를 작성해 주십시오. 이와 같은 설문 조사를 통해 데이터를 수집하고 취약점을 개선하며 이미 잘 알고 있는 기능들을 한데 통합시킬 수 있습니다.</p><p align=left> 관련 정보를 고객에 제공하는 진행 과정을 시기적절하게 모니터링할 수 있으므로 고객의 정기적인 피드백 또한 중요합니다.-->        </HTMLObject> 
+        <HTMLObject Locale="nl">        <!-- <p align=left>Uw feedback is belangrijk voor ons! Om de informatiestroom via TIS2Web te verbeteren, zouden we u willen vragen de tijd te nemen om deze enquête in te vullen. Het zal ons toelaten om gegevens te verzamelen, om zwakke punten te verbeteren en om sterke punten te behouden.</p> <p align=left>Regelmatige feedback is een noodzaak voor ons ; het laat ons toe onze vooruitgang op te volgen zodat we u tijdig de nodige informatie kunnen geven.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="no">        <!--<p align=left>Din tilbakemelding er viktig for oss! For å forbedre informasjonsflyten via TIS2Web, ber vi deg om å ta deg tid til å fylle ut denne oversikten. Det vil gjøre det mulig for oss å samle data, forbedre svakhetene og konsolidere funksjoner som allerede er oppfattet som gode.</p> <p align=left>Regelmessig tilbakemelding er viktig for oss fordi den gjør oss i stand til å overvåke vår fremgang med å gi deg relevant informasjon til rett tid.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="pl">        <!--<p align=left>Państwa informacje zwrotne są dla nas bardzo ważne! Aby usprawnić przepływ informacji za pomocą TIS Online, prosimy o poświęcenie odrobiny czasu na wypełnienie tej ankiety. Pozwoli ona nam na zebranie danych, usprawnienie słabych obszarów oraz zebranie cech dobrze ocenianych.</p> <p align=left>Regularne informacje zwrotne są dla nas bardzo ważne, gdyż pozwoli to nam na śledzenie postępu w zakresie terminowego dostarczania państwu odpowiednich informacji.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="pt_BR">        <!--<p align=left>Seus comentários são importantes para nós! A fim de melhorar o fluxo de informações através do TIS2Web, pedimos que você tome alguns minutos para preencher esta pesquisa. Isto nos permitirá recolher dados, melhorar os pontos fracos e consolidar os recursos que já são bem observados.</p> <p align=left>Comentários regulares são essenciais para nós, porque nos permitem monitorar nosso progresso no fornecimento de informações relevantes de modo oportuno.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="pt">        <!--<p align=left>A sua opinião é importante para nós! No sentido de melhorar o fluxo das informações via TIS2Web, gostaríamos de pedir-lhe para dispensar algum tempo a preencher este questionário. Permitir-nos-á recolher dados, melhorar os pontos fracos e consolidar as características já bem entendidas.</p> <p align=left>A opinião regular é essencial para nós, uma vez que nos permitirá monitorizar o nosso progresso no fornecimento de informações relevantes atempadamente.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="ro">        <!--<p align=left>Feedback-ul dvs. este important pentru noi! Pentru a îmbunătăţi fluxul de informaţii prin intermediul TIS2Web, vă invităm să completaţi acest chestionar. Acesta ne va permite nouă să  colectăm date, să îmbunătăţim elementele mai puţin performante şi să consolidăm caracteristicile care sunt deja bine primite. </p> <p align=left>Feedback-ul regulat este esenţial pentru noi, întrucât ne va permite să monitorizăm progresul nostru în furnizarea de informaţii relevante către dvs., în timp util.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="ru">        <!--<p align=left>Ваша обратная связь очень важна для нас! Чтобы улучшить информационный поток через TIS-Online, мы обращаемся к вам с просьбой уделить немного времени и вписать ответы в данный опрос. Это позволит нам собрать данные, исправить недостатки и укрепить те возможности, которые уже хорошо воспринимаются.</p> <p align=left>Регулярная обратная связь имеет для нас большое значение, т.к. она позволит нам контролировать наши успехи в своевременном обеспечении вас представляющей интерес информацией.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="sl">        <!--<p align=left>Vaše povratne informacije so za nas izredno pomembne! Da bi izboljšali pretok informacij prek TIS2Web, si prosim vzemite nekaj časa in izpolnite to anketo. S pomočjo ankete bomo zbrali podatke, popravili slabosti ter izboljšali vse ostale lastnosti.</p> <p align=left>Redne povratne informacije nam omogočajo nadzorovanje napredka in redno obveščanje o pomembnih podatkih.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="sv">        <!--<p align=left>Din feedback är viktig för oss! För att kunna förbättra informationsflödet via TIS2Web ber vi dig att du tar dig lite tid till att fylla i den här undersökningen. Det hjälper oss att samla in data, förbättra de svaga punkterna och att befästa de funktioner som redan uppskattas.</p> <p align=left>Regelbunden feedback är viktig för oss eftersom det gör det möjligt för oss att övervaka våra framsteg med att förse dig med relevant information på ett lämpligt sätt.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="th">        <!--<p align=left>ข้อคิดเห็นของท่านสำคัญต่อเราเป็นอย่างยิ่ง! เพื่อให้เราสามารถพัฒนาข้อมูลที่นำเสนอผ่านทาง TIS2Web เราขอให้ท่านสละเวลาชั่วครู่เพื่อตอบคำถามในแบบสำรวจนี้ ซึ่งจะช่วยให้เราสามารถรวบรวมข้อมูล พัฒนาจุดด้อย และรักษาศักยภาพในการทำงานต่างๆ ที่ดีอยู่แล้ว</p> <p align=left>เราต้องการทราบข้อคิดเห็นของท่านเป็นระยะๆ เพื่อให้เราสามารถตรวจสอบกระบวนการของเรา และสามารถแจ้งข้อมูลที่เกี่ยวข้องต่างๆ แก่ท่านได้ทันเวลา</p>-->        </HTMLObject> 
+        <HTMLObject Locale="tr">        <!--<p align=left>Bizim için geri bilgi vermeniz önemlidir! TIS Çevrimiçi vasıtasıyla bilgi akışını geliştirmek amacıyla, bu anketi doldurmak için zaman ayırmanızı rica ediyoruz. Bu, verileri toplamamızı, zayıf noktaları iyileştirmemizi ve beğenilen yönlerimizi pekiştirmemizi sağlayacaktır.</p> <p align=left>Periyodik olarak geri bilgi vermeniz bizim için elzemdir zira, böylece ilerlememizi izleyerek bu konuda sizleri zamanında bilgilendirmemiz mümkün olacaktır.</p>-->        </HTMLObject> 
+        <HTMLObject Locale="vi">        <!--<p align=left>Your feedback is important for us! In order to improve the information flow via TIS2Web, we would ask that you take some time to fill out this survey. It will enable us to gather data, improve the weaknesses and consolidate the features that are already well perceived.</p> <p align=left>Regular feedback is essential to us, as this will enable us to monitor our progress in providing you with the relevant information in a timely manner.</p>-->        </HTMLObject> 
+
+
+
+
+
+
+
+
+
+        <HTMLObject Locale="bg">        <!--<p><spacer type=vertical size=10><p align=left><b>По отношение на <span style='text-decoration: underline'>съдържанието</span> на този уебсайт, как бихте оценили различната информация от TIS2Web?<br>Моля, оценете точността на съдържанието.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="zh_CN">        <!-- <p><spacer type=vertical size=10> <p align=left><b>关于网站<span style="text-decoration: underline">内容</span>, 您怎么评价TIS2Web提供的不同信息?<br>请切记涉及内容的准确性.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="zh_TW">        <!--<p><spacer type=vertical size=10> <p align=left><b>關於 <span style="text-decoration: underline">本網頁的內容</span>，您如何評量TIS2Web中的不同資訊？<br>請牢記內容的正確度。</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="cs">        <!--<p><spacer type=vertical size=10> <p align=left><b>Co se týče <span style="text-decoration: underline">obsahu</span> této webové stránky, jak hodnotíte různé informace, které jsou v rámci TIS Online k dispozici?<br>Zaměřte se přitom na přesnost obsahu.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="da">        <!--<p><spacer type=vertical size=10> <p align=left><b>Med hensyn til <span style="text-decoration: underline">indholdet</span> af denne webside, hvordan vægter du de forskellige informationer i TIS Online?<br>Tænk på nøjagtigheden af indholdet.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="de">        <!--<p><spacer type=vertical size=10> <p align=left><b>Hinsichtlich des <span style="text-decoration: underline">Inhalts</span> dieser Webseite, wie beurteilen Sie die verschiedenen Informationen innerhalb von TIS2Web?<br>Bitte bedenken Sie auch die Genauigkeit des Inhalts.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="el">        <!--<p><spacer type=vertical size=10> <p align=left><b>Σχετικά <span style="text-decoration: underline">με τα περιεχόμενα</span> αυτής της ιστοσελίδας, πώς κρίνετε τις διάφορες πληροφορίες μέσα στο TIS2Web;<br>Παρακαλούμε να λάβετε υπόψη την ακρίβεια των περιεχομένων.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="en">        <!--<p><spacer type=vertical size=10> <p align=left><b>Regarding <span style="text-decoration: underline">content</span> of this Web site, how do you rate the different information within TIS2Web?<br>Please bear in mind the accuracy of the content.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="es">        <!-- <p><spacer type=vertical size=10> <p align=left><b>Con respecto <span style="text-decoration: underline">al contenido</span> de esta página web, cómo evaluaría la información en TIS2Web?<br>Favor de tener en cuenta la fiabilidad del contenido.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="fi">        <!--<p><spacer type=vertical size=10> <p align=left><b>Mitä mieltä olet tämän www-sivuston <span style="text-decoration: underline">sisällöstä</span>: miten arvioisit TIS Online -järjestelmässä annettua tietoa?<br>Kiinnitä huomiota erityisesti sisällön tarkkuuteen.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="fr">        <!-- <p><spacer type=vertical size=10> <p align=left><b>Considérer le <span style="text-decoration: underline">contenu</span> de cet site de Web, comment évaluez-vous l'information différente dans TIS en ligne? <br>Veuillez considérer l'exactitude du contenu.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="hr">        <!--<p><spacer type=vertical size=10> <p align=left><b>Obzirom <span style="text-decoration: underline">na sadržaj</span> ovog web mjesta, kako ocjenjujete različite informacije unutar TIS2Weba?<br>Molimo da imate na umu točnost sadržaja.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="hu">        <!--<p><spacer type=vertical size=10> <p align=left><b>Ezen web-site <span style="text-decoration: underline">tartalmával</span> kapcsolatban, hogyan értékelik a TIS online-on található különféle információkat?<br>Kérjük gondoljanak a tartalom pontosságára is.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="it">        <!--<p><spacer type=vertical size=10> <p align=left><b>Per quanto riguarda il <span style="text-decoration: underline">contenuto</span> di questo sito web, come valutate le diverse informazioni di TIS2Web?<br>Considerate la precisione del contenuto.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="ja">        <!-- <p><spacer type=vertical size=10> <p align=left><b>このウェブサイトの <span style="text-decoration: underline">内容</span>　に関し、TIS2Web内の別の情報についてどう評価しますか？<br>内容の正確さを心に留めておいてください。.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="ko">        <!--<p><spacer type=vertical size=10><p align=left><b>이 웹사이트의 컨텐츠에 관해서<span style="text-decoration: underline"></span>, TIS Online 안의 서로 다른 정보는 어떤 방식으로 평가합니까? <br>컨텐츠의 정확성을 유념하십시오.</b><p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="nl">        <!-- <p><spacer type=vertical size=10> <p align=left><b>Wat betreft <span style="text-decoration: underline">de inhoud</span> van deze Website, wat vindt u van de informatie binnen TIS2Web?<br>Houd a.u.b. rekening met de nauwkeurigheid van de inhoud.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="no">        <!--<p><spacer type=vertical size=10> <p align=left><b>Angående <span style="text-decoration: underline">innholdet</span> på denne siden, hvordan bedømmer du forskjellige informasjoner innenfor TIS2Web?<br>Husk på nøyaktigheten i innholdet.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="pl">        <!--<p><spacer type=vertical size=10> <p align=left><b>Jeśli chodzi <span style="text-decoration: underline">o zawartość</span> tej strony, jak Państwo oceniają informacje otrzymywane poprzez TIS Online?<br>Proszę uwzględnić trafność otrzymywanych treści.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="pt_BR">        <!--<p><spacer type=vertical size=10> <p align=left><b>Em relação ao <span style="text-decoration: underline">conteúdo</span> deste site da Web, como você avalia as várias informações dentro do TIS2Web?<br>Tenha em mente a exatidão do conteúdo.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="pt">        <!--<p><spacer type=vertical size=10> <p align=left><b>Relativamente ao <span style="text-decoration: underline">conteúdo</span> desta página Web, como classifica as informações diferentes dentro do TIS2Web?<br>Por favor, tenha em mente a precisão do conteúdo.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="ro">        <!--<p><spacer type=vertical size=10> <p align=left><b>Referitor la <span style="text-decoration: underline">conţinutul</span> acestui site Web, cum evaluaţi informaţiile diverse din cadrul TIS2Web?<br>Nu neglijaţi acurateţea conţinutului.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="ru">        <!--<p><spacer type=vertical size=10> <p align=left><b>Говоря о <span style="text-decoration: underline">содержании</span> этого веб-сайта, как бы вы оценили различную информацию в рамках TIS-Online?<br>Пожалуйста, учитывайте правильность содержания.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="sl">        <!--<p><spacer type=vertical size=10> <p align=left><b>Kar zadeva <span style="text-decoration: underline">vsebino</span> te spletne strani, kako ocenjujete različne podatke znotraj TIS2Web?<br>Vprašanje se nanaša na točnost vsebine.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="sv">        <!--<p><spacer type=vertical size=10> <p align=left><b>Beträffande <span style="text-decoration: underline">innehållet</span> på denna webbplats, hur bedömer du den skiftande informationen i TIS2Web?<br>Var snäll och väg in innehållets korrekthet.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="th">        <!--<p><spacer type=vertical size=10> <p align=left><b>เมื่อพูดถึง <span style="text-decoration: underline">เนื้อหา</span> ของเว็บไซต์นี้ ท่านจะให้คะแนนข้อมูลต่างๆ ที่มีอยู่ใน TIS2Web อย่างไร?<br>โปรดคำนึงถึงความถูกต้องแม่นยำของเนื้อหาเป็นสำคัญ</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="tr">        <!--<p><spacer type=vertical size=10> <p align=left><b>Bu Web sitesinin <span style="text-decoration: underline">içeriği</span> konusunda, TIS Çevrimiçi dahilinde farklı bilgileri nasıl değerlendiriyorsunuz?<br>İçeriğin doğruluğunu aklınızda tutunuz.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="vi">        <!--<p><spacer type=vertical size=10> <p align=left><b>Regarding <span style="text-decoration: underline">content</span> of this Web site, how do you rate the different information within TIS2Web?<br>Please bear in mind the accuracy of the content.</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+
+
+
+
+
+
+
+       <FeedbackGroup ID="Q-C0x">
+
+          <FeedbackElement ID="Q-C04">
+
+
+
+<Label Locale="bg" Label="Tech 2 софтуер" />
+<Label Locale="zh_CN" Label="Tech 2 软件" />
+<Label Locale="zh_TW" Label="Tech 2 軟體" />
+<Label Locale="cs" Label="Tech 2 Software" />
+<Label Locale="da" Label="Tech 2 software" />
+<Label Locale="de" Label="Tech 2 Software" />
+<Label Locale="el" Label="Λογισμικό Tech 2" />
+<Label Locale="en" Label="Tech 2 Software" />
+<Label Locale="es" Label="Tech 2 Software" />
+<Label Locale="fi" Label="Tech 2 -ohjelmisto" />
+<Label Locale="fr" Label="Logiciel Tech 2" />
+<Label Locale="hr" Label="Tech 2 softver" />
+<Label Locale="hu" Label="Tech 2 Szoftver" />
+<Label Locale="it" Label="Software Tech 2" />
+<Label Locale="ja" Label="Tech 2 ソフトウェア" />
+<Label Locale="ko" Label="Tech 2 소프트웨어" />
+<Label Locale="nl" Label="Tech 2-software" />
+<Label Locale="no" Label="Tech 2 programvare" />
+<Label Locale="pl" Label="Oprogramowanie Tech 2" />
+<Label Locale="pt_BR" Label="Software Tech 2" />
+<Label Locale="pt" Label="Software Tech 2" />
+<Label Locale="ro" Label="Software Tech 2" />
+<Label Locale="ru" Label="Программа Tech 2" />
+<Label Locale="sl" Label="Tech 2 programska oprema" />
+<Label Locale="sv" Label="Programmet Tech 2" />
+<Label Locale="th" Label="ซอฟต์แวร์ Tech 2" />
+<Label Locale="tr" Label="Tech 2 Yazılımı" />
+<Label Locale="vi" Label="Tech 2 Software" />
+
+
+
+
+
+
+
+              <SelectionObject>
+
+                  <Option ID="Q-C04-A">
+
+
+
+<Label Locale="bg" Label="напълно недоволни" />
+<Label Locale="zh_CN" Label="极为不满" />
+<Label Locale="zh_TW" Label="極不滿意" />
+<Label Locale="cs" Label="naprosto nespokojený" />
+<Label Locale="da" Label="ikke tilfreds" />
+<Label Locale="de" Label="gar nicht zufrieden" />
+<Label Locale="el" Label="καθόλου ικανοποιημένος" />
+<Label Locale="en" Label="not at all satisfied" />
+<Label Locale="es" Label="insatisfecho" />
+<Label Locale="fi" Label="ei ollenkaan tyytyväinen" />
+<Label Locale="fr" Label="pas du tout satisfait" />
+<Label Locale="hr" Label="potpuno nezadovoljan" />
+<Label Locale="hu" Label="egyáltalán nem elégedett" />
+<Label Locale="it" Label="completamente insoddisfatto" />
+<Label Locale="ja" Label="不満足" />
+<Label Locale="ko" Label="전혀 만족하지 않음" />
+<Label Locale="nl" Label="zeer ontevreden" />
+<Label Locale="no" Label="ikke fornøyd i det hele tatt" />
+<Label Locale="pl" Label="w ogóle nie zadowolony" />
+<Label Locale="pt_BR" Label="insatisfeito" />
+<Label Locale="pt" Label="não satisfeito" />
+<Label Locale="ro" Label="deloc satisfăcut" />
+<Label Locale="ru" Label="не совсем удовлетворительно" />
+<Label Locale="sl" Label="nezadovoljen" />
+<Label Locale="sv" Label="inte alls nöjd" />
+<Label Locale="th" Label="ไม่พอใจเลย" />
+<Label Locale="tr" Label="hiç tatmin edici değil" />
+<Label Locale="vi" Label="not at all satisfied" />
+
+
+
+
+
+
+
+                  </Option>
+
+                  <Option ID="Q-C04-B">
+
+
+
+<Label Locale="bg" Label="донякъде доволни" />
+<Label Locale="zh_CN" Label="较为满意" />
+<Label Locale="zh_TW" Label="還算滿意" />
+<Label Locale="cs" Label="do jisté míry spokojený" />
+<Label Locale="da" Label="nogenlunde tilfreds" />
+<Label Locale="de" Label="weniger zufrieden" />
+<Label Locale="el" Label="λίγο ικανοποιημένος" />
+<Label Locale="en" Label="somewhat satisfied" />
+<Label Locale="es" Label="bastante satisfecho" />
+<Label Locale="fi" Label="melko tyytyväinen" />
+<Label Locale="fr" Label="plutôt satisfait" />
+<Label Locale="hr" Label="djelomice zadovoljan" />
+<Label Locale="hu" Label="némileg elégedett" />
+<Label Locale="it" Label="abbastanza soddisfatto" />
+<Label Locale="ja" Label="ほぼ満足" />
+<Label Locale="ko" Label="다소 만족" />
+<Label Locale="nl" Label="enigszins tevreden" />
+<Label Locale="no" Label="temmelig fornøyd" />
+<Label Locale="pl" Label="średnio zadowolony" />
+<Label Locale="pt_BR" Label="algo satisfeito" />
+<Label Locale="pt" Label="algo satisfeito" />
+<Label Locale="ro" Label="parţial satisfăcut" />
+<Label Locale="ru" Label="довольно удовлетворительно" />
+<Label Locale="sl" Label="delno zadovoljen" />
+<Label Locale="sv" Label="ganska nöjd" />
+<Label Locale="th" Label="ไม่ค่อยพอใจ" />
+<Label Locale="tr" Label="oldukça tatmin edici" />
+<Label Locale="vi" Label="somewhat satisfied" />
+
+
+
+
+
+
+
+                  </Option>
+
+                  <Option ID="Q-C04-C">
+
+
+
+<Label Locale="bg" Label="доволни" />
+<Label Locale="zh_CN" Label="满意" />
+<Label Locale="zh_TW" Label="滿意" />
+<Label Locale="cs" Label="spokojený" />
+<Label Locale="da" Label="tilfreds" />
+<Label Locale="de" Label="zufrieden" />
+<Label Locale="el" Label="ικανοποιημένος" />
+<Label Locale="en" Label="satisfied" />
+<Label Locale="es" Label="satisfecho" />
+<Label Locale="fi" Label="tyytyväinen" />
+<Label Locale="fr" Label="satisfait" />
+<Label Locale="hr" Label="zadovoljan" />
+<Label Locale="hu" Label="elégedett" />
+<Label Locale="it" Label="soddisfatto" />
+<Label Locale="ja" Label="満足" />
+<Label Locale="ko" Label="만족" />
+<Label Locale="nl" Label="tevreden" />
+<Label Locale="no" Label="fornøyd" />
+<Label Locale="pl" Label="zadowolony" />
+<Label Locale="pt_BR" Label="satisfeito" />
+<Label Locale="pt" Label="satisfeito" />
+<Label Locale="ro" Label="satisfăcut" />
+<Label Locale="ru" Label="удовлетворительно" />
+<Label Locale="sl" Label="zadovoljen" />
+<Label Locale="sv" Label="nöjd" />
+<Label Locale="th" Label="พอใจ" />
+<Label Locale="tr" Label="tatmin edici" />
+<Label Locale="vi" Label="satisfied" />
+
+
+
+
+
+
+
+                  </Option>
+
+                  <Option ID="Q-C04-D">
+
+
+
+<Label Locale="bg" Label="много доволни" />
+<Label Locale="zh_CN" Label="非常满意" />
+<Label Locale="zh_TW" Label="非常滿意" />
+<Label Locale="cs" Label="velice spokojený" />
+<Label Locale="da" Label="meget tilfreds" />
+<Label Locale="de" Label="sehr zufrieden" />
+<Label Locale="el" Label="πολύ ικανοποιημένος" />
+<Label Locale="en" Label="very satisfied" />
+<Label Locale="es" Label="muy satisfecho" />
+<Label Locale="fi" Label="erittäin tyytyväinen" />
+<Label Locale="fr" Label="très satisfait" />
+<Label Locale="hr" Label="jako zadovoljan" />
+<Label Locale="hu" Label="határozottan elégedett" />
+<Label Locale="it" Label="molto soddisfatto" />
+<Label Locale="ja" Label="かなり満足" />
+<Label Locale="ko" Label="매우 만족" />
+<Label Locale="nl" Label="zeer tevreden" />
+<Label Locale="no" Label="svært fornøyd" />
+<Label Locale="pl" Label="bardzo zadowolony" />
+<Label Locale="pt_BR" Label="muito satisfeito" />
+<Label Locale="pt" Label="muito satisfeito" />
+<Label Locale="ro" Label="foarte satisfăcut" />
+<Label Locale="ru" Label="весьма удовлетворительно" />
+<Label Locale="sl" Label="zelo zadovoljen" />
+<Label Locale="sv" Label="mycket nöjd" />
+<Label Locale="th" Label="พอใจมาก" />
+<Label Locale="tr" Label="çok tatmin edici" />
+<Label Locale="vi" Label="very satisfied" />
+
+
+
+
+
+
+
+                  </Option>
+
+                  <Option ID="Q-C04-E">
+
+
+
+<Label Locale="bg" Label="напълно доволни" />
+<Label Locale="zh_CN" Label="完全满意" />
+<Label Locale="zh_TW" Label="極為滿意" />
+<Label Locale="cs" Label="zcela spokojený" />
+<Label Locale="da" Label="godt tilfreds" />
+<Label Locale="de" Label="vollkommen zufrieden" />
+<Label Locale="el" Label="πλήρως ικανοποιημένος" />
+<Label Locale="en" Label="completely satisfied" />
+<Label Locale="es" Label="totalmente satisfecho" />
+<Label Locale="fi" Label="täysin tyytyväinen" />
+<Label Locale="fr" Label="totalement satisfait" />
+<Label Locale="hr" Label="potpuno zadovoljan" />
+<Label Locale="hu" Label="teljesen elégedett" />
+<Label Locale="it" Label="completamente soddisfatto" />
+<Label Locale="ja" Label="完全に満足" />
+<Label Locale="ko" Label="대단히 만족" />
+<Label Locale="nl" Label="volledig tevreden" />
+<Label Locale="no" Label="fullstendig fornøyd" />
+<Label Locale="pl" Label="w pełni zadowolony" />
+<Label Locale="pt_BR" Label="completamente satisfeito" />
+<Label Locale="pt" Label="totalmente satisfeito" />
+<Label Locale="ro" Label="complet satisfăcut" />
+<Label Locale="ru" Label="вполне удовлетворительно" />
+<Label Locale="sl" Label="povsem zadovoljen" />
+<Label Locale="sv" Label="helt nöjd" />
+<Label Locale="th" Label="พอใจบ้าง" />
+<Label Locale="tr" Label="tamamen tatmin edici" />
+<Label Locale="vi" Label="completely satisfied" />
+
+
+
+
+
+
+
+                  </Option>
+
+              </SelectionObject>
+
+          </FeedbackElement>
+
+       </FeedbackGroup>
+
+
+
+        <HTMLObject Locale="bg">        <!--<p><spacer type=vertical size=200> <p align=left><b>Как бихте оценили <span style='text-decoration: underline'>навременността</span> на съдържанието, т.е., получавате ли нужната информация навреме, за да помогнете на клиента си?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="zh_CN">        <!-- <p><spacer type=vertical size=200> <p align=left><b>您怎么评价内容的<span style="text-decoration: underline">及时性</span>,例如,您有及时信息提供给客户吗?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="zh_TW">        <!--<p><spacer type=vertical size=200> <p align=left><b>您如何評量<span style="text-decoration: underline">內容的時間性</span>，換言之，您是否準時收到幫助客戶所需的資訊？</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="cs">        <!--<p><spacer type=vertical size=200> <p align=left><b>Jak hodnotíte <span style="text-decoration: underline">aktuálnost</span> obsahu? Máte včas k dispozici informace, které pro své zákazníky potřebujete?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="da">        <!--<p><spacer type=vertical size=200> <p align=left><b>Hvordan vurderer du indholdets <span style="text-decoration: underline">timing</span>, får du f.eks. alle nødvendige oplysninger i rette tid for at kunne hjælpe dine kunder?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="de">        <!--<p><spacer type=vertical size=200> <p align=left><b>Wie beurteilen Sie die <span style="text-decoration: underline">zeitliche Verfügbarkeit</span> des Inhaltes, bzw. stehen Ihnen die Informationen rechtzeitig zur Verfügung, um Ihren Kunden zu helfen?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="el">        <!--<p><spacer type=vertical size=200> <p align=left><b>Πώς κρίνετε τον <span style="text-decoration: underline">συγχρονισμό</span> των περιεχομένων, π.χ. λαμβάνετε έγκαιρα τις πληροφορίες που απαιτούνται για την εξυπηρέτηση του πελάτη;</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="en">        <!--<p><spacer type=vertical size=200> <p align=left><b>How do you rate the <span style="text-decoration: underline">timing</span> of the content, i. e. do you have the information required on time to help your customer?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="es">        <!-- <p><spacer type=vertical size=200> <p align=left><b>¿Cómo evaluaría<span style="text-decoration: underline">la puntualidad</span> con la que recibe los contenidos? Ejemplo: ¿Tiene toda la información que necesita a tiempo para poder ayudar a sus clientes?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="fi">        <!--<p><spacer type=vertical size=200> <p align=left><b>Mitä mieltä olet sisällön <span style="text-decoration: underline">ajoituksesta</span>: saatko ajoissa tarvittavat tiedot asiakkaan auttamiseksi?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="fr">        <!-- <p><spacer type=vertical size=200> <p align=left><b>Comment évaluez-vous la <span style="text-decoration: underline">synchronisation</span> du contenu, avez-vous l'information approprier en temps pour aider votre client?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="hr">        <!--<p><spacer type=vertical size=200> <p align=left><b>Kako ocjenjujete <span style="text-decoration: underline">vremensku usklađenost</span>sadržaja, tj. imate li potrebne informacije na vrijeme, kako biste pomogli svojemu kupcu?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="hu">        <!--<p><spacer type=vertical size=200> <p align=left><b>Hogyan értékelik a tartalom <span style="text-decoration: underline">időzítését</span>, azaz mennyiben állnak rendelkezésre a szükséges információk, amikor azokra az ügyfelek segítése érdekében Önöknek szüksége van?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="it">        <!--<p><spacer type=vertical size=200> <p align=left><b>Come valutate la <span style="text-decoration: underline">tempestività</span> del contenuto? In altre parole, ricevete le informazioni richieste in tempo per aiutare il vostro cliente?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="ja">        <!-- <p><spacer type=vertical size=200> <p align=left><b>情報の <span style="text-decoration: underline">タイミング</span> について、どう評価しますか？例えば、お客様に応対するために、必要な情報を必要な時に得ることができましたか？</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="ko">        <!--<p><spacer type=vertical size=200><p align=left><b>컨텐츠의 <span style="text-decoration: underline">타이밍</span>은 어떤 방식으로 평가합니까, 즉 고객에게 도움이 될 수 있도록 적시에 요구되는 정보가 수록되어 있습니까?</b><p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="nl">        <!-- <p><spacer type=vertical size=200> <p align=left><b>Wat vindt u van de<span style="text-decoration: underline">timing</span> van de inhoud, d.w.z. hebt u tijdig de nodige informatie om uw klant te helpen?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="no">        <!--<p><spacer type=vertical size=200> <p align=left><b>Hvordan bedømmer du <span style="text-decoration: underline">timingen</span> i innholdet, dvs. får du informasjonen i tide slik at du kan hjelpe din kunde?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="pl">        <!--<p><spacer type=vertical size=200> <p align=left><b>Jak Państwo oceniają <span style="text-decoration: underline">czasowość</span> otrzymywanych treści, t.j. czy otrzymują Państwo informacje na czas, aby właściwie obsłużyć klienta?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="pt_BR">        <!--<p><spacer type=vertical size=200> <p align=left><b>Como você avalia a <span style="text-decoration: underline">sincronização</span> do índice, isto é, você tem as informações necessárias no momento de ajudar o seu cliente?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="pt">        <!--<p><spacer type=vertical size=200> <p align=left><b>Como classifica o <span style="text-decoration: underline">tempo de resposta</span> do conteúdo, ou seja, tem as informações pedidas a tempo de ajudarem o seu cliente?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="ro">        <!--<p><spacer type=vertical size=200> <p align=left><b>Cum evaluaţi <span style="text-decoration: underline">timpul de răspuns</span> al conţinutului, respectiv, cum obţineţi informaţiile solicitate la timp pentru a vă ajuta clientul?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="ru">        <!--<p><spacer type=vertical size=200> <p align=left><b>Как вы оцениваете <span style="text-decoration: underline">синхронизацию</span> содержания, то есть, вовремя ли вы имеете требуемую информацию, чтобы помочь своему клиенту?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="sl">        <!--<p><spacer type=vertical size=200> <p align=left><b>Kako ocenjujete <span style="text-decoration: underline">časovno umestitev</span> vsebine, t.j. ali želene informacije dobite pravočasno, da z njimi lahko zadovoljite vaše stranke?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="sv">        <!--<p><spacer type=vertical size=200> <p align=left><b>Hur bedömer du <span style="text-decoration: underline">timingen</span> av innehållet, dvs. får du den nödvändiga informationen i tid för att hjälpa dina kunder?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="th">        <!--<p><spacer type=vertical size=200> <p align=left><b>ท่านจะให้คะแนน <span style="text-decoration: underline">ระยะเวลา</span> ในการนำเสนอข้อมูลอย่างไร (ท่านได้รับข้อมูลที่ท่านต้องการเพื่อช่วยเหลือลูกค้าของท่านได้ทันเวลาหรือไม่)?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="tr">        <!--<p><spacer type=vertical size=200> <p align=left><b>İçeriğin <span style="text-decoration: underline">zamanlamasını</span>nasıl değerlendiriyorsunuz, yani müşterinize yardımcı olmak için gereken bilgiye zamanında sahip oluyor musunuz?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="vi">        <!--<p><spacer type=vertical size=200> <p align=left><b>How do you rate the <span style="text-decoration: underline">timing</span> of the content, i. e. do you have the information required on time to help your customer?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+
+
+
+
+
+
+
+       <FeedbackGroup ID="Q-T0x">
+
+          
+
+          
+
+          
+
+          <FeedbackElement ID="Q-T04">
+
+
+
+<Label Locale="bg" Label="Tech 2 софтуер" />
+<Label Locale="zh_CN" Label="Tech 2 软件" />
+<Label Locale="zh_TW" Label="Tech 2 軟體" />
+<Label Locale="cs" Label="Tech 2 Software" />
+<Label Locale="da" Label="Tech 2 software" />
+<Label Locale="de" Label="Tech 2 Software" />
+<Label Locale="el" Label="Λογισμικό Tech 2" />
+<Label Locale="en" Label="Tech 2 Software" />
+<Label Locale="es" Label="Tech 2 Software" />
+<Label Locale="fi" Label="Tech 2 -ohjelmisto" />
+<Label Locale="fr" Label="Logiciel Tech 2" />
+<Label Locale="hr" Label="Tech 2 softver" />
+<Label Locale="hu" Label="Tech 2 Szoftver" />
+<Label Locale="it" Label="Software Tech 2" />
+<Label Locale="ja" Label="Tech 2 ソフトウェア" />
+<Label Locale="ko" Label="Tech 2 소프트웨어" />
+<Label Locale="nl" Label="Tech 2-software" />
+<Label Locale="no" Label="Tech 2 programvare" />
+<Label Locale="pl" Label="Oprogramowanie Tech 2" />
+<Label Locale="pt_BR" Label="Software Tech 2" />
+<Label Locale="pt" Label="Software Tech 2" />
+<Label Locale="ro" Label="Software Tech 2" />
+<Label Locale="ru" Label="Программа Tech 2" />
+<Label Locale="sl" Label="Tech 2 programska oprema" />
+<Label Locale="sv" Label="Programmet Tech 2" />
+<Label Locale="th" Label="ซอฟต์แวร์ Tech 2" />
+<Label Locale="tr" Label="Tech 2 Yazılımı" />
+<Label Locale="vi" Label="Tech 2 Software" />
+
+
+
+
+
+
+
+              <SelectionObject>
+
+                  <Option ID="Q-T04-A">
+
+
+
+<Label Locale="bg" Label="напълно недоволни" />
+<Label Locale="zh_CN" Label="极为不满" />
+<Label Locale="zh_TW" Label="極不滿意" />
+<Label Locale="cs" Label="naprosto nespokojený" />
+<Label Locale="da" Label="ikke tilfreds" />
+<Label Locale="de" Label="gar nicht zufrieden" />
+<Label Locale="el" Label="καθόλου ικανοποιημένος" />
+<Label Locale="en" Label="not at all satisfied" />
+<Label Locale="es" Label="insatisfecho" />
+<Label Locale="fi" Label="ei ollenkaan tyytyväinen" />
+<Label Locale="fr" Label="pas du tout satisfait" />
+<Label Locale="hr" Label="potpuno nezadovoljan" />
+<Label Locale="hu" Label="egyáltalán nem elégedett" />
+<Label Locale="it" Label="completamente insoddisfatto" />
+<Label Locale="ja" Label="不満足" />
+<Label Locale="ko" Label="전혀 만족하지 않음" />
+<Label Locale="nl" Label="zeer ontevreden" />
+<Label Locale="no" Label="ikke fornøyd i det hele tatt" />
+<Label Locale="pl" Label="w ogóle nie zadowolony" />
+<Label Locale="pt_BR" Label="insatisfeito" />
+<Label Locale="pt" Label="não satisfeito" />
+<Label Locale="ro" Label="deloc satisfăcut" />
+<Label Locale="ru" Label="не совсем удовлетворительно" />
+<Label Locale="sl" Label="nezadovoljen" />
+<Label Locale="sv" Label="inte alls nöjd" />
+<Label Locale="th" Label="ไม่พอใจเลย" />
+<Label Locale="tr" Label="hiç tatmin edici değil" />
+<Label Locale="vi" Label="not at all satisfied" />
+
+
+
+
+
+
+
+                  </Option>
+
+                  <Option ID="Q-T04-B">
+
+
+
+<Label Locale="bg" Label="донякъде доволни" />
+<Label Locale="zh_CN" Label="较为满意" />
+<Label Locale="zh_TW" Label="還算滿意" />
+<Label Locale="cs" Label="do jisté míry spokojený" />
+<Label Locale="da" Label="nogenlunde tilfreds" />
+<Label Locale="de" Label="weniger zufrieden" />
+<Label Locale="el" Label="λίγο ικανοποιημένος" />
+<Label Locale="en" Label="somewhat satisfied" />
+<Label Locale="es" Label="bastante satisfecho" />
+<Label Locale="fi" Label="melko tyytyväinen" />
+<Label Locale="fr" Label="plutôt satisfait" />
+<Label Locale="hr" Label="djelomice zadovoljan" />
+<Label Locale="hu" Label="némileg elégedett" />
+<Label Locale="it" Label="abbastanza soddisfatto" />
+<Label Locale="ja" Label="ほぼ満足" />
+<Label Locale="ko" Label="다소 만족" />
+<Label Locale="nl" Label="enigszins tevreden" />
+<Label Locale="no" Label="temmelig fornøyd" />
+<Label Locale="pl" Label="średnio zadowolony" />
+<Label Locale="pt_BR" Label="algo satisfeito" />
+<Label Locale="pt" Label="algo satisfeito" />
+<Label Locale="ro" Label="parţial satisfăcut" />
+<Label Locale="ru" Label="довольно удовлетворительно" />
+<Label Locale="sl" Label="delno zadovoljen" />
+<Label Locale="sv" Label="ganska nöjd" />
+<Label Locale="th" Label="ไม่ค่อยพอใจ" />
+<Label Locale="tr" Label="oldukça tatmin edici" />
+<Label Locale="vi" Label="somewhat satisfied" />
+
+
+
+
+
+
+
+                  </Option>
+
+                  <Option ID="Q-T04-C">
+
+
+
+<Label Locale="bg" Label="доволни" />
+<Label Locale="zh_CN" Label="满意" />
+<Label Locale="zh_TW" Label="滿意" />
+<Label Locale="cs" Label="spokojený" />
+<Label Locale="da" Label="tilfreds" />
+<Label Locale="de" Label="zufrieden" />
+<Label Locale="el" Label="ικανοποιημένος" />
+<Label Locale="en" Label="satisfied" />
+<Label Locale="es" Label="satisfecho" />
+<Label Locale="fi" Label="tyytyväinen" />
+<Label Locale="fr" Label="satisfait" />
+<Label Locale="hr" Label="zadovoljan" />
+<Label Locale="hu" Label="elégedett" />
+<Label Locale="it" Label="soddisfatto" />
+<Label Locale="ja" Label="満足" />
+<Label Locale="ko" Label="만족" />
+<Label Locale="nl" Label="tevreden" />
+<Label Locale="no" Label="fornøyd" />
+<Label Locale="pl" Label="zadowolony" />
+<Label Locale="pt_BR" Label="satisfeito" />
+<Label Locale="pt" Label="satisfeito" />
+<Label Locale="ro" Label="satisfăcut" />
+<Label Locale="ru" Label="удовлетворительно" />
+<Label Locale="sl" Label="zadovoljen" />
+<Label Locale="sv" Label="nöjd" />
+<Label Locale="th" Label="พอใจ" />
+<Label Locale="tr" Label="tatmin edici" />
+<Label Locale="vi" Label="satisfied" />
+
+
+
+
+
+
+
+                  </Option>
+
+                  <Option ID="Q-T04-D">
+
+
+
+<Label Locale="bg" Label="много доволни" />
+<Label Locale="zh_CN" Label="非常满意" />
+<Label Locale="zh_TW" Label="非常滿意" />
+<Label Locale="cs" Label="velice spokojený" />
+<Label Locale="da" Label="meget tilfreds" />
+<Label Locale="de" Label="sehr zufrieden" />
+<Label Locale="el" Label="πολύ ικανοποιημένος" />
+<Label Locale="en" Label="very satisfied" />
+<Label Locale="es" Label="muy satisfecho" />
+<Label Locale="fi" Label="erittäin tyytyväinen" />
+<Label Locale="fr" Label="très satisfait" />
+<Label Locale="hr" Label="jako zadovoljan" />
+<Label Locale="hu" Label="határozottan elégedett" />
+<Label Locale="it" Label="molto soddisfatto" />
+<Label Locale="ja" Label="かなり満足" />
+<Label Locale="ko" Label="매우 만족" />
+<Label Locale="nl" Label="zeer tevreden" />
+<Label Locale="no" Label="svært fornøyd" />
+<Label Locale="pl" Label="bardzo zadowolony" />
+<Label Locale="pt_BR" Label="muito satisfeito" />
+<Label Locale="pt" Label="muito satisfeito" />
+<Label Locale="ro" Label="foarte satisfăcut" />
+<Label Locale="ru" Label="весьма удовлетворительно" />
+<Label Locale="sl" Label="zelo zadovoljen" />
+<Label Locale="sv" Label="mycket nöjd" />
+<Label Locale="th" Label="พอใจมาก" />
+<Label Locale="tr" Label="çok tatmin edici" />
+<Label Locale="vi" Label="very satisfied" />
+
+
+
+
+
+
+
+                  </Option>
+
+                  <Option ID="Q-T04-E">
+
+
+
+<Label Locale="bg" Label="напълно доволни" />
+<Label Locale="zh_CN" Label="完全满意" />
+<Label Locale="zh_TW" Label="極為滿意" />
+<Label Locale="cs" Label="zcela spokojený" />
+<Label Locale="da" Label="godt tilfreds" />
+<Label Locale="de" Label="vollkommen zufrieden" />
+<Label Locale="el" Label="πλήρως ικανοποιημένος" />
+<Label Locale="en" Label="completely satisfied" />
+<Label Locale="es" Label="totalmente satisfecho" />
+<Label Locale="fi" Label="täysin tyytyväinen" />
+<Label Locale="fr" Label="totalement satisfait" />
+<Label Locale="hr" Label="potpuno zadovoljan" />
+<Label Locale="hu" Label="teljesen elégedett" />
+<Label Locale="it" Label="completamente soddisfatto" />
+<Label Locale="ja" Label="完全に満足" />
+<Label Locale="ko" Label="대단히 만족" />
+<Label Locale="nl" Label="volledig tevreden" />
+<Label Locale="no" Label="fullstendig fornøyd" />
+<Label Locale="pl" Label="w pełni zadowolony" />
+<Label Locale="pt_BR" Label="completamente satisfeito" />
+<Label Locale="pt" Label="totalmente satisfeito" />
+<Label Locale="ro" Label="complet satisfăcut" />
+<Label Locale="ru" Label="вполне удовлетворительно" />
+<Label Locale="sl" Label="povsem zadovoljen" />
+<Label Locale="sv" Label="helt nöjd" />
+<Label Locale="th" Label="พอใจบ้าง" />
+<Label Locale="tr" Label="tamamen tatmin edici" />
+<Label Locale="vi" Label="completely satisfied" />
+
+
+
+
+
+
+
+                  </Option>
+
+              </SelectionObject>
+
+          </FeedbackElement>
+
+       </FeedbackGroup>
+
+
+
+        <HTMLObject Locale="bg">        <!--<p><spacer type=vertical size=60> <p align=left><b>Доколко сте доволни като цяло от TIS2Web?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="zh_CN">        <!-- <p><spacer type=vertical size=60> <p align=left><b>您对TIS2Web满意程度是怎么样的?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="zh_TW">        <!--<p><spacer type=vertical size=60> <p align=left><b>您對TIS2Web的整體滿意度是？</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="cs">        <!--<p><spacer type=vertical size=60> <p align=left><b>Jak jste obecně spokojeni s TIS Online?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="da">        <!--<p><spacer type=vertical size=60> <p align=left><b>Er du generelt tilfreds med TIS Online?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="de">        <!--<p><spacer type=vertical size=60> <p align=left><b>Wie beurteilen Sie im Grossen und Ganzen Ihre Zufriedenheit hinsichtlich TIS2Web</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="el">        <!--<p><spacer type=vertical size=60> <p align=left><b>Πόσο ικανοποιημένοι είστε συνολικά από το TIS2Web;</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="en">        <!--<p><spacer type=vertical size=60> <p align=left><b>What is your overall satisfaction about TIS2Web?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="es">        <!-- <p><spacer type=vertical size=60> <p align=left><b>¿Cual es su grado de satisfacción general con TIS2Web?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="fi">        <!--<p><spacer type=vertical size=60> <p align=left><b>Kuinka tyytyväinen yleisesti ottaen olet TIS Online -järjestelmään?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="fr">        <!-- <p><spacer type=vertical size=60> <p align=left><b>Quel est votre satisfaction globale au sujet de TIS en ligne?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="hr">        <!--<p><spacer type=vertical size=60> <p align=left><b>Kakvo je vaše ukupno zadovoljstvo s TIS2Webom?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="hu">        <!--<p><spacer type=vertical size=60> <p align=left><b>Mennyire elégedettek a TIS Online-nal általában véve?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="it">        <!--<p><spacer type=vertical size=60> <p align=left><b>Qual è il vostro livello generale di soddisfazione per quanto riguarda TIS2Web? </b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="ja">        <!-- <p><spacer type=vertical size=60> <p align=left><b>TIS2Webを全体的に評価し、満足度はいかがでしょうか？</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="ko">        <!--<p><spacer type=vertical size=60><p align=left><b>TIS Online에 대해 전반적으로 만족하는 사항은 무엇입니까?</b><p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="nl">        <!-- <p><spacer type=vertical size=60> <p align=left><b>Wat vindt u in het algemeen van TIS2Web?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="no">        <!--<p><spacer type=vertical size=60> <p align=left><b>Hvor fornøyd er du totalt sett med TIS2Web?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="pl">        <!--<p><spacer type=vertical size=60> <p align=left><b>Czy są Państwo zadowoleni usługą TIS Online jako całością?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="pt_BR">        <!--<p><spacer type=vertical size=60> <p align=left><b>Qual é a sua satisfação global em relação ao TIS2Web?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="pt">        <!--<p><spacer type=vertical size=60> <p align=left><b>Qual é a sua satisfação geral acerca do TIS2Web?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="ro">        <!--<p><spacer type=vertical size=60> <p align=left><b>Per ansamblu, care este gradul de satisfacţie privind TIS2Web?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="ru">        <!--<p><spacer type=vertical size=60> <p align=left><b>Какова ваша общая удовлетворенность от TIS-Online?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="sl">        <!--<p><spacer type=vertical size=60> <p align=left><b>Kako ste zadovoljni s TIS2Web?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="sv">        <!--<p><spacer type=vertical size=60> <p align=left><b>Hur nöjd är du generellt med TIS2Web?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="th">        <!--<p><spacer type=vertical size=60> <p align=left><b>ระดับความพอใจโดยรวมเกี่ยวกับ TIS2Web ของท่านเป็นอย่างไร?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="tr">        <!--<p><spacer type=vertical size=60> <p align=left><b>TIS Çevrimiçi konusunda genel görüşünüz nedir?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+        <HTMLObject Locale="vi">        <!--<p><spacer type=vertical size=60> <p align=left><b>What is your overall satisfaction about TIS2Web?</b> <p><spacer type=vertical size=10>-->        </HTMLObject> 
+
+
+
+
+
+
+
+       <FeedbackElement ID="Q-00">
+
+           <SelectionObject>
+
+               <Option ID="Q-00-A">
+
+
+
+<Label Locale="bg" Label="напълно недоволни" />
+<Label Locale="zh_CN" Label="极为不满" />
+<Label Locale="zh_TW" Label="極不滿意" />
+<Label Locale="cs" Label="naprosto nespokojený" />
+<Label Locale="da" Label="ikke tilfreds" />
+<Label Locale="de" Label="gar nicht zufrieden" />
+<Label Locale="el" Label="καθόλου ικανοποιημένος" />
+<Label Locale="en" Label="not at all satisfied" />
+<Label Locale="es" Label="insatisfecho" />
+<Label Locale="fi" Label="ei ollenkaan tyytyväinen" />
+<Label Locale="fr" Label="pas du tout satisfait" />
+<Label Locale="hr" Label="potpuno nezadovoljan" />
+<Label Locale="hu" Label="egyáltalán nem elégedett" />
+<Label Locale="it" Label="completamente insoddisfatto" />
+<Label Locale="ja" Label="不満足" />
+<Label Locale="ko" Label="전혀 만족하지 않음" />
+<Label Locale="nl" Label="zeer ontevreden" />
+<Label Locale="no" Label="ikke fornøyd i det hele tatt" />
+<Label Locale="pl" Label="w ogóle nie zadowolony" />
+<Label Locale="pt_BR" Label="insatisfeito" />
+<Label Locale="pt" Label="não satisfeito" />
+<Label Locale="ro" Label="deloc satisfăcut" />
+<Label Locale="ru" Label="не совсем удовлетворительно" />
+<Label Locale="sl" Label="nezadovoljen" />
+<Label Locale="sv" Label="inte alls nöjd" />
+<Label Locale="th" Label="ไม่พอใจเลย" />
+<Label Locale="tr" Label="hiç tatmin edici değil" />
+<Label Locale="vi" Label="not at all satisfied" />
+
+
+
+
+
+
+
+               </Option>
+
+               <Option ID="Q-00-B">
+
+
+
+<Label Locale="bg" Label="донякъде доволни" />
+<Label Locale="zh_CN" Label="较为满意" />
+<Label Locale="zh_TW" Label="還算滿意" />
+<Label Locale="cs" Label="do jisté míry spokojený" />
+<Label Locale="da" Label="nogenlunde tilfreds" />
+<Label Locale="de" Label="weniger zufrieden" />
+<Label Locale="el" Label="λίγο ικανοποιημένος" />
+<Label Locale="en" Label="somewhat satisfied" />
+<Label Locale="es" Label="bastante satisfecho" />
+<Label Locale="fi" Label="melko tyytyväinen" />
+<Label Locale="fr" Label="plutôt satisfait" />
+<Label Locale="hr" Label="djelomice zadovoljan" />
+<Label Locale="hu" Label="némileg elégedett" />
+<Label Locale="it" Label="abbastanza soddisfatto" />
+<Label Locale="ja" Label="ほぼ満足" />
+<Label Locale="ko" Label="다소 만족" />
+<Label Locale="nl" Label="enigszins tevreden" />
+<Label Locale="no" Label="temmelig fornøyd" />
+<Label Locale="pl" Label="średnio zadowolony" />
+<Label Locale="pt_BR" Label="algo satisfeito" />
+<Label Locale="pt" Label="algo satisfeito" />
+<Label Locale="ro" Label="parţial satisfăcut" />
+<Label Locale="ru" Label="довольно удовлетворительно" />
+<Label Locale="sl" Label="delno zadovoljen" />
+<Label Locale="sv" Label="ganska nöjd" />
+<Label Locale="th" Label="ไม่ค่อยพอใจ" />
+<Label Locale="tr" Label="oldukça tatmin edici" />
+<Label Locale="vi" Label="somewhat satisfied" />
+
+
+
+
+
+
+
+               </Option>
+
+               <Option ID="Q-00-C">
+
+
+
+<Label Locale="bg" Label="доволни" />
+<Label Locale="zh_CN" Label="满意" />
+<Label Locale="zh_TW" Label="滿意" />
+<Label Locale="cs" Label="spokojený" />
+<Label Locale="da" Label="tilfreds" />
+<Label Locale="de" Label="zufrieden" />
+<Label Locale="el" Label="ικανοποιημένος" />
+<Label Locale="en" Label="satisfied" />
+<Label Locale="es" Label="satisfecho" />
+<Label Locale="fi" Label="tyytyväinen" />
+<Label Locale="fr" Label="satisfait" />
+<Label Locale="hr" Label="zadovoljan" />
+<Label Locale="hu" Label="elégedett" />
+<Label Locale="it" Label="soddisfatto" />
+<Label Locale="ja" Label="満足" />
+<Label Locale="ko" Label="만족" />
+<Label Locale="nl" Label="tevreden" />
+<Label Locale="no" Label="fornøyd" />
+<Label Locale="pl" Label="zadowolony" />
+<Label Locale="pt_BR" Label="satisfeito" />
+<Label Locale="pt" Label="satisfeito" />
+<Label Locale="ro" Label="satisfăcut" />
+<Label Locale="ru" Label="удовлетворительно" />
+<Label Locale="sl" Label="zadovoljen" />
+<Label Locale="sv" Label="nöjd" />
+<Label Locale="th" Label="พอใจ" />
+<Label Locale="tr" Label="tatmin edici" />
+<Label Locale="vi" Label="satisfied" />
+
+
+
+
+
+
+
+               </Option>
+
+               <Option ID="Q-00-D">
+
+
+
+<Label Locale="bg" Label="много доволни" />
+<Label Locale="zh_CN" Label="非常满意" />
+<Label Locale="zh_TW" Label="非常滿意" />
+<Label Locale="cs" Label="velice spokojený" />
+<Label Locale="da" Label="meget tilfreds" />
+<Label Locale="de" Label="sehr zufrieden" />
+<Label Locale="el" Label="πολύ ικανοποιημένος" />
+<Label Locale="en" Label="very satisfied" />
+<Label Locale="es" Label="muy satisfecho" />
+<Label Locale="fi" Label="erittäin tyytyväinen" />
+<Label Locale="fr" Label="très satisfait" />
+<Label Locale="hr" Label="jako zadovoljan" />
+<Label Locale="hu" Label="határozottan elégedett" />
+<Label Locale="it" Label="molto soddisfatto" />
+<Label Locale="ja" Label="かなり満足" />
+<Label Locale="ko" Label="매우 만족" />
+<Label Locale="nl" Label="zeer tevreden" />
+<Label Locale="no" Label="svært fornøyd" />
+<Label Locale="pl" Label="bardzo zadowolony" />
+<Label Locale="pt_BR" Label="muito satisfeito" />
+<Label Locale="pt" Label="muito satisfeito" />
+<Label Locale="ro" Label="foarte satisfăcut" />
+<Label Locale="ru" Label="весьма удовлетворительно" />
+<Label Locale="sl" Label="zelo zadovoljen" />
+<Label Locale="sv" Label="mycket nöjd" />
+<Label Locale="th" Label="พอใจมาก" />
+<Label Locale="tr" Label="çok tatmin edici" />
+<Label Locale="vi" Label="very satisfied" />
+
+
+
+
+
+
+
+               </Option>
+
+               <Option ID="Q-00-E">
+
+
+
+<Label Locale="bg" Label="напълно доволни" />
+<Label Locale="zh_CN" Label="完全满意" />
+<Label Locale="zh_TW" Label="極為滿意" />
+<Label Locale="cs" Label="zcela spokojený" />
+<Label Locale="da" Label="godt tilfreds" />
+<Label Locale="de" Label="vollkommen zufrieden" />
+<Label Locale="el" Label="πλήρως ικανοποιημένος" />
+<Label Locale="en" Label="completely satisfied" />
+<Label Locale="es" Label="totalmente satisfecho" />
+<Label Locale="fi" Label="täysin tyytyväinen" />
+<Label Locale="fr" Label="totalement satisfait" />
+<Label Locale="hr" Label="potpuno zadovoljan" />
+<Label Locale="hu" Label="teljesen elégedett" />
+<Label Locale="it" Label="completamente soddisfatto" />
+<Label Locale="ja" Label="完全に満足" />
+<Label Locale="ko" Label="대단히 만족" />
+<Label Locale="nl" Label="volledig tevreden" />
+<Label Locale="no" Label="fullstendig fornøyd" />
+<Label Locale="pl" Label="w pełni zadowolony" />
+<Label Locale="pt_BR" Label="completamente satisfeito" />
+<Label Locale="pt" Label="totalmente satisfeito" />
+<Label Locale="ro" Label="complet satisfăcut" />
+<Label Locale="ru" Label="вполне удовлетворительно" />
+<Label Locale="sl" Label="povsem zadovoljen" />
+<Label Locale="sv" Label="helt nöjd" />
+<Label Locale="th" Label="พอใจบ้าง" />
+<Label Locale="tr" Label="tamamen tatmin edici" />
+<Label Locale="vi" Label="completely satisfied" />
+
+
+
+
+
+
+
+               </Option>
+
+           </SelectionObject>
+
+       </FeedbackElement>
+
+       <FeedbackElement ID="Q-Comment">
+
+
+
+<Label Locale="bg" Label="Други коментари, или критики:" />
+<Label Locale="zh_CN" Label="“其他评论，或批评：”" />
+<Label Locale="zh_TW" Label="其他意見，或是批評：" />
+<Label Locale="cs" Label="Ostatní připomínky nebo kritické poznámky:" />
+<Label Locale="da" Label="Yderligere kommentarer eller kritik:" />
+<Label Locale="de" Label="Andere Kommentare, oder Kritik:" />
+<Label Locale="el" Label="Άλλα σχόλια ή κριτικές:" />
+<Label Locale="en" Label="Other Comments, or critique:" />
+<Label Locale="es" Label="Otros comentarios u observaciones críticas:" />
+<Label Locale="fi" Label="Kommentteja tai kritiikkiä:" />
+<Label Locale="fr" Label="Autres commentaires ou critiques :" />
+<Label Locale="hr" Label="Drugi komentari ili kritika:" />
+<Label Locale="hu" Label="Egyéb megjegyzések vagy kritika:" />
+<Label Locale="it" Label="Altri commenti o critiche:" />
+<Label Locale="ja" Label="「その他のコメントまたは批判:」" />
+<Label Locale="ko" Label="기타 의견 또는 평가" />
+<Label Locale="nl" Label="Overige opmerkingen of kritiek:" />
+<Label Locale="no" Label="Andre kommentarer, eller kritikk:" />
+<Label Locale="pl" Label="Inne uwagi, lub krytyka:" />
+<Label Locale="pt_BR" Label="Outros comentários ou críticas:" />
+<Label Locale="pt" Label="Outros comentários ou crítica:" />
+<Label Locale="ro" Label="Alte comentarii sau critici:" />
+<Label Locale="ru" Label="Другие примечания или критические отзывы:" />
+<Label Locale="sl" Label="Drugi komentarji ali kritika:" />
+<Label Locale="sv" Label="Andra kommentarer eller kritik:" />
+<Label Locale="th" Label="ความคิดเห็นอื่นๆ หรือข้อเสนอแนะ" />
+<Label Locale="tr" Label="Diğer Görüşler, veya eleştiri:" />
+<Label Locale="vi" Label="Other Comments, or critique:" />
+
+
+
+
+
+
+
+           <TextAreaObject Rows="5" Columns="80" />
+
+       </FeedbackElement>
+
+       <HTMLObject>
+
+       <!--
+
+            <p><spacer type=vertical size=200>
+
+-->
+
+       </HTMLObject>
+
+       <FeedbackGroup ID="Contact">
+
+
+
+<Label Locale="bg" Label="За връзка (по избор)" />
+<Label Locale="zh_CN" Label="联系（选项）" />
+<Label Locale="zh_TW" Label="聯絡 （選配）" />
+<Label Locale="cs" Label="Kontakt (volitelně)" />
+<Label Locale="da" Label="Kontakt (valgfri)" />
+<Label Locale="de" Label="Kontakt (optional)" />
+<Label Locale="el" Label="Επικοινωνία (προαιρετική)" />
+<Label Locale="en" Label="Contact (optional)" />
+<Label Locale="es" Label="Contacto (opcional)" />
+<Label Locale="fi" Label="Yhteystiedot (valinnainen)" />
+<Label Locale="fr" Label="Contact (facultatif)" />
+<Label Locale="hr" Label="Kontakt (opcijski)" />
+<Label Locale="hu" Label="Kapcsolatfelvétel (opcionális)" />
+<Label Locale="it" Label="Contatto (opzionale)" />
+<Label Locale="ja" Label="連絡先(オプション)" />
+<Label Locale="ko" Label="문의 (선택)" />
+<Label Locale="nl" Label="Contact (optioneel)" />
+<Label Locale="no" Label="Kontakt (valgfritt)" />
+<Label Locale="pl" Label="Kontakt (opcja)" />
+<Label Locale="pt_BR" Label="Contato (opcional)" />
+<Label Locale="pt" Label="Contacto (opcional)" />
+<Label Locale="ro" Label="Contact (opţional)" />
+<Label Locale="ru" Label="Контактная информация (необязательно)" />
+<Label Locale="sl" Label="Kontakt (po želji)" />
+<Label Locale="sv" Label="Kontakt (tillval)" />
+<Label Locale="th" Label="ติดต่อ (ตัวเลือก)" />
+<Label Locale="tr" Label="İrtibat (opsiyon)" />
+<Label Locale="vi" Label="Contact (optional)" />
+
+
+
+
+
+
+
+          <FeedbackElement ID="Contact-Company">
+
+
+
+<Label Locale="bg" Label="Фирма" />
+<Label Locale="zh_CN" Label="公司" />
+<Label Locale="zh_TW" Label="公司名稱" />
+<Label Locale="cs" Label="Společnost" />
+<Label Locale="da" Label="Virksomhed" />
+<Label Locale="de" Label="Firma" />
+<Label Locale="el" Label="Εταιρία" />
+<Label Locale="en" Label="Company" />
+<Label Locale="es" Label="Empresa" />
+<Label Locale="fi" Label="Yritys" />
+<Label Locale="fr" Label="Société" />
+<Label Locale="hr" Label="Company" />
+<Label Locale="hu" Label="Cég" />
+<Label Locale="it" Label="Società" />
+<Label Locale="ja" Label="会社" />
+<Label Locale="ko" Label="회사" />
+<Label Locale="nl" Label="Bedrijf" />
+<Label Locale="no" Label="Firma" />
+<Label Locale="pl" Label="Firma" />
+<Label Locale="pt_BR" Label="Companhia" />
+<Label Locale="pt" Label="Empresa" />
+<Label Locale="ro" Label="Companie" />
+<Label Locale="ru" Label="Организация" />
+<Label Locale="sl" Label="Company" />
+<Label Locale="sv" Label="Företag" />
+<Label Locale="th" Label="บริษัท" />
+<Label Locale="tr" Label="Şirket" />
+<Label Locale="vi" Label="Company" />
+
+
+
+
+
+
+
+              <TextObject Columns="30" />
+
+          </FeedbackElement>
+
+          <FeedbackElement ID="Contact-Person">
+
+
+
+<Label Locale="bg" Label="Лице за връзка" />
+<Label Locale="zh_CN" Label="联系人" />
+<Label Locale="zh_TW" Label="聯絡人" />
+<Label Locale="cs" Label="Kontaktní osoba" />
+<Label Locale="da" Label="Kontaktperson" />
+<Label Locale="de" Label="Kontaktperson" />
+<Label Locale="el" Label="Πρόσωπο επικοινωνίας" />
+<Label Locale="en" Label="Contact Person" />
+<Label Locale="es" Label="Persona de contacto" />
+<Label Locale="fi" Label="Yhteyshenkilö" />
+<Label Locale="fr" Label="Nom du contact" />
+<Label Locale="hr" Label="Osoba za kontakt" />
+<Label Locale="hu" Label="Kapcsolati személy" />
+<Label Locale="it" Label="Referente" />
+<Label Locale="ja" Label="連絡先氏名" />
+<Label Locale="ko" Label="문의자" />
+<Label Locale="nl" Label="Contactpersoon" />
+<Label Locale="no" Label="Kontaktperson" />
+<Label Locale="pl" Label="Osoba kontaktowa" />
+<Label Locale="pt_BR" Label="Pessoa de contato" />
+<Label Locale="pt" Label="Pessoa Contacto" />
+<Label Locale="ro" Label="Persoană de contact" />
+<Label Locale="ru" Label="Ответственный за связь" />
+<Label Locale="sl" Label="Kontaktna oseba" />
+<Label Locale="sv" Label="Kontaktperson" />
+<Label Locale="th" Label="บุคคลที่สามารถติดต่อได้" />
+<Label Locale="tr" Label="İrtibat Görevlisi" />
+<Label Locale="vi" Label="Contact Person" />
+
+
+
+
+
+
+
+              <TextObject Columns="30" />
+
+          </FeedbackElement>
+
+          <FeedbackElement ID="Contact-Telephone">
+
+
+
+<Label Locale="bg" Label="Тел." />
+<Label Locale="zh_CN" Label="电话号码" />
+<Label Locale="zh_TW" Label="電話號碼" />
+<Label Locale="cs" Label="Tel." />
+<Label Locale="da" Label="Tlf." />
+<Label Locale="de" Label="Fon" />
+<Label Locale="el" Label="Τηλ." />
+<Label Locale="en" Label="Tel." />
+<Label Locale="es" Label="Tfno." />
+<Label Locale="fi" Label="Puh." />
+<Label Locale="fr" Label="Tél." />
+<Label Locale="hr" Label="Tel." />
+<Label Locale="hu" Label="Tel." />
+<Label Locale="it" Label="Tel." />
+<Label Locale="ja" Label="電話" />
+<Label Locale="ko" Label="전화번호" />
+<Label Locale="nl" Label="Tel." />
+<Label Locale="no" Label="Tel." />
+<Label Locale="pl" Label="Tel." />
+<Label Locale="pt_BR" Label="Tel." />
+<Label Locale="pt" Label="Tel." />
+<Label Locale="ro" Label="Tel." />
+<Label Locale="ru" Label="Тел." />
+<Label Locale="sl" Label="Tel. št." />
+<Label Locale="sv" Label="Tel." />
+<Label Locale="th" Label="หมายเลขโทรศัพท์" />
+<Label Locale="tr" Label="Tel." />
+<Label Locale="vi" Label="Tel." />
+
+
+
+
+
+
+
+              <TextObject Columns="30" />
+
+          </FeedbackElement>
+
+          <FeedbackElement ID="Contact-Fax">
+
+
+
+<Label Locale="bg" Label="Fax" />
+<Label Locale="zh_CN" Label="传真号码" />
+<Label Locale="zh_TW" Label="傳真號Fax" />
+<Label Locale="cs" Label="Fax" />
+<Label Locale="da" Label="Fax" />
+<Label Locale="de" Label="Fax" />
+<Label Locale="el" Label="Φαξ" />
+<Label Locale="en" Label="Fax" />
+<Label Locale="es" Label="Fax" />
+<Label Locale="fi" Label="Faksi" />
+<Label Locale="fr" Label="Fax" />
+<Label Locale="hr" Label="Fax" />
+<Label Locale="hu" Label="Fax" />
+<Label Locale="it" Label="Fax" />
+<Label Locale="ja" Label="ファックス" />
+<Label Locale="ko" Label="팩스 번호" />
+<Label Locale="nl" Label="Fax" />
+<Label Locale="no" Label="Faks" />
+<Label Locale="pl" Label="Fax" />
+<Label Locale="pt_BR" Label="Fax" />
+<Label Locale="pt" Label="Fax" />
+<Label Locale="ro" Label="Fax" />
+<Label Locale="ru" Label="Номер факса" />
+<Label Locale="sl" Label="Fax" />
+<Label Locale="sv" Label="Fax." />
+<Label Locale="th" Label="แฟกซ์" />
+<Label Locale="tr" Label="Faks" />
+<Label Locale="vi" Label="Fax" />
+
+
+
+
+
+
+
+              <TextObject Columns="30" />
+
+          </FeedbackElement>
+
+          <FeedbackElement ID="Contact-EMail">
+
+
+
+<Label Locale="bg" Label="E-mail" />
+<Label Locale="zh_CN" Label="电子信箱" />
+<Label Locale="zh_TW" Label="電子信箱E-mail" />
+<Label Locale="cs" Label="E-mail" />
+<Label Locale="da" Label="E-mail" />
+<Label Locale="de" Label="E-mail" />
+<Label Locale="el" Label="Ηλεκτρονικό ταχυδρομείο" />
+<Label Locale="en" Label="E-mail" />
+<Label Locale="es" Label="Correo-e" />
+<Label Locale="fi" Label="Sähköposti" />
+<Label Locale="fr" Label="E-mail" />
+<Label Locale="hr" Label="E-mail" />
+<Label Locale="hu" Label="e-mail" />
+<Label Locale="it" Label="E-mail" />
+<Label Locale="ja" Label="電子メール" />
+<Label Locale="ko" Label="이메일 주소" />
+<Label Locale="nl" Label="E-mail" />
+<Label Locale="no" Label="E-post" />
+<Label Locale="pl" Label="E-mail" />
+<Label Locale="pt_BR" Label="E-mail" />
+<Label Locale="pt" Label="E-mail" />
+<Label Locale="ro" Label="E-mail" />
+<Label Locale="ru" Label="Адрес электронной почты" />
+<Label Locale="sl" Label="E-mail" />
+<Label Locale="sv" Label="E-post" />
+<Label Locale="th" Label="อีเมล์" />
+<Label Locale="tr" Label="E-Posta" />
+<Label Locale="vi" Label="E-mail" />
+
+
+
+
+
+
+
+              <TextObject Columns="30" />
+
+          </FeedbackElement>
+
+       </FeedbackGroup>
+
+   </FeedbackBody>
+
+
+
+</Feedback>
+
+
+

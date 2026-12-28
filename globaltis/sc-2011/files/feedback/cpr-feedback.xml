@@ -1,0 +1,1058 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--DOCTYPE Feedback SYSTEM "../feedback.dtd" -->
+<Feedback Version="0.0">
+
+  <FeedbackHeader>
+       <FeedbackType FeedbackTypeID="cpr-feedback" ServiceInformationType="CPR" >
+           <Label Locale="bg" Label="TIS2Web обратна връзка за Процедура за проверка" />
+           <Label Locale="zh_CN" Label="检查程序的TIS在线反馈" />
+           <Label Locale="zh_TW" Label="針對「檢查程序」的TIS-Online反饋" />
+           <Label Locale="cs" Label="TIS - Online - Zpětná vazba k návodům k diagnostice" />
+           <Label Locale="da" Label="TIS - Online-tilbagemelding for prøveanvisninger" />
+           <Label Locale="de" Label="TIS2Web - Online Feedback zu 'Prüfanleitungen'" />
+           <Label Locale="el" Label="TIS - Ηλεκτρονικά σχόλια για τις Διαδικασίες ελέγχων" />
+           <Label Locale="en" Label="TIS2Web Feedback for Checking Procedures" />
+           <Label Locale="es" Label="TIS -  Comentarios online para los procedimientos de comprobación" />
+           <Label Locale="fi" Label="TIS - Tarkastusohjeiden online-palaute" />
+           <Label Locale="fr" Label="TIS - Réaction en ligne pour les procédures de contrôle" />
+           <Label Locale="hr" Label="Povratna informacija TIS2Webu za postupke provjere" />
+           <Label Locale="hu" Label="Vizsgálati utasításokkal kapcsolatos TIS - Online Visszajelzés" />
+           <Label Locale="it" Label="TIS - Feedback online per Procedure di controllo" />
+           <Label Locale="ja" Label="TIS - チェッキングプロシージャーのオンラインフィードバック" />
+           <Label Locale="ko" Label="점검 작업 절차를 위한 TIS-온라인 피드백" />
+           <Label Locale="nl" Label="TIS - Online feedback voor testprocedures" />
+           <Label Locale="no" Label="TIS - Online-tilbakemelding for Kontrollprosedyrer" />
+           <Label Locale="pl" Label="Informacje zwrotne TIS - Online do Procedur sprawdzania" />
+           <Label Locale="pt_BR" Label="Comentário do TIS2Web para Procedimentos de Inspeção" />
+           <Label Locale="pt" Label="TIS - Resposta Online para Instruções para Ensaios" />
+           <Label Locale="ro" Label="Feedback TIS2Web pentru Proceduri de verificare" />
+           <Label Locale="ru" Label="TIS - Отправка сообщения по процедурам проверки" />
+           <Label Locale="sl" Label="TIS2Web povratne informacije za postopke preverjanja" />
+           <Label Locale="sv" Label="TIS2Web feedback för provningsanvisningar" />
+           <Label Locale="th" Label="ผลตอบรับของ TIS - Online สำหรับขั้นตอนการตรวจสอบ" />
+           <Label Locale="tr" Label="Kontrol Prosedürleri için TIS - Çevrimiçi Geri Beslemesi" />
+           <Label Locale="vi" Label="TIS2Web Feedback for Checking Procedures" />
+       </FeedbackType>
+       <FeedbackForm Locale="bg" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="zh_CN" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="zh_TW" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="cs" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="da" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="de" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="el" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="en" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="es" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="fi" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="fr" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="hr" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="hu" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="it" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="ja" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="ko" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="nl" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="no" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="pl" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="pt_BR" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="pt" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="ro" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="ru" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="sl" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="sv" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="th" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="tr" Version="0.0" Date="2010-03-16" />
+       <FeedbackForm Locale="vi" Version="0.0" Date="2010-03-16" />
+       <FeedbackProcessing EMail="tis@de.gm.com" />
+       <Settings>
+           <Label Locale="bg" Label="Текущи настройки" Bold="true" />
+           <Label Locale="zh_CN" Label="当前设置" Bold="true" />
+           <Label Locale="zh_TW" Label="現行設定" Bold="true" />
+           <Label Locale="cs" Label="Aktuální nastavení" Bold="true" />
+           <Label Locale="da" Label="Aktuelle indstillinger" Bold="true" />
+           <Label Locale="de" Label="Aktuelle Einstellungen" Bold="true" />
+           <Label Locale="el" Label="Τρέχουσες ρυθμίσεις" Bold="true" />
+           <Label Locale="en" Label="Current Settings" Bold="true" />
+           <Label Locale="es" Label="Preferencias actuales" Bold="true" />
+           <Label Locale="fi" Label="Nykyiset asetukset" Bold="true" />
+           <Label Locale="fr" Label="Paramètres actuels" Bold="true" />
+           <Label Locale="hr" Label="Tekuće postavke" Bold="true" />
+           <Label Locale="hu" Label="Jelenlegi beállítások" Bold="true" />
+           <Label Locale="it" Label="Impostazioni attuali" Bold="true" />
+           <Label Locale="ja" Label="現行設定" Bold="true" />
+           <Label Locale="ko" Label="현재 설정 상태" Bold="true" />
+           <Label Locale="nl" Label="Huidige instellingen" Bold="true" />
+           <Label Locale="no" Label="Gjeldende innstillinger" Bold="true" />
+           <Label Locale="pl" Label="Bieżące ustawienia" Bold="true" />
+           <Label Locale="pt_BR" Label="Configurações atuais" Bold="true" />
+           <Label Locale="pt" Label="Definições Actuais" Bold="true" />
+           <Label Locale="ro" Label="Setări curente" Bold="true" />
+           <Label Locale="ru" Label="Текущие параметры настройки" Bold="true" />
+           <Label Locale="sl" Label="Trenutne nastavitve" Bold="true" />
+           <Label Locale="sv" Label="Aktuella inställningar" Bold="true" />
+           <Label Locale="th" Label="การตั้งค่าปัจจุบัน" Bold="true" />
+           <Label Locale="tr" Label="Mevcut Ayarlar" Bold="true" />
+           <Label Locale="vi" Label="Current Settings" Bold="true" />
+           <Group>
+              <Setting ItemID="Country" />
+              <Setting ItemID="Locale" />
+	      <Setting ItemID="ApplicationVersion" />
+	      <Setting ItemID="Server" />
+      </Group>
+           <Group>
+		   <Setting ItemID="ModuleVersion-VC" />
+		   <Setting ItemID="DatabaseVersion-VC" />
+		   <Setting ItemID="ModuleVersion-SI" />
+		   <Setting ItemID="DatabaseVersion-SI" />
+			  <Setting ItemID="ModuleVersion-LT" />              
+              <Setting ItemID="DatabaseVersion-LT" />
+           </Group>
+           <Group>
+              <Setting ItemID="SalesMake" />
+              <Setting ItemID="VIN" />
+              <Setting ItemID="Model" />
+              <Setting ItemID="ModelYear" />
+              <Setting ItemID="Engine" />
+	      <Setting ItemID="Transmission" />
+	      <Setting ItemID="ElectronicSystem" />
+		  <Setting ItemID="ElectronicSystem-Number"/>
+           </Group>
+       </Settings>
+   </FeedbackHeader> 
+
+ <FeedbackBody>
+	  <HTMLObject Locale="bg">        <!--<font style="color:#FF0000"><b>Винаги стартирайте приложението за обратна връзка от проблематичния документ с максимално много информация за автомобила.</b></font><br>Задължителните полета (*) трябва да бъдат попълнени, преди да изпращате формуляра за обратна връзка.-->        </HTMLObject> 
+	  <HTMLObject Locale="zh_CN">        <!--<font style="color:#FF0000"><b>总是在拥有尽可能多的车辆信息情况下，根据问题文件开始反馈应用。</b></font><br>在寄出反馈表格之前，请填写必填栏目(*)。-->        </HTMLObject> 
+	  <HTMLObject Locale="zh_TW">        <!--<font style="color:#FF0000"><b>一定要從有問題文檔中開始反饋意見應用程式，要有盡可能多的車輛資訊。</b></font><br>必填欄目（標*號者）都必須填寫，才能發送出反饋意見表格。-->        </HTMLObject> 
+	  <HTMLObject Locale="cs">        <!--<font style="color:#FF0000"><b>Formulář s požadavkem vždy otevírejte z problematického dokumentu. Uveďte co nejvíce podrobností o vozidle.</b></font><br>Před odesláním formuláře musíte vyplnit povinná pole (*).-->        </HTMLObject> 
+	  <HTMLObject Locale="da">        <!--<font style="color:#FF0000"><b>Start altid feedback-applikationen fra det problematiske dokument med så mange oplysninger som muligt om bilen.</b></font><br>Obligatoriske felter (*) skal udfyldes, før feedbackformularen returneres.-->        </HTMLObject> 
+	  <HTMLObject Locale="de">        <!--<font style="color:#FF0000"><b>Sie sollten immer erst zu dem fehlerhaften Dokument navigieren und von dort aus 'Feedback' starten.</b></font><br>Vor Versenden des Formulares müssen alle mit (*) gekennzeichneten Pflichtfelder ausgefüllt sein.-->        </HTMLObject> 
+	  <HTMLObject Locale="el">        <!--<font style="color:#FF0000"><b>Αρχίζετε πάντοτε την εφαρμογή Σχόλια από το προβληματικό έγγραφο με όσο το δυνατόν περισσότερες πληροφορίες για το όχημα.</b></font><br>Τα υποχρεωτικά πεδία (*) πρέπει να συμπληρώνονται πριν αποσταλεί η φόρμα σχολίων.-->        </HTMLObject> 
+	  <HTMLObject Locale="en">        <!--<font style="color:#FF0000"><b>You should always navigate to the problematic section with as much vehicle information as possible and then start 'Feedback'.</b></font><br>Mandatory fields (*) must be filled out before sending the feedback form.-->        </HTMLObject> 
+	  <HTMLObject Locale="es">        <!--<font style="color:#FF0000"><b>Inicie siempre la aplicación de comentarios desde el documento problemático con toda la información del vehículo que sea posible.</b></font><br>Los campos obligatorios (*) deben rellenarse antes de enviar el formulario de comentarios.-->        </HTMLObject> 
+	  <HTMLObject Locale="fi">        <!--<font style="color:#FF0000"><b>Käynnistä palautesovellus aina ongelmallisesta asiakirjasta sisällyttäen mahdollisimman paljon tietoja autosta.</b></font><br>Pakolliset kentät (*) on täytettävä ennen palautelomakkeen lähettämistä.-->        </HTMLObject> 
+	  <HTMLObject Locale="fr">        <!--<font style="color:#FF0000"><b>Démarrez toujours l'application de feed-back si vous vous trouvez dans le document posant problème avec le plus de détails possible sur le véhicule.</b></font><br>Les champs obligatoires (*) doivent être remplis avant d'envoyer le formulaire de feed-back.-->        </HTMLObject> 
+	  <HTMLObject Locale="hr">        <!--<font style="color:#FF0000"><b>Uvijek pokrenite aplikaciju za povratne informacije izvan problematičnog dokumenta, sa što je više moguće informacija o vozilu.</b></font><br>Prije slanja obrasca za povratnu informaciju, moraju se ispuniti obvezna polja (*).-->        </HTMLObject> 
+	  <HTMLObject Locale="hu">        <!--<font style="color:#FF0000"><b>A visszacsatolási űrlapot mindig a problémás dokumentumból kezdje kitölteni, a lehető legtöbb gépjárműre vonatkozó információ megadásával.</b></font><br>A kötelezően kitöltendő mezőket (*) a visszacsatolási űrlap a elküldése előtt ki kell tölteni.-->        </HTMLObject> 
+	  <HTMLObject Locale="it">        <!--<font style="color:#FF0000"><b>Avviare sempre l'applicazione del feedback dall'esterno del documento problematico con più informazioni possibili sul veicolo.</b></font><br>Compilare i campi obbligatori (*) prima di inviare il modulo di feedback.-->        </HTMLObject> 
+	  <HTMLObject Locale="ja">        <!--<font style="color:#FF0000"><b>常に、できるだけ多くの車両情報を添えて、問題のドキュメントからフィードバックアプリケーションを起動してください。</b></font><br>フィードバックフォームを送信する前に、必須フィールド（*）に記入しなければいけません。-->        </HTMLObject> 
+	  <HTMLObject Locale="ko">        <!--<font style="color:#FF0000"><b>피드백 신청은 항상 될 수 있는 한 차량 정보를 많이 포함하고 있는 문제의 문서로부터 시작하십시오.</b></font><br>피드백 용지를 보내기 전에 꼭 의무적으로 기입해야 하는 칸(*)이 있습니다.-->        </HTMLObject> 
+	  <HTMLObject Locale="nl">        <!--<font style="color:#FF0000"><b>Start de feedbacktoepassing altijd vanuit het document met de problemen met zoveel mogelijk voertuiginformatie.</b></font><br>Verplichte velden (*) moeten worden ingevuld voordat het feedbackformulier wordt verstuurd.-->        </HTMLObject> 
+	  <HTMLObject Locale="no">        <!--<font style="color:#FF0000"><b>Start alltid Tilbakemelding-applikasjonen fra det problematiske dokumentet med så mye bilinformasjon som mulig.</b></font><br>Obligatoriske felt (*) må fylles ut før innsending av tilbakemeldingsskjemaet.-->        </HTMLObject> 
+	  <HTMLObject Locale="pl">        <!--<font style="color:#FF0000"><b>Zawsze uruchamiać aplikację do przesyłania uwag, wychodząc od dokumentu, którego dotyczy problem, zawierającego możliwie jak najwięcej informacji o pojeździe.</b></font><br>Przed wysłaniem formularza z uwagami należy wypełnić pola obowiązkowe (*).-->        </HTMLObject> 
+	  <HTMLObject Locale="pt_BR">        <!--<font style="color:#FF0000"><b>Sempre inicie a submissão de comentário fora do documento com o problema com o maior número possível de informações do veículo.</b></font><br>Os campos obrigatórios (*) devem ser preenchidos antes de enviar o formulário de comentários.-->        </HTMLObject> 
+	  <HTMLObject Locale="pt">        <!--<font style="color:#FF0000"><b>Inicie sempre a Aplicação de Retorno a partir do documento problemático com a maior quantidade possível de informação sobre o veículo.</b></font><br>Os campos obrigatórios (*) devem ser preenchidos antes de enviar o formulário de retorno.-->        </HTMLObject> 
+	  <HTMLObject Locale="ro">        <!--<font style="color:#FF0000"><b>Porniţi întotdeauna aplicaţia de răspuns din documentul problematic cu cât mai multe informaţii posibile despre vehicul.</b></font><br>Câmpurile obligatorii (*) se vor completa înainte de trimiterea formularului de răspuns.-->        </HTMLObject> 
+	  <HTMLObject Locale="ru">        <!--<font style="color:#FF0000"><b>Всегда запускайте программу отправки замечаний и предложений из проблемного документа, предоставляя как можно больше информации об автомобиле.</b></font><br>Перед отправкой бланка с замечаниями и предложениями должны быть заполнены обязательные поля (*).-->        </HTMLObject> 
+	  <HTMLObject Locale="sl">        <!--<font style="color:#FF0000"><b>Aplikacijo za povratne informacije vedno zaženite iz dokumenta, na katerega se nanaša težava, in navedite čim več informacij.</b></font><br>Obvezna polja (*) morate obvezno izpolniti, preden lahko pošljete obrazec za povratne informacije.-->        </HTMLObject> 
+	  <HTMLObject Locale="sv">        <!--<font style="color:#FF0000"><b>Börja alltid feedbackprogrammet från det problematiska dokumentet med så mycket bilinformation som möjligt.</b></font><br>Obligatoriska fält (*) måste fyllas i innan feedbackformuläret skickas.-->        </HTMLObject> 
+	  <HTMLObject Locale="th">        <!--<font style="color:#FF0000"><b>ต้องเริ่มต้นการทำงานของโปรแกรมแจ้งข้อคิดเห็นโดยใช้เอกสารที่ไม่มีปัญหาที่มีข้อมูลรถมากที่สุดเท่าที่จะมากได้เสมอ</b></font><br>ก่อนที่จะส่งแบบฟอร์มแสดงข้อคิดเห็น ต้องกรอกข้อมูลลงในช่องที่บังคับให้กรอกข้อมูล (*) ทั้งหมดให้ครบถ้วน-->        </HTMLObject> 
+	  <HTMLObject Locale="tr">        <!--<font style="color:#FF0000"><b>Problem dokümanından Geribesleme Uygulamasına daima olabildiğince çok araç bilgisiyle başlayın.</b></font><br>Geribesleme formu gönderilmeden önce zorunlu alanlar (*) doldurulmalıdır.-->        </HTMLObject> 
+	  <HTMLObject Locale="vi">        <!--<font style="color:#FF0000"><b>You should always navigate to the problematic section with as much vehicle information as possible and then start 'Feedback'.</b></font><br>Mandatory fields (*) must be filled out before sending the feedback form.-->        </HTMLObject> 
+	  <FeedbackGroup ID="vin_all">
+		   <Label Locale="bg" Label="Допълнителна информация" Bold="true" />
+		   <Label Locale="zh_CN" Label="附加信息" Bold="true" />
+		   <Label Locale="zh_TW" Label="附加資訊" Bold="true" />
+		   <Label Locale="cs" Label="Doplňující informace" Bold="true" />
+		   <Label Locale="da" Label="Ekstra information" Bold="true" />
+		   <Label Locale="de" Label="Zusätzliche Informationen" Bold="true" />
+		   <Label Locale="el" Label="Επιπρόσθετες πληροφορίες" Bold="true" />
+		   <Label Locale="en" Label="Additional Information" Bold="true" />
+		   <Label Locale="es" Label="Información adicional" Bold="true" />
+		   <Label Locale="fi" Label="Lisätiedot" Bold="true" />
+		   <Label Locale="fr" Label="Informations supplémentaires" Bold="true" />
+		   <Label Locale="hr" Label="Dodatne informacije" Bold="true" />
+		   <Label Locale="hu" Label="Kiegészítő tájékoztatás" Bold="true" />
+		   <Label Locale="it" Label="Informazioni aggiuntive" Bold="true" />
+		   <Label Locale="ja" Label="追加情報" Bold="true" />
+		   <Label Locale="ko" Label="추가 정보" Bold="true" />
+		   <Label Locale="nl" Label="Aanvullende gegevens" Bold="true" />
+		   <Label Locale="no" Label="Tilleggsinformasjon" Bold="true" />
+		   <Label Locale="pl" Label="Dodatkowe Informacje" Bold="true" />
+		   <Label Locale="pt_BR" Label="Informações Adicionais" Bold="true" />
+		   <Label Locale="pt" Label="Informações Adicionais" Bold="true" />
+		   <Label Locale="ro" Label="Informaţii suplimentare" Bold="true" />
+		   <Label Locale="ru" Label="Дополнительная информация" Bold="true" />
+		   <Label Locale="sl" Label="Dodatne informacije" Bold="true" />
+		   <Label Locale="sv" Label="Ytterligare information" Bold="true" />
+		   <Label Locale="th" Label="ข้อมูลเพิ่มเติม" Bold="true" />
+		   <Label Locale="tr" Label="Ek Bilgi" Bold="true" />
+		   <Label Locale="vi" Label="Additional Information" Bold="true" />
+	  <HTMLObject Locale="bg">        <!--Трябва да посочите още детайли за автомобила ... -->        </HTMLObject> 
+	  <HTMLObject Locale="zh_CN">        <!--您必须具体列出更多的车辆详细资料... -->        </HTMLObject> 
+	  <HTMLObject Locale="zh_TW">        <!--您必須更具體說明汽車情況…… -->        </HTMLObject> 
+	  <HTMLObject Locale="cs">        <!--Musíte uvést podrobnější údaje k vozidlu ... -->        </HTMLObject> 
+	  <HTMLObject Locale="da">        <!--Det er nødvendigt at angive flere informationer om vognen ... -->        </HTMLObject> 
+	  <HTMLObject Locale="de">        <!--Es sind noch weitere Fahrzeugdaten erforderlich ... -->        </HTMLObject> 
+	  <HTMLObject Locale="el">        <!--Πρέπει να καθορίσετε περισσότερες λεπτομέρειες οχήματος ... -->        </HTMLObject> 
+	  <HTMLObject Locale="en">        <!--You must specify more vehicle details ... -->        </HTMLObject> 
+	  <HTMLObject Locale="es">        <!--Debe especificar más datos del vehículo... -->        </HTMLObject> 
+	  <HTMLObject Locale="fi">        <!--Sinun tulee määrittää enemmän yksityiskohtia autosta ... -->        </HTMLObject> 
+	  <HTMLObject Locale="fr">        <!--Vous devez indiquer plus de détails sur le véhicule ... -->        </HTMLObject> 
+	  <HTMLObject Locale="hr">        <!--You must specify more vehicle details ... -->        </HTMLObject> 
+	  <HTMLObject Locale="hu">        <!--Több adatot adjon meg a gépkocsiról ... -->        </HTMLObject> 
+	  <HTMLObject Locale="it">        <!--Devi specificare più dettagli sul veicolo ... -->        </HTMLObject> 
+	  <HTMLObject Locale="ja">        <!--車両の詳細をさらに指定する必要がある ... -->        </HTMLObject> 
+	  <HTMLObject Locale="ko">        <!--차량에 대한 좀더 상세한 자료를 기입... -->        </HTMLObject> 
+	  <HTMLObject Locale="nl">        <!--U moet meer voertuiggegevens opgeven ... -->        </HTMLObject> 
+	  <HTMLObject Locale="no">        <!--Du må oppgi flere detaljer om bilen ... -->        </HTMLObject> 
+	  <HTMLObject Locale="pl">        <!--Musisz podać więcej szczegółów dotyczących pojazdu ... -->        </HTMLObject> 
+	  <HTMLObject Locale="pt_BR">        <!--É necessário especificar mais detalhes do veículo ... -->        </HTMLObject> 
+	  <HTMLObject Locale="pt">        <!--Deve indicar mais pormenores acerca do veículo ... -->        </HTMLObject> 
+	  <HTMLObject Locale="ro">        <!--Specificaţi mai multe detalii despre vehicul... -->        </HTMLObject> 
+	  <HTMLObject Locale="ru">        <!--Вам следует более подробно охарактеризовать транспортное средство ... -->        </HTMLObject> 
+	  <HTMLObject Locale="sl">        <!--You must specify more vehicle details ... -->        </HTMLObject> 
+	  <HTMLObject Locale="sv">        <!--Du måste ange fler fordonsspecifika data ... -->        </HTMLObject> 
+	  <HTMLObject Locale="th">        <!--คุณจะต้องระบุรายละเอียดรถยนต์มากกว่านี้ ... -->        </HTMLObject> 
+	  <HTMLObject Locale="tr">        <!--Daha fazla araç detayı belirlemelisiniz ... -->        </HTMLObject> 
+	  <HTMLObject Locale="vi">        <!--You must specify more vehicle details ... -->        </HTMLObject> 
+
+
+
+          <FeedbackElement ID="vin">
+<Label Locale="bg" Label="Идентификационен номер на автомобила (VIN)" />  
+<Label Locale="zh_CN" Label="车辆识别号码（VIN）" />  
+<Label Locale="zh_TW" Label="車輛識別號（VIN）" />  
+<Label Locale="cs" Label="Číslo karosérie vozidla (VIN)" />  
+<Label Locale="da" Label="Vogn-ID-nummer (VIN)" />  
+<Label Locale="de" Label="Fahrzeug-Identifikations-Nummer (VIN)" />  
+<Label Locale="el" Label="Αριθμός Αναγνώρισης Οχήματος (VIN)" />  
+<Label Locale="en" Label="Vehicle Identification Number (VIN)" />  
+<Label Locale="es" Label="Número de identificación del vehículo (VIN)" />  
+<Label Locale="fi" Label="Auton tunnistusnumero (VIN)" />  
+<Label Locale="fr" Label="Numéro d'identification du véhicule (VIN)" />  
+<Label Locale="hr" Label="Identifikacijski broj vozila (VIN)" />  
+<Label Locale="hu" Label="Gépjármű azonosító szám (VIN)" />  
+<Label Locale="it" Label="Numero di Identificazione Veicolo (VIN)" />  
+<Label Locale="ja" Label="車両ID ナンバー(VIN)" />  
+<Label Locale="ko" Label="차량 식별 번호 (VIN)" />  
+<Label Locale="nl" Label="VoertuigIdentificatieNummer (VIN)" />  
+<Label Locale="no" Label="Understellsnummer (VIN)" />  
+<Label Locale="pl" Label="Numer identyfikacyjny pojazdu (VIN)" />  
+<Label Locale="pt_BR" Label="Número de Identificação do Veículo (VIN)" />  
+<Label Locale="pt" Label="Número de identificação do veículo (VIN)" />  
+<Label Locale="ro" Label="Număr de identificare vehicul (NIV)" />  
+<Label Locale="ru" Label="Идентификационный номер автомобиля (VIN)" />  
+<Label Locale="sl" Label="Identifikacijska številka vozila (VIN - Vehicle Identification Number)" />  
+<Label Locale="sv" Label="Bilidentifieringsnummer (VIN)" />  
+<Label Locale="th" Label="หมายเลขทะเบียนประจำรถยนต์ (VIN)" />  
+<Label Locale="tr" Label="Araç Tanım Numarası (VIN)" />  
+<Label Locale="vi" Label="Vehicle Identification Number (VIN)" />  
+              <TextObject Columns="17" />
+
+      </FeedbackElement>
+      <FeedbackElement ID="MY">
+<Label Locale="bg" Label="година на производство на модела *" />  
+<Label Locale="zh_CN" Label="车型年 *" />  
+<Label Locale="zh_TW" Label="車型年份 *" />  
+<Label Locale="cs" Label="Modelový rok *" />  
+<Label Locale="da" Label="modelår *" />  
+<Label Locale="de" Label="Modelljahr *" />  
+<Label Locale="el" Label="Ετος κατασκευής *" />  
+<Label Locale="en" Label="Model Year *" />  
+<Label Locale="es" Label="Año del modelo *" />  
+<Label Locale="fi" Label="Vuosimalli *" />  
+<Label Locale="fr" Label="Année Modèle *" />  
+<Label Locale="hr" Label="Godina modela *" />  
+<Label Locale="hu" Label="Modellév *" />  
+<Label Locale="it" Label="Modello anno *" />  
+<Label Locale="ja" Label="年式 *" />  
+<Label Locale="ko" Label="모델 년도 *" />  
+<Label Locale="nl" Label="Modeljaar *" />  
+<Label Locale="no" Label="Modellår *" />  
+<Label Locale="pl" Label="Rok modelowy *" />  
+<Label Locale="pt_BR" Label="Modelo Ano *" />  
+<Label Locale="pt" Label="Modelo Ano   *" />  
+<Label Locale="ro" Label="Anul de apariţie a modelului *" />  
+<Label Locale="ru" Label="Год модели  *" />  
+<Label Locale="sl" Label="Modelsko leto *" />  
+<Label Locale="sv" Label="Årsmodell *" />  
+<Label Locale="th" Label="รุ่นปี *" />  
+<Label Locale="tr" Label="Model yılı *" />  
+<Label Locale="vi" Label="Model Year *" />  
+              <TextObject Columns="17" />
+
+      </FeedbackElement>
+      <FeedbackElement ID="carline">
+<Label Locale="bg" Label="Модел *" />  
+<Label Locale="zh_CN" Label="车型 *" />  
+<Label Locale="zh_TW" Label="車型 *" />  
+<Label Locale="cs" Label="Model *" />  
+<Label Locale="da" Label="model *" />  
+<Label Locale="de" Label="Modell *" />  
+<Label Locale="el" Label="Τύπος *" />  
+<Label Locale="en" Label="Model *" />  
+<Label Locale="es" Label="Modelo *" />  
+<Label Locale="fi" Label="Malli *" />  
+<Label Locale="fr" Label="Modèle *" />  
+<Label Locale="hr" Label="Model *" />  
+<Label Locale="hu" Label="Modell *" />  
+<Label Locale="it" Label="modello *" />  
+<Label Locale="ja" Label="モデル *" />  
+<Label Locale="ko" Label="모델 *" />  
+<Label Locale="nl" Label="Model *" />  
+<Label Locale="no" Label="Modell *" />  
+<Label Locale="pl" Label="Model *" />  
+<Label Locale="pt_BR" Label="Modelo *" />  
+<Label Locale="pt" Label="Modelo  *" />  
+<Label Locale="ro" Label="Model *" />  
+<Label Locale="ru" Label="Модель *" />  
+<Label Locale="sl" Label="Model *" />  
+<Label Locale="sv" Label="Modell *" />  
+<Label Locale="th" Label="รุ่น *" />  
+<Label Locale="tr" Label="Model *" />  
+<Label Locale="vi" Label="Model *" />  
+              <TextObject Columns="17" />
+
+      </FeedbackElement>
+      </FeedbackGroup> 
+     <FeedbackGroup ID="cpr_symp_all"> 
+	      <Label Locale="bg" Label="Моля, изберете един симптом, дайте исканата информация в полето по-долу." Bold="true" />
+	      <Label Locale="zh_CN" Label="请选择一个症状，并在下栏中填写所要求的信息。" Bold="true" />
+	      <Label Locale="zh_TW" Label="請選擇一個癥狀，提供下欄內所要求的資訊。" Bold="true" />
+	      <Label Locale="cs" Label="Zvolte prosím jeden symptom a vyžadované informace zadejte do pole dole." Bold="true" />
+	      <Label Locale="da" Label="Vælg ét symptom og angiv de krævede oplysninger i nedenstående felt." Bold="true" />
+	      <Label Locale="de" Label="Bitte einen Fehler auswählen und weiterführende Informationen im Kommentarfeld eintragen." Bold="true" />
+	      <Label Locale="el" Label="Παρακαλούμε επιλέξτε ένα σύμπτωμα και δώστε τις απαιτούμενες πληροφορίες στο παρακάτω πεδίο." Bold="true" />
+	      <Label Locale="en" Label="Please select one symptom, give requested information in the below field." Bold="true" />
+	      <Label Locale="es" Label="Seleccione un síntoma e incluya la información requerida en el campo que hay debajo." Bold="true" />
+	      <Label Locale="fi" Label="Valitse yksi oire, lisää pyydetyt tiedot alla olevalle kentälle." Bold="true" />
+	      <Label Locale="fr" Label="Veuillez sélectionner un symptôme ; indiquez les informations requises dans le champ ci-dessous." Bold="true" />
+	      <Label Locale="hr" Label="Odaberite jedan simptom, dajte zatražene informacije u polju ispod." Bold="true" />
+	      <Label Locale="hu" Label="Válasszon ki egy tünetet, adja meg a kívánt információt az alábbi mezőben." Bold="true" />
+	      <Label Locale="it" Label="Selezionare un'anomalia, fornire le informazioni richieste nel campo sottostante." Bold="true" />
+	      <Label Locale="ja" Label="症状を1つ選択し、下欄に必要な情報を記入して下さい。" Bold="true" />
+	      <Label Locale="ko" Label="한 가지 증상을 선택하고 아래 항목에서 요청한 정보를 입력하십시오." Bold="true" />
+	      <Label Locale="nl" Label="Selecteer een symptoom, voer de gevraagde informatie in het veld hieronder in." Bold="true" />
+	      <Label Locale="no" Label="Velg et symptom, oppgi forespurt informasjon i feltet nedenfor." Bold="true" />
+	      <Label Locale="pl" Label="Proszę wybrać jeden symptom i podać żądane informacje w polu poniżej." Bold="true" />
+	      <Label Locale="pt_BR" Label="Selecione um sintoma e forneça as informações solicitadas no campo abaixo." Bold="true" />
+	      <Label Locale="pt" Label="Por favor, seleccione um sintoma, forneça as informações pedidas no campo abaixo." Bold="true" />
+	      <Label Locale="ro" Label="Selectaţi un simptom şi furnizaţi informaţiile solicitate în câmpul de mai jos." Bold="true" />
+	      <Label Locale="ru" Label="Пожалуйста, выберите один симптом, укажите запрашиваемую информацию в расположенном ниже поле." Bold="true" />
+	      <Label Locale="sl" Label="Izberite ene simptom in v spodnje polje vnesite potrebne informacije." Bold="true" />
+	      <Label Locale="sv" Label="Välj ett symptom, ge önskad information i fältet nedan." Bold="true" />
+	      <Label Locale="th" Label="โปรดเลือกอาการหนึ่งอย่าง และให้ข้อมูลที่ร้องขอในช่องทางด้านล่าง" Bold="true" />
+	      <Label Locale="tr" Label="Bir semptom seçin, aşağıdaki boşlukta istenen bilgiyi verin." Bold="true" />
+	      <Label Locale="vi" Label="Please select one symptom, give requested information in the below field." Bold="true" />
+
+          <FeedbackElement ID="cpr_symp">
+
+              <SelectionObject>
+                  <Option ID="cpr_symp_1">
+<Label Locale="bg" Label="Неясна последователност на теста" />
+<Label Locale="zh_CN" Label="测试顺序不明确" />
+<Label Locale="zh_TW" Label="測試順序不清楚" />
+<Label Locale="cs" Label="Nejasná testovací sekvence" />
+<Label Locale="da" Label="Testsekvensen er uklar" />
+<Label Locale="de" Label="Testabfolge unklar" />
+<Label Locale="el" Label="Αλληλουχία δοκιμών ασαφής" />
+<Label Locale="en" Label="Testsequence unclear" />
+<Label Locale="es" Label="El orden de la prueba es confuso" />
+<Label Locale="fi" Label="Testimenettely epäselvä" />
+<Label Locale="fr" Label="Séquence de test pas claire" />
+<Label Locale="hr" Label="Redosljed ispitivanja nejasan" />
+<Label Locale="hu" Label="Tesztsorrend nem egyértelmű" />
+<Label Locale="it" Label="Sequenza test non chiara" />
+<Label Locale="ja" Label="テスト手順が不明確です" />
+<Label Locale="ko" Label="테스트 절차 불분명" />
+<Label Locale="nl" Label="Testvolgorde onduidelijk" />
+<Label Locale="no" Label="Testsekvens uklar" />
+<Label Locale="pl" Label="Sekwencja testowa jest niejasna" />
+<Label Locale="pt_BR" Label="Seqüência de teste não é clara" />
+<Label Locale="pt" Label="Sequência de teste não clara" />
+<Label Locale="ro" Label="Secvenţa testului este neclară" />
+<Label Locale="ru" Label="Тестовая последовательность неясная" />
+<Label Locale="sl" Label="Nejasno zaporedje preskusa." />
+<Label Locale="sv" Label="Testsekvensen otydlig" />
+<Label Locale="th" Label="ลำดับขั้นตอนการตรวจสอบไม่ชัดเจน" />
+<Label Locale="tr" Label="Test sekansı açık değil" />
+<Label Locale="vi" Label="Testsequence unclear" />
+                  </Option>
+
+                  <Option ID="cpr_symp_2">
+<Label Locale="bg" Label="Тестът води до грешен резултат" />
+<Label Locale="zh_CN" Label="测试导致错误结果" />
+<Label Locale="zh_TW" Label="測試導致錯誤結果" />
+<Label Locale="cs" Label="Nesprávný výsledek testu" />
+<Label Locale="da" Label="Testen fører til det forkerte resultat" />
+<Label Locale="de" Label="Tests führen zu einem falschen Ergebnis" />
+<Label Locale="el" Label="Η δοκιμή οδηγεί σε εσφαλμένο αποτέλεσμα" />
+<Label Locale="en" Label="Test leads to wrong result" />
+<Label Locale="es" Label="La prueba lleva a un resultado incorrecto" />
+<Label Locale="fi" Label="Testi johtaa väärään tulokseen" />
+<Label Locale="fr" Label="Le test a donné un mauvais résultat" />
+<Label Locale="hr" Label="Ispitivanje dovodi do pogrešnog rezultata" />
+<Label Locale="hu" Label="A teszt rossz eredményhez vezet" />
+<Label Locale="it" Label="Il test porta a un risultato errato" />
+<Label Locale="ja" Label="テストで誤った結果が出ます" />
+<Label Locale="ko" Label="테스트의 결과가 오류입니다" />
+<Label Locale="nl" Label="Test leidt tot verkeerd resultaat" />
+<Label Locale="no" Label="Testen fører til feil resultat" />
+<Label Locale="pl" Label="Test prowadzi do nieprawidłowego wyniku" />
+<Label Locale="pt_BR" Label="O teste leva a um resultado incorreto" />
+<Label Locale="pt" Label="Os testes conduzem a resultado errado" />
+<Label Locale="ro" Label="Rezultatul testului este incorect" />
+<Label Locale="ru" Label="Тест приводит к неправильному результату" />
+<Label Locale="sl" Label="Preskus napeljave je prikazal napačen rezultat." />
+<Label Locale="sv" Label="Testet leder till fel resultat" />
+<Label Locale="th" Label="การทดสอบให้ผลลัพธ์ที่ไม่ถูกต้อง" />
+<Label Locale="tr" Label="Test yanlış sonuca götürüyor" />
+<Label Locale="vi" Label="Test leads to wrong result" />
+                  </Option>
+
+                  <Option ID="cpr_symp_3">
+<Label Locale="bg" Label="Процедура за проверка липсва" />
+<Label Locale="zh_CN" Label="检查程序缺失" />
+<Label Locale="zh_TW" Label="「檢查程序」遺失" />
+<Label Locale="cs" Label="Chybí návody k diagnostice" />
+<Label Locale="da" Label="Prøveanvisning mangler" />
+<Label Locale="de" Label="Prüfanleitung fehlt" />
+<Label Locale="el" Label="Η Διαδικασία ελέγχων λείπει" />
+<Label Locale="en" Label="Checking Procedure is missing" />
+<Label Locale="es" Label="Falta el procedimiento de comprobación" />
+<Label Locale="fi" Label="Tarkastusohjeet puuttuvat" />
+<Label Locale="fr" Label="La procédure de contrôle manque" />
+<Label Locale="hr" Label="Postupak provjere nedostaje" />
+<Label Locale="hu" Label="Hiányzó Vizsgálati utasítás" />
+<Label Locale="it" Label="Procedura di controllo mancante" />
+<Label Locale="ja" Label="チェッキングプロシージャーが見つからない" />
+<Label Locale="ko" Label="점검 작업 절차가 없습니다" />
+<Label Locale="nl" Label="Testprocedure ontbreekt" />
+<Label Locale="no" Label="Kontrollprosedyre mangler" />
+<Label Locale="pl" Label="Brakuje procedury sprawdzania" />
+<Label Locale="pt_BR" Label="O Procedimento de Inspeção está faltando" />
+<Label Locale="pt" Label="Instruções para Ensaios em falta" />
+<Label Locale="ro" Label="Procedura de verificare lipseşte" />
+<Label Locale="ru" Label="Процедура проверки отсутствует" />
+<Label Locale="sl" Label="Manjkajoč postopek preverjanja" />
+<Label Locale="sv" Label="Provningsanvisningar saknas" />
+<Label Locale="th" Label="ขั้นตอนการตรวจสอบ หายไป" />
+<Label Locale="tr" Label="Kontrol Prosedürü eksik" />
+<Label Locale="vi" Label="Checking Procedure is missing" />
+                  </Option>
+                  <Option ID="cpr_symp_4">
+<Label Locale="bg" Label="Темата в дървото за избор не съвпада със съдържанието на документа" />
+<Label Locale="zh_CN" Label="子目录选项的标题和文档内容不符" />
+<Label Locale="zh_TW" Label="樹狀選單的主題不符合文件內容" />
+<Label Locale="cs" Label="Předmět stromu pro výběr neodpovídá obsahu vyhovujícího souboru" />
+<Label Locale="da" Label="Emne i valgtræ passer ikke til dokumentets indhold" />
+<Label Locale="de" Label="Dokumenttitel im Dokumentbaum stimmt nicht mit dem Inhalt des Dokumentes überein" />
+<Label Locale="el" Label="Το θέμα του δέντρου επιλογής δεν ταιριάζει με το περιεχόμενο του εγγράφου" />
+<Label Locale="en" Label="Subject of selection tree does not match document content" />
+<Label Locale="es" Label="El asunto del árbol de selección no coincide con el contenido del documento" />
+<Label Locale="fi" Label="Valintapuun aihe ei vastaa tiedoston sisältöä" />
+<Label Locale="fr" Label="Le sujet de l'arborescence sélectionnée correspond pas au contenu du document" />
+<Label Locale="hr" Label="Predmet stabla za biranje ne odgovara sadržaju dokumenta" />
+<Label Locale="hu" Label="A fa-struktúrán belüli cím nem egyezik meg a dokumentum tartalmával" />
+<Label Locale="it" Label="L'oggetto del percorso di selezione non corrisponde al contenuto del documento" />
+<Label Locale="ja" Label="選択ツリーの件名がドキュメントの内容とマッチしない" />
+<Label Locale="ko" Label="선택 트리의 제목이 문서 내용과 일치하지 않습니다" />
+<Label Locale="nl" Label="Onderwerp van selectiestructuur komt niet overeen met documentinhoud" />
+<Label Locale="no" Label="Innhold i valgtreet stemmer ikke med dokumentinnholdet" />
+<Label Locale="pl" Label="Przedmiot drzewa wyboru nie pasuje do zawartości dokumentu" />
+<Label Locale="pt_BR" Label="O assunto da árvore de seleção não coincide com o conteúdo do documento" />
+<Label Locale="pt" Label="O assunto da árvore de selecção não corresponde ao conteúdo do documento" />
+<Label Locale="ro" Label="Subiectul din arborele de selectare nu se potriveşte cu conţinutul documentului" />
+<Label Locale="ru" Label="Тема выбранного дерева не соответствует содержанию документа" />
+<Label Locale="sl" Label="Zadeva izbirnega drevesa se ne ujema z vsebino dokumenta" />
+<Label Locale="sv" Label="Valträdets ämne matchar inte dokumentets innehåll" />
+<Label Locale="th" Label="หัวข้อของโครงสร้างแบบต้นไม้ของการเลือกไม่ตรงกับข้อความภายในเอกสาร" />
+<Label Locale="tr" Label="Seçme ağaç yapısının konusu dokümanın içeriğine uymuyor" />
+<Label Locale="vi" Label="Subject of selection tree does not match document content" />
+                  </Option>
+                  <Option ID="cpr_symp_5">
+<Label Locale="bg" Label="Процедурата на проверка е открита в погрешна група механизми" />
+<Label Locale="zh_CN" Label="检查程序在一个错误总成组下找到" />
+<Label Locale="zh_TW" Label="檢查程序是在一個錯誤裝配群組內尋得" />
+<Label Locale="cs" Label="Kontrolní postup se nachází v nesprávné montážní skupině" />
+<Label Locale="da" Label="Kontrolproceduren findes i en forkert komponentgruppe" />
+<Label Locale="de" Label="Prüfanleitungen sind einer falschen Baugruppe zugeordnet" />
+<Label Locale="el" Label="Η Διαδικασία ελέγχου βρέθηκε μέσα σε λανθασμένο κατασκευαστικό γκρουπ" />
+<Label Locale="en" Label="Checking procedure is found within a wrong assembly group" />
+<Label Locale="es" Label="El procedimiento de comprobación se encuentra en un grupo constructivo incorrecto" />
+<Label Locale="fi" Label="Tarkistusmenettely löytyy väärästä rakenneryhmästä" />
+<Label Locale="fr" Label="La procédure de contrôle est trouvée dans un mauvais groupe de construction" />
+<Label Locale="hr" Label="Postupak provjere nalazi se unutar pogrešne grupe sklopova" />
+<Label Locale="hu" Label="Az ellenőrzési művelet téves szerelési csoportba van sorolva" />
+<Label Locale="it" Label="È stata rilevata una procedura di controllo in un gruppo errato" />
+<Label Locale="ja" Label="点検手順は不適切なアセンブリグループで見つかります" />
+<Label Locale="ko" Label="점검 절차가 잘못된 어셈블리 그룹에서 발견되었습니다" />
+<Label Locale="nl" Label="Controleprocedure is gevonden in een verkeerde bouwgroep" />
+<Label Locale="no" Label="Kontrollprosedyren er funnet i en feil enhetsgruppe" />
+<Label Locale="pl" Label="Procedura sprawdzenia znajduje się w niewłaściwej grupie zespołów" />
+<Label Locale="pt_BR" Label="O procedimento de verificação foi encontrado dentro de um grupo de montagem incorreto" />
+<Label Locale="pt" Label="O procedimento de verificação encontra-se dentro de um grupo errado" />
+<Label Locale="ro" Label="Procedura de verificare s-a găsit în cadrul unui grup de asamblare eronat" />
+<Label Locale="ru" Label="Руководство по проверке найдено в несоответствующей сборочной группе" />
+<Label Locale="sl" Label="Kontrolni postopek je najden znotraj napačne skupine sklopov" />
+<Label Locale="sv" Label="Kontrollproceduren finns inom en felaktig grupp" />
+<Label Locale="th" Label="พบขั้นตอนการตรวจสอบในกลุ่มโครงสร้างที่ไม่ถูกต้อง" />
+<Label Locale="tr" Label="Kontrol prosedürü yanlış bir montaj grubu içinde bulundu" />
+<Label Locale="vi" Label="Checking procedure is found within a wrong assembly group" />
+                  </Option>
+                  <Option ID="cpr_symp_6">
+<Label Locale="bg" Label="Лош словоред / превод" />
+<Label Locale="zh_CN" Label="劣质文字/翻译" />
+<Label Locale="zh_TW" Label="用詞/翻譯不佳" />
+<Label Locale="cs" Label="Nesprávné znění / překlad" />
+<Label Locale="da" Label="Dårlig formulering/oversættelse" />
+<Label Locale="de" Label="Schlechte Wortwahl / Übersetzung" />
+<Label Locale="el" Label="Κακή διατύπωση / μετάφραση" />
+<Label Locale="en" Label="Bad wording / translation" />
+<Label Locale="es" Label="Expresión / traducción incorrecta" />
+<Label Locale="fi" Label="Huono sanamuoto / käännös" />
+<Label Locale="fr" Label="Rédaction / traduction incorrecte" />
+<Label Locale="hr" Label="Loše izražavanje / prijevod" />
+<Label Locale="hu" Label="Téves szövegezés / fordítás" />
+<Label Locale="it" Label="Parola / traduzione errata" />
+<Label Locale="ja" Label="用語や翻訳が間違っている" />
+<Label Locale="ko" Label="잘못된 단어/번역" />
+<Label Locale="nl" Label="Slecht taalgebruik / vertaling" />
+<Label Locale="no" Label="Feil staving / oversettelse" />
+<Label Locale="pl" Label="Złe słownictwo / tłumaczenie" />
+<Label Locale="pt_BR" Label="Ortografia/tradução incorreta" />
+<Label Locale="pt" Label="Ortografia / tradução incorrecta" />
+<Label Locale="ro" Label="Exprimare/traducere incorectă" />
+<Label Locale="ru" Label="Неправильная формулировка или перевод" />
+<Label Locale="sl" Label="Neprimerno izrazje/prevod" />
+<Label Locale="sv" Label="Dålig formulering / översättning" />
+<Label Locale="th" Label="การใช้ถ้อยคำ / การแปลที่ไม่ดี" />
+<Label Locale="tr" Label="Kötü ifade / tercüme" />
+<Label Locale="vi" Label="Bad wording / translation" />
+                  </Option>
+                  <Option ID="cpr_symp_7">
+<Label Locale="bg" Label="Грешно посочване на WD" />
+<Label Locale="zh_CN" Label="WD参照错误" />
+<Label Locale="zh_TW" Label="到WD的參考錯誤" />
+<Label Locale="cs" Label="Nesprávný odkaz na WD" />
+<Label Locale="da" Label="Henviser til det forkerte monteringsdiagram" />
+<Label Locale="de" Label="Verweise zu Stromlaufplänen ist falsch" />
+<Label Locale="el" Label="Η αναφορά στο WD είναι εσφαλμένη" />
+<Label Locale="en" Label="Reference to WD wrong" />
+<Label Locale="es" Label="La referencia a WD es incorrecta" />
+<Label Locale="fi" Label="Viite WD:hen on väärä" />
+<Label Locale="fr" Label="Référence au schéma de câblage incorrecte" />
+<Label Locale="hr" Label="Referenca na WD pogrešna" />
+<Label Locale="hu" Label="WD referencia hibás" />
+<Label Locale="it" Label="Riferimento a WD errato" />
+<Label Locale="ja" Label="WDへの参照に誤りがあります" />
+<Label Locale="ko" Label="WD(작업안)에 대한 참조가 오류입니다" />
+<Label Locale="nl" Label="Verwijzing naar WD verkeerd" />
+<Label Locale="no" Label="Referanse til hjuldrift (WD) er feil" />
+<Label Locale="pl" Label="Odwołanie do WD jest nieprawidłowe" />
+<Label Locale="pt_BR" Label="Referência a WD incorreta" />
+<Label Locale="pt" Label="A referência a WD está errada" />
+<Label Locale="ro" Label="Referinţa la WD este incorectă" />
+<Label Locale="ru" Label="Ссылка на WD неправильная" />
+<Label Locale="sl" Label="Sklic na kolesni pogon je napačen." />
+<Label Locale="sv" Label="Referens till WD är felaktig" />
+<Label Locale="th" Label="การอ้างอิงไปยัง WD ไม่ถูกต้อง" />
+<Label Locale="tr" Label="WD referansı yanlış" />
+<Label Locale="vi" Label="Reference to WD wrong" />
+                  </Option>
+                  <Option ID="cpr_symp_8">
+<Label Locale="bg" Label="Зададената връзка към справочния документ не работи/не е правилна" />
+<Label Locale="zh_CN" Label="参考文件所含链接不工作/不正确" />
+<Label Locale="zh_TW" Label="到參考文檔的插入鏈接不工作/不對" />
+<Label Locale="cs" Label="Vnořený odkaz k referenčnímu dokumentu nefunguje/není správný" />
+<Label Locale="da" Label="Det indlagte link til referencedokumentet virker ikke eller er ukorrekt" />
+<Label Locale="de" Label="Link zum Referenzdokument funktioniert nicht bzw. ist fehlerhaft" />
+<Label Locale="el" Label="Ο ενσωματωμένος σύνδεσμος στο έγγραφο αναφορά δεν λειτουργεί/είναι εσφαλμένος" />
+<Label Locale="en" Label="Embedded link to reference document does not work/is incorrect" />
+<Label Locale="es" Label="El vínculo al documento de referencia no funciona o es incorrecto" />
+<Label Locale="fi" Label="Sisällytetty linkki viiteasiakirjaan ei toimi/on väärä" />
+<Label Locale="fr" Label="Le lien vers le document de référence ne marche pas et/ou est incorrect" />
+<Label Locale="hr" Label="Umetnuta poveznica na referentni dokument ne radi/netočna je" />
+<Label Locale="hu" Label="A referencia dokumentumra vonatkozott beágyazott link nem működik/hibás" />
+<Label Locale="it" Label="Il link inserito al documento di riferimento non funziona/è errato" />
+<Label Locale="ja" Label="参照文書への組み込みリンクが機能しません/正しくありません" />
+<Label Locale="ko" Label="참조 문서 연결 링크가 작동되지 않습니다/부정확합니다" />
+<Label Locale="nl" Label="Ingebedde koppeling naar referentiedocument werkt niet/is verkeerd" />
+<Label Locale="no" Label="Integrert link til referansedokument virker ikke/er feil" />
+<Label Locale="pl" Label="Wbudowany odsyłacz do dokumentu referencyjnego nie działa/jest nieprawidłowy" />
+<Label Locale="pt_BR" Label="O link incorporado para o documento de referência não funciona/está incorreto" />
+<Label Locale="pt" Label="A ligação encapsulada para o documento de referência não funciona/está incorrecta" />
+<Label Locale="ro" Label="Linkul încorporat pentru documentul de referinţă nu funcţionează/este incorect" />
+<Label Locale="ru" Label="Не работает/неправильная внедренная ссылка на справочный документ" />
+<Label Locale="sl" Label="Vdelana povezava do referenčnega dokumenta ne deluje/ni pravilna." />
+<Label Locale="sv" Label="Integrerad länk till referensdokument fungerar inte/är felaktig" />
+<Label Locale="th" Label="ลิงค์ที่ฝังไว้ที่เชื่อมโยงไปยังเอกสารอ้างอิงใช้ไม่ได้/ไม่ถูกต้อง" />
+<Label Locale="tr" Label="Referans dokümana gömme bağlantı çalışmıyor/yanlış" />
+<Label Locale="vi" Label="Embedded link to reference document does not work/is incorrect" />
+                  </Option>
+                  <Option ID="cpr_symp_9">
+<Label Locale="bg" Label="Друго ... (вижте Допълнителни коментари)" />
+<Label Locale="zh_CN" Label="其他 …… （参见附加评论）" />
+<Label Locale="zh_TW" Label="其他……（參閱「附加說明」）" />
+<Label Locale="cs" Label="Ostatní ... (viz doplňkové poznámky)" />
+<Label Locale="da" Label="Andet ... (se Yderligere kommentarer)" />
+<Label Locale="de" Label="Andere ... (siehe weitere Kommentare)" />
+<Label Locale="el" Label="Άλλο... (ανατρέξτε στα Πρόσθετα σχόλια)" />
+<Label Locale="en" Label="Other ... (see Additional Comments)" />
+<Label Locale="es" Label="Otros... (Ver Comentarios adicionales)" />
+<Label Locale="fi" Label="Muuta ... (ks. lisäkommentit)" />
+<Label Locale="fr" Label="Autre... (voir Autres commentaires)" />
+<Label Locale="hr" Label="Drugo ... (pogledajte dodatne komentare)" />
+<Label Locale="hu" Label="Más ... (lásd Kiegészítő megjegyzések)" />
+<Label Locale="it" Label="Altro ... (vedere Altri commenti)" />
+<Label Locale="ja" Label="その他 ... (「追加コメント」を参照)" />
+<Label Locale="ko" Label="기타(추가 의견 참조)" />
+<Label Locale="nl" Label="Overige ... (zie aanvullende opmerkingen)" />
+<Label Locale="no" Label="Andre ... (se tilleggskommentarer)" />
+<Label Locale="pl" Label="Inne ... (patrz: Komentarz dodatkowy)" />
+<Label Locale="pt_BR" Label="Outros... (consulte Comentários adicionais)" />
+<Label Locale="pt" Label="Outros ... (veja Comentários Adicionais)" />
+<Label Locale="ro" Label="Altele... (a se vedea Comentarii suplimentare)" />
+<Label Locale="ru" Label="Прочее... (см. Дополнительные примечания)" />
+<Label Locale="sl" Label="Drugo ... (glejte dodatne komentarje)" />
+<Label Locale="sv" Label="Andra ... (se Ytterligare kommentarer)" />
+<Label Locale="th" Label="อื่นๆ ... (ดูหมายเหตุเพิ่มเติม)" />
+<Label Locale="tr" Label="Diğer ... (bkz. Ek Görüşler)" />
+<Label Locale="vi" Label="Other ... (see Additional Comments)" />
+                  </Option>
+              </SelectionObject>
+
+          </FeedbackElement>
+
+  </FeedbackGroup>  
+
+
+  <FeedbackGroup ID="comments">
+	  
+
+          <Label Locale="bg" Label="Допълнителни коментари" Bold="true" />
+          <Label Locale="zh_CN" Label="附加评论" Bold="true" />
+          <Label Locale="zh_TW" Label="附加說明" Bold="true" />
+          <Label Locale="cs" Label="Doplňkové poznámky" Bold="true" />
+          <Label Locale="da" Label="Yderligere kommentarer" Bold="true" />
+          <Label Locale="de" Label="Zusätzliche Kommentare (wenn möglich)" Bold="true" />
+          <Label Locale="el" Label="Πρόσθετα Σχόλια" Bold="true" />
+          <Label Locale="en" Label="Additional Comments" Bold="true" />
+          <Label Locale="es" Label="Comentarios adicionales" Bold="true" />
+          <Label Locale="fi" Label="Lisäselitykset" Bold="true" />
+          <Label Locale="fr" Label="Autres commentaires" Bold="true" />
+          <Label Locale="hr" Label="Dodatni komentari" Bold="true" />
+          <Label Locale="hu" Label="Kiegészítő megjegyzések" Bold="true" />
+          <Label Locale="it" Label="Altri commenti" Bold="true" />
+          <Label Locale="ja" Label="追加コメント" Bold="true" />
+          <Label Locale="ko" Label="보충 의견" Bold="true" />
+          <Label Locale="nl" Label="Aanvullende opmerkingen" Bold="true" />
+          <Label Locale="no" Label="Tilleggsmerknader" Bold="true" />
+          <Label Locale="pl" Label="Komentarz dodatkowy" Bold="true" />
+          <Label Locale="pt_BR" Label="Comentários adicionais" Bold="true" />
+          <Label Locale="pt" Label="Comentários Adicionais" Bold="true" />
+          <Label Locale="ro" Label="Comentarii suplimentare" Bold="true" />
+          <Label Locale="ru" Label="Дополнительные примечания" Bold="true" />
+          <Label Locale="sl" Label="Dodatni komentarji" Bold="true" />
+          <Label Locale="sv" Label="Ytterligare kommentarer" Bold="true" />
+          <Label Locale="th" Label="หมายเหตุเพิ่มเติม" Bold="true" />
+          <Label Locale="tr" Label="İlave Yorumlar" Bold="true" />
+          <Label Locale="vi" Label="Additional Comments" Bold="true" />
+          <FeedbackElement ID="add_comments">
+              <TextAreaObject Rows="10" Columns="80" />
+      </FeedbackElement>
+  </FeedbackGroup>
+  <HTMLObject Locale="bg">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="zh_CN">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="zh_TW">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="cs">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="da">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="de">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="el">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="en">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="es">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="fi">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="fr">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="hr">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="hu">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="it">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="ja">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="ko">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="nl">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="no">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="pl">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="pt_BR">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="pt">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="ro">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="ru">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="sl">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="sv">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="th">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="tr">        <!--<hr>-->        </HTMLObject> 
+  <HTMLObject Locale="vi">        <!--<hr>-->        </HTMLObject> 
+	  <HTMLObject Locale="bg">        <!--След това въведете данни за контакт на <span style='color:#FF0000'></span> и натиснете бутона за изпращане SEND.-->        </HTMLObject>
+	  <HTMLObject Locale="zh_CN">        <!--然后输入<span style='color:#FF0000'>联系详情</span>并按SEND键。-->        </HTMLObject>
+	  <HTMLObject Locale="zh_TW">        <!--然後輸入<span style='color:#FF0000'>聯絡人詳情</span>並按“發送（SEND）”按鍵。-->        </HTMLObject>
+	  <HTMLObject Locale="cs">        <!--Potom zadejte <span style='color:#FF0000'>kontaktní údaje</span> a stiskněte tlačítko SEND.-->        </HTMLObject>
+	  <HTMLObject Locale="da">        <!--Indtast derefter <span style='color:#FF0000'>kontaktoplysningerne</span> og tryk på knappen Send.-->        </HTMLObject>
+	  <HTMLObject Locale="de">        <!--<span style="color:#FF0000">Kontaktdaten</span> ausfüllen und die Schaltfläche 'Senden' drücken.-->        </HTMLObject>
+	  <HTMLObject Locale="el">        <!--Στη συνέχεια εισάγετε <span style='color:#FF0000'>στοιχεία επικοινωνίας</span> και πατήστε το πλήκτρο ΑΠΟΣΤΟΛΗ.-->        </HTMLObject>
+	  <HTMLObject Locale="en">        <!--Then enter <span style="color:#FF0000">contact details</span> and press SEND button.-->        </HTMLObject>
+	  <HTMLObject Locale="es">        <!--Luego introduzca los <span style='color:#FF0000'>datos de contacto</span> y pulse el botón ENVIAR (SEND).-->        </HTMLObject>
+	  <HTMLObject Locale="fi">        <!--Lisää sen jälkeen <span style='color:#FF0000'>yhteystiedot</span> ja paina LÄHETÄ-painiketta.-->        </HTMLObject>
+	  <HTMLObject Locale="fr">        <!--Puis, entrez les <span style='color:#FF0000'>coordonnées</span> et appuyez sur le bouton ENVOYER.-->        </HTMLObject>
+	  <HTMLObject Locale="hr">        <!--Zatim unesite <span style='color:#FF0000'>detalje kontakta</span> i pritisnite gumb SEND (šalji).-->        </HTMLObject>
+	  <HTMLObject Locale="hu">        <!--Ezután adja meg a <span style='color:#FF0000'>kapcsolati adatokat</span>, és nyomja meg a SEND (KÜLDÉS) gombot.-->        </HTMLObject>
+	  <HTMLObject Locale="it">        <!--Quindi inserire i <span style='color:#FF0000'>dati di contatto</span> e premere INVIA.-->        </HTMLObject>
+	  <HTMLObject Locale="ja">        <!--その後<span style='color:#FF0000'>連絡先詳細情報</span>を記入し送信ボタンを押して下さい。-->        </HTMLObject>
+	  <HTMLObject Locale="ko">        <!--그 다음 <span style='color:#FF0000'>상세 문의 사항</span>을 입력한 후 SEND(보내기) 버튼을 누르십시오.-->        </HTMLObject>
+	  <HTMLObject Locale="nl">        <!--Voer vervolgens <span style='color:#FF0000'>contactgegevens</span> in en druk op de knop VERZENDEN.-->        </HTMLObject>
+	  <HTMLObject Locale="no">        <!--Skriv deretter <span style='color:#FF0000'>kontaktinformasjoner</span> og trykk SEND-knappen.-->        </HTMLObject>
+	  <HTMLObject Locale="pl">        <!--Następnie wprowadzić <span style='color:#FF0000'>dane kontaktowe</span> i nacisnąć przycisk WYŚLIJ.-->        </HTMLObject>
+	  <HTMLObject Locale="pt_BR">        <!--Em seguida, digite <span style='color:#FF0000'>detalhes de contato</span> e pressione o botão ENVIAR.-->        </HTMLObject>
+	  <HTMLObject Locale="pt">        <!--Em seguida, introduza <span style='color:#FF0000'>pormenores de contacto</span> e pressione o botão ENVIAR.-->        </HTMLObject>
+	  <HTMLObject Locale="ro">        <!--Apoi introduceţi <span style='color:#FF0000'>informaţiile de contact</span> şi apăsaţi pe butonul TRIMITERE.-->        </HTMLObject>
+	  <HTMLObject Locale="ru">        <!--Затем введите <span style='color:#FF0000'>контактные данные</span> и нажмите кнопку SEND (Отправить).-->        </HTMLObject>
+	  <HTMLObject Locale="sl">        <!--Nato vnesite <span style='color:#FF0000'>kontaktne podatke</span> in pritisnite gumb POŠLJI.-->        </HTMLObject>
+	  <HTMLObject Locale="sv">        <!--För sedan in <span style='color:#FF0000'>kontaktuppgifter</span> och tryck på knappen SKICKA.-->        </HTMLObject>
+	  <HTMLObject Locale="th">        <!--โปรดป้อน <span style='color:#FF0000'>รายละเอียดการติดต่อ</span> และกดปุ่ม SEND (ส่ง)-->        </HTMLObject>
+	  <HTMLObject Locale="tr">        <!--Sonra <span style='color:#FF0000'>irtibat detaylarını</span> girin ve SEND düğmesine basın.-->        </HTMLObject>
+	  <HTMLObject Locale="vi">        <!--Then enter <span style="color:#FF0000">contact details</span> and press SEND button.-->        </HTMLObject>
+  
+ <FeedbackGroup ID="contact">
+
+<Label Locale="bg" Label="Контакт" Bold="true" />
+<Label Locale="zh_CN" Label="联系" Bold="true" />
+<Label Locale="zh_TW" Label="聯絡" Bold="true" />
+<Label Locale="cs" Label="Kontakt" Bold="true" />
+<Label Locale="da" Label="Kontakt" Bold="true" />
+<Label Locale="de" Label="Kontakt" Bold="true" />
+<Label Locale="el" Label="Επικοινωνία" Bold="true" />
+<Label Locale="en" Label="Contact" Bold="true" />
+<Label Locale="es" Label="Contacto" Bold="true" />
+<Label Locale="fi" Label="Yhteydenotto" Bold="true" />
+<Label Locale="fr" Label="Contact" Bold="true" />
+<Label Locale="hr" Label="Contact" Bold="true" />
+<Label Locale="hu" Label="Kapcsolatfelvétel" Bold="true" />
+<Label Locale="it" Label="Contatti" Bold="true" />
+<Label Locale="ja" Label="問い合わせ" Bold="true" />
+<Label Locale="ko" Label="문의" Bold="true" />
+<Label Locale="nl" Label="Contact" Bold="true" />
+<Label Locale="no" Label="Kontakt" Bold="true" />
+<Label Locale="pl" Label="Kontakt" Bold="true" />
+<Label Locale="pt_BR" Label="Contato" Bold="true" />
+<Label Locale="pt" Label="Contacto" Bold="true" />
+<Label Locale="ro" Label="Contact" Bold="true" />
+<Label Locale="ru" Label="Контакты" Bold="true" />
+<Label Locale="sl" Label="Contact" Bold="true" />
+<Label Locale="sv" Label="Kontakta" Bold="true" />
+<Label Locale="th" Label="ติดต่อ" Bold="true" />
+<Label Locale="tr" Label="Temas kurun" Bold="true" />
+<Label Locale="vi" Label="Contact" Bold="true" />
+
+        <FeedbackElement ID="contact_name" Mandatory="true">
+              <Label Locale="bg" Label="Фирма *" />
+              <Label Locale="zh_CN" Label="公司 *" />
+              <Label Locale="zh_TW" Label="公司名稱 *" />
+              <Label Locale="cs" Label="Společnost *" />
+              <Label Locale="da" Label="Virksomhed *" />
+              <Label Locale="de" Label="Firma *" />
+              <Label Locale="el" Label="Εταιρία *" />
+              <Label Locale="en" Label="Company *" />
+              <Label Locale="es" Label="Empresa *" />
+              <Label Locale="fi" Label="Yritys *" />
+              <Label Locale="fr" Label="Société *" />
+              <Label Locale="hr" Label="Company *" />
+              <Label Locale="hu" Label="Cég *" />
+              <Label Locale="it" Label="Società *" />
+              <Label Locale="ja" Label="会社 *" />
+              <Label Locale="ko" Label="회사 *" />
+              <Label Locale="nl" Label="Bedrijf *" />
+              <Label Locale="no" Label="Firma *" />
+              <Label Locale="pl" Label="Firma *" />
+              <Label Locale="pt_BR" Label="Companhia *" />
+              <Label Locale="pt" Label="Empresa *" />
+              <Label Locale="ro" Label="Companie *" />
+              <Label Locale="ru" Label="Организация *" />
+              <Label Locale="sl" Label="Company *" />
+              <Label Locale="sv" Label="Företag *" />
+              <Label Locale="th" Label="บริษัท *" />
+              <Label Locale="tr" Label="Şirket *" />
+              <Label Locale="vi" Label="Company *" />
+              <TextObject Columns="40" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_dealercode">
+              <Label Locale="bg" Label="Код на дилъра" />
+              <Label Locale="zh_CN" Label="经销商代码" />
+              <Label Locale="zh_TW" Label="經銷商代碼" />
+              <Label Locale="cs" Label="Kód prodejce" />
+              <Label Locale="da" Label="Forhandlerkode" />
+              <Label Locale="de" Label="Händlernummer" />
+              <Label Locale="el" Label="Κωδικός εμπόρου" />
+              <Label Locale="en" Label="Dealer Code" />
+              <Label Locale="es" Label="Código del concesionario" />
+              <Label Locale="fi" Label="Piirimyyjän koodi" />
+              <Label Locale="fr" Label="Code concessionnaire" />
+              <Label Locale="hr" Label="Kodna oznaka prodavača" />
+              <Label Locale="hu" Label="Kereskedő kódja" />
+              <Label Locale="it" Label="Codice Concessionario" />
+              <Label Locale="ja" Label="ディーラーコード" />
+              <Label Locale="ko" Label="딜러 코드" />
+              <Label Locale="nl" Label="Dealercode" />
+              <Label Locale="no" Label="Forhandlerkode" />
+              <Label Locale="pl" Label="Kod Dealera" />
+              <Label Locale="pt_BR" Label="Código da concessionária" />
+              <Label Locale="pt" Label="Código do Comerciante" />
+              <Label Locale="ro" Label="Cod dealer" />
+              <Label Locale="ru" Label="Код дилера" />
+              <Label Locale="sl" Label="Koda trgovcu" />
+              <Label Locale="sv" Label="Återförsäljarkod" />
+              <Label Locale="th" Label="รหัสตัวแทนจำหน่าย" />
+              <Label Locale="tr" Label="Satıcı Kodu" />
+              <Label Locale="vi" Label="Dealer Code" />
+              <TextObject Columns="15" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_person" Mandatory="true">
+              <Label Locale="bg" Label="Лице за връзка *" />
+              <Label Locale="zh_CN" Label="联系人 *" />
+              <Label Locale="zh_TW" Label="聯絡人 *" />
+              <Label Locale="cs" Label="Kontaktní osoba *" />
+              <Label Locale="da" Label="Kontaktperson *" />
+              <Label Locale="de" Label="Kontaktperson *" />
+              <Label Locale="el" Label="Πρόσωπο επικοινωνίας *" />
+              <Label Locale="en" Label="Contact Person *" />
+              <Label Locale="es" Label="Persona de contacto *" />
+              <Label Locale="fi" Label="Yhteyshenkilö *" />
+              <Label Locale="fr" Label="Nom du contact *" />
+              <Label Locale="hr" Label="Osoba za kontakt *" />
+              <Label Locale="hu" Label="Kapcsolati személy *" />
+              <Label Locale="it" Label="Referente *" />
+              <Label Locale="ja" Label="連絡先氏名 *" />
+              <Label Locale="ko" Label="문의자 *" />
+              <Label Locale="nl" Label="Contactpersoon *" />
+              <Label Locale="no" Label="Kontaktperson *" />
+              <Label Locale="pl" Label="Osoba kontaktowa *" />
+              <Label Locale="pt_BR" Label="Pessoa de contato *" />
+              <Label Locale="pt" Label="Pessoa Contacto *" />
+              <Label Locale="ro" Label="Persoană de contact *" />
+              <Label Locale="ru" Label="Ответственный за связь *" />
+              <Label Locale="sl" Label="Kontaktna oseba *" />
+              <Label Locale="sv" Label="Kontaktperson *" />
+              <Label Locale="th" Label="บุคคลที่สามารถติดต่อได้ *" />
+              <Label Locale="tr" Label="İrtibat Görevlisi *" />
+              <Label Locale="vi" Label="Contact Person *" />
+              <TextObject Columns="35" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_street">
+              <Label Locale="bg" Label="Улица" />
+              <Label Locale="zh_CN" Label="街道" />
+              <Label Locale="zh_TW" Label="街道名" />
+              <Label Locale="cs" Label="Ulice" />
+              <Label Locale="da" Label="Gade" />
+              <Label Locale="de" Label="Straße" />
+              <Label Locale="el" Label="Οδός" />
+              <Label Locale="en" Label="Street" />
+              <Label Locale="es" Label="Calle" />
+              <Label Locale="fi" Label="Katu" />
+              <Label Locale="fr" Label="Rue" />
+              <Label Locale="hr" Label="Street" />
+              <Label Locale="hu" Label="Utca, házszám" />
+              <Label Locale="it" Label="Via" />
+              <Label Locale="ja" Label="番地等" />
+              <Label Locale="ko" Label="주소" />
+              <Label Locale="nl" Label="Straatnaam" />
+              <Label Locale="no" Label="Gate" />
+              <Label Locale="pl" Label="Ulica" />
+              <Label Locale="pt_BR" Label="Rua" />
+              <Label Locale="pt" Label="Rua" />
+              <Label Locale="ro" Label="Strada" />
+              <Label Locale="ru" Label="Улица" />
+              <Label Locale="sl" Label="Street" />
+              <Label Locale="sv" Label="Gatuadress" />
+              <Label Locale="th" Label="ถนน" />
+              <Label Locale="tr" Label="Cadde" />
+              <Label Locale="vi" Label="Street" />
+              <TextObject Columns="35" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_plz">
+              <Label Locale="bg" Label="Пощенски код" />
+              <Label Locale="zh_CN" Label="ZIP/邮政编码" />
+              <Label Locale="zh_TW" Label="ZIP/郵政編碼" />
+              <Label Locale="cs" Label="PSČ" />
+              <Label Locale="da" Label="Postnummer" />
+              <Label Locale="de" Label="Postleitzahl" />
+              <Label Locale="el" Label="Ταχυδρομικός κώδικας" />
+              <Label Locale="en" Label="ZIP/PostalCode" />
+              <Label Locale="es" Label="ZIP/Código Postal" />
+              <Label Locale="fi" Label="Postinumero" />
+              <Label Locale="fr" Label="Code postal" />
+              <Label Locale="hr" Label="ZIP/PostalCode" />
+              <Label Locale="hu" Label="Postai irányítószám" />
+              <Label Locale="it" Label="CAP" />
+              <Label Locale="ja" Label="郵便番号" />
+              <Label Locale="ko" Label="우편번호" />
+              <Label Locale="nl" Label="Postcode" />
+              <Label Locale="no" Label="Postnummer" />
+              <Label Locale="pl" Label="Kod pocztowy" />
+              <Label Locale="pt_BR" Label="CEP" />
+              <Label Locale="pt" Label="ZIP/Código Postal" />
+              <Label Locale="ro" Label="Cod poştal" />
+              <Label Locale="ru" Label="ZIP/Почтовый индекс" />
+              <Label Locale="sl" Label="ZIP/PostalCode" />
+              <Label Locale="sv" Label="Postnummer" />
+              <Label Locale="th" Label="รหัสไปรษณีย์" />
+              <Label Locale="tr" Label="ZIP/Posta Kodu" />
+              <Label Locale="vi" Label="ZIP/PostalCode" />
+              <TextObject Columns="10" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_city">
+              <Label Locale="bg" Label="Град" />
+              <Label Locale="zh_CN" Label="城市" />
+              <Label Locale="zh_TW" Label="城市名" />
+              <Label Locale="cs" Label="Město" />
+              <Label Locale="da" Label="By" />
+              <Label Locale="de" Label="Ort" />
+              <Label Locale="el" Label="Πόλη" />
+              <Label Locale="en" Label="City" />
+              <Label Locale="es" Label="Ciudad" />
+              <Label Locale="fi" Label="Kaupunki" />
+              <Label Locale="fr" Label="Ville" />
+              <Label Locale="hr" Label="City" />
+              <Label Locale="hu" Label="Város" />
+              <Label Locale="it" Label="Città" />
+              <Label Locale="ja" Label="市町村等" />
+              <Label Locale="ko" Label="도시명" />
+              <Label Locale="nl" Label="Plaats" />
+              <Label Locale="no" Label="By" />
+              <Label Locale="pl" Label="Miasto" />
+              <Label Locale="pt_BR" Label="Cidade" />
+              <Label Locale="pt" Label="Cidade" />
+              <Label Locale="ro" Label="Oraş" />
+              <Label Locale="ru" Label="Город" />
+              <Label Locale="sl" Label="City" />
+              <Label Locale="sv" Label="Postadress" />
+              <Label Locale="th" Label="ที่ตั้ง" />
+              <Label Locale="tr" Label="Şehir" />
+              <Label Locale="vi" Label="City" />
+              <TextObject Columns="30" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_country" Mandatory="true">
+              <Label Locale="bg" Label="Държава *" />
+              <Label Locale="zh_CN" Label="国家 *" />
+              <Label Locale="zh_TW" Label="國家 *" />
+              <Label Locale="cs" Label="Země  *" />
+              <Label Locale="da" Label="Land *" />
+              <Label Locale="de" Label="Land *" />
+              <Label Locale="el" Label="Χώρα *" />
+              <Label Locale="en" Label="Country *" />
+              <Label Locale="es" Label="País *" />
+              <Label Locale="fi" Label="Maa *" />
+              <Label Locale="fr" Label="Pays *" />
+              <Label Locale="hr" Label="Država *" />
+              <Label Locale="hu" Label="Ország *" />
+              <Label Locale="it" Label="Paese *" />
+              <Label Locale="ja" Label="国 *" />
+              <Label Locale="ko" Label="국가 *" />
+              <Label Locale="nl" Label="Land *" />
+              <Label Locale="no" Label="Land *" />
+              <Label Locale="pl" Label="Kraj *" />
+              <Label Locale="pt_BR" Label="País *" />
+              <Label Locale="pt" Label="País *" />
+              <Label Locale="ro" Label="Ţara *" />
+              <Label Locale="ru" Label="Страна *" />
+              <Label Locale="sl" Label="Država *" />
+              <Label Locale="sv" Label="Land *" />
+              <Label Locale="th" Label="ประเทศ *" />
+              <Label Locale="tr" Label="Ülke *" />
+              <Label Locale="vi" Label="Country *" />
+              <TextObject Columns="30" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_phone" Mandatory="true">
+              <Label Locale="bg" Label="Телефон *" />
+              <Label Locale="zh_CN" Label="电话 *" />
+              <Label Locale="zh_TW" Label="電話 *" />
+              <Label Locale="cs" Label="Telefon *" />
+              <Label Locale="da" Label="Telefon *" />
+              <Label Locale="de" Label="Telefon *" />
+              <Label Locale="el" Label="Τηλέφωνο *" />
+              <Label Locale="en" Label="Phone *" />
+              <Label Locale="es" Label="Teléfono *" />
+              <Label Locale="fi" Label="Puhelin *" />
+              <Label Locale="fr" Label="Numéro de téléphone *" />
+              <Label Locale="hr" Label="Telefon *" />
+              <Label Locale="hu" Label="Telefon *" />
+              <Label Locale="it" Label="Telefono *" />
+              <Label Locale="ja" Label="電話番号 *" />
+              <Label Locale="ko" Label="전화 *" />
+              <Label Locale="nl" Label="Telefoon *" />
+              <Label Locale="no" Label="Telefon *" />
+              <Label Locale="pl" Label="Telefon *" />
+              <Label Locale="pt_BR" Label="Tel. *" />
+              <Label Locale="pt" Label="Telefone *" />
+              <Label Locale="ro" Label="Telefon *" />
+              <Label Locale="ru" Label="Телефон *" />
+              <Label Locale="sl" Label="Telefon *" />
+              <Label Locale="sv" Label="Telefon *" />
+              <Label Locale="th" Label="หมายเลขโทรศัพท์ *" />
+              <Label Locale="tr" Label="Telefon *" />
+              <Label Locale="vi" Label="Phone *" />
+              <TextObject Columns="30" />
+          </FeedbackElement>  
+      <FeedbackElement ID="contact_fax">
+              <Label Locale="bg" Label="Fax" />
+              <Label Locale="zh_CN" Label="传真号码" />
+              <Label Locale="zh_TW" Label="傳真號Fax" />
+              <Label Locale="cs" Label="Fax" />
+              <Label Locale="da" Label="Fax" />
+              <Label Locale="de" Label="Fax" />
+              <Label Locale="el" Label="Φαξ" />
+              <Label Locale="en" Label="Fax" />
+              <Label Locale="es" Label="Fax" />
+              <Label Locale="fi" Label="Faksi" />
+              <Label Locale="fr" Label="Fax" />
+              <Label Locale="hr" Label="Fax" />
+              <Label Locale="hu" Label="Fax" />
+              <Label Locale="it" Label="Fax" />
+              <Label Locale="ja" Label="ファックス" />
+              <Label Locale="ko" Label="팩스 번호" />
+              <Label Locale="nl" Label="Fax" />
+              <Label Locale="no" Label="Faks" />
+              <Label Locale="pl" Label="Fax" />
+              <Label Locale="pt_BR" Label="Fax" />
+              <Label Locale="pt" Label="Fax" />
+              <Label Locale="ro" Label="Fax" />
+              <Label Locale="ru" Label="Номер факса" />
+              <Label Locale="sl" Label="Fax" />
+              <Label Locale="sv" Label="Fax." />
+              <Label Locale="th" Label="แฟกซ์" />
+              <Label Locale="tr" Label="Faks" />
+              <Label Locale="vi" Label="Fax" />
+              <TextObject Columns="30" />
+          </FeedbackElement>  
+      <FeedbackElement ID="contact_mail" Mandatory="true">
+              <Label Locale="bg" Label="E-mail *" />
+              <Label Locale="zh_CN" Label="电子信箱 *" />
+              <Label Locale="zh_TW" Label="電子信箱E-mail *" />
+              <Label Locale="cs" Label="E-mail *" />
+              <Label Locale="da" Label="E-mail *" />
+              <Label Locale="de" Label="E-Mail *" />
+              <Label Locale="el" Label="Ηλεκτρονικό ταχυδρομείο *" />
+              <Label Locale="en" Label="E-mail *" />
+              <Label Locale="es" Label="Correo-e *" />
+              <Label Locale="fi" Label="Sähköposti *" />
+              <Label Locale="fr" Label="E-mail *" />
+              <Label Locale="hr" Label="E-mail *" />
+              <Label Locale="hu" Label="e-mail *" />
+              <Label Locale="it" Label="E-mail *" />
+              <Label Locale="ja" Label="電子メール *" />
+              <Label Locale="ko" Label="이메일 주소 *" />
+              <Label Locale="nl" Label="E-mail *" />
+              <Label Locale="no" Label="E-post *" />
+              <Label Locale="pl" Label="E-mail *" />
+              <Label Locale="pt_BR" Label="E-mail *" />
+              <Label Locale="pt" Label="E-mail *" />
+              <Label Locale="ro" Label="E-mail *" />
+              <Label Locale="ru" Label="Адрес электронной почты *" />
+              <Label Locale="sl" Label="E-mail *" />
+              <Label Locale="sv" Label="E-post *" />
+              <Label Locale="th" Label="อีเมล์ *" />
+              <Label Locale="tr" Label="E-Posta *" />
+              <Label Locale="vi" Label="E-mail *" />
+              <TextObject Columns="35" />
+          </FeedbackElement>  
+
+       </FeedbackGroup> 
+ 
+   </FeedbackBody>
+
+</Feedback>
+

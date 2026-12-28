@@ -1,0 +1,108 @@
+DESCRIPTION_ID	LOCALE	TEXT
+1	de	GDS Core Software
+1	en	GDS Core Software
+3	de	GDS SmartStart
+3	en	GDS SmartStart
+5	de	MDI Software
+5	en	MDI Software
+7	de	GDS Systemumgebungs-Installation
+7	en	GDS Environment Installer
+9	de	GDS JRE 1.4.2_19
+9	en	GDS JRE 1.4.2_19
+10	en	GDS JRE 1.5.0_22
+118	de	GDS Daten Chevrolet Camaro_Equinox
+118	en	GDS Data Chevrolet Camaro_Equinox
+119	de	GDS Daten Buick LaCrosse_Allure
+119	en	GDS Data Buick LaCrosse_Allure
+120	en	GDS Data 2010 Buick LaCrosse, Daewoo Matiz, GMC Terrain, Cadillac SRX, & the 1954 Chevrolet Corvette
+121	en	GDS Data 2010  Daewoo Matiz, GMC Terrain, & the 1953 Chevrolet Corvette
+122	en	GDS Data 2011 Buick Regal, 2010 Daewoo Matiz, Chevrolet Sail, Chevrolet Spark, Holden Barin Spark, Opel Astra, Vauxhall Astra, & the 1953 Chevrolet Corvette
+125	de	GDS Daten GME Opel/Vauxhall
+125	en	GDS Data GME Opel/Vauxhall
+127	de	GDS Daten GMAP Daewoo
+127	en	GDS Data GMAP Daewoo
+128	de 	GDS Daten GMAP China
+128	en	GDS Data GMAP China
+129	de	GDS Daten GMAP Holden
+129	en	GDS Data GMAP Holden
+130	de	GDS Daten GMAP
+130	en	GDS Data GMAP
+131	de	GDS Daten GMLAAM
+131	en	GDS Data GMLAAM
+132	de	GDS Daten GME Cadillac
+132	en	GDS Data GME Cadillac
+133	de	GDS Daten GME Chevrolet
+133	en	GDS Data GME Chevrolet
+134	de	GDS Daten Cadillac SRX
+134	en	GDS Data Cadillac SRX
+135	en	GDS Data Chevrolet Camaro_Equinox_Cruze
+136	en	GDS Data Buick LaCrosse_Allure_Terrain
+137	en	GDS Data Saab worldwide
+138	en	GMAP without Holden, China and Daewoo
+139	en	GDS Data GMNA Buick, Pontiac, and GMC
+140	en	GDS Data GMNA Cadillac
+141	en	GDS Data GMNA Chevrolet
+142	en	GDS Data pre-production vehicles: 1953 Chevrolet Corvette
+200	en	GDS 2 Data GMNA
+201	en	GDS 2 Data GME
+202	en	GDS 2 Data Global
+203	en	GDS 2 Data Opel/Vauxhall
+204	en	GDS 2 Data all makes
+205	en	GDS 2 Data Saab
+206	en	GDS 2 Data China
+207	en	GDS 2 Data Freightliner
+220	en	GDS 2 Data GM PreProduction
+50000	en	TIS2Web Connectivity Proxy
+100000	de	Tech2 J2534 Treiber
+100000	en	Tech2 J2534 Driver
+100001	de	Scan100 J2534 Treiber
+100001	en	Scan100 J2534 Driver
+100100	en	ICOP Client
+200000	en	Tech2Win
+200001	en	Tech2Win (1 Day)
+300000	en	Akamai Download Speed Test Files
+400010	en	(Help) Isoview CGM Viewer
+400020	en	(Help) Metaweb CGM Viewer
+400030	en	(Help) TIFF Viewer
+400040	en	(Help) SuperPro Driver Installation
+400041	en	(Help) SuperPro Driver Test
+400042	en	(Help) SuperPro Driver Uninstall
+500050	en	(News) Landi Renzo LPG
+500100	en	(News) Labor Time Data
+500105	en	(News) EDITH Setup
+500110	en	(News) WTT Setup
+501000	en	GDS 2 Core
+501100	en	GDS 2 Data Deliverable
+600000	en	(Help-News) Java Runtime Environment
+600010	en	2004vibe2WD_MT_DTCP0133
+600011	en	2004vibeAWD_AT_DTCP0133
+600012	en	2005-2006vibe2WD_AT
+600013	en	2005-2006vibe2WD_AT_Stabilitrak
+600014	en	2005-2006vibe2WD_MT
+600015	en	2005vibeAWD_DTCP0133
+600016	en	2006vibeAWD_AT_DTCP0133
+600017	en	2009vibe2WD_AT_DTCP0456
+600018	en	2009vibe2WD_AT_No_Start_Extended_Crank 
+600019	en	2009vibe2WD_MT_DTCP0456
+600020	en	2009vibe2WD_MT_No_Start_Extended_Crank
+600021	en	2009vibe_GT_harshdownshift
+600022	en	2009vibe_base_harshdownshift
+600023	en	2010vibe2WD_AT_DTCP0456
+600024	en	2010vibe2WD_MT_DTCP0456
+600025	en	Vibe Application
+600026	en	2009vibe2WD_2.4AT_BASE_DTCP0456
+600027	en	2009vibe2WD_2.4AT_GT_DTCP0456
+600028	en	2009vibe2WD_2.4MT_DTCP0456
+600029	en	2009vibeAWD_2.4AT_DTCP0456
+600030	en	2010vibe2WD_2.4AT_BASE_DTCP0456
+600031	en	2010vibe2WD_2.4AT_GT_DTCP0456
+600032	en	2010vibe2WD_AT_DTCP2195
+600033	en	2010vibe2WD_MT_DTCP2195
+600034	en	2010vibeAWD_2.4AT_DTCP0456
+600035	en	2010vibe2WD_2.4MT_DTCP0456
+600036	en	2010vibe2WD_AT_DTCP2195
+600037	en	2010vibe2WD_MT_DTCP2195
+600038	en	2009vibe2WD_AT_DTCP2195
+600039	en	2009vibe2WD_MT_DTCP2195
+1000000000	en	Data Deliverable Descriptor
+1000100000	en	GDS 2 Data Deliverable Descriptor

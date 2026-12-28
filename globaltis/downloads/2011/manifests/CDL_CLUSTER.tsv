@@ -1,0 +1,7 @@
+CLUSTER_ID	BASE_URL	IS_AKAMAI	DESCRIPTION	PRIORITY
+1	https://www.tis2webexample.edgesuite.net/gds/uce-preprod/cdl_3	1	AKAMAI Edge Servers	1
+2	http://tis2webpp.xw.gm.com/webserv/cdl_common	0	TIS2Web Web Servers	2
+2	https://www.tis2webexample.edgesuite.net/gds/uce-preprod/cdl_3	1	AKAMAI Edge Servers	1
+3	http://tis2webpp.xw.gm.com/webserv/cdl_tmp	0	TIS2Web Web Servers (Prod Imports)	2
+3	https://www.tis2webexample.edgesuite.net/gds/uce-prod/cdl_tmp	1	Akamai Edge Servers (Prod Imports)	1
+10	http://localhost/local_storage	0	placeholder only	1

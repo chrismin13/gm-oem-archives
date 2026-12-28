@@ -1,0 +1,1946 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--DOCTYPE Feedback SYSTEM "../feedback.dtd" -->
+<Feedback Version="0.0">
+
+ <FeedbackHeader>
+       <FeedbackType FeedbackTypeID="Tech2Win" ServiceInformationType="SCDS" >
+           <Label Locale="bg" Label="Обратна връзка на TIS2Web за Tech2Win" />
+           <Label Locale="zh_CN" Label="TIS2Web的Tech2Win反馈" />
+           <Label Locale="zh_TW" Label="用於Tech2Win的TIS2Web反饋" />
+           <Label Locale="cs" Label="Reakce - rozhraní TIS2Web pro aplikaci Tech2Win" />
+           <Label Locale="da" Label="TIS2Web-tilbagemelding til Tech2Win" />
+           <Label Locale="de" Label="TIS2Web Online Feedback für Tech2Win" />
+           <Label Locale="el" Label="Σχόλια TIS2Web για το Tech2Win" />
+           <Label Locale="en" Label="TIS2Web Feedback for Tech2Win" />
+           <Label Locale="es" Label="Comentarios de TIS2Web para Tech2Win" />
+           <Label Locale="fi" Label="TIS2Web-palaute Tech2Winiin" />
+           <Label Locale="fr" Label="Feedback TIS2Web pour Tech2Win" />
+           <Label Locale="hr" Label="Povratna informacija TIS2Web-a za Tech2Win" />
+           <Label Locale="hu" Label="TIS2Web visszacsatolás Tech2Winhez" />
+           <Label Locale="it" Label="Feedback TIS2Web per Tech2Win" />
+           <Label Locale="ja" Label="Tech2Win用のTIS2Webフィードバック" />
+           <Label Locale="ko" Label="Tech2Win에 대한 TIS2Web 피드백" />
+           <Label Locale="nl" Label="TIS2Web-feedback voor Tech2Win" />
+           <Label Locale="no" Label="TIS2Web tilbakemelding for Tech2Win" />
+           <Label Locale="pl" Label="TIS2Web — komentarz dotyczący Tech2Win" />
+           <Label Locale="pt_BR" Label="Comentário do TIS2Web para o Tech2Win" />
+           <Label Locale="pt" Label="TIS2Web Retorno para o Tech2Win" />
+           <Label Locale="ro" Label="Feedback TIS2Web pentru Tech2Win" />
+           <Label Locale="ru" Label="Обратная связь TIS2Web для Tech2Win" />
+           <Label Locale="sl" Label="Povratne informacije sistema TIS2Web za program Tech2Win" />
+           <Label Locale="sv" Label="TIS2Web-feedback för Tech2Win" />
+           <Label Locale="th" Label="คำแนะนำและข้อเสนอแนะ TIS2Web สำหรับ Tech2Win" />
+           <Label Locale="tr" Label="Tech2Win için TIS2Web Geribeslemesi" />
+           <Label Locale="vi" Label="TIS2Web Feedback for Tech2Win" />
+       </FeedbackType>
+       <FeedbackForm Locale="bg" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="zh_CN" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="zh_TW" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="cs" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="da" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="de" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="el" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="en" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="es" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="fi" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="fr" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="hr" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="hu" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="it" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="ja" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="ko" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="nl" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="no" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="pl" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="pt_BR" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="pt" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="ro" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="ru" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="sl" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="sv" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="th" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="tr" Version="0.0" Date="2010-03-23" />
+       <FeedbackForm Locale="vi" Version="0.0" Date="2010-03-23" />
+       <FeedbackProcessing EMail="tis@de.gm.com" />
+       <Settings>
+           <Label Locale="bg" Label="Текущи настройки" Bold="true" />
+           <Label Locale="zh_CN" Label="当前设置" Bold="true" />
+           <Label Locale="zh_TW" Label="現行設定" Bold="true" />
+           <Label Locale="cs" Label="Aktuální nastavení" Bold="true" />
+           <Label Locale="da" Label="Aktuelle indstillinger" Bold="true" />
+           <Label Locale="de" Label="Aktuelle Einstellungen" Bold="true" />
+           <Label Locale="el" Label="Τρέχουσες ρυθμίσεις" Bold="true" />
+           <Label Locale="en" Label="Current Settings" Bold="true" />
+           <Label Locale="es" Label="Preferencias actuales" Bold="true" />
+           <Label Locale="fi" Label="Nykyiset asetukset" Bold="true" />
+           <Label Locale="fr" Label="Paramètres actuels" Bold="true" />
+           <Label Locale="hr" Label="Tekuće postavke" Bold="true" />
+           <Label Locale="hu" Label="Jelenlegi beállítások" Bold="true" />
+           <Label Locale="it" Label="Impostazioni attuali" Bold="true" />
+           <Label Locale="ja" Label="現行設定" Bold="true" />
+           <Label Locale="ko" Label="현재 설정 상태" Bold="true" />
+           <Label Locale="nl" Label="Huidige instellingen" Bold="true" />
+           <Label Locale="no" Label="Gjeldende innstillinger" Bold="true" />
+           <Label Locale="pl" Label="Bieżące ustawienia" Bold="true" />
+           <Label Locale="pt_BR" Label="Configurações atuais" Bold="true" />
+           <Label Locale="pt" Label="Definições Actuais" Bold="true" />
+           <Label Locale="ro" Label="Setări curente" Bold="true" />
+           <Label Locale="ru" Label="Текущие параметры настройки" Bold="true" />
+           <Label Locale="sl" Label="Trenutne nastavitve" Bold="true" />
+           <Label Locale="sv" Label="Aktuella inställningar" Bold="true" />
+           <Label Locale="th" Label="การตั้งค่าปัจจุบัน" Bold="true" />
+           <Label Locale="tr" Label="Mevcut Ayarlar" Bold="true" />
+           <Label Locale="vi" Label="Current Settings" Bold="true" />
+           <Group>
+              <Setting ItemID="Country" />
+              <Setting ItemID="Locale" />
+	      <Setting ItemID="ApplicationVersion" />
+	      <Setting ItemID="Server" />
+      </Group>
+           <Group>
+		   <Setting ItemID="ModuleVersion-VC" />
+		   <Setting ItemID="DatabaseVersion-VC" />
+		   <Setting ItemID="ModuleVersion-SI" />
+		   <Setting ItemID="DatabaseVersion-SI" />
+			  <Setting ItemID="ModuleVersion-LT" />              
+              <Setting ItemID="DatabaseVersion-LT" />
+           </Group>
+           <Group>
+              <Setting ItemID="SalesMake" />
+              <Setting ItemID="VIN" />
+              <Setting ItemID="Model" />
+              <Setting ItemID="ModelYear" />
+              <Setting ItemID="Engine" />
+              <Setting ItemID="Transmission" />
+           </Group> 
+       </Settings>
+   </FeedbackHeader> 
+
+   <FeedbackBody>
+
+<HTMLObject Locale="bg">        <!--Задължителните полета (*) трябва да бъдат попълнени, преди да изпращате формуляра за обратна връзка.-->        </HTMLObject> 
+	  <HTMLObject Locale="zh_CN">        <!--在寄出反馈表格之前，请填写必填栏目(*)。-->        </HTMLObject> 
+	  <HTMLObject Locale="zh_TW">        <!--必填欄目（標*號者）都必須填寫，才能發送出反饋意見表格。-->        </HTMLObject> 
+	  <HTMLObject Locale="cs">        <!--Před odesláním formuláře musíte vyplnit povinná pole (*).-->        </HTMLObject> 
+	  <HTMLObject Locale="da">        <!--Obligatoriske felter (*) skal udfyldes, før feedbackformularen returneres.-->        </HTMLObject> 
+	  <HTMLObject Locale="de">        <!--Vor Versenden des Formulares müssen alle mit (*) gekennzeichneten Pflichtfelder ausgefüllt sein.-->        </HTMLObject> 
+	  <HTMLObject Locale="el">        <!--Τα υποχρεωτικά πεδία (*) πρέπει να συμπληρώνονται πριν αποσταλεί η φόρμα σχολίων.-->        </HTMLObject> 
+	  <HTMLObject Locale="en">        <!--Mandatory fields (*) must be filled out before sending the feedback form.-->        </HTMLObject> 
+	  <HTMLObject Locale="es">        <!--Los campos obligatorios (*) deben rellenarse antes de enviar el formulario de comentarios.-->        </HTMLObject> 
+	  <HTMLObject Locale="fi">        <!--Pakolliset kentät (*) on täytettävä ennen palautelomakkeen lähettämistä.-->        </HTMLObject> 
+	  <HTMLObject Locale="fr">        <!--Les champs obligatoires (*) doivent être remplis avant d'envoyer le formulaire de feed-back.-->        </HTMLObject> 
+	  <HTMLObject Locale="hr">        <!--Prije slanja obrasca za povratnu informaciju, moraju se ispuniti obvezna polja (*).-->        </HTMLObject> 
+	  <HTMLObject Locale="hu">        <!--A kötelezően kitöltendő mezőket (*) a visszacsatolási űrlap a elküldése előtt ki kell tölteni.-->        </HTMLObject> 
+	  <HTMLObject Locale="it">        <!--Compilare i campi obbligatori (*) prima di inviare il modulo di feedback.-->        </HTMLObject> 
+	  <HTMLObject Locale="ja">        <!--フィードバックフォームを送信する前に、必須フィールド（*）に記入しなければいけません。-->        </HTMLObject> 
+	  <HTMLObject Locale="ko">        <!--피드백 용지를 보내기 전에 꼭 의무적으로 기입해야 하는 칸(*)이 있습니다.-->        </HTMLObject> 
+	  <HTMLObject Locale="nl">        <!--Verplichte velden (*) moeten worden ingevuld voordat het feedbackformulier wordt verstuurd.-->        </HTMLObject> 
+	  <HTMLObject Locale="no">        <!--Obligatoriske felt (*) må fylles ut før innsending av tilbakemeldingsskjemaet.-->        </HTMLObject> 
+	  <HTMLObject Locale="pl">        <!--Przed wysłaniem formularza z uwagami należy wypełnić pola obowiązkowe (*).-->        </HTMLObject> 
+	  <HTMLObject Locale="pt_BR">        <!--Os campos obrigatórios (*) devem ser preenchidos antes de enviar o formulário de comentários.-->        </HTMLObject> 
+	  <HTMLObject Locale="pt">        <!--Os campos obrigatórios (*) devem ser preenchidos antes de enviar o formulário de retorno.-->        </HTMLObject> 
+	  <HTMLObject Locale="ro">        <!--Câmpurile obligatorii (*) se vor completa înainte de trimiterea formularului de răspuns.-->        </HTMLObject> 
+	  <HTMLObject Locale="ru">        <!--Перед отправкой бланка с замечаниями и предложениями должны быть заполнены обязательные поля (*).-->        </HTMLObject> 
+	  <HTMLObject Locale="sl">        <!--Obvezna polja (*) morate obvezno izpolniti, preden lahko pošljete obrazec za povratne informacije.-->        </HTMLObject> 
+	  <HTMLObject Locale="sv">        <!--Obligatoriska fält (*) måste fyllas i innan feedbackformuläret skickas.-->        </HTMLObject> 
+	  <HTMLObject Locale="th">        <!--ก่อนที่จะส่งแบบฟอร์มแสดงข้อคิดเห็น ต้องกรอกข้อมูลลงในช่องที่บังคับให้กรอกข้อมูล (*) ทั้งหมดให้ครบถ้วน-->        </HTMLObject> 
+	  <HTMLObject Locale="tr">        <!--Geribesleme formu gönderilmeden önce zorunlu alanlar (*) doldurulmalıdır.-->        </HTMLObject>
+	  <HTMLObject Locale="vi">        <!--Mandatory fields (*) must be filled out before sending the feedback form.-->        </HTMLObject> 
+
+
+	 <FeedbackGroup ID="t2emu_pc-info">
+          <Label Locale="bg" Label="Информация за вашия компютър" Bold="true" />
+          <Label Locale="zh_CN" Label="有关您电脑的信息" Bold="true" />
+          <Label Locale="zh_TW" Label="有關您的PC電腦的資訊" Bold="true" />
+          <Label Locale="cs" Label="Informace o vašem počítači" Bold="true" />
+          <Label Locale="da" Label="Oplysninger om pc’en" Bold="true" />
+          <Label Locale="de" Label="Information über Ihren PC" Bold="true" />
+          <Label Locale="el" Label="Πληροφορίες σχετικά με τον Η/Υ σας" Bold="true" />
+          <Label Locale="en" Label="Information about your PC" Bold="true" />
+          <Label Locale="es" Label="Información sobre su PC" Bold="true" />
+          <Label Locale="fi" Label="PC:täsi koskevat tiedot" Bold="true" />
+          <Label Locale="fr" Label="Informations sur votre PC" Bold="true" />
+          <Label Locale="hr" Label="Informacije o Vašem PC-u" Bold="true" />
+          <Label Locale="hu" Label="Információ az Ön számítógépéről" Bold="true" />
+          <Label Locale="it" Label="Informazioni sul vostro PC" Bold="true" />
+          <Label Locale="ja" Label="あなたのPC情報" Bold="true" />
+          <Label Locale="ko" Label="사용자 PC에 관한 정보" Bold="true" />
+          <Label Locale="nl" Label="Informatie over uw pc" Bold="true" />
+          <Label Locale="no" Label="Informasjon om din PC" Bold="true" />
+          <Label Locale="pl" Label="Informacje o komputerze" Bold="true" />
+          <Label Locale="pt_BR" Label="Informações sobre seu PC" Bold="true" />
+          <Label Locale="pt" Label="Informações sobre o seu computador" Bold="true" />
+          <Label Locale="ro" Label="Informaţii despre PC-ul dvs." Bold="true" />
+          <Label Locale="ru" Label="Информация о Вашем ПК" Bold="true" />
+          <Label Locale="sl" Label="Informacije o osebnem računalniku" Bold="true" />
+          <Label Locale="sv" Label="Information om din dator" Bold="true" />
+          <Label Locale="th" Label="ข้อมูลเกี่ยวกับคอมพิวเตอร์ของท่าน" Bold="true" />
+          <Label Locale="tr" Label="Bilgisayarınız hakkında bilgiler" Bold="true" />
+          <Label Locale="vi" Label="Information about your PC" Bold="true" />
+
+      <FeedbackElement ID="t2emu_pc-info_os" Mandatory="true">
+          <Label Locale="bg" Label="Операционна система *"/>
+          <Label Locale="zh_CN" Label="操作系统 *"/>
+          <Label Locale="zh_TW" Label="操作系統 *"/>
+          <Label Locale="cs" Label="Operacní systém *"/>
+          <Label Locale="da" Label="Operativsystem *"/>
+          <Label Locale="de" Label="Betriebssystem *"/>
+          <Label Locale="el" Label="Λειτουργικό σύστημα *"/>
+          <Label Locale="en" Label="Operating system *"/>
+          <Label Locale="es" Label="Sistema operativo *"/>
+          <Label Locale="fi" Label="Käyttöjärjestelmä *"/>
+          <Label Locale="fr" Label="Système d'exploitation *"/>
+          <Label Locale="hr" Label="Operacijski sustav *"/>
+          <Label Locale="hu" Label="Operációs rendszer *"/>
+          <Label Locale="it" Label="Sistema operativo *"/>
+          <Label Locale="ja" Label="ｵﾍﾟﾚｰﾃｨﾝｸﾞ ｼｽﾃﾑ : *"/>
+          <Label Locale="ko" Label="운영 시스템 *"/>
+          <Label Locale="nl" Label="Besturingssysteem  *"/>
+          <Label Locale="no" Label="Operativsystem *"/>
+          <Label Locale="pl" Label="System operacyjny *"/>
+          <Label Locale="pt_BR" Label="Sistema operacional *"/>
+          <Label Locale="pt" Label="Sistema operativo *"/>
+          <Label Locale="ro" Label="Sistem de operare *"/>
+          <Label Locale="ru" Label="Операционная система *"/>
+          <Label Locale="sl" Label="Operacijski sistem *"/>
+          <Label Locale="sv" Label="Operativsystem *"/>
+          <Label Locale="th" Label="ระบบปฏิบัติการ *"/>
+          <Label Locale="tr" Label="İşletim sistemi *"/>
+          <Label Locale="vi" Label="Operating system *"/>
+              <SelectionObject>
+                  <Option ID="t2emu_pc-info_os_a">
+<Label Locale="bg" Label="Windows Xp" />
+<Label Locale="zh_CN" Label="Windows XP" />
+<Label Locale="zh_TW" Label="Windows XP" />
+<Label Locale="cs" Label="Windows XP" />
+<Label Locale="da" Label="Windows XP" />
+<Label Locale="de" Label="Windows XP" />
+<Label Locale="el" Label="Windows XP" />
+<Label Locale="en" Label="Windows XP" />
+<Label Locale="es" Label="Windows XP" />
+<Label Locale="fi" Label="Windows XP" />
+<Label Locale="fr" Label="Windows XP" />
+<Label Locale="hr" Label="Windows XP" />
+<Label Locale="hu" Label="Windows XP" />
+<Label Locale="it" Label="Windows XP" />
+<Label Locale="ja" Label="Windows XP" />
+<Label Locale="ko" Label="Windows XP" />
+<Label Locale="nl" Label="Windows XP" />
+<Label Locale="no" Label="Windows XP" />
+<Label Locale="pl" Label="Windows XP" />
+<Label Locale="pt_BR" Label="Windows XP" />
+<Label Locale="pt" Label="Windows XP" />
+<Label Locale="ro" Label="Windows XP" />
+<Label Locale="ru" Label="Windows XP" />
+<Label Locale="sl" Label="Windows XP" />
+<Label Locale="sv" Label="Windows XP" />
+<Label Locale="th" Label="Windows XP" />
+<Label Locale="tr" Label="Windows XP" />
+<Label Locale="vi" Label="Windows XP" />
+                  </Option>
+                  <Option ID="t2emu_pc-info_os_b">
+<Label Locale="bg" Label="Windows Vista" />
+<Label Locale="zh_CN" Label="Windows Vista" />
+<Label Locale="zh_TW" Label="Windows Vista" />
+<Label Locale="cs" Label="Windows Vista" />
+<Label Locale="da" Label="Windows Vista" />
+<Label Locale="de" Label="Windows Vista" />
+<Label Locale="el" Label="Windows Vista" />
+<Label Locale="en" Label="Windows Vista" />
+<Label Locale="es" Label="Windows Vista" />
+<Label Locale="fi" Label="Windows Vista" />
+<Label Locale="fr" Label="Windows Vista" />
+<Label Locale="hr" Label="Windows Vista" />
+<Label Locale="hu" Label="Windows Vista" />
+<Label Locale="it" Label="Windows Vista" />
+<Label Locale="ja" Label="Windows Vista" />
+<Label Locale="ko" Label="Windows Vista" />
+<Label Locale="nl" Label="Windows Vista" />
+<Label Locale="no" Label="Windows Vista" />
+<Label Locale="pl" Label="Windows Vista" />
+<Label Locale="pt_BR" Label="Windows Vista" />
+<Label Locale="pt" Label="Windows Vista" />
+<Label Locale="ro" Label="Windows Vista" />
+<Label Locale="ru" Label="Windows Vista" />
+<Label Locale="sl" Label="Windows Vista" />
+<Label Locale="sv" Label="Windows Vista" />
+<Label Locale="th" Label="Windows Vista" />
+<Label Locale="tr" Label="Windows Vista" />
+<Label Locale="vi" Label="Windows Vista" />
+                  </Option>
+                  <Option ID="t2emu_pc-info_os_c">
+<Label Locale="bg" Label="Windows 7" />
+<Label Locale="zh_CN" Label="Windows 7" />
+<Label Locale="zh_TW" Label="Windows 7" />
+<Label Locale="cs" Label="Windows 7" />
+<Label Locale="da" Label="Windows 7" />
+<Label Locale="de" Label="Windows 7" />
+<Label Locale="el" Label="Windows 7" />
+<Label Locale="en" Label="Windows 7" />
+<Label Locale="es" Label="Windows 7" />
+<Label Locale="fi" Label="Windows 7" />
+<Label Locale="fr" Label="Windows 7" />
+<Label Locale="hr" Label="Windows 7" />
+<Label Locale="hu" Label="Windows 7" />
+<Label Locale="it" Label="Windows 7" />
+<Label Locale="ja" Label="Windows 7" />
+<Label Locale="ko" Label="Windows 7" />
+<Label Locale="nl" Label="Windows 7" />
+<Label Locale="no" Label="Windows 7" />
+<Label Locale="pl" Label="Windows 7" />
+<Label Locale="pt_BR" Label="Windows 7" />
+<Label Locale="pt" Label="Windows 7" />
+<Label Locale="ro" Label="Windows 7" />
+<Label Locale="ru" Label="Windows 7" />
+<Label Locale="sl" Label="Windows 7" />
+<Label Locale="sv" Label="Windows 7" />
+<Label Locale="th" Label="Windows 7" />
+<Label Locale="tr" Label="Windows 7" />
+<Label Locale="vi" Label="Windows 7" />
+                  </Option>
+                  <Option ID="t2emu_pc-info_os_d">
+<Label Locale="bg" Label="Друго ... (вижте Допълнителни коментари)" />
+<Label Locale="zh_CN" Label="其他 …… （参见附加评论）" />
+<Label Locale="zh_TW" Label="其他……（參閱「附加說明」）" />
+<Label Locale="cs" Label="Ostatní ... (viz doplňkové poznámky)" />
+<Label Locale="da" Label="Andet ... (se Yderligere kommentarer)" />
+<Label Locale="de" Label="Andere ... (siehe weitere Kommentare)" />
+<Label Locale="el" Label="Άλλο... (ανατρέξτε στα Πρόσθετα σχόλια)" />
+<Label Locale="en" Label="Other ... (see Additional Comments)" />
+<Label Locale="es" Label="Otros... (Ver Comentarios adicionales)" />
+<Label Locale="fi" Label="Muuta ... (ks. lisäkommentit)" />
+<Label Locale="fr" Label="Autre... (voir Autres commentaires)" />
+<Label Locale="hr" Label="Drugo ... (pogledajte dodatne komentare)" />
+<Label Locale="hu" Label="Más ... (lásd Kiegészítő megjegyzések)" />
+<Label Locale="it" Label="Altro ... (vedere Altri commenti)" />
+<Label Locale="ja" Label="その他 ... (「追加コメント」を参照)" />
+<Label Locale="ko" Label="기타(추가 의견 참조)" />
+<Label Locale="nl" Label="Overige ... (zie aanvullende opmerkingen)" />
+<Label Locale="no" Label="Andre ... (se tilleggskommentarer)" />
+<Label Locale="pl" Label="Inne ... (patrz: Komentarz dodatkowy)" />
+<Label Locale="pt_BR" Label="Outros... (consulte Comentários adicionais)" />
+<Label Locale="pt" Label="Outros ... (veja Comentários Adicionais)" />
+<Label Locale="ro" Label="Altele... (a se vedea Comentarii suplimentare)" />
+<Label Locale="ru" Label="Прочее... (см. Дополнительные примечания)" />
+<Label Locale="sl" Label="Drugo ... (glejte dodatne komentarje)" />
+<Label Locale="sv" Label="Andra ... (se Ytterligare kommentarer)" />
+<Label Locale="th" Label="อื่นๆ ... (ดูหมายเหตุเพิ่มเติม)" />
+<Label Locale="tr" Label="Diğer ... (bkz. Ek Görüşler)" />
+<Label Locale="vi" Label="Other ... (see Additional Comments)" />
+                  </Option>
+              </SelectionObject>
+          </FeedbackElement>
+
+
+      <FeedbackElement ID="t2emu_pc-info_admin">
+          <Label Locale="bg" Label="Имате ли администраторски права" />
+          <Label Locale="zh_CN" Label="您是否具有管理员权限" />
+          <Label Locale="zh_TW" Label="您有管理權否" />
+          <Label Locale="cs" Label="Máte správcovská práva" />
+          <Label Locale="da" Label="Har du administratorrettigheder?" />
+          <Label Locale="de" Label="Haben Sie Administrationsrechte" />
+          <Label Locale="el" Label="Έχετε δικαιώματα διαχειριστή" />
+          <Label Locale="en" Label="Do you have Administrator Rights" />
+          <Label Locale="es" Label="¿Tiene derechos de administrador?" />
+          <Label Locale="fi" Label="Onko sinulla järjestelmänvalvojan oikeudet?" />
+          <Label Locale="fr" Label="Disposez-vous des droits d'administration" />
+          <Label Locale="hr" Label="Imate li administratorska prava" />
+          <Label Locale="hu" Label="Önnek adminisztrációs jogai vannak" />
+          <Label Locale="it" Label="Hai i diritti di amministratore?" />
+          <Label Locale="ja" Label="管理権を持っていますか" />
+          <Label Locale="ko" Label="관리 권한이 있습니까?" />
+          <Label Locale="nl" Label="Hebt u beheerdersrechten" />
+          <Label Locale="no" Label="Har du administrator-rettigheter" />
+          <Label Locale="pl" Label="Czy masz prawa administratora" />
+          <Label Locale="pt_BR" Label="Você tem direitos de administrador?" />
+          <Label Locale="pt" Label="Tem direitos de administrador?" />
+          <Label Locale="ro" Label="Deţineţi drepturi de administrator" />
+          <Label Locale="ru" Label="У Вас есть права администратора?" />
+          <Label Locale="sl" Label="Imate skrbniške pravice?" />
+          <Label Locale="sv" Label="Har du administratörsrättigheter" />
+          <Label Locale="th" Label="ท่านมีสิทธิ์ระดับผู้ดูแลระบบหรือไม่" />
+          <Label Locale="tr" Label="İdareci Haklarına sahip misiniz?" />
+          <Label Locale="vi" Label="Do you have Administrator Rights" />
+              <SelectionObject>
+                  <Option ID="t2emu_pc-info_admin_a">
+<Label Locale="bg" Label="Да" />
+<Label Locale="zh_CN" Label="是" />
+<Label Locale="zh_TW" Label="是" />
+<Label Locale="cs" Label="ANO" />
+<Label Locale="da" Label="JA" />
+<Label Locale="de" Label="Ja" />
+<Label Locale="el" Label="ΝΑΙ" />
+<Label Locale="en" Label="Yes" />
+<Label Locale="es" Label="Sí" />
+<Label Locale="fi" Label="KYLLÄ" />
+<Label Locale="fr" Label="Oui" />
+<Label Locale="hr" Label="Da" />
+<Label Locale="hu" Label="IGEN" />
+<Label Locale="it" Label="SÌ" />
+<Label Locale="ja" Label="はい" />
+<Label Locale="ko" Label="예" />
+<Label Locale="nl" Label="Ja" />
+<Label Locale="no" Label="Ja" />
+<Label Locale="pl" Label="Tak" />
+<Label Locale="pt_BR" Label="Sim" />
+<Label Locale="pt" Label="SIM" />
+<Label Locale="ro" Label="Da" />
+<Label Locale="ru" Label="Да" />
+<Label Locale="sl" Label="Da" />
+<Label Locale="sv" Label="JA" />
+<Label Locale="th" Label="ใช่" />
+<Label Locale="tr" Label="EVET" />
+<Label Locale="vi" Label="Yes" />
+                  </Option>
+                  <Option ID="t2emu_pc-info_admin_b">
+<Label Locale="bg" Label="Не" />
+<Label Locale="zh_CN" Label="否" />
+<Label Locale="zh_TW" Label="否" />
+<Label Locale="cs" Label="NE" />
+<Label Locale="da" Label="NEJ" />
+<Label Locale="de" Label="Nein" />
+<Label Locale="el" Label="ΟΧΙ" />
+<Label Locale="en" Label="No" />
+<Label Locale="es" Label="No" />
+<Label Locale="fi" Label="EI" />
+<Label Locale="fr" Label="Non" />
+<Label Locale="hr" Label="Ne" />
+<Label Locale="hu" Label="NEM" />
+<Label Locale="it" Label="NO" />
+<Label Locale="ja" Label="いいえ" />
+<Label Locale="ko" Label="아니오" />
+<Label Locale="nl" Label="Nee" />
+<Label Locale="no" Label="Nei" />
+<Label Locale="pl" Label="Nie" />
+<Label Locale="pt_BR" Label="Não" />
+<Label Locale="pt" Label="NÃO" />
+<Label Locale="ro" Label="Nu" />
+<Label Locale="ru" Label="Нет" />
+<Label Locale="sl" Label="Ne" />
+<Label Locale="sv" Label="NEJ" />
+<Label Locale="th" Label="ไม่ใช่" />
+<Label Locale="tr" Label="HAYIR" />
+<Label Locale="vi" Label="No" />
+                  </Option>
+                  <Option ID="t2emu_pc-info_admin_c">
+<Label Locale="bg" Label="Не знам" />
+<Label Locale="zh_CN" Label="不知道" />
+<Label Locale="zh_TW" Label="不知道" />
+<Label Locale="cs" Label="Nevíte" />
+<Label Locale="da" Label="Ved det ikke" />
+<Label Locale="de" Label="Weiß ich nicht" />
+<Label Locale="el" Label="Δεν γνωρίζω" />
+<Label Locale="en" Label="Do not know" />
+<Label Locale="es" Label="No sabe" />
+<Label Locale="fi" Label="En tiedä" />
+<Label Locale="fr" Label="Ne sais pas" />
+<Label Locale="hr" Label="Ne znam" />
+<Label Locale="hu" Label="Nem ismert" />
+<Label Locale="it" Label="Non lo so" />
+<Label Locale="ja" Label="わからない" />
+<Label Locale="ko" Label="잘 모릅니다." />
+<Label Locale="nl" Label="Geen idee" />
+<Label Locale="no" Label="Vet du" />
+<Label Locale="pl" Label="Nie wiem" />
+<Label Locale="pt_BR" Label="Não sei." />
+<Label Locale="pt" Label="Não sabe" />
+<Label Locale="ro" Label="Nu ştiu" />
+<Label Locale="ru" Label="Не знаю" />
+<Label Locale="sl" Label="Ne vem." />
+<Label Locale="sv" Label="Vet inte" />
+<Label Locale="th" Label="ไม่ทราบ" />
+<Label Locale="tr" Label="Bilmiyor" />
+<Label Locale="vi" Label="Do not know" />
+                  </Option>
+              </SelectionObject>
+      </FeedbackElement>
+      <FeedbackElement ID="t2emu_mdiversion" Mandatory="True">
+	  <Label Locale="bg" Label="MDI версия *" />
+	  <Label Locale="zh_CN" Label="MDI版本 *" />
+	  <Label Locale="zh_TW" Label="MDI版本 *" />
+	  <Label Locale="cs" Label="Verze MDI *" />
+	  <Label Locale="da" Label="MDI-version *" />
+	  <Label Locale="de" Label="MDI Version *" />
+	  <Label Locale="el" Label="Έκδοση MDI *" />
+	  <Label Locale="en" Label="MDI Version *" />
+	  <Label Locale="es" Label="Versión de MDI *" />
+	  <Label Locale="fi" Label="MDI-versio *" />
+	  <Label Locale="fr" Label="Version MDI *" />
+	  <Label Locale="hr" Label="MDI inačica *" />
+	  <Label Locale="hu" Label="MDI verzió *" />
+	  <Label Locale="it" Label="Versione MDI *" />
+	  <Label Locale="ja" Label="MDIバージョン *" />
+	  <Label Locale="ko" Label="MDI 버전 *" />
+	  <Label Locale="nl" Label="MDI-versie *" />
+	  <Label Locale="no" Label="MDI versjon *" />
+	  <Label Locale="pl" Label="Wersja MDI *" />
+	  <Label Locale="pt_BR" Label="Versão do MDI *" />
+	  <Label Locale="pt" Label="Versão MDI *" />
+	  <Label Locale="ro" Label="MDI versiunea *" />
+	  <Label Locale="ru" Label="Версия MDI *" />
+	  <Label Locale="sl" Label="Različica MDI *" />
+	  <Label Locale="sv" Label="MDI-version *" />
+	  <Label Locale="th" Label="รุ่น MDI *" />
+	  <Label Locale="tr" Label="MDI Sürümü *" />
+	  <Label Locale="vi" Label="MDI Version *" />
+	  <TextObject Columns="30" />
+  </FeedbackElement>
+
+  </FeedbackGroup>
+
+ <HTMLObject Locale="bg">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="zh_CN">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="zh_TW">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="cs">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="da">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="de">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="el">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="en">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="es">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="fi">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="fr">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="hr">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="hu">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="it">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ja">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ko">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="nl">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="no">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="pl">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="pt_BR">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="pt">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ro">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ru">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="sl">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="sv">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="th">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="tr">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="vi">         <!--<hr>-->         </HTMLObject> 
+	
+	<FeedbackGroup ID="t2emu_instproblems">
+          <Label Locale="bg" Label="Инсталационни проблеми" Bold="true" />
+          <Label Locale="zh_CN" Label="安装问题" Bold="true" />
+          <Label Locale="zh_TW" Label="安裝問題" Bold="true" />
+          <Label Locale="cs" Label="Problémy při instalaci" Bold="true" />
+          <Label Locale="da" Label="Installationsproblemer" Bold="true" />
+          <Label Locale="de" Label="Installationsprobleme" Bold="true" />
+          <Label Locale="el" Label="Προβλήματα εγκατάστασης" Bold="true" />
+          <Label Locale="en" Label="Installation Problems" Bold="true" />
+          <Label Locale="es" Label="Problemas de instalación" Bold="true" />
+          <Label Locale="fi" Label="Asennusongelmia?" Bold="true" />
+          <Label Locale="fr" Label="Problèmes d'installation" Bold="true" />
+          <Label Locale="hr" Label="Problemi s instaliranjem" Bold="true" />
+          <Label Locale="hu" Label="Telepítési problémák" Bold="true" />
+          <Label Locale="it" Label="Problemi di installazione" Bold="true" />
+          <Label Locale="ja" Label="インストールの問題" Bold="true" />
+          <Label Locale="ko" Label="설치 문제" Bold="true" />
+          <Label Locale="nl" Label="Installatieproblemen" Bold="true" />
+          <Label Locale="no" Label="Installasjonsproblemer" Bold="true" />
+          <Label Locale="pl" Label="Problemy z instalacją" Bold="true" />
+          <Label Locale="pt_BR" Label="Problemas de instalação" Bold="true" />
+          <Label Locale="pt" Label="Problemas de Instalação" Bold="true" />
+          <Label Locale="ro" Label="Probleme de instalare" Bold="true" />
+          <Label Locale="ru" Label="Проблемы установки" Bold="true" />
+          <Label Locale="sl" Label="Težave pri namestitvi" Bold="true" />
+          <Label Locale="sv" Label="Installationsproblem" Bold="true" />
+          <Label Locale="th" Label="ปัญหาการติดตั้ง" Bold="true" />
+          <Label Locale="tr" Label="Kurulum Sorunları" Bold="true" />
+          <Label Locale="vi" Label="Installation Problems" Bold="true" />
+
+      <FeedbackElement ID="t2emu_instproblems_1">
+              <SelectionObject>
+                  <Option ID="t2emu_instproblems_1_a">
+<Label Locale="bg" Label="Няма проблеми" />
+<Label Locale="zh_CN" Label="没有问题" />
+<Label Locale="zh_TW" Label="無問題" />
+<Label Locale="cs" Label="Žádné problémy" />
+<Label Locale="da" Label="Der blev ikke fundet nogen problemer" />
+<Label Locale="de" Label="Keine Probleme" />
+<Label Locale="el" Label="Δεν υπάρχουν προβλήματα" />
+<Label Locale="en" Label="No problems" />
+<Label Locale="es" Label="Ningún problema" />
+<Label Locale="fi" Label="Ei ongelmia" />
+<Label Locale="fr" Label="Aucun problème" />
+<Label Locale="hr" Label="Nema problema" />
+<Label Locale="hu" Label="Nincsenek problémák" />
+<Label Locale="it" Label="Non ci sono problemi" />
+<Label Locale="ja" Label="問題ない" />
+<Label Locale="ko" Label="문제 없음" />
+<Label Locale="nl" Label="Geen problemen" />
+<Label Locale="no" Label="Ingen problemer" />
+<Label Locale="pl" Label="Brak problemów" />
+<Label Locale="pt_BR" Label="Nenhum problema" />
+<Label Locale="pt" Label="Sem problemas" />
+<Label Locale="ro" Label="Nu sunt probleme" />
+<Label Locale="ru" Label="Проблем нет" />
+<Label Locale="sl" Label="Brez težav" />
+<Label Locale="sv" Label="Inga problem" />
+<Label Locale="th" Label="ไม่มีปัญหา" />
+<Label Locale="tr" Label="Sorun yok" />
+<Label Locale="vi" Label="No problems" />
+                  </Option>
+                  <Option ID="t2emu_instproblems_1_b">
+<Label Locale="bg" Label="Първоначалната инсталация неуспешна" />
+<Label Locale="zh_CN" Label="初始安装失败" />
+<Label Locale="zh_TW" Label="初始安裝失敗" />
+<Label Locale="cs" Label="Výchozí instalace nebyla úspěšná" />
+<Label Locale="da" Label="Den første installation mislykkedes" />
+<Label Locale="de" Label="Erstinitialisierung fehlgeschlagen" />
+<Label Locale="el" Label="Η αρχική εγκατάσταση απέτυχε" />
+<Label Locale="en" Label="Initial installation failed" />
+<Label Locale="es" Label="Falló la instalación inicial" />
+<Label Locale="fi" Label="Alkuperäinen asennus epäonnistui" />
+<Label Locale="fr" Label="Échec de l'installation initiale" />
+<Label Locale="hr" Label="Inicijalna instalacija nije uspjela" />
+<Label Locale="hu" Label="Első telepítés sikertelen" />
+<Label Locale="it" Label="Installazione iniziale non riuscita" />
+<Label Locale="ja" Label="イニシャルインストールの失敗" />
+<Label Locale="ko" Label="초기 설치 실패" />
+<Label Locale="nl" Label="Eerste installatie mislukt" />
+<Label Locale="no" Label="Feil ved første installasjon" />
+<Label Locale="pl" Label="Początkowa instalacja nie powiodła się" />
+<Label Locale="pt_BR" Label="Instalação inicial falhou" />
+<Label Locale="pt" Label="Instalação inicial falhou" />
+<Label Locale="ro" Label="Instalare iniţială nereuşită" />
+<Label Locale="ru" Label="Первоначальная установка не выполнена" />
+<Label Locale="sl" Label="Prva namestitev ni uspela." />
+<Label Locale="sv" Label="Den inledande installationen misslyckades" />
+<Label Locale="th" Label="การติดตั้งเริ่มต้นล้มเหลว" />
+<Label Locale="tr" Label="İlk kurulum başarısız oldu" />
+<Label Locale="vi" Label="Initial installation failed" />
+                  </Option>
+                  <Option ID="t2emu_instproblems_1_c">
+<Label Locale="bg" Label="Актуализация неуспешна" />
+<Label Locale="zh_CN" Label="更新失败" />
+<Label Locale="zh_TW" Label="更新失敗" />
+<Label Locale="cs" Label="Aktualizace nebyla úspěšná" />
+<Label Locale="da" Label="Opdateringen mislykkedes" />
+<Label Locale="de" Label="Update fehlgeschlagen" />
+<Label Locale="el" Label="Η ενημέρωση απέτυχε" />
+<Label Locale="en" Label="Update failed" />
+<Label Locale="es" Label="Falló la actualización" />
+<Label Locale="fi" Label="Päivitys epäonnistui" />
+<Label Locale="fr" Label="Échec de la mise à jour" />
+<Label Locale="hr" Label="Ažuriranje nije uspjelo" />
+<Label Locale="hu" Label="Frissítés sikertelen" />
+<Label Locale="it" Label="Aggiornamento non riuscito" />
+<Label Locale="ja" Label="更新の失敗" />
+<Label Locale="ko" Label="업데이트 실패" />
+<Label Locale="nl" Label="Update mislukt" />
+<Label Locale="no" Label="Feil ved oppdatering" />
+<Label Locale="pl" Label="Aktualizacja nie powiodła się" />
+<Label Locale="pt_BR" Label="Atualização falhou" />
+<Label Locale="pt" Label="Actualização falhou" />
+<Label Locale="ro" Label="Actualizare nereuşită" />
+<Label Locale="ru" Label="Обновление не выполнено" />
+<Label Locale="sl" Label="Posodobitev ni uspela." />
+<Label Locale="sv" Label="Uppdateringen misslyckades" />
+<Label Locale="th" Label="การอัพเดตล้มเหลว" />
+<Label Locale="tr" Label="Güncelleme başarısız oldu" />
+<Label Locale="vi" Label="Update failed" />
+                  </Option>
+                  <Option ID="t2emu_instproblems_1_d">
+<Label Locale="bg" Label="Друго ... (вижте Допълнителни коментари)" />
+<Label Locale="zh_CN" Label="其他 …… （参见附加评论）" />
+<Label Locale="zh_TW" Label="其他……（參閱「附加說明」）" />
+<Label Locale="cs" Label="Ostatní ... (viz doplňkové poznámky)" />
+<Label Locale="da" Label="Andet ... (se Yderligere kommentarer)" />
+<Label Locale="de" Label="Andere ... (siehe weitere Kommentare)" />
+<Label Locale="el" Label="Άλλο... (ανατρέξτε στα Πρόσθετα σχόλια)" />
+<Label Locale="en" Label="Other ... (see Additional Comments)" />
+<Label Locale="es" Label="Otros... (Ver Comentarios adicionales)" />
+<Label Locale="fi" Label="Muuta ... (ks. lisäkommentit)" />
+<Label Locale="fr" Label="Autre... (voir Autres commentaires)" />
+<Label Locale="hr" Label="Drugo ... (pogledajte dodatne komentare)" />
+<Label Locale="hu" Label="Más ... (lásd Kiegészítő megjegyzések)" />
+<Label Locale="it" Label="Altro ... (vedere Altri commenti)" />
+<Label Locale="ja" Label="その他 ... (「追加コメント」を参照)" />
+<Label Locale="ko" Label="기타(추가 의견 참조)" />
+<Label Locale="nl" Label="Overige ... (zie aanvullende opmerkingen)" />
+<Label Locale="no" Label="Andre ... (se tilleggskommentarer)" />
+<Label Locale="pl" Label="Inne ... (patrz: Komentarz dodatkowy)" />
+<Label Locale="pt_BR" Label="Outros... (consulte Comentários adicionais)" />
+<Label Locale="pt" Label="Outros ... (veja Comentários Adicionais)" />
+<Label Locale="ro" Label="Altele... (a se vedea Comentarii suplimentare)" />
+<Label Locale="ru" Label="Прочее... (см. Дополнительные примечания)" />
+<Label Locale="sl" Label="Drugo ... (glejte dodatne komentarje)" />
+<Label Locale="sv" Label="Andra ... (se Ytterligare kommentarer)" />
+<Label Locale="th" Label="อื่นๆ ... (ดูหมายเหตุเพิ่มเติม)" />
+<Label Locale="tr" Label="Diğer ... (bkz. Ek Görüşler)" />
+<Label Locale="vi" Label="Other ... (see Additional Comments)" />
+                  </Option>
+              </SelectionObject>
+      </FeedbackElement>
+      
+	</FeedbackGroup>
+ 	<HTMLObject Locale="bg">         <!--В случай, че сте имали проблеми по време на инсталацията, моля, попълнете данните за връзка и изпратете коментара си. След тов астартирайте 'DiagnosticClient' и изпратете всички файлове с лог-записи на tis@de.gm.com. Моля, вижте 'Помощ / Диагностичен клиент' за повече информация относно този инструмент.-->         </HTMLObject> 
+ 	<HTMLObject Locale="zh_CN">         <!--如果您在安装期间有任何问题，请填写联系信息，发送反馈表。然后启动‘DiagnosticClient’并发送所有的记录文件到tis@de.gm.com。请参考‘Help/DiagnosticClient’以获得关于此工具的更多信息。-->         </HTMLObject> 
+ 	<HTMLObject Locale="zh_TW">         <!--在安裝中您遇到任何問題情況下，請填寫聯絡數據，發送一個反饋報告。然後啟動‘DiagnosticClient'，將所有的登錄文檔發送到tis@de.gm.com。請參考這個工具上的‘Help / DiagnosticClient’（幫助 / 故障診斷代理人）暸解更詳細資訊。-->         </HTMLObject> 
+ 	<HTMLObject Locale="cs">         <!--Pokud během instalace nastanou nějaké problémy, vyplňte prosím kontaktní údaje a odešlete formulář s vaší reakcí. Potom spusťte 'DiagnosticClient' a odešlete protokolovací soubory na stránku tis@de.gm.com. Další informace o tomto nástroji najdete v části 'Nápověda/Diagnostický klient'.-->         </HTMLObject> 
+ 	<HTMLObject Locale="da">         <!--Hvis der opstod problemer under installationen, så udfyld dine kontaktoplysninger og send os en tilbagemelding. Start derefter 'DiagnosticClient' og send alle logfiler til: tis@de.gm.com. Se i 'Hjælp/DiagnosticClient' for yderligere oplysninger om dette værktøj.-->         </HTMLObject> 
+ 	<HTMLObject Locale="de">         <!--Falls Sie Probleme bei der Installation hatten, so geben Sie bitte Ihre Kontaktdaten an und senden das Feedback. Dann starten Sie bitte 'DiagnosticClient' and schicken alle Logdateien an tis@de.gm.com. Bei 'Hilfe / DiagnosticClient' finden Sie mehr Information.-->         </HTMLObject> 
+ 	<HTMLObject Locale="el">         <!--Σε περίπτωση που αντιμετωπίσετε προβλήματα κατά την εγκατάσταση, συμπληρώστε τα στοιχεία επικοινωνίας και στείλετε τη φόρμα Σχολίων. Στη συνέχεια εκκινήστε το 'DiagnosticClient' και στείλετε όλα τα αρχεία Logfile στη διεύθυνση tis@de.gm.com. Αναφέρετε στο θέμα το 'Help / DiagnosticClient' για περισσότερες πληροφορίες σχετικά με αυτό το εργαλείο.-->         </HTMLObject> 
+ 	<HTMLObject Locale="en">         <!--In case you had any problems during installation, please fill in the contact data, send the Feedback. Then start the 'DiagnosticClient' and send all Logfiles to tis@de.gm.com. Please refer to 'Help / DiagnosticClient' for more information on this tool.-->         </HTMLObject> 
+ 	<HTMLObject Locale="es">         <!--En caso de tener algún problema durante la instalación, rellene los datos de contacto y envíe los cometarios. Luego inicie la aplicación 'DiagnosticClient' y envíe todos los archivos de registro a tis@de.gm.com. Para más información sobre esta herramienta, consulte 'Ayuda / DiagnosticClient'.-->         </HTMLObject> 
+ 	<HTMLObject Locale="fi">         <!--Mikäli sinulla on ongelmia asennuksen aikana, täytä yhteystiedot ja lähetä palaute. Käynnistä sen jälkeen 'Diagnostic Client' ja lähetä kaikki lokitiedostot osoitteeseen tis@de.gm.com. Hae kohdasta 'Help/DiagnosticClient' lisätietoja tästä työkalusta.-->         </HTMLObject> 
+ 	<HTMLObject Locale="fr">         <!--En cas de problèmes pendant l'installation, veuillez remplir les données de contact et envoyer le feedback. Puis lancez le 'DiagnosticClient' et envoyez tous les fichiers journaux à tis@de.gm.com. Veuillez vous référer à 'Aide / DiagnosticClient' pour de plus amples informations sur cet outil.-->         </HTMLObject> 
+ 	<HTMLObject Locale="hr">         <!--U slučaju da ste imali problema tijekom instalacije, molimo da popunite podatke za kontakt i pošaljete povratnu informaciju. Zatim pokrenite 'DiagnosticClient' i pošaljite sve detoteke prijave na tis@de.gm.com. Molimo da se obratite na 'Pomoć / DiagnosticClient' za više informacija o ovom alatu.-->         </HTMLObject> 
+ 	<HTMLObject Locale="hu">         <!--Ha a telepítés során bármilyen problémája van, töltse ki a kapcsolati adatokat, küldje el a visszajelzést. Majd indítsa el a 'DiagnosticClient'-t, és küldje el az összes naplófájlt a tis@de.gm.com e-mail címre. Az eszközre vonatkozó további információkat lásd a 'Súgó/Diagnosztikai kliens' (Help / DiagnosticClient) menüpontnál.-->         </HTMLObject> 
+ 	<HTMLObject Locale="it">         <!--In caso di problemi durante l'installazione, compilare i dati di contatto e inviare il Feedback. Poi avviare il 'DiagnosticClient' e inviare tutti i file log a tis@de.gm.com. Per maggiori informazioni su questo strumento, consultare 'Help / DiagnosticClient' (guida in linea, client diagnostica).-->         </HTMLObject> 
+ 	<HTMLObject Locale="ja">         <!--インストール中に問題が生じた場合は、コンタクトデータに記入し、フィードバックを送信してください。それから、「DiagnosticClient」を起動し、全てのログファイルを tis@de.gm.com へ送ってください。詳細については、このツールの「ヘルプ/診断クライアント」を参照してください。-->         </HTMLObject> 
+ 	<HTMLObject Locale="ko">         <!--설치 중 문제가 발생하는 경우 연락 정보를 입력한 후 피드백을 보내주십시오. 그런 후 'DiagnosticClient'를 시작한 후 모든 로그파일을 tis@de.gm.com으로 보내주십시오. 이 툴에 대한 자세한 정보는 '도움말/진단 클라이언트'를 참조하시기 바랍니다.-->         </HTMLObject> 
+ 	<HTMLObject Locale="nl">         <!--Wanneer u problemen ondervond tijdens de installatie, vult u de contactgegevens in en verstuurt u de feedback. Vervolgens start u de 'DiagnosticClient' en stuurt u alle logbestanden naar tis@de.gm.com. Raadpleeg 'Help / DiagnosticClient' voor meer informatie over dit programma.-->         </HTMLObject> 
+ 	<HTMLObject Locale="no">         <!--Dersom du fikk problemer ved installasjonen, registrerer du kontaktdata og sender tilbakemeldingen. Deretter starter du 'DiagnosticClient' og sender alle loggfiler til tis@de.gm.com. Se 'Help / DiagnosticClient' for mer informasjon om dette verktøyet.-->         </HTMLObject> 
+ 	<HTMLObject Locale="pl">         <!--Jeśli w czasie instalacji wystąpiły problemy, uzupełnij dane kontaktowe i wyślij komentarz. Następnie uruchom moduł „DiagnosticClient” i wyślij wszystkie pliki dziennika na adres tis@de.gm.com. Aby uzyskać więcej informacji o tym narzędziu, zobacz „Pomoc/DiagnosticClient”.-->         </HTMLObject> 
+ 	<HTMLObject Locale="pt_BR">         <!--Caso você tenha algum problema durante a instalação, preencha os dados de contato e envie os comentários. Em seguida, inicie o 'DiagnosticClient' e envie todos os arquivos de registro a tis@de.gm.com. Consulte 'Help/DiagnosticClient' para obter mais informações sobre essa ferramenta.-->         </HTMLObject> 
+ 	<HTMLObject Locale="pt">         <!--No caso de ter problemas durante a instalação, preencha os dados de contacto e envie o Feedback. Seguidamente inicie o 'DiagnosticClient' e envie todos os ficheiros de registo para tis@de.gm.com. Consulte 'Help/DiagnosticClient' para mais informações sobre esta ferramenta.-->         </HTMLObject> 
+ 	<HTMLObject Locale="ro">         <!--Dacă aţi avut probleme la instalare, completaţi datele de contact şi trimiteţi feedback-ul. Apoi, porniţi aplicaţia 'DiagnosticClient' şi trimiteţi toate fişierele jurnal la adresa tis@de.gm.com. Consultaţi 'Ajutor / DiagnosticClient' pentru informaţii suplimentare despre acest instrument.-->         </HTMLObject> 
+ 	<HTMLObject Locale="ru">         <!--В случае возникновения каких-либо проблем во время установки, пожалуйста, впишите контактные данные, отправьте комментарий. Затем запустите 'DiagnosticClient' и отправьте все файлы журналов по адресу TIS@de.gm.com. Чтобы получить дополнительную информацию по этому инструменту, пожалуйста, см. 'Справка / DiagnosticClient'.-->         </HTMLObject> 
+ 	<HTMLObject Locale="sl">         <!--Če imate težave pri namestitvi, izpolnite kontaktni obrazec in pošljite povratne informacije. Nato zaženite program 'DiagnosticClient' in pošljite dnevniše datoteke na naslov tis@de.gm.com. Več informacij o tem orodju poiščite v 'Pomoč/Odjemalec za diagnostiko'.-->         </HTMLObject> 
+ 	<HTMLObject Locale="sv">         <!--Om du påträffade problem under installationen, fyll i kontaktinformationen och skicka feedback. Starta sedan 'DiagnosticClient' och skicka alla loggfiler till tis@de.gm.com. Se 'Hjälp/DiagnosticClient' för mer information om det här verktyget.-->         </HTMLObject> 
+ 	<HTMLObject Locale="th">         <!--ในกรณีที่ท่านประสบปัญหาใดๆ ในระหว่างการติดตั้ง โปรดกรอกข้อมูลการติดต่อแล้วส่งคำแนะนำและข้อเสนอแนะ จากนั้นจึงเริ่มใช้งาน 'DiagnosticClient' และส่งไฟล์บันทึกทั้งหมดไปยัง tis@de.gm.com โปรดดูข้อมูลเพิ่มเติมเกี่ยวกับเครื่องมือนี้ใน 'วิธีใช้ / DiagnosticClient'-->         </HTMLObject> 
+ 	<HTMLObject Locale="tr">         <!--Kurulum esnasında sorunlarla karşılaşmanız durumunda, lütfen irtibat verilerini doldurup Geribeslemeyi geri gönderiniz. Sonra 'DiagnosticClient'ı çalıştırın ve bütün Kayıt dosyalarını tis@de.gm.com adresine gönderin. Bu aletle ilgili daha fazla bilgi için bkz. 'Yardım / 'DiagnosticClient'.-->         </HTMLObject> 
+ 	<HTMLObject Locale="vi">         <!--In case you had any problems during installation, please fill in the contact data, send the Feedback. Then start the 'DiagnosticClient' and send all Logfiles to tis@de.gm.com. Please refer to 'Help / DiagnosticClient' for more information on this tool.-->         </HTMLObject> 
+      
+ <HTMLObject Locale="bg">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="zh_CN">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="zh_TW">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="cs">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="da">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="de">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="el">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="en">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="es">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="fi">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="fr">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="hr">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="hu">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="it">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ja">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ko">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="nl">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="no">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="pl">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="pt_BR">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="pt">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ro">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ru">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="sl">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="sv">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="th">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="tr">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="vi">         <!--<hr>-->         </HTMLObject> 
+
+	<FeedbackGroup ID="t2emu_versions">
+		
+          <Label Locale="bg" Label="Данни за Tech2Win" Bold="true"/>
+          <Label Locale="zh_CN" Label="Tech2Win数据" Bold="true"/>
+          <Label Locale="zh_TW" Label="Tech2Win數據" Bold="true"/>
+          <Label Locale="cs" Label="Data Tech2Win" Bold="true"/>
+          <Label Locale="da" Label="Tech2Win-data" Bold="true"/>
+          <Label Locale="de" Label="Tech2Win Daten" Bold="true"/>
+          <Label Locale="el" Label="Δεδομένα Tech2Win" Bold="true"/>
+          <Label Locale="en" Label="Tech2Win Data" Bold="true"/>
+          <Label Locale="es" Label="Datos de Tech2Win" Bold="true"/>
+          <Label Locale="fi" Label="Tech2Win-tiedot" Bold="true"/>
+          <Label Locale="fr" Label="Données Tech2Win" Bold="true"/>
+          <Label Locale="hr" Label="Podaci Tech2Win-a" Bold="true"/>
+          <Label Locale="hu" Label="Tech2Win adatok" Bold="true"/>
+          <Label Locale="it" Label="Dati Tech2Win" Bold="true"/>
+          <Label Locale="ja" Label="Tech2Winデータ" Bold="true"/>
+          <Label Locale="ko" Label="Tech2Win 데이터" Bold="true"/>
+          <Label Locale="nl" Label="Tech2Win-gegevens" Bold="true"/>
+          <Label Locale="no" Label="Tech2Win data" Bold="true"/>
+          <Label Locale="pl" Label="Dane Tech2Win" Bold="true"/>
+          <Label Locale="pt_BR" Label="Dados do Tech2Win" Bold="true"/>
+          <Label Locale="pt" Label="Dados do Tech2Win" Bold="true"/>
+          <Label Locale="ro" Label="Date Tech2Win" Bold="true"/>
+          <Label Locale="ru" Label="Данные Tech2Win" Bold="true"/>
+          <Label Locale="sl" Label="Podatki Tech2Win" Bold="true"/>
+          <Label Locale="sv" Label="Tech2Win-information" Bold="true"/>
+          <Label Locale="th" Label="ข้อมูล Tech2Win" Bold="true"/>
+          <Label Locale="tr" Label="Tech2Win Verileri" Bold="true"/>
+          <Label Locale="vi" Label="Tech2Win Data" Bold="true"/>
+
+	  <FeedbackElement ID="t2emu_versions_1">
+	  <Label Locale="bg" Label="Версия на Tech2Win" />
+	  <Label Locale="zh_CN" Label="Tech2Win版本" />
+	  <Label Locale="zh_TW" Label="Tech2Win版本" />
+	  <Label Locale="cs" Label="Verze Tech2Win" />
+	  <Label Locale="da" Label="Tech2Win-version" />
+	  <Label Locale="de" Label="Tech2Win Version" />
+	  <Label Locale="el" Label="Έκδοση Tech2Win" />
+	  <Label Locale="en" Label="Tech2Win Version" />
+	  <Label Locale="es" Label="Versión de Tech2Win" />
+	  <Label Locale="fi" Label="Tech2Win-versio" />
+	  <Label Locale="fr" Label="Version Tech2Win" />
+	  <Label Locale="hr" Label="Inačica Tech2Win-a" />
+	  <Label Locale="hu" Label="Tech2Win verzió" />
+	  <Label Locale="it" Label="Versione Tech2Win" />
+	  <Label Locale="ja" Label="Tech2Winバージョン" />
+	  <Label Locale="ko" Label="Tech2Win 버전" />
+	  <Label Locale="nl" Label="Tech2Win-versie" />
+	  <Label Locale="no" Label="Tech2Win versjon" />
+	  <Label Locale="pl" Label="Wersja Tech2Win" />
+	  <Label Locale="pt_BR" Label="Versão do Tech2Win" />
+	  <Label Locale="pt" Label="Versão do Tech2Win" />
+	  <Label Locale="ro" Label="Versiune Tech2Win" />
+	  <Label Locale="ru" Label="Версия Tech2Win" />
+	  <Label Locale="sl" Label="Različica Tech2Win" />
+	  <Label Locale="sv" Label="Tech2Win-version" />
+	  <Label Locale="th" Label="รุ่น Tech2Win" />
+	  <Label Locale="tr" Label="Tech2Win Sürümü" />
+          <Label Locale="vi" Label="Tech2Win Data" Bold="true"/>
+	  <TextObject Columns="30" />
+  </FeedbackElement>
+<FeedbackElement ID="t2emu_versions_2">
+	  <Label Locale="bg" Label="Индикатор за скорост на Tech2Win" />
+	  <Label Locale="zh_CN" Label="Tech2Win速度指示器" />
+	  <Label Locale="zh_TW" Label="Tech2Win速度指示器" />
+	  <Label Locale="cs" Label="Indikátor rychlosti Tech2Win" />
+	  <Label Locale="da" Label="Tech2Win-hastighedsindikator" />
+	  <Label Locale="de" Label="Tech2Win Geschwindigkeitsanzeige" />
+	  <Label Locale="el" Label="Ένδειξη ταχύτητας Tech2Win" />
+	  <Label Locale="en" Label="Tech2Win Speed Indicator" />
+	  <Label Locale="es" Label="Indicador de velocidad de Tech2Win" />
+	  <Label Locale="fi" Label="Tech2Win-nopeudenilmaisin" />
+	  <Label Locale="fr" Label="Indicateur de vitesse Tech2Win" />
+	  <Label Locale="hr" Label="Indikator brzine Tech2Win-a" />
+	  <Label Locale="hu" Label="Tech2Win sebességjelző" />
+	  <Label Locale="it" Label="Indicatore di velocità Tech2Win" />
+	  <Label Locale="ja" Label="Tech2Winスピードインジケータ" />
+	  <Label Locale="ko" Label="Tech2Win 속도 표시기" />
+	  <Label Locale="nl" Label="Tech2Win-snelheidsindicator" />
+	  <Label Locale="no" Label="Tech2Win hastighetsindikator" />
+	  <Label Locale="pl" Label="Wskaźnik szybkości Tech2Win" />
+	  <Label Locale="pt_BR" Label="Indicador de velocidade do Tech2Win" />
+	  <Label Locale="pt" Label="Indicador de Velocidade do Tech2Win" />
+	  <Label Locale="ro" Label="Indicator de viteză Tech2Win" />
+	  <Label Locale="ru" Label="Индикатор быстродействия Tech2Win" />
+	  <Label Locale="sl" Label="Kazalec hitrosti Tech2Win" />
+	  <Label Locale="sv" Label="Tech2Win hastighetsmätare" />
+	  <Label Locale="th" Label="ตัวแจ้งความเร็ว Tech2Win" />
+	  <Label Locale="tr" Label="Tech2Win Hız Göstergesi" />
+	  <Label Locale="vi" Label="Tech2Win Speed Indicator" />
+	  <TextObject Columns="30" />
+  </FeedbackElement>
+  </FeedbackGroup>
+   <HTMLObject Locale="bg">         <!--За версията на Tech2Win, вижте в Помощ/За. За 'Индикатор за скоросТ', използвайте числото между 1 и 39, показано в лявата страна на лентата за статус.-->         </HTMLObject> 
+   <HTMLObject Locale="zh_CN">         <!--关于Tech2Win版本，请参考Help/About。关于‘速度指示器’，请使用显示在状态条左侧的1到39之间的数字。-->         </HTMLObject> 
+   <HTMLObject Locale="zh_TW">         <!--有關Tech2Win版本，請參考‘Help/About’（幫助/有關資訊）。有關‘速度指示器’，請使用在狀態列左側的1和39之間的數字。-->         </HTMLObject> 
+   <HTMLObject Locale="cs">         <!--Verzi Tech2Win najdete v části Nápověda/O aplikaci. Jako indikátor rychlosti zadejte číslo mezi 1 a 39, které je uvedeno na levé straně stavové lišty.-->         </HTMLObject> 
+   <HTMLObject Locale="da">         <!--Se under Hjælp/Om for at finde oplysninger om Tech2Win-versionen. Benyt et tal mellem 1 og 39 vist i den venstre side af statuslinjen for at se 'hastighedsindikatoren'.-->         </HTMLObject> 
+   <HTMLObject Locale="de">         <!--Für die Tech2Win Version, gehen Sie bitte auf Hilfe/Über. Für die 'Geschwindigkeitsanzeige' geben Sie bitte die Zahl zwischen 1 und 39 an, die in der Statuszeile links angegeben wird.-->         </HTMLObject> 
+   <HTMLObject Locale="el">         <!--Για την έκδοση Tech2Win, ανατρέξτε στη Βοήθεια/Πληροφορίες. Για την 'Ένδειξη ταχύτητας', χρησιμοποιήστε τον αριθμό ανάμεσα στο 1 και το 39 που εμφανίζεται στην αριστερή πλευρά της γραμμής κατάστασης.-->         </HTMLObject> 
+   <HTMLObject Locale="en">         <!--For Tech2Win Version, refer to Help/About. For 'Speed Indicator', use the number between 1 and 39 shown on the left side of the status bar.-->         </HTMLObject> 
+   <HTMLObject Locale="es">         <!--Para conocer la versión de Tech2Win, consulte Ayuda / Acerca de. Para el 'indicador de velocidad' utilice el número entre 1 y 39 mostrado en el lado izquierdo de la barra de estado.-->         </HTMLObject> 
+   <HTMLObject Locale="fi">         <!--Tech2Win-versiotietojen esiinsaamiseksi, tarkista ne kohdasta Help/About. Lisää kohtaan 'Speed Indicator' numero väliltä 1–39. Se näkyy tilapalkin vasemmalla puolella.-->         </HTMLObject> 
+   <HTMLObject Locale="fr">         <!--Pour la version Tech2Win, se référer à Aide/À propos de. Pour l''Indicateur de vitesse', utiliser le nombre compris entre 1 et 39 affiché sur le côté gauche de la barre d'état.-->         </HTMLObject> 
+   <HTMLObject Locale="hr">         <!--Za inačicu Tech2Win-a, obratite se na Pomoć/O. Za 'Indikator brzine' koristite broj između 1 i 39, pokazan na lijevoj strani statusne trake.-->         </HTMLObject> 
+   <HTMLObject Locale="hu">         <!--A Tech2Win verziót megtalálja a Súgó Névjegyében (Help/About). A 'sebességjelző'-höz használja az állapotsor bal oldalán látható 1 és 39 közötti számot.-->         </HTMLObject> 
+   <HTMLObject Locale="it">         <!--Per la versione del Tech2Win, consultare Help/About (guida in linea/informazioni). Come 'Indicatore di velocità', utilizzare il numero compreso tra 1 e 39 indicato sul lato sinistro della barra di stato.-->         </HTMLObject> 
+   <HTMLObject Locale="ja">         <!--Tech2Winバージョンについては、ヘルプ/バージョン情報を参照してください。「スピードインジケータ」については、ステータスバーの左に表示される、1から39までの数字を使用してください。-->         </HTMLObject> 
+   <HTMLObject Locale="ko">         <!--Tech2Win 버전의 경우 도움말/설명을 참조하십시오. '속도 표시기'의 경우 상태 바 좌측에 표시된 1 - 39의 번호를 사용하십시오.-->         </HTMLObject> 
+   <HTMLObject Locale="nl">         <!--Voor Tech2Win-versie raadpleegt u Help/Info. Voor 'Snelheidsindicator' gebruikt u het getal tussen 1 en 39 dat aan de linkerkant van de statusbalk wordt getoond.-->         </HTMLObject> 
+   <HTMLObject Locale="no">         <!--For Tech2Win versjon, se Hjelp/Om. For 'Speed Indicator' (hastighetsindikator), brukes det tallet mellom 1 og 39 som vises til venstre på statuslinjen.-->         </HTMLObject> 
+   <HTMLObject Locale="pl">         <!--Jeśli chodzi o wersję Tech2Win, zobacz Pomoc/Informacje. Jeśli chodzi o wskaźnik szybkości, użyj liczby od 1 do 39 przedstawionej z lewej strony paska stanu.-->         </HTMLObject> 
+   <HTMLObject Locale="pt_BR">         <!--Para obter a versão do Tech2Win, consulte Help/About (Ajuda/Sobre). Para o indicador de velocidade, use um número entre 1 e 39 mostrado no lado esquerdo da barra de status.-->         </HTMLObject> 
+   <HTMLObject Locale="pt">         <!--Para a versão Tech2Win, consulte Help/About. Para o 'Indicador de Velocidade' utilize o número entre 1 e 39 exibido no lado esquerdo da barra de estado.-->         </HTMLObject> 
+   <HTMLObject Locale="ro">         <!--Pentru versiunea Tech2Win, consultaţi 'Ajutor / Despre'. Pentru indicatorul de viteză, utilizaţi numărul cuprins între 1 şi 39 prezentat în partea stângă a barei de stare.-->         </HTMLObject> 
+   <HTMLObject Locale="ru">         <!--Относительно версии Tech2Win см. 'Справка/О программе'. Для 'Индикатора быстродействия' используйте число в промежутке от 1 до 39, отображаемое слева от строки состояния.-->         </HTMLObject> 
+   <HTMLObject Locale="sl">         <!--Različico programa Tech2Win najdete v Pomoč/Vizitka. V polje 'Kazalec hitrosti' vnesite številko med 1 do 39, ki je prikazana na levi strani vrstice stanja.-->         </HTMLObject> 
+   <HTMLObject Locale="sv">         <!--För Tech2Win-version, se avsnitten Hjälp och Om. För 'Hastighetsmätare', använd siffran mellan 1 och 39 som visas på vänster sida om statusraden.-->         </HTMLObject> 
+   <HTMLObject Locale="th">         <!--สำหรับรุ่น Tech2Win โปรดดูที่ วิธีใช้/เกี่ยวกับ สำหรับ 'ตัวแจ้งความเร็ว' ให้ใช้ตัวเลขระหว่าง 1 ถึง 39 ที่อยู่ทางด้านซ้ายของแถบสถานะ-->         </HTMLObject> 
+   <HTMLObject Locale="tr">         <!--Tech2Win Sürümü için bkz. Yardım/Konu. 'Hız Göstergesi' için, durum çubuğunun sol tarafında gösterilen 1 ila 39 arasındaki numarayı kullanın.-->         </HTMLObject> 
+   <HTMLObject Locale="vi">         <!--For Tech2Win Version, refer to Help/About. For 'Speed Indicator', use the number between 1 and 39 shown on the left side of the status bar.-->         </HTMLObject> 
+ <HTMLObject Locale="bg">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="zh_CN">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="zh_TW">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="cs">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="da">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="de">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="el">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="en">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="es">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="fi">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="fr">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="hr">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="hu">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="it">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ja">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ko">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="nl">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="no">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="pl">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="pt_BR">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="pt">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ro">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ru">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="sl">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="sv">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="th">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="tr">         <!--<hr>-->         </HTMLObject> 
+   <HTMLObject Locale="vi">         <!--For Tech2Win Version, refer to Help/About. For 'Speed Indicator', use the number between 1 and 39 shown on the left side of the status bar.-->         </HTMLObject> 
+
+		<FeedbackGroup ID="t2emu_otherversions">
+	  <Label Locale="bg" Label="Tech2" Bold="true"/>
+	  <Label Locale="zh_CN" Label="Tech2" Bold="true"/>
+	  <Label Locale="zh_TW" Label="Tech2" Bold="true"/>
+	  <Label Locale="cs" Label="Tech2" Bold="true"/>
+	  <Label Locale="da" Label="Tech2" Bold="true"/>
+	  <Label Locale="de" Label="Tech2" Bold="true"/>
+	  <Label Locale="el" Label="Tech2" Bold="true"/>
+	  <Label Locale="en" Label="Tech2" Bold="true"/>
+	  <Label Locale="es" Label="Tech2" Bold="true"/>
+	  <Label Locale="fi" Label="Tech2" Bold="true"/>
+	  <Label Locale="fr" Label="Tech2" Bold="true"/>
+	  <Label Locale="hr" Label="Tech2" Bold="true"/>
+	  <Label Locale="hu" Label="Tech2" Bold="true"/>
+	  <Label Locale="it" Label="Tech2" Bold="true"/>
+	  <Label Locale="ja" Label="Tech2" Bold="true"/>
+	  <Label Locale="ko" Label="Tech2" Bold="true"/>
+	  <Label Locale="nl" Label="Tech2" Bold="true"/>
+	  <Label Locale="no" Label="Tech2" Bold="true"/>
+	  <Label Locale="pl" Label="Tech2" Bold="true"/>
+	  <Label Locale="pt_BR" Label="Tech2" Bold="true"/>
+	  <Label Locale="pt" Label="Tech2" Bold="true"/>
+	  <Label Locale="ro" Label="Tech2" Bold="true"/>
+	  <Label Locale="ru" Label="Tech2" Bold="true"/>
+	  <Label Locale="sl" Label="Tech2" Bold="true"/>
+	  <Label Locale="sv" Label="Tech2" Bold="true"/>
+	  <Label Locale="th" Label="Tech2" Bold="true"/>
+	  <Label Locale="tr" Label="Tech2" Bold="true"/>
+	  <Label Locale="vi" Label="Tech2" Bold="true"/>
+<FeedbackElement ID="t2emu_otherversions_1">
+	  <Label Locale="bg" Label="Продажбена организация на софтуера Tech2" />
+	  <Label Locale="zh_CN" Label="Tech2软件销售组织" />
+	  <Label Locale="zh_TW" Label="Tech2軟體銷售組織" />
+	  <Label Locale="cs" Label="Prodejce softwaru Tech2" />
+	  <Label Locale="da" Label="Salgsorganisation for Tech2-programmer" />
+	  <Label Locale="de" Label="Verkaufsorganisation der Tech2 Software" />
+	  <Label Locale="el" Label="Οργάνωση πωλήσεων του λογισμικού Tech2" />
+	  <Label Locale="en" Label="Salesorganisation of Tech2 Software" />
+	  <Label Locale="es" Label="Organización de ventas del software de Tech2" />
+	  <Label Locale="fi" Label="Tech2-ohjelmiston myyntiorganisaatio" />
+	  <Label Locale="fr" Label="Organisation de vente du logiciel Tech2" />
+	  <Label Locale="hr" Label="Prodajna organizacija Tech2 softvera" />
+	  <Label Locale="hu" Label="Tech2 szoftver forgalmazó szervezete" />
+	  <Label Locale="it" Label="Organizzazione di vendita del software del Tech2" />
+	  <Label Locale="ja" Label="Tech2 ソフトウェアの販売組織" />
+	  <Label Locale="ko" Label="Tech2 소프트웨어 판매처" />
+	  <Label Locale="nl" Label="Verkooporganisatie van Tech2-software" />
+	  <Label Locale="no" Label="Salgsorganisasjon for Tech2 programvare" />
+	  <Label Locale="pl" Label="Dział handlowy oprogramowania Tech2" />
+	  <Label Locale="pt_BR" Label="Organização de venda do software Tech2" />
+	  <Label Locale="pt" Label="Organização de vendas do software Tech2" />
+	  <Label Locale="ro" Label="Departamentul de vânzări al Tech2 Software" />
+	  <Label Locale="ru" Label="Организация по сбыту программного обеспечения Tech2" />
+	  <Label Locale="sl" Label="Prodajna organizacija programske opreme Tech2" />
+	  <Label Locale="sv" Label="Säljorganisation för Tech2-programvara" />
+	  <Label Locale="th" Label="องค์กรที่ขายซอฟต์แวร์ Tech2" />
+	  <Label Locale="tr" Label="Tech2 Yazılımı satış organizasyonu" />
+	  <Label Locale="vi" Label="Salesorganisation of Tech2 Software" />
+	  <TextObject Columns="30" />
+  </FeedbackElement>
+  <FeedbackElement ID="t2emu_otherversions_2">
+	  <Label Locale="bg" Label="Номер на версия на софтуера Tech2" />
+	  <Label Locale="zh_CN" Label="Tech2软件版本数字" />
+	  <Label Locale="zh_TW" Label="Tech2軟體版本號碼" />
+	  <Label Locale="cs" Label="Číslo verze softwaru Tech2" />
+	  <Label Locale="da" Label="Tech2-programmets versionsnummer" />
+	  <Label Locale="de" Label="Versionsnummer der Tech2 Software" />
+	  <Label Locale="el" Label="Αριθμός έκδοσης του λογισμικού Tech2" />
+	  <Label Locale="en" Label="Version Number of Tech2 Software" />
+	  <Label Locale="es" Label="Número de versión del software de Tech2" />
+	  <Label Locale="fi" Label="Tech2-ohjelmiston versionumero" />
+	  <Label Locale="fr" Label="Numéro de la version du logiciel Tech2" />
+	  <Label Locale="hr" Label="Broj inačice Tech2 softvera" />
+	  <Label Locale="hu" Label="Tech2 szoftver verzió száma" />
+	  <Label Locale="it" Label="Numero della versione del software del Tech2" />
+	  <Label Locale="ja" Label="Tech2 ソフトウェアのバージョンナンバー" />
+	  <Label Locale="ko" Label="Tech2 소프트웨어 버전 번호" />
+	  <Label Locale="nl" Label="Versienummer van Tech2-software" />
+	  <Label Locale="no" Label="Versjonsnummer for Tech2 programvare" />
+	  <Label Locale="pl" Label="Numer wersji oprogramowania Tech2" />
+	  <Label Locale="pt_BR" Label="Número de versão do software Tech2" />
+	  <Label Locale="pt" Label="Número da Versão do Software Tech2" />
+	  <Label Locale="ro" Label="Numărul de versiune al programului Tech2" />
+	  <Label Locale="ru" Label="Номер версии программного обеспечения Tech2" />
+	  <Label Locale="sl" Label="Številka različice programske opreme Tech2" />
+	  <Label Locale="sv" Label="Versionsnummer för Tech2-programvara" />
+	  <Label Locale="th" Label="หมายเลขรุ่นของซอฟต์แวร์ Tech2" />
+	  <Label Locale="tr" Label="Tech2 Yazılımı Sürüm Numarası" />
+	  <Label Locale="vi" Label="Version Number of Tech2 Software" />
+	  <TextObject Columns="30" />
+  </FeedbackElement>
+  <FeedbackElement ID="t2emu_otherversions_3">
+	  <Label Locale="bg" Label="Език на софтуера Tech2" />
+	  <Label Locale="zh_CN" Label="Tech2软件语言" />
+	  <Label Locale="zh_TW" Label="Tech2軟體語言" />
+	  <Label Locale="cs" Label="Jazyk softwaru Tech2" />
+	  <Label Locale="da" Label="Sprog på Tech2-programmer" />
+	  <Label Locale="de" Label="Sprache der Tech2 Software" />
+	  <Label Locale="el" Label="Γλώσσα του λογισμικού Tech2" />
+	  <Label Locale="en" Label="Language of Tech2 Software" />
+	  <Label Locale="es" Label="Idioma del software de Tech2" />
+	  <Label Locale="fi" Label="Tech2-ohjelmiston kieli" />
+	  <Label Locale="fr" Label="Langue du logiciel Tech2" />
+	  <Label Locale="hr" Label="Jezik Tech2 softvera" />
+	  <Label Locale="hu" Label="Tech2 szoftver nyelve" />
+	  <Label Locale="it" Label="Lingua del software del Tech2" />
+	  <Label Locale="ja" Label="Tech2 ソフトウェアの言語" />
+	  <Label Locale="ko" Label="Tech2 소프트웨어 언어" />
+	  <Label Locale="nl" Label="Taal van Tech2-software" />
+	  <Label Locale="no" Label="Språk for Tech2 programvare" />
+	  <Label Locale="pl" Label="Język oprogramowania Tech2" />
+	  <Label Locale="pt_BR" Label="Idioma do software Tech2" />
+	  <Label Locale="pt" Label="Idioma do Software Tech2" />
+	  <Label Locale="ro" Label="Limba programului Tech2" />
+	  <Label Locale="ru" Label="Язык программного обеспечения Tech2" />
+	  <Label Locale="sl" Label="Jezik programske opreme Tech2" />
+	  <Label Locale="sv" Label="Språk för Tech2-programvara" />
+	  <Label Locale="th" Label="ภาษาของซอฟต์แวร์ Tech2" />
+	  <Label Locale="tr" Label="Tech2 Yazılımının Dili" />
+	  <Label Locale="vi" Label="Language of Tech2 Software" />
+	  <TextObject Columns="30" />
+  </FeedbackElement>
+
+  </FeedbackGroup>
+ <HTMLObject Locale="bg">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="zh_CN">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="zh_TW">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="cs">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="da">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="de">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="el">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="en">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="es">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="fi">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="fr">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="hr">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="hu">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="it">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ja">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ko">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="nl">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="no">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="pl">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="pt_BR">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="pt">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ro">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ru">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="sl">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="sv">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="th">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="tr">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="vi">         <!--<hr>-->         </HTMLObject> 
+
+  <FeedbackGroup ID="t2emu_comm-problems">
+          <Label Locale="bg" Label="Проблем с комуникация с TIS2Web" Bold="true" />
+          <Label Locale="zh_CN" Label="TIS2Web通讯问题" Bold="true" />
+          <Label Locale="zh_TW" Label="TIS2Web通訊問題" Bold="true" />
+          <Label Locale="cs" Label="Problém v komunikaci s rozhraním TIS2Web" Bold="true" />
+          <Label Locale="da" Label="TIS2Web-kommunikationsproblem" Bold="true" />
+          <Label Locale="de" Label="TIS2Web Kommunikationsproblem" Bold="true" />
+          <Label Locale="el" Label="Πρόβλημα επικοινωνίας του TIS2Web" Bold="true" />
+          <Label Locale="en" Label="TIS2Web Communication Problem" Bold="true" />
+          <Label Locale="es" Label="Problema de comunicación con TIS2Web" Bold="true" />
+          <Label Locale="fi" Label="TIS2Web-tietoliikenneongelma" Bold="true" />
+          <Label Locale="fr" Label="Problème de communication TIS2Web" Bold="true" />
+          <Label Locale="hr" Label="Komunikacijski problem s TIS2Web-om" Bold="true" />
+          <Label Locale="hu" Label="TIS2Web kommunikációs probléma" Bold="true" />
+          <Label Locale="it" Label="Problema di comunicazione del TIS2Web" Bold="true" />
+          <Label Locale="ja" Label="TIS2Web通信問題" Bold="true" />
+          <Label Locale="ko" Label="TIS2Web 통신 문제" Bold="true" />
+          <Label Locale="nl" Label="TIS2Web-communicatieprobleem" Bold="true" />
+          <Label Locale="no" Label="TIS2Web kommunikasjonsproblem" Bold="true" />
+          <Label Locale="pl" Label="Problem dotyczący komunikacji z systemem Tech2Web" Bold="true" />
+          <Label Locale="pt_BR" Label="Problema de comunicação com o TIS2Web" Bold="true" />
+          <Label Locale="pt" Label="Problema de Comunicação do TIS2Web" Bold="true" />
+          <Label Locale="ro" Label="Problemă de comunicaţii TIS2Web" Bold="true" />
+          <Label Locale="ru" Label="Проблема связи TIS2Web" Bold="true" />
+          <Label Locale="sl" Label="Težave v komunikaciji s sistemom TIS2Web" Bold="true" />
+          <Label Locale="sv" Label="TIS2Web kommunikationsproblem" Bold="true" />
+          <Label Locale="th" Label="ปัญหาการสื่อสารกับ TIS2Web" Bold="true" />
+          <Label Locale="tr" Label="TIS2Web İletişim Sorunu" Bold="true" />
+          <Label Locale="vi" Label="TIS2Web Communication Problem" Bold="true" />
+
+
+      <FeedbackElement ID="t2emu_comm-problems_1">
+              <SelectionObject>
+                  <Option ID="t2emu_comm-problems_1_a">
+<Label Locale="bg" Label="Няма проблеми" />
+<Label Locale="zh_CN" Label="没有问题" />
+<Label Locale="zh_TW" Label="無問題" />
+<Label Locale="cs" Label="Žádné problémy" />
+<Label Locale="da" Label="Der blev ikke fundet nogen problemer" />
+<Label Locale="de" Label="Keine Probleme" />
+<Label Locale="el" Label="Δεν υπάρχουν προβλήματα" />
+<Label Locale="en" Label="No problems" />
+<Label Locale="es" Label="Ningún problema" />
+<Label Locale="fi" Label="Ei ongelmia" />
+<Label Locale="fr" Label="Aucun problème" />
+<Label Locale="hr" Label="Nema problema" />
+<Label Locale="hu" Label="Nincsenek problémák" />
+<Label Locale="it" Label="Non ci sono problemi" />
+<Label Locale="ja" Label="問題ない" />
+<Label Locale="ko" Label="문제 없음" />
+<Label Locale="nl" Label="Geen problemen" />
+<Label Locale="no" Label="Ingen problemer" />
+<Label Locale="pl" Label="Brak problemów" />
+<Label Locale="pt_BR" Label="Nenhum problema" />
+<Label Locale="pt" Label="Sem problemas" />
+<Label Locale="ro" Label="Nu sunt probleme" />
+<Label Locale="ru" Label="Проблем нет" />
+<Label Locale="sl" Label="Brez težav" />
+<Label Locale="sv" Label="Inga problem" />
+<Label Locale="th" Label="ไม่มีปัญหา" />
+<Label Locale="tr" Label="Sorun yok" />
+<Label Locale="vi" Label="No problems" />
+                  </Option>
+                  <Option ID="t2emu_comm-problems_1_b">
+<Label Locale="bg" Label="Не е възможна комуникация с Tech2Win" />
+<Label Locale="zh_CN" Label="无法与Tech2Win通讯交流" />
+<Label Locale="zh_TW" Label="沒有可能和TIS2Win進行通訊" />
+<Label Locale="cs" Label="Komunikace s aplikací Tech2Win není možná" />
+<Label Locale="da" Label="Kommunikation med Tech2Win er ikke mulig" />
+<Label Locale="de" Label="Keine Kommunikation mit Tech2Win möglich" />
+<Label Locale="el" Label="Η επικοινωνία με το Tech2Win δεν είναι εφικτή" />
+<Label Locale="en" Label="No communication with Tech2Win possible" />
+<Label Locale="es" Label="No es posible la comunicación con Tech2Win" />
+<Label Locale="fi" Label="Tech2Winiin ei saada yhteyttä" />
+<Label Locale="fr" Label="Communication avec Tech2Win impossible" />
+<Label Locale="hr" Label="Nije moguća komunikacija s Tech2Win-om" />
+<Label Locale="hu" Label="Nincs kapcsolat a Tech2Winnel" />
+<Label Locale="it" Label="Non è possibile stabilire una comunicazione con il Tech2Win" />
+<Label Locale="ja" Label="Tech2Winとの通信が不可能" />
+<Label Locale="ko" Label="Tech2Win과의 통신 불가" />
+<Label Locale="nl" Label="Geen communicatie met Tech2Win mogelijk" />
+<Label Locale="no" Label="Ingen kommunikasjon med Tech2Win mulig" />
+<Label Locale="pl" Label="Komunikacja z programem Tech2Win niemożliwa" />
+<Label Locale="pt_BR" Label="Impossível comunicar-se com o Tech2Win" />
+<Label Locale="pt" Label="Possível ausência de comunicação com o Tech2Win" />
+<Label Locale="ro" Label="Comunicaţia cu Tech2Win nu este posibilă" />
+<Label Locale="ru" Label="Невозможно установить связь с Tech2Win" />
+<Label Locale="sl" Label="Komunikacija s sistemom TIS2Web ni mogoča." />
+<Label Locale="sv" Label="Ingen kommunikation med Tech2Win möjlig" />
+<Label Locale="th" Label="ไม่สามารถสื่อสารกับ Tech2Win" />
+<Label Locale="tr" Label="Tech2Win ile iletişim olanağı yok" />
+<Label Locale="vi" Label="No communication with Tech2Win possible" />
+                  </Option>
+                  <Option ID="t2emu_comm-problems_1_c">
+<Label Locale="bg" Label="Комуникацията с Tech2Win е нестабилна" />
+<Label Locale="zh_CN" Label="与Tech2Win的通讯异常" />
+<Label Locale="zh_TW" Label="與TIS2Win的通訊不正常" />
+<Label Locale="cs" Label="Komunikace s aplikací Tech2Win není spolehlivá" />
+<Label Locale="da" Label="Kommunikation med Tech2Win er underlig" />
+<Label Locale="de" Label="Kommunikation mit Tech2Win ist manchmal fehlerhaft" />
+<Label Locale="el" Label="Η επικοινωνία με το Tech2Win είναι ασταθής" />
+<Label Locale="en" Label="Communication with Tech2Win is flaky" />
+<Label Locale="es" Label="La comunicación con Tech2Win es defectuosa" />
+<Label Locale="fi" Label="Tietoliikenne Tech2Winin kanssa on epävakaista" />
+<Label Locale="fr" Label="La communication avec Tech2Win est irrégulière" />
+<Label Locale="hr" Label="Komunikacija s Tech2Win-om je čudna" />
+<Label Locale="hu" Label="Akadozó kapcsolat a Tech2Winnel" />
+<Label Locale="it" Label="La comunicazione con il Tech2Win è instabile" />
+<Label Locale="ja" Label="Tech2Winとの通信状態が悪い" />
+<Label Locale="ko" Label="Tech2Win과의 통신 상태 이상" />
+<Label Locale="nl" Label="Communicatie met Tech2Win is wisselvallig" />
+<Label Locale="no" Label="Kommunikasjonen med Tech2Win er ustabil" />
+<Label Locale="pl" Label="Komunikacja z programem Tech2Win zaburzona" />
+<Label Locale="pt_BR" Label="A comunicação com o Tech2Win está instável" />
+<Label Locale="pt" Label="A comunicação com o Tech2Win está instável" />
+<Label Locale="ro" Label="Comunicaţia cu Tech2Win este dificilă" />
+<Label Locale="ru" Label="Ненадежная связь с TECH2Win" />
+<Label Locale="sl" Label="Komunikacija s sistemom TIS2Web je motena." />
+<Label Locale="sv" Label="Kommunikation med Tech2Win är oregelbunden" />
+<Label Locale="th" Label="มีการสื่อสารกับ Tech2Win เป็นช่วงๆ" />
+<Label Locale="tr" Label="Tech2Win ile iletişim zayıf" />
+<Label Locale="vi" Label="Communication with Tech2Win is flaky" />
+		  </Option>
+		  <Option ID="t2emu_comm-problems_1_d">
+<Label Locale="bg" Label="Друго ... (вижте Допълнителни коментари)" />
+<Label Locale="zh_CN" Label="其他 …… （参见附加评论）" />
+<Label Locale="zh_TW" Label="其他……（參閱「附加說明」）" />
+<Label Locale="cs" Label="Ostatní ... (viz doplňkové poznámky)" />
+<Label Locale="da" Label="Andet ... (se Yderligere kommentarer)" />
+<Label Locale="de" Label="Andere ... (siehe weitere Kommentare)" />
+<Label Locale="el" Label="Άλλο... (ανατρέξτε στα Πρόσθετα σχόλια)" />
+<Label Locale="en" Label="Other ... (see Additional Comments)" />
+<Label Locale="es" Label="Otros... (Ver Comentarios adicionales)" />
+<Label Locale="fi" Label="Muuta ... (ks. lisäkommentit)" />
+<Label Locale="fr" Label="Autre... (voir Autres commentaires)" />
+<Label Locale="hr" Label="Drugo ... (pogledajte dodatne komentare)" />
+<Label Locale="hu" Label="Más ... (lásd Kiegészítő megjegyzések)" />
+<Label Locale="it" Label="Altro ... (vedere Altri commenti)" />
+<Label Locale="ja" Label="その他 ... (「追加コメント」を参照)" />
+<Label Locale="ko" Label="기타(추가 의견 참조)" />
+<Label Locale="nl" Label="Overige ... (zie aanvullende opmerkingen)" />
+<Label Locale="no" Label="Andre ... (se tilleggskommentarer)" />
+<Label Locale="pl" Label="Inne ... (patrz: Komentarz dodatkowy)" />
+<Label Locale="pt_BR" Label="Outros... (consulte Comentários adicionais)" />
+<Label Locale="pt" Label="Outros ... (veja Comentários Adicionais)" />
+<Label Locale="ro" Label="Altele... (a se vedea Comentarii suplimentare)" />
+<Label Locale="ru" Label="Прочее... (см. Дополнительные примечания)" />
+<Label Locale="sl" Label="Drugo ... (glejte dodatne komentarje)" />
+<Label Locale="sv" Label="Andra ... (se Ytterligare kommentarer)" />
+<Label Locale="th" Label="อื่นๆ ... (ดูหมายเหตุเพิ่มเติม)" />
+<Label Locale="tr" Label="Diğer ... (bkz. Ek Görüşler)" />
+<Label Locale="vi" Label="Other ... (see Additional Comments)" />
+                  </Option>
+              </SelectionObject>
+      </FeedbackElement>
+  </FeedbackGroup>
+
+ <HTMLObject Locale="bg">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="zh_CN">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="zh_TW">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="cs">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="da">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="de">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="el">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="en">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="es">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="fi">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="fr">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="hr">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="hu">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="it">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ja">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ko">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="nl">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="no">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="pl">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="pt_BR">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="pt">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ro">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ru">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="sl">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="sv">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="th">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="tr">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="vi">         <!--<hr>-->         </HTMLObject> 
+
+  <FeedbackGroup ID="t2emu_vc-problems">
+          <Label Locale="bg" Label="Проблеми с комуникацията с автомобила" Bold="true"/>
+          <Label Locale="zh_CN" Label="车辆通讯问题" Bold="true"/>
+          <Label Locale="zh_TW" Label="車輛通訊問題" Bold="true"/>
+          <Label Locale="cs" Label="Problémy v komunikaci s vozidlem" Bold="true"/>
+          <Label Locale="da" Label="Kommunikationsproblemer med køretøjet" Bold="true"/>
+          <Label Locale="de" Label="Fahrzeug Kommunikationsproblem" Bold="true"/>
+          <Label Locale="el" Label="Προβλήματα επικοινωνίας με το όχημα" Bold="true"/>
+          <Label Locale="en" Label="Vehicle Communication Problems" Bold="true"/>
+          <Label Locale="es" Label="Problemas de comunicación con el vehículo" Bold="true"/>
+          <Label Locale="fi" Label="Ajoneuvon tietoliikenneongelmat" Bold="true"/>
+          <Label Locale="fr" Label="Problèmes de communication avec le véhicule" Bold="true"/>
+          <Label Locale="hr" Label="Komunikacijski problemi s vozilom" Bold="true"/>
+          <Label Locale="hu" Label="Gépjármű kommunikációs problémák" Bold="true"/>
+          <Label Locale="it" Label="Problemi di comunicazione con il veicolo" Bold="true"/>
+          <Label Locale="ja" Label="車両通信問題" Bold="true"/>
+          <Label Locale="ko" Label="차량 통신 문제" Bold="true"/>
+          <Label Locale="nl" Label="Communicatieproblemen met het voertuig" Bold="true"/>
+          <Label Locale="no" Label="Bilkommunikasjonsproblemer" Bold="true"/>
+          <Label Locale="pl" Label="Problemy dotyczące komunikacji z pojazdem" Bold="true"/>
+          <Label Locale="pt_BR" Label="Problemas de comunicação com o veículo" Bold="true"/>
+          <Label Locale="pt" Label="Problemas de Comunicação do Veículo" Bold="true"/>
+          <Label Locale="ro" Label="Probleme de comunicaţii vehicul" Bold="true"/>
+          <Label Locale="ru" Label="Проблемы автомобильной коммуникации" Bold="true"/>
+          <Label Locale="sl" Label="Težave v komunikaciji z vozilom" Bold="true"/>
+          <Label Locale="sv" Label="Fordonskommunikationsproblem" Bold="true"/>
+          <Label Locale="th" Label="ปัญหาการสื่อสารกับรถ" Bold="true"/>
+          <Label Locale="tr" Label="Araç İletişim Sorunları" Bold="true"/>
+          <Label Locale="vi" Label="Vehicle Communication Problems" Bold="true"/>
+
+      <FeedbackElement ID="t2emu_vc-problems_1">
+              <SelectionObject>
+                  
+                  <Option ID="t2emu_vc-problems_1_a">
+<Label Locale="bg" Label="Няма комуникация с никой автомобил" />
+<Label Locale="zh_CN" Label="与任何车辆都无通讯" />
+<Label Locale="zh_TW" Label="與任何車輛無通訊" />
+<Label Locale="cs" Label="Komunikace s žádným vozidlem není možná" />
+<Label Locale="da" Label="Der er ingen kommunikation med noget køretøj" />
+<Label Locale="de" Label="Keine Kommunikation mit keinem Fahrzeug" />
+<Label Locale="el" Label="Δεν υπάρχει επικοινωνία με κανένα όχημα" />
+<Label Locale="en" Label="No communication with any vehicle" />
+<Label Locale="es" Label="No hay comunicación con ningún vehículo" />
+<Label Locale="fi" Label="Ei yhteyttä mihinkään ajoneuvoon" />
+<Label Locale="fr" Label="Communication avec un véhicule impossible" />
+<Label Locale="hr" Label="Nema komunikacije ni s jednim vozilom" />
+<Label Locale="hu" Label="Egyetlen gépjárművel sincs kapcsolat" />
+<Label Locale="it" Label="Mancanza di comunicazione con un veicolo" />
+<Label Locale="ja" Label="車両との通信が不可能" />
+<Label Locale="ko" Label="차량과 통신 두절" />
+<Label Locale="nl" Label="Geen communicatie met geen enkel voertuig" />
+<Label Locale="no" Label="Ingen kommunikasjon med noen biler" />
+<Label Locale="pl" Label="Brak komunikacji z jakimkolwiek pojazdem" />
+<Label Locale="pt_BR" Label="Impossível comunicar-se com qualquer veículo" />
+<Label Locale="pt" Label="Ausência de comunicação com qualquer veículo" />
+<Label Locale="ro" Label="Comunicaţii cu orice vehicul inexistente" />
+<Label Locale="ru" Label="Нет связи ни с одним автомобилем" />
+<Label Locale="sl" Label="NI komunikacije z nobenim vozilom" />
+<Label Locale="sv" Label="Ingen kommunikation med någon bil" />
+<Label Locale="th" Label="ไม่มีการสื่อสารกับรถคันใดเลย" />
+<Label Locale="tr" Label="Hiç bir araçla iletişim yok" />
+<Label Locale="vi" Label="No communication with any vehicle" />
+                  </Option>
+                  <Option ID="t2emu_vc-problems_1_b">
+<Label Locale="bg" Label="Няма комуникация с конкретна система на автомобил" />
+<Label Locale="zh_CN" Label="与特定车辆系统无通讯" />
+<Label Locale="zh_TW" Label="與特定車輛系統無通訊" />
+<Label Locale="cs" Label="Komunikace s konkrétním systémem ve vozidle není možná" />
+<Label Locale="da" Label="Der er ingen kommunikation med et bestemt køretøjssystem" />
+<Label Locale="de" Label="Keine Kommunikation mit einem bestimmten Fahrzeug" />
+<Label Locale="el" Label="Δεν υπάρχει επικοινωνία με το συγκεκριμένο σύστημα του οχήματος" />
+<Label Locale="en" Label="No communication with specific vehicle system" />
+<Label Locale="es" Label="No hay comunicación con un sistema del vehículo específico" />
+<Label Locale="fi" Label="Ei yhteyttä tiettyyn ajoneuvojärjestelmään" />
+<Label Locale="fr" Label="Communication avec un système de véhicule spécifique impossible" />
+<Label Locale="hr" Label="Nema komunikacije s određenim sustavom vozila" />
+<Label Locale="hu" Label="Meghatározott gépjárműrendszerrel nincs kapcsolat" />
+<Label Locale="it" Label="Mancanza di comunicazione con un sistema specifico del veicolo" />
+<Label Locale="ja" Label="特定の車両システムとの通信が不可能" />
+<Label Locale="ko" Label="특정 차량 시스템과 통신 두절" />
+<Label Locale="nl" Label="Geen communicatie met een specifiek voertuigsysteem" />
+<Label Locale="no" Label="Ingen kommunikasjon med spesielle bilsystemer" />
+<Label Locale="pl" Label="Brak komunikacji z określonym systemem pojazdu" />
+<Label Locale="pt_BR" Label="Impossível comunicar-se com um sistema específico de veículo" />
+<Label Locale="pt" Label="Ausência de comunicação com um sistema específico do veículo" />
+<Label Locale="ro" Label="Nu există comunicaţii cu sistemul de vehicul specific" />
+<Label Locale="ru" Label="Нет связи с конкретной системой автомобиля" />
+<Label Locale="sl" Label="Ni komunikacije z določenim sistemom vozil" />
+<Label Locale="sv" Label="Ingen kommunikation med specifikt fordonssystem" />
+<Label Locale="th" Label="ไม่มีการสื่อสารกับระบบรถยนต์ที่กำหนด" />
+<Label Locale="tr" Label="Spesifik araç sistemi ile iletişim yok" />
+<Label Locale="vi" Label="No communication with specific vehicle system" />
+		  </Option>
+		  <Option ID="t2emu_vc-problems_1_c">
+<Label Locale="bg" Label="Комуникацията със системата на автомобила е нестабилна" />
+<Label Locale="zh_CN" Label="与车辆系统的通讯异常" />
+<Label Locale="zh_TW" Label="與車輛系統通訊不正常" />
+<Label Locale="cs" Label="Komunikace se systémem vozidla není spolehlivá" />
+<Label Locale="da" Label="Kommunikation med køretøjssystemet er underlig" />
+<Label Locale="de" Label="Kommunikation mit einem Fahrzeugsystem ist fehlerhaft" />
+<Label Locale="el" Label="Η επικοινωνία με το σύστημα του οχήματος είναι ασταθής" />
+<Label Locale="en" Label="Communication with vehicle system is flaky" />
+<Label Locale="es" Label="La comunicación con el sistema del vehículo es defectuosa" />
+<Label Locale="fi" Label="Tietoliikenne ajoneuvojärjestelmän kanssa on epävakaista" />
+<Label Locale="fr" Label="La communication avec le système de véhicule est irrégulière" />
+<Label Locale="hr" Label="Komunikacija sa sustavom vozila je čudna" />
+<Label Locale="hu" Label="Akadozó kapcsolat a gépjármű rendszerrel" />
+<Label Locale="it" Label="La comunicazione con il sistema del veicolo è instabile" />
+<Label Locale="ja" Label="車両システムとの通信状態が悪い" />
+<Label Locale="ko" Label="차량 시스템 통신 상태 이상" />
+<Label Locale="nl" Label="Communicatie met voertuigsysteem is wisselvallig" />
+<Label Locale="no" Label="Kommunikasjonen med bilsystemet er ustabil" />
+<Label Locale="pl" Label="Komunikacja z systemem pojazdu zaburzona" />
+<Label Locale="pt_BR" Label="A comunicação com o sistema do veículo está instável" />
+<Label Locale="pt" Label="A comunicação com o sistema do veículo está instável" />
+<Label Locale="ro" Label="Comunicaţia cu sistemul de vehicul este dificilă" />
+<Label Locale="ru" Label="Ненадежная связь с системой автомобиля" />
+<Label Locale="sl" Label="Komunikacija s sistemom vozil je motena." />
+<Label Locale="sv" Label="Kommunikation med fordonssystem är oregelbunden" />
+<Label Locale="th" Label="มีการสื่อสารกับระบบรถยนต์เป็นช่วงๆ" />
+<Label Locale="tr" Label="Araç sistemiyle iletişim zayıf" />
+<Label Locale="vi" Label="Communication with vehicle system is flaky" />
+                  </Option>
+                  <Option ID="t2emu_vc-problems_1_d">
+<Label Locale="bg" Label="Друго ... (вижте Допълнителни коментари)" />
+<Label Locale="zh_CN" Label="其他 …… （参见附加评论）" />
+<Label Locale="zh_TW" Label="其他……（參閱「附加說明」）" />
+<Label Locale="cs" Label="Ostatní ... (viz doplňkové poznámky)" />
+<Label Locale="da" Label="Andet ... (se Yderligere kommentarer)" />
+<Label Locale="de" Label="Andere ... (siehe weitere Kommentare)" />
+<Label Locale="el" Label="Άλλο... (ανατρέξτε στα Πρόσθετα σχόλια)" />
+<Label Locale="en" Label="Other ... (see Additional Comments)" />
+<Label Locale="es" Label="Otros... (Ver Comentarios adicionales)" />
+<Label Locale="fi" Label="Muuta ... (ks. lisäkommentit)" />
+<Label Locale="fr" Label="Autre... (voir Autres commentaires)" />
+<Label Locale="hr" Label="Drugo ... (pogledajte dodatne komentare)" />
+<Label Locale="hu" Label="Más ... (lásd Kiegészítő megjegyzések)" />
+<Label Locale="it" Label="Altro ... (vedere Altri commenti)" />
+<Label Locale="ja" Label="その他 ... (「追加コメント」を参照)" />
+<Label Locale="ko" Label="기타(추가 의견 참조)" />
+<Label Locale="nl" Label="Overige ... (zie aanvullende opmerkingen)" />
+<Label Locale="no" Label="Andre ... (se tilleggskommentarer)" />
+<Label Locale="pl" Label="Inne ... (patrz: Komentarz dodatkowy)" />
+<Label Locale="pt_BR" Label="Outros... (consulte Comentários adicionais)" />
+<Label Locale="pt" Label="Outros ... (veja Comentários Adicionais)" />
+<Label Locale="ro" Label="Altele... (a se vedea Comentarii suplimentare)" />
+<Label Locale="ru" Label="Прочее... (см. Дополнительные примечания)" />
+<Label Locale="sl" Label="Drugo ... (glejte dodatne komentarje)" />
+<Label Locale="sv" Label="Andra ... (se Ytterligare kommentarer)" />
+<Label Locale="th" Label="อื่นๆ ... (ดูหมายเหตุเพิ่มเติม)" />
+<Label Locale="tr" Label="Diğer ... (bkz. Ek Görüşler)" />
+<Label Locale="vi" Label="Other ... (see Additional Comments)" />
+                  </Option>
+              </SelectionObject>
+      </FeedbackElement>
+
+<FeedbackElement ID="t2emu_vc-problems_2">
+	  <Label Locale="bg" Label="Посочете година на модела" />
+	  <Label Locale="zh_CN" Label="特定车型年" />
+	  <Label Locale="zh_TW" Label="確定車型年" />
+	  <Label Locale="cs" Label="Specifikujte modelový rok" />
+	  <Label Locale="da" Label="Angiv modelårgang" />
+	  <Label Locale="de" Label="Modelljahr angeben" />
+	  <Label Locale="el" Label="Καθορίστε Έτος Μοντέλου" />
+	  <Label Locale="en" Label="Specify Model Year" />
+	  <Label Locale="es" Label="Especifique el año modelo" />
+	  <Label Locale="fi" Label="Lisää mallivuosi" />
+	  <Label Locale="fr" Label="Année modèle spécifique" />
+	  <Label Locale="hr" Label="Navedite godinu modela" />
+	  <Label Locale="hu" Label="Modellév megadása" />
+	  <Label Locale="it" Label="Specificare il model year" />
+	  <Label Locale="ja" Label="モデルイヤーを指定する" />
+	  <Label Locale="ko" Label="연식 규정" />
+	  <Label Locale="nl" Label="Geef het modeljaar op" />
+	  <Label Locale="no" Label="Angi modellår" />
+	  <Label Locale="pl" Label="Określ rok modelu" />
+	  <Label Locale="pt_BR" Label="Especifique o ano do modelo" />
+	  <Label Locale="pt" Label="Especificar Ano do Modelo" />
+	  <Label Locale="ro" Label="Specificaţi anul modelului" />
+	  <Label Locale="ru" Label="Определите модельный год" />
+	  <Label Locale="sl" Label="Navedite leto modela" />
+	  <Label Locale="sv" Label="Ange modellår" />
+	  <Label Locale="th" Label="ระบุรุ่นปี" />
+	  <Label Locale="tr" Label="Model Yılını Belirleyin" />
+	  <Label Locale="vi" Label="Specify Model Year" />
+	  <TextObject Columns="30" />
+  </FeedbackElement>
+  <FeedbackElement ID="t2emu_vc-problems_3">
+	  <Label Locale="bg" Label="Посочете автомобил" />
+	  <Label Locale="zh_CN" Label="特定车辆" />
+	  <Label Locale="zh_TW" Label="確定車輛" />
+	  <Label Locale="cs" Label="Specifikujte vozidlo" />
+	  <Label Locale="da" Label="Angiv køretøj" />
+	  <Label Locale="de" Label="Fahrzeug angeben" />
+	  <Label Locale="el" Label="Καθορίστε Όχημα" />
+	  <Label Locale="en" Label="Specify Vehicle" />
+	  <Label Locale="es" Label="Especifique el vehículo" />
+	  <Label Locale="fi" Label="Lisää ajoneuvo" />
+	  <Label Locale="fr" Label="Véhicule spécifique" />
+	  <Label Locale="hr" Label="Navedite vozilo" />
+	  <Label Locale="hu" Label="Gépjármű megadása" />
+	  <Label Locale="it" Label="Specificare il veicolo" />
+	  <Label Locale="ja" Label="車両を指定する" />
+	  <Label Locale="ko" Label="차량 규정" />
+	  <Label Locale="nl" Label="Geef het voertuig op" />
+	  <Label Locale="no" Label="Angi bil" />
+	  <Label Locale="pl" Label="Określ pojazd" />
+	  <Label Locale="pt_BR" Label="Especifique o veículo" />
+	  <Label Locale="pt" Label="Especificar Veículo" />
+	  <Label Locale="ro" Label="Specificaţi vehiculul" />
+	  <Label Locale="ru" Label="Определите автомобиль" />
+	  <Label Locale="sl" Label="Navedite vozilo" />
+	  <Label Locale="sv" Label="Ange bil" />
+	  <Label Locale="th" Label="ระบุรถ" />
+	  <Label Locale="tr" Label="Aracı Belirleyin" />
+	  <Label Locale="vi" Label="Specify Vehicle" />
+	  <TextObject Columns="30" />
+  </FeedbackElement>
+  <FeedbackElement ID="t2emu_vc-problems_4">
+	  <Label Locale="bg" Label="Посочете система" />
+	  <Label Locale="zh_CN" Label="特定系统" />
+	  <Label Locale="zh_TW" Label="確定系統" />
+	  <Label Locale="cs" Label="Specifikujte systém" />
+	  <Label Locale="da" Label="Angiv system" />
+	  <Label Locale="de" Label="System angeben" />
+	  <Label Locale="el" Label="Καθορίστε Σύστημα" />
+	  <Label Locale="en" Label="Specify System" />
+	  <Label Locale="es" Label="Especifique el sistema" />
+	  <Label Locale="fi" Label="Lisää järjestelmä" />
+	  <Label Locale="fr" Label="Système spécifique" />
+	  <Label Locale="hr" Label="Navedite sustav" />
+	  <Label Locale="hu" Label="Rendszer megadása" />
+	  <Label Locale="it" Label="Specificare il sistema" />
+	  <Label Locale="ja" Label="システムを指定する" />
+	  <Label Locale="ko" Label="시스템 규정" />
+	  <Label Locale="nl" Label="Geef het systeem op" />
+	  <Label Locale="no" Label="Angi system" />
+	  <Label Locale="pl" Label="Określ system" />
+	  <Label Locale="pt_BR" Label="Especifique o sistema" />
+	  <Label Locale="pt" Label="Especificar Sistema" />
+	  <Label Locale="ro" Label="Specificaţi sistemul" />
+	  <Label Locale="ru" Label="Определите систему" />
+	  <Label Locale="sl" Label="Navedite sistem" />
+	  <Label Locale="sv" Label="Ange system" />
+	  <Label Locale="th" Label="ระบุระบบ" />
+	  <Label Locale="tr" Label="Sistemi Belirleyin" />
+	  <Label Locale="vi" Label="Specify System" />
+	  <TextObject Columns="30" />
+  </FeedbackElement>
+
+  </FeedbackGroup>
+
+ <HTMLObject Locale="bg">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="zh_CN">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="zh_TW">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="cs">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="da">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="de">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="el">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="en">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="es">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="fi">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="fr">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="hr">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="hu">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="it">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ja">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ko">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="nl">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="no">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="pl">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="pt_BR">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="pt">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ro">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="ru">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="sl">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="sv">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="th">         <!--<hr>-->         </HTMLObject> 
+	 <HTMLObject Locale="tr">         <!--<hr>-->         </HTMLObject> 
+ <HTMLObject Locale="vi">         <!--<hr>-->         </HTMLObject> 
+
+		<FeedbackGroup ID="comments">
+	  
+
+          <Label Locale="bg" Label="Допълнителни коментари" Bold="true" />
+          <Label Locale="zh_CN" Label="附加评论" Bold="true" />
+          <Label Locale="zh_TW" Label="附加說明" Bold="true" />
+          <Label Locale="cs" Label="Doplňkové poznámky" Bold="true" />
+          <Label Locale="da" Label="Yderligere kommentarer" Bold="true" />
+          <Label Locale="de" Label="Zusätzliche Kommentare (wenn möglich)" Bold="true" />
+          <Label Locale="el" Label="Πρόσθετα Σχόλια" Bold="true" />
+          <Label Locale="en" Label="Additional Comments" Bold="true" />
+          <Label Locale="es" Label="Comentarios adicionales" Bold="true" />
+          <Label Locale="fi" Label="Lisäselitykset" Bold="true" />
+          <Label Locale="fr" Label="Autres commentaires" Bold="true" />
+          <Label Locale="hr" Label="Dodatni komentari" Bold="true" />
+          <Label Locale="hu" Label="Kiegészítő megjegyzések" Bold="true" />
+          <Label Locale="it" Label="Altri commenti" Bold="true" />
+          <Label Locale="ja" Label="追加コメント" Bold="true" />
+          <Label Locale="ko" Label="보충 의견" Bold="true" />
+          <Label Locale="nl" Label="Aanvullende opmerkingen" Bold="true" />
+          <Label Locale="no" Label="Tilleggsmerknader" Bold="true" />
+          <Label Locale="pl" Label="Komentarz dodatkowy" Bold="true" />
+          <Label Locale="pt_BR" Label="Comentários adicionais" Bold="true" />
+          <Label Locale="pt" Label="Comentários Adicionais" Bold="true" />
+          <Label Locale="ro" Label="Comentarii suplimentare" Bold="true" />
+          <Label Locale="ru" Label="Дополнительные примечания" Bold="true" />
+          <Label Locale="sl" Label="Dodatni komentarji" Bold="true" />
+          <Label Locale="sv" Label="Ytterligare kommentarer" Bold="true" />
+          <Label Locale="th" Label="หมายเหตุเพิ่มเติม" Bold="true" />
+          <Label Locale="tr" Label="İlave Yorumlar" Bold="true" />
+          <Label Locale="vi" Label="Additional Comments" Bold="true" />
+          <FeedbackElement ID="add_comments">
+              <TextAreaObject Rows="10" Columns="80" />
+      </FeedbackElement>
+  </FeedbackGroup>
+
+  <HTMLObject Locale="bg">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="zh_CN">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="zh_TW">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="cs">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="da">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="de">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="el">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="en">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="es">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="fi">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="fr">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="hr">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="hu">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="it">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="ja">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="ko">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="nl">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="no">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="pl">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="pt_BR">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="pt">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="ro">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="ru">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="sl">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="sv">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="th">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="tr">        <!--<hr>-->        </HTMLObject>
+  <HTMLObject Locale="vi">        <!--<hr>-->        </HTMLObject>
+	  <HTMLObject Locale="bg">        <!--След това въведете данни за контакт на <span style='color:#FF0000'></span> и натиснете бутона за изпращане SEND.-->        </HTMLObject>
+	  <HTMLObject Locale="zh_CN">        <!--然后输入<span style='color:#FF0000'>联系详情</span>并按SEND键。-->        </HTMLObject>
+	  <HTMLObject Locale="zh_TW">        <!--然後輸入<span style='color:#FF0000'>聯絡人詳情</span>並按“發送（SEND）”按鍵。-->        </HTMLObject>
+	  <HTMLObject Locale="cs">        <!--Potom zadejte <span style='color:#FF0000'>kontaktní údaje</span> a stiskněte tlačítko SEND.-->        </HTMLObject>
+	  <HTMLObject Locale="da">        <!--Indtast derefter <span style='color:#FF0000'>kontaktoplysningerne</span> og tryk på knappen Send.-->        </HTMLObject>
+	  <HTMLObject Locale="de">        <!--<span style="color:#FF0000">Kontaktdaten</span> ausfüllen und die Schaltfläche 'Senden' drücken.-->        </HTMLObject>
+	  <HTMLObject Locale="el">        <!--Στη συνέχεια εισάγετε <span style='color:#FF0000'>στοιχεία επικοινωνίας</span> και πατήστε το πλήκτρο ΑΠΟΣΤΟΛΗ.-->        </HTMLObject>
+	  <HTMLObject Locale="en">        <!--Then enter <span style="color:#FF0000">contact details</span> and press SEND button.-->        </HTMLObject>
+	  <HTMLObject Locale="es">        <!--Luego introduzca los <span style='color:#FF0000'>datos de contacto</span> y pulse el botón ENVIAR (SEND).-->        </HTMLObject>
+	  <HTMLObject Locale="fi">        <!--Lisää sen jälkeen <span style='color:#FF0000'>yhteystiedot</span> ja paina LÄHETÄ-painiketta.-->        </HTMLObject>
+	  <HTMLObject Locale="fr">        <!--Puis, entrez les <span style='color:#FF0000'>coordonnées</span> et appuyez sur le bouton ENVOYER.-->        </HTMLObject>
+	  <HTMLObject Locale="hr">        <!--Zatim unesite <span style='color:#FF0000'>detalje kontakta</span> i pritisnite gumb SEND (šalji).-->        </HTMLObject>
+	  <HTMLObject Locale="hu">        <!--Ezután adja meg a <span style='color:#FF0000'>kapcsolati adatokat</span>, és nyomja meg a SEND (KÜLDÉS) gombot.-->        </HTMLObject>
+	  <HTMLObject Locale="it">        <!--Quindi inserire i <span style='color:#FF0000'>dati di contatto</span> e premere INVIA.-->        </HTMLObject>
+	  <HTMLObject Locale="ja">        <!--その後<span style='color:#FF0000'>連絡先詳細情報</span>を記入し送信ボタンを押して下さい。-->        </HTMLObject>
+	  <HTMLObject Locale="ko">        <!--그 다음 <span style='color:#FF0000'>상세 문의 사항</span>을 입력한 후 SEND(보내기) 버튼을 누르십시오.-->        </HTMLObject>
+	  <HTMLObject Locale="nl">        <!--Voer vervolgens <span style='color:#FF0000'>contactgegevens</span> in en druk op de knop VERZENDEN.-->        </HTMLObject>
+	  <HTMLObject Locale="no">        <!--Skriv deretter <span style='color:#FF0000'>kontaktinformasjoner</span> og trykk SEND-knappen.-->        </HTMLObject>
+	  <HTMLObject Locale="pl">        <!--Następnie wprowadzić <span style='color:#FF0000'>dane kontaktowe</span> i nacisnąć przycisk WYŚLIJ.-->        </HTMLObject>
+	  <HTMLObject Locale="pt_BR">        <!--Em seguida, digite <span style='color:#FF0000'>detalhes de contato</span> e pressione o botão ENVIAR.-->        </HTMLObject>
+	  <HTMLObject Locale="pt">        <!--Em seguida, introduza <span style='color:#FF0000'>pormenores de contacto</span> e pressione o botão ENVIAR.-->        </HTMLObject>
+	  <HTMLObject Locale="ro">        <!--Apoi introduceţi <span style='color:#FF0000'>informaţiile de contact</span> şi apăsaţi pe butonul TRIMITERE.-->        </HTMLObject>
+	  <HTMLObject Locale="ru">        <!--Затем введите <span style='color:#FF0000'>контактные данные</span> и нажмите кнопку SEND (Отправить).-->        </HTMLObject>
+	  <HTMLObject Locale="sl">        <!--Nato vnesite <span style='color:#FF0000'>kontaktne podatke</span> in pritisnite gumb POŠLJI.-->        </HTMLObject>
+	  <HTMLObject Locale="sv">        <!--För sedan in <span style='color:#FF0000'>kontaktuppgifter</span> och tryck på knappen SKICKA.-->        </HTMLObject>
+	  <HTMLObject Locale="th">        <!--โปรดป้อน <span style='color:#FF0000'>รายละเอียดการติดต่อ</span> และกดปุ่ม SEND (ส่ง)-->        </HTMLObject>
+	  <HTMLObject Locale="tr">        <!--Sonra <span style='color:#FF0000'>irtibat detaylarını</span> girin ve SEND düğmesine basın.-->        </HTMLObject>
+	  <HTMLObject Locale="vi">        <!--Then enter <span style="color:#FF0000">contact details</span> and press SEND button.-->        </HTMLObject>
+
+<FeedbackGroup ID="contact">
+
+<Label Locale="bg" Label="Контакт" Bold="true" />
+<Label Locale="zh_CN" Label="联系" Bold="true" />
+<Label Locale="zh_TW" Label="聯絡" Bold="true" />
+<Label Locale="cs" Label="Kontakt" Bold="true" />
+<Label Locale="da" Label="Kontakt" Bold="true" />
+<Label Locale="de" Label="Kontakt" Bold="true" />
+<Label Locale="el" Label="Επικοινωνία" Bold="true" />
+<Label Locale="en" Label="Contact" Bold="true" />
+<Label Locale="es" Label="Contacto" Bold="true" />
+<Label Locale="fi" Label="Yhteydenotto" Bold="true" />
+<Label Locale="fr" Label="Contact" Bold="true" />
+<Label Locale="hr" Label="Contact" Bold="true" />
+<Label Locale="hu" Label="Kapcsolatfelvétel" Bold="true" />
+<Label Locale="it" Label="Contatti" Bold="true" />
+<Label Locale="ja" Label="問い合わせ" Bold="true" />
+<Label Locale="ko" Label="문의" Bold="true" />
+<Label Locale="nl" Label="Contact" Bold="true" />
+<Label Locale="no" Label="Kontakt" Bold="true" />
+<Label Locale="pl" Label="Kontakt" Bold="true" />
+<Label Locale="pt_BR" Label="Contato" Bold="true" />
+<Label Locale="pt" Label="Contacto" Bold="true" />
+<Label Locale="ro" Label="Contact" Bold="true" />
+<Label Locale="ru" Label="Контакты" Bold="true" />
+<Label Locale="sl" Label="Contact" Bold="true" />
+<Label Locale="sv" Label="Kontakta" Bold="true" />
+<Label Locale="th" Label="ติดต่อ" Bold="true" />
+<Label Locale="tr" Label="Temas kurun" Bold="true" />
+<Label Locale="vi" Label="Contact" Bold="true" />
+
+        <FeedbackElement ID="contact_name" Mandatory="true">
+              <Label Locale="bg" Label="Фирма *" />
+              <Label Locale="zh_CN" Label="公司 *" />
+              <Label Locale="zh_TW" Label="公司名稱 *" />
+              <Label Locale="cs" Label="Společnost *" />
+              <Label Locale="da" Label="Virksomhed *" />
+              <Label Locale="de" Label="Firma *" />
+              <Label Locale="el" Label="Εταιρία *" />
+              <Label Locale="en" Label="Company *" />
+              <Label Locale="es" Label="Empresa *" />
+              <Label Locale="fi" Label="Yritys *" />
+              <Label Locale="fr" Label="Société *" />
+              <Label Locale="hr" Label="Company *" />
+              <Label Locale="hu" Label="Cég *" />
+              <Label Locale="it" Label="Società *" />
+              <Label Locale="ja" Label="会社 *" />
+              <Label Locale="ko" Label="회사 *" />
+              <Label Locale="nl" Label="Bedrijf *" />
+              <Label Locale="no" Label="Firma *" />
+              <Label Locale="pl" Label="Firma *" />
+              <Label Locale="pt_BR" Label="Companhia *" />
+              <Label Locale="pt" Label="Empresa *" />
+              <Label Locale="ro" Label="Companie *" />
+              <Label Locale="ru" Label="Организация *" />
+              <Label Locale="sl" Label="Company *" />
+              <Label Locale="sv" Label="Företag *" />
+              <Label Locale="th" Label="บริษัท *" />
+              <Label Locale="tr" Label="Şirket *" />
+              <Label Locale="vi" Label="Company *" />
+              <TextObject Columns="40" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_dealercode">
+              <Label Locale="bg" Label="Код на дилъра" />
+              <Label Locale="zh_CN" Label="经销商代码" />
+              <Label Locale="zh_TW" Label="經銷商代碼" />
+              <Label Locale="cs" Label="Kód prodejce" />
+              <Label Locale="da" Label="Forhandlerkode" />
+              <Label Locale="de" Label="Händlernummer" />
+              <Label Locale="el" Label="Κωδικός εμπόρου" />
+              <Label Locale="en" Label="Dealer Code" />
+              <Label Locale="es" Label="Código del concesionario" />
+              <Label Locale="fi" Label="Piirimyyjän koodi" />
+              <Label Locale="fr" Label="Code concessionnaire" />
+              <Label Locale="hr" Label="Kodna oznaka prodavača" />
+              <Label Locale="hu" Label="Kereskedő kódja" />
+              <Label Locale="it" Label="Codice Concessionario" />
+              <Label Locale="ja" Label="ディーラーコード" />
+              <Label Locale="ko" Label="딜러 코드" />
+              <Label Locale="nl" Label="Dealercode" />
+              <Label Locale="no" Label="Forhandlerkode" />
+              <Label Locale="pl" Label="Kod Dealera" />
+              <Label Locale="pt_BR" Label="Código da concessionária" />
+              <Label Locale="pt" Label="Código do Comerciante" />
+              <Label Locale="ro" Label="Cod dealer" />
+              <Label Locale="ru" Label="Код дилера" />
+              <Label Locale="sl" Label="Koda trgovcu" />
+              <Label Locale="sv" Label="Återförsäljarkod" />
+              <Label Locale="th" Label="รหัสตัวแทนจำหน่าย" />
+              <Label Locale="tr" Label="Satıcı Kodu" />
+              <Label Locale="vi" Label="Dealer Code" />
+              <TextObject Columns="15" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_person" Mandatory="true">
+              <Label Locale="bg" Label="Лице за връзка *" />
+              <Label Locale="zh_CN" Label="联系人 *" />
+              <Label Locale="zh_TW" Label="聯絡人 *" />
+              <Label Locale="cs" Label="Kontaktní osoba *" />
+              <Label Locale="da" Label="Kontaktperson *" />
+              <Label Locale="de" Label="Kontaktperson *" />
+              <Label Locale="el" Label="Πρόσωπο επικοινωνίας *" />
+              <Label Locale="en" Label="Contact Person *" />
+              <Label Locale="es" Label="Persona de contacto *" />
+              <Label Locale="fi" Label="Yhteyshenkilö *" />
+              <Label Locale="fr" Label="Nom du contact *" />
+              <Label Locale="hr" Label="Osoba za kontakt *" />
+              <Label Locale="hu" Label="Kapcsolati személy *" />
+              <Label Locale="it" Label="Referente *" />
+              <Label Locale="ja" Label="連絡先氏名 *" />
+              <Label Locale="ko" Label="문의자 *" />
+              <Label Locale="nl" Label="Contactpersoon *" />
+              <Label Locale="no" Label="Kontaktperson *" />
+              <Label Locale="pl" Label="Osoba kontaktowa *" />
+              <Label Locale="pt_BR" Label="Pessoa de contato *" />
+              <Label Locale="pt" Label="Pessoa Contacto *" />
+              <Label Locale="ro" Label="Persoană de contact *" />
+              <Label Locale="ru" Label="Ответственный за связь *" />
+              <Label Locale="sl" Label="Kontaktna oseba *" />
+              <Label Locale="sv" Label="Kontaktperson *" />
+              <Label Locale="th" Label="บุคคลที่สามารถติดต่อได้ *" />
+              <Label Locale="tr" Label="İrtibat Görevlisi *" />
+              <Label Locale="vi" Label="Contact Person *" />
+              <TextObject Columns="35" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_street">
+              <Label Locale="bg" Label="Улица" />
+              <Label Locale="zh_CN" Label="街道" />
+              <Label Locale="zh_TW" Label="街道名" />
+              <Label Locale="cs" Label="Ulice" />
+              <Label Locale="da" Label="Gade" />
+              <Label Locale="de" Label="Straße" />
+              <Label Locale="el" Label="Οδός" />
+              <Label Locale="en" Label="Street" />
+              <Label Locale="es" Label="Calle" />
+              <Label Locale="fi" Label="Katu" />
+              <Label Locale="fr" Label="Rue" />
+              <Label Locale="hr" Label="Street" />
+              <Label Locale="hu" Label="Utca, házszám" />
+              <Label Locale="it" Label="Via" />
+              <Label Locale="ja" Label="番地等" />
+              <Label Locale="ko" Label="주소" />
+              <Label Locale="nl" Label="Straatnaam" />
+              <Label Locale="no" Label="Gate" />
+              <Label Locale="pl" Label="Ulica" />
+              <Label Locale="pt_BR" Label="Rua" />
+              <Label Locale="pt" Label="Rua" />
+              <Label Locale="ro" Label="Strada" />
+              <Label Locale="ru" Label="Улица" />
+              <Label Locale="sl" Label="Street" />
+              <Label Locale="sv" Label="Gatuadress" />
+              <Label Locale="th" Label="ถนน" />
+              <Label Locale="tr" Label="Cadde" />
+              <Label Locale="vi" Label="Street" />
+              <TextObject Columns="35" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_plz">
+              <Label Locale="bg" Label="Пощенски код" />
+              <Label Locale="zh_CN" Label="ZIP/邮政编码" />
+              <Label Locale="zh_TW" Label="ZIP/郵政編碼" />
+              <Label Locale="cs" Label="PSČ" />
+              <Label Locale="da" Label="Postnummer" />
+              <Label Locale="de" Label="Postleitzahl" />
+              <Label Locale="el" Label="Ταχυδρομικός κώδικας" />
+              <Label Locale="en" Label="ZIP/PostalCode" />
+              <Label Locale="es" Label="ZIP/Código Postal" />
+              <Label Locale="fi" Label="Postinumero" />
+              <Label Locale="fr" Label="Code postal" />
+              <Label Locale="hr" Label="ZIP/PostalCode" />
+              <Label Locale="hu" Label="Postai irányítószám" />
+              <Label Locale="it" Label="CAP" />
+              <Label Locale="ja" Label="郵便番号" />
+              <Label Locale="ko" Label="우편번호" />
+              <Label Locale="nl" Label="Postcode" />
+              <Label Locale="no" Label="Postnummer" />
+              <Label Locale="pl" Label="Kod pocztowy" />
+              <Label Locale="pt_BR" Label="CEP" />
+              <Label Locale="pt" Label="ZIP/Código Postal" />
+              <Label Locale="ro" Label="Cod poştal" />
+              <Label Locale="ru" Label="ZIP/Почтовый индекс" />
+              <Label Locale="sl" Label="ZIP/PostalCode" />
+              <Label Locale="sv" Label="Postnummer" />
+              <Label Locale="th" Label="รหัสไปรษณีย์" />
+              <Label Locale="tr" Label="ZIP/Posta Kodu" />
+              <Label Locale="vi" Label="ZIP/PostalCode" />
+              <TextObject Columns="10" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_city">
+              <Label Locale="bg" Label="Град" />
+              <Label Locale="zh_CN" Label="城市" />
+              <Label Locale="zh_TW" Label="城市名" />
+              <Label Locale="cs" Label="Město" />
+              <Label Locale="da" Label="By" />
+              <Label Locale="de" Label="Ort" />
+              <Label Locale="el" Label="Πόλη" />
+              <Label Locale="en" Label="City" />
+              <Label Locale="es" Label="Ciudad" />
+              <Label Locale="fi" Label="Kaupunki" />
+              <Label Locale="fr" Label="Ville" />
+              <Label Locale="hr" Label="City" />
+              <Label Locale="hu" Label="Város" />
+              <Label Locale="it" Label="Città" />
+              <Label Locale="ja" Label="市町村等" />
+              <Label Locale="ko" Label="도시명" />
+              <Label Locale="nl" Label="Plaats" />
+              <Label Locale="no" Label="By" />
+              <Label Locale="pl" Label="Miasto" />
+              <Label Locale="pt_BR" Label="Cidade" />
+              <Label Locale="pt" Label="Cidade" />
+              <Label Locale="ro" Label="Oraş" />
+              <Label Locale="ru" Label="Город" />
+              <Label Locale="sl" Label="City" />
+              <Label Locale="sv" Label="Postadress" />
+              <Label Locale="th" Label="ที่ตั้ง" />
+              <Label Locale="tr" Label="Şehir" />
+              <Label Locale="vi" Label="City" />
+              <TextObject Columns="30" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_country" Mandatory="true">
+              <Label Locale="bg" Label="Държава *" />
+              <Label Locale="zh_CN" Label="国家 *" />
+              <Label Locale="zh_TW" Label="國家 *" />
+              <Label Locale="cs" Label="Země  *" />
+              <Label Locale="da" Label="Land *" />
+              <Label Locale="de" Label="Land *" />
+              <Label Locale="el" Label="Χώρα *" />
+              <Label Locale="en" Label="Country *" />
+              <Label Locale="es" Label="País *" />
+              <Label Locale="fi" Label="Maa *" />
+              <Label Locale="fr" Label="Pays *" />
+              <Label Locale="hr" Label="Država *" />
+              <Label Locale="hu" Label="Ország *" />
+              <Label Locale="it" Label="Paese *" />
+              <Label Locale="ja" Label="国 *" />
+              <Label Locale="ko" Label="국가 *" />
+              <Label Locale="nl" Label="Land *" />
+              <Label Locale="no" Label="Land *" />
+              <Label Locale="pl" Label="Kraj *" />
+              <Label Locale="pt_BR" Label="País *" />
+              <Label Locale="pt" Label="País *" />
+              <Label Locale="ro" Label="Ţara *" />
+              <Label Locale="ru" Label="Страна *" />
+              <Label Locale="sl" Label="Država *" />
+              <Label Locale="sv" Label="Land *" />
+              <Label Locale="th" Label="ประเทศ *" />
+              <Label Locale="tr" Label="Ülke *" />
+              <Label Locale="vi" Label="Country *" />
+              <TextObject Columns="30" />
+      </FeedbackElement>  
+      <FeedbackElement ID="contact_phone" Mandatory="true">
+              <Label Locale="bg" Label="Телефон *" />
+              <Label Locale="zh_CN" Label="电话 *" />
+              <Label Locale="zh_TW" Label="電話 *" />
+              <Label Locale="cs" Label="Telefon *" />
+              <Label Locale="da" Label="Telefon *" />
+              <Label Locale="de" Label="Telefon *" />
+              <Label Locale="el" Label="Τηλέφωνο *" />
+              <Label Locale="en" Label="Phone *" />
+              <Label Locale="es" Label="Teléfono *" />
+              <Label Locale="fi" Label="Puhelin *" />
+              <Label Locale="fr" Label="Numéro de téléphone *" />
+              <Label Locale="hr" Label="Telefon *" />
+              <Label Locale="hu" Label="Telefon *" />
+              <Label Locale="it" Label="Telefono *" />
+              <Label Locale="ja" Label="電話番号 *" />
+              <Label Locale="ko" Label="전화 *" />
+              <Label Locale="nl" Label="Telefoon *" />
+              <Label Locale="no" Label="Telefon *" />
+              <Label Locale="pl" Label="Telefon *" />
+              <Label Locale="pt_BR" Label="Tel. *" />
+              <Label Locale="pt" Label="Telefone *" />
+              <Label Locale="ro" Label="Telefon *" />
+              <Label Locale="ru" Label="Телефон *" />
+              <Label Locale="sl" Label="Telefon *" />
+              <Label Locale="sv" Label="Telefon *" />
+              <Label Locale="th" Label="หมายเลขโทรศัพท์ *" />
+              <Label Locale="tr" Label="Telefon *" />
+              <Label Locale="vi" Label="Phone *" />
+              <TextObject Columns="30" />
+          </FeedbackElement>  
+      <FeedbackElement ID="contact_fax">
+              <Label Locale="bg" Label="Fax" />
+              <Label Locale="zh_CN" Label="传真号码" />
+              <Label Locale="zh_TW" Label="傳真號Fax" />
+              <Label Locale="cs" Label="Fax" />
+              <Label Locale="da" Label="Fax" />
+              <Label Locale="de" Label="Fax" />
+              <Label Locale="el" Label="Φαξ" />
+              <Label Locale="en" Label="Fax" />
+              <Label Locale="es" Label="Fax" />
+              <Label Locale="fi" Label="Faksi" />
+              <Label Locale="fr" Label="Fax" />
+              <Label Locale="hr" Label="Fax" />
+              <Label Locale="hu" Label="Fax" />
+              <Label Locale="it" Label="Fax" />
+              <Label Locale="ja" Label="ファックス" />
+              <Label Locale="ko" Label="팩스 번호" />
+              <Label Locale="nl" Label="Fax" />
+              <Label Locale="no" Label="Faks" />
+              <Label Locale="pl" Label="Fax" />
+              <Label Locale="pt_BR" Label="Fax" />
+              <Label Locale="pt" Label="Fax" />
+              <Label Locale="ro" Label="Fax" />
+              <Label Locale="ru" Label="Номер факса" />
+              <Label Locale="sl" Label="Fax" />
+              <Label Locale="sv" Label="Fax." />
+              <Label Locale="th" Label="แฟกซ์" />
+              <Label Locale="tr" Label="Faks" />
+              <Label Locale="vi" Label="Fax" />
+              <TextObject Columns="30" />
+          </FeedbackElement>  
+      <FeedbackElement ID="contact_mail" Mandatory="true">
+              <Label Locale="bg" Label="E-mail *" />
+              <Label Locale="zh_CN" Label="电子信箱 *" />
+              <Label Locale="zh_TW" Label="電子信箱E-mail *" />
+              <Label Locale="cs" Label="E-mail *" />
+              <Label Locale="da" Label="E-mail *" />
+              <Label Locale="de" Label="E-Mail *" />
+              <Label Locale="el" Label="Ηλεκτρονικό ταχυδρομείο *" />
+              <Label Locale="en" Label="E-mail *" />
+              <Label Locale="es" Label="Correo-e *" />
+              <Label Locale="fi" Label="Sähköposti *" />
+              <Label Locale="fr" Label="E-mail *" />
+              <Label Locale="hr" Label="E-mail *" />
+              <Label Locale="hu" Label="e-mail *" />
+              <Label Locale="it" Label="E-mail *" />
+              <Label Locale="ja" Label="電子メール *" />
+              <Label Locale="ko" Label="이메일 주소 *" />
+              <Label Locale="nl" Label="E-mail *" />
+              <Label Locale="no" Label="E-post *" />
+              <Label Locale="pl" Label="E-mail *" />
+              <Label Locale="pt_BR" Label="E-mail *" />
+              <Label Locale="pt" Label="E-mail *" />
+              <Label Locale="ro" Label="E-mail *" />
+              <Label Locale="ru" Label="Адрес электронной почты *" />
+              <Label Locale="sl" Label="E-mail *" />
+              <Label Locale="sv" Label="E-post *" />
+              <Label Locale="th" Label="อีเมล์ *" />
+              <Label Locale="tr" Label="E-Posta *" />
+              <Label Locale="vi" Label="E-mail *" />
+              <TextObject Columns="35" />
+          </FeedbackElement>  
+
+       </FeedbackGroup>  
+
+ 
+   </FeedbackBody>
+
+</Feedback>
+

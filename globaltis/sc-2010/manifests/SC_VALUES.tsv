@@ -1,0 +1,456 @@
+VALUEID	LOCALE	DESCRIPTION
+1	bg	Holden
+1	cs	Holden
+1	da	Holden
+1	de	Holden
+1	el	Holden
+1	en	Holden
+1	es	Holden
+1	fi	Holden
+1	fr	Holden
+1	hr	Holden
+1	hu	Holden
+1	it	Holden
+1	ja	Holden
+1	ko	Holden
+1	nl	Holden
+1	no	Holden
+1	pl	Holden
+1	pt	Holden
+1	pt_BR	Holden
+1	ro	Holden
+1	ru	Holden
+1	sl	Holden
+1	sv	Holden
+1	th	Holden
+1	tr	Holden
+1	zh_CH	Holden
+1	zh_TW	Holden
+2	bg	Chevrolet
+2	cs	Chevrolet
+2	da	Chevrolet
+2	de	Chevrolet
+2	el	Chevrolet
+2	en	Chevrolet
+2	es	Chevrolet
+2	fi	Chevrolet
+2	fr	Chevrolet
+2	hr	Chevrolet
+2	hu	Chevrolet
+2	it	Chevrolet
+2	ja	Chevrolet
+2	ko	Chevrolet
+2	nl	Chevrolet
+2	no	Chevrolet
+2	pl	Chevrolet
+2	pt	Chevrolet
+2	pt_BR	Chevrolet
+2	ro	Chevrolet
+2	ru	Chevrolet
+2	sl	Chevrolet
+2	sv	Chevrolet
+2	th	Chevrolet
+2	tr	Chevrolet
+2	zh_CH	Chevrolet
+2	zh_TW	Chevrolet
+3	bg	LUMINA
+3	cs	LUMINA
+3	da	LUMINA
+3	de	LUMINA
+3	el	LUMINA
+3	en	LUMINA
+3	es	LUMINA
+3	fi	LUMINA
+3	fr	LUMINA
+3	hr	LUMINA
+3	hu	LUMINA
+3	it	LUMINA
+3	ja	LUMINA
+3	ko	LUMINA
+3	nl	LUMINA
+3	no	LUMINA
+3	pl	LUMINA
+3	pt	LUMINA
+3	pt_BR	LUMINA
+3	ro	LUMINA
+3	ru	LUMINA
+3	sl	LUMINA
+3	sv	LUMINA
+3	th	LUMINA
+3	tr	LUMINA
+3	zh_CH	LUMINA
+3	zh_TW	LUMINA
+4	bg	VZ CALAIS
+4	cs	VZ CALAIS
+4	da	VZ CALAIS
+4	de	VZ CALAIS
+4	el	VZ CALAIS
+4	en	VZ CALAIS
+4	es	VZ CALAIS
+4	fi	VZ CALAIS
+4	fr	VZ CALAIS
+4	hr	VZ CALAIS
+4	hu	VZ CALAIS
+4	it	VZ CALAIS
+4	ja	VZ CALAIS
+4	ko	VZ CALAIS
+4	nl	VZ CALAIS
+4	no	VZ CALAIS
+4	pl	VZ CALAIS
+4	pt	VZ CALAIS
+4	pt_BR	VZ CALAIS
+4	ro	VZ CALAIS
+4	ru	VZ CALAIS
+4	sl	VZ CALAIS
+4	sv	VZ CALAIS
+4	th	VZ CALAIS
+4	tr	VZ CALAIS
+4	zh_CH	VZ CALAIS
+4	zh_TW	VZ CALAIS
+5	bg	OMEGA
+5	cs	OMEGA
+5	da	OMEGA
+5	de	OMEGA
+5	el	OMEGA
+5	en	OMEGA
+5	es	OMEGA
+5	fi	OMEGA
+5	fr	OMEGA
+5	hr	OMEGA
+5	hu	OMEGA
+5	it	OMEGA
+5	ja	OMEGA
+5	ko	OMEGA
+5	nl	OMEGA
+5	no	OMEGA
+5	pl	OMEGA
+5	pt	OMEGA
+5	pt_BR	OMEGA
+5	ro	OMEGA
+5	ru	OMEGA
+5	sl	OMEGA
+5	sv	OMEGA
+5	th	OMEGA
+5	tr	OMEGA
+5	zh_CH	OMEGA
+5	zh_TW	OMEGA
+6	cs	OstatnĂ­
+6	da	Andre
+6	de	Andere
+6	el	ÎÎťÎťÎą
+6	en	Other
+6	es	Otros
+6	fi	Muut
+6	fr	Autres
+6	hu	MĂĄs orszĂĄgok
+6	it	Altri
+6	ja	ăăŽäť
+6	ko	ę¸°í
+6	nl	Overige
+6	no	Andre
+6	pl	Inne
+6	pt	Outros
+6	pt_BR	Outro
+6	ru	ĐŃĐžŃĐľĐľ
+6	sv	Andra
+6	th	ŕ¸­ŕ¸ˇŕšŕ¸ ŕš
+6	tr	DiÄer
+6	zh_CN	ĺśĺŽ
+6	zh_TW	ĺśĺŽ
+7	bg	Thailand
+7	cs	Thajsko
+7	da	Thailand
+7	de	Thailand
+7	el	Î¤ÎąĎÎťÎŹÎ˝Î´Îˇ
+7	en	Thailand
+7	es	Tailandia
+7	fi	Thaimaa
+7	fr	ThaĂŻlande
+7	hr	Thailand
+7	hu	ThaifĂśld
+7	it	Thailandia
+7	ja	ăżă¤
+7	ko	íęľ­
+7	nl	Thailand
+7	no	Thailand
+7	pl	Tajlandia
+7	pt	Thailand
+7	pt_BR	Thailand
+7	ro	Thailand
+7	ru	Thailand
+7	sl	Thailand
+7	sv	Thailand
+7	th	ŕšŕ¸ŕ¸˘
+7	tr	Thailand
+7	zh_CN	ćł°ĺ˝
+7	zh_TW	ćł°ĺ
+8	bg	Vauxhall
+8	cs	Vauxhall
+8	da	Vauxhall
+8	de	Vauxhall
+8	el	Vauxhall
+8	en	Vauxhall
+8	es	Vauxhall
+8	fi	Vauxhall
+8	fr	Vauxhall
+8	hr	Vauxhall
+8	hu	Vauxhall
+8	it	Vauxhall
+8	ja	Vauxhall
+8	ko	Vauxhall
+8	nl	Vauxhall
+8	no	Vauxhall
+8	pl	Vauxhall
+8	pt	Vauxhall
+8	pt_BR	Vauxhall
+8	ro	Vauxhall
+8	ru	Vauxhall
+8	sl	Vauxhall
+8	sv	Vauxhall
+8	th	Vauxhall
+8	tr	Vauxhall
+8	zh_CH	Vauxhall
+8	zh_TW	Vauxhall
+9	bg	South Africa
+9	cs	South Africa
+9	da	South Africa
+9	de	South Africa
+9	el	South Africa
+9	en	South Africa
+9	es	South Africa
+9	fi	South Africa
+9	fr	South Africa
+9	hr	South Africa
+9	hu	South Africa
+9	it	South Africa
+9	ja	South Africa
+9	ko	South Africa
+9	nl	South Africa
+9	no	South Africa
+9	pl	South Africa
+9	pt	South Africa
+9	pt_BR	South Africa
+9	ro	South Africa
+9	ru	South Africa
+9	sl	South Africa
+9	sv	South Africa
+9	th	South Africa
+9	tr	South Africa
+9	zh_CH	South Africa
+9	zh_TW	South Africa
+10	bg	Isuzu - General Export (General Export VIN)
+10	cs	Isuzu - General Export (General Export VIN)
+10	da	Isuzu - General Export (General Export VIN)
+10	de	Isuzu - General Export (General Export VIN)
+10	el	Isuzu - General Export (General Export VIN)
+10	en	Isuzu - General Export (General Export VIN)
+10	es	Isuzu - General Export (General Export VIN)
+10	fi	Isuzu - General Export (General Export VIN)
+10	fr	Isuzu - General Export (General Export VIN)
+10	hr	Isuzu - General Export (General Export VIN)
+10	hu	Isuzu - General Export (General Export VIN)
+10	it	Isuzu - General Export (General Export VIN)
+10	ja	Isuzu - General Export (General Export VIN)
+10	ko	Isuzu - General Export (General Export VIN)
+10	nl	Isuzu - General Export (General Export VIN)
+10	no	Isuzu - General Export (General Export VIN)
+10	pl	Isuzu - General Export (General Export VIN)
+10	pt	Isuzu - General Export (General Export VIN)
+10	pt_BR	Isuzu - General Export (General Export VIN)
+10	ro	Isuzu - General Export (General Export VIN)
+10	ru	Isuzu - General Export (General Export VIN)
+10	sl	Isuzu - General Export (General Export VIN)
+10	sv	Isuzu - General Export (General Export VIN)
+10	th	Isuzu - General Export (General Export VIN)
+10	tr	Isuzu - General Export (General Export VIN));
+10	zh_CH	Isuzu - General Export (General Export VIN)
+10	zh_TW	Isuzu - General Export (General Export VIN)
+11	bg	Isuzu - North America (Isuzu Based Vehicles)
+11	cs	Isuzu - North America (Isuzu Based Vehicles)
+11	da	Isuzu - North America (Isuzu Based Vehicles)
+11	de	Isuzu - North America (Isuzu Based Vehicles)
+11	el	Isuzu - North America (Isuzu Based Vehicles)
+11	en	Isuzu - North America (Isuzu Based Vehicles)
+11	es	Isuzu - North America (Isuzu Based Vehicles)
+11	fi	Isuzu - North America (Isuzu Based Vehicles)
+11	fr	Isuzu - North America (Isuzu Based Vehicles)
+11	hr	Isuzu - North America (Isuzu Based Vehicles)
+11	hu	Isuzu - North America (Isuzu Based Vehicles)
+11	it	Isuzu - North America (Isuzu Based Vehicles)
+11	ja	Isuzu - North America (Isuzu Based Vehicles)
+11	ko	Isuzu - North America (Isuzu Based Vehicles)
+11	nl	Isuzu - North America (Isuzu Based Vehicles)
+11	no	Isuzu - North America (Isuzu Based Vehicles)
+11	pl	Isuzu - North America (Isuzu Based Vehicles)
+11	pt	Isuzu - North America (Isuzu Based Vehicles)
+11	pt_BR	Isuzu - North America (Isuzu Based Vehicles)
+11	ro	Isuzu - North America (Isuzu Based Vehicles)
+11	ru	Isuzu - North America (Isuzu Based Vehicles)
+11	sl	Isuzu - North America (Isuzu Based Vehicles)
+11	sv	Isuzu - North America (Isuzu Based Vehicles)
+11	th	Isuzu - North America (Isuzu Based Vehicles)
+11	tr	Isuzu - North America (Isuzu Based Vehicles)
+11	zh_CH	Isuzu - North America (Isuzu Based Vehicles)
+11	zh_TW	Isuzu - North America (Isuzu Based Vehicles)
+12	bg	Isuzu - North America (GM Based Vehicles)
+12	cs	Isuzu - North America (GM Based Vehicles)
+12	da	Isuzu - North America (GM Based Vehicles)
+12	de	Isuzu - North America (GM Based Vehicles)
+12	el	Isuzu - North America (GM Based Vehicles)
+12	en	Isuzu - North America (GM Based Vehicles)
+12	es	Isuzu - North America (GM Based Vehicles)
+12	fi	Isuzu - North America (GM Based Vehicles)
+12	fr	Isuzu - North America (GM Based Vehicles)
+12	hr	Isuzu - North America (GM Based Vehicles)
+12	hu	Isuzu - North America (GM Based Vehicles)
+12	it	Isuzu - North America (GM Based Vehicles)
+12	ja	Isuzu - North America (GM Based Vehicles)
+12	ko	Isuzu - North America (GM Based Vehicles)
+12	nl	Isuzu - North America (GM Based Vehicles)
+12	no	Isuzu - North America (GM Based Vehicles)
+12	pl	Isuzu - North America (GM Based Vehicles)
+12	pt	Isuzu - North America (GM Based Vehicles)
+12	pt_BR	Isuzu - North America (GM Based Vehicles)
+12	ro	Isuzu - North America (GM Based Vehicles)
+12	ru	Isuzu - North America (GM Based Vehicles)
+12	sl	Isuzu - North America (GM Based Vehicles)
+12	sv	Isuzu - North America (GM Based Vehicles)
+12	th	Isuzu - North America (GM Based Vehicles)
+12	tr	Isuzu - North America (GM Based Vehicles)
+12	zh_CH	Isuzu - North America (GM Based Vehicles)
+12	zh_TW	Isuzu - North America (GM Based Vehicles)
+13	bg	Isuzu
+13	cs	Isuzu
+13	da	Isuzu
+13	de	Isuzu
+13	el	Isuzu
+13	en	Isuzu
+13	es	Isuzu
+13	fi	Isuzu
+13	fr	Isuzu
+13	hr	Isuzu
+13	hu	Isuzu
+13	it	Isuzu
+13	ja	Isuzu
+13	ko	Isuzu
+13	nl	Isuzu
+13	no	Isuzu
+13	pl	Isuzu
+13	pt	Isuzu
+13	pt_BR	Isuzu
+13	ro	Isuzu
+13	ru	Isuzu
+13	sl	Isuzu
+13	sv	Isuzu
+13	th	Isuzu
+13	tr	Isuzu
+13	zh_CH	Isuzu
+13	zh_TW	Isuzu
+14	bg	Daewoo(Holden)
+14	cs	Daewoo(Holden)
+14	da	Daewoo(Holden)
+14	de	Daewoo(Holden)
+14	el	Daewoo(Holden)
+14	en	Daewoo(Holden)
+14	es	Daewoo(Holden)
+14	fi	Daewoo(Holden)
+14	fr	Daewoo(Holden)
+14	hr	Daewoo(Holden)
+14	hu	Daewoo(Holden)
+14	it	Daewoo(Holden)
+14	ja	Daewoo(Holden)
+14	ko	Daewoo(Holden)
+14	nl	Daewoo(Holden)
+14	no	Daewoo(Holden)
+14	pl	Daewoo(Holden)
+14	pt	Daewoo(Holden)
+14	pt_BR	Daewoo(Holden)
+14	ro	Daewoo(Holden)
+14	ru	Daewoo(Holden)
+14	sl	Daewoo(Holden)
+14	sv	Daewoo(Holden)
+14	th	Daewoo(Holden)
+14	tr	Daewoo(Holden)
+14	zh_CH	Daewoo(Holden)
+14	zh_TW	Daewoo(Holden)
+103	bg	Chevrolet (LUMINA)
+103	cs	Chevrolet (LUMINA)
+103	da	Chevrolet (LUMINA)
+103	de	Chevrolet (LUMINA)
+103	el	Chevrolet (LUMINA)
+103	en	Chevrolet (LUMINA)
+103	es	Chevrolet (LUMINA)
+103	fi	Chevrolet (LUMINA)
+103	fr	Chevrolet (LUMINA)
+103	hr	Chevrolet (LUMINA)
+103	hu	Chevrolet (LUMINA)
+103	it	Chevrolet (LUMINA)
+103	ja	Chevrolet (LUMINA)
+103	ko	Chevrolet (LUMINA)
+103	nl	Chevrolet (LUMINA)
+103	no	Chevrolet (LUMINA)
+103	pl	Chevrolet (LUMINA)
+103	pt	Chevrolet (LUMINA)
+103	pt_BR	Chevrolet (LUMINA)
+103	ro	Chevrolet (LUMINA)
+103	ru	Chevrolet (LUMINA)
+103	sl	Chevrolet (LUMINA)
+103	sv	Chevrolet (LUMINA)
+103	th	Chevrolet (LUMINA)
+103	tr	Chevrolet (LUMINA)
+103	zh_CN	Chevrolet (LUMINA)
+103	zh_TW	Chevrolet (LUMINA)
+105	bg	Chevrolet (OMEGA)
+105	cs	Chevrolet (OMEGA)
+105	da	Chevrolet (OMEGA)
+105	de	Chevrolet (OMEGA)
+105	el	Chevrolet (OMEGA)
+105	en	Chevrolet (OMEGA)
+105	es	Chevrolet (OMEGA)
+105	fi	Chevrolet (OMEGA)
+105	fr	Chevrolet (OMEGA)
+105	hr	Chevrolet (OMEGA)
+105	hu	Chevrolet (OMEGA)
+105	it	Chevrolet (OMEGA)
+105	ja	Chevrolet (OMEGA)
+105	ko	Chevrolet (OMEGA)
+105	nl	Chevrolet (OMEGA)
+105	no	Chevrolet (OMEGA)
+105	pl	Chevrolet (OMEGA)
+105	pt	Chevrolet (OMEGA)
+105	pt_BR	Chevrolet (OMEGA)
+105	ro	Chevrolet (OMEGA)
+105	ru	Chevrolet (OMEGA)
+105	sl	Chevrolet (OMEGA)
+105	sv	Chevrolet (OMEGA)
+105	th	Chevrolet (OMEGA)
+105	tr	Chevrolet (OMEGA)
+105	zh_CN	Chevrolet (OMEGA)
+105	zh_TW	Chevrolet (OMEGA)
+116	bg	Chevrolet (Thailand)
+116	cs	Chevrolet (Thailand)
+116	da	Chevrolet (Thailand)
+116	de	Chevrolet (Thailand)
+116	el	Chevrolet (Thailand)
+116	en	Chevrolet (Thailand)
+116	es	Chevrolet (Thailand)
+116	fi	Chevrolet (Thailand)
+116	fr	Chevrolet (Thailand)
+116	hr	Chevrolet (Thailand)
+116	hu	Chevrolet (Thailand)
+116	it	Chevrolet (Thailand)
+116	ja	Chevrolet (Thailand)
+116	ko	Chevrolet (Thailand)
+116	nl	Chevrolet (Thailand)
+116	no	Chevrolet (Thailand)
+116	pl	Chevrolet (Thailand)
+116	pt	Chevrolet (Thailand)
+116	pt_BR	Chevrolet (Thailand)
+116	ro	Chevrolet (Thailand)
+116	ru	Chevrolet (Thailand)
+116	sl	Chevrolet (Thailand)
+116	sv	Chevrolet (Thailand)
+116	th	Chevrolet (Thailand)
+116	tr	Chevrolet (Thailand)
+116	zh_CN	Chevrolet (Thailand)
+116	zh_TW	Chevrolet (Thailand)

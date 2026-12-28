@@ -1,0 +1,1074 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="vcireq.xsl" type="text/xsl"?>
+<VCIReq Version="0.0">
+    <VCIReqHeader>
+        <VCIReqType VCIReqTypeID="vcireq_gme">
+            <Label Locale="bg" Label="Заявка за Конфигурационен индекс на автомобил ({VCI})" />
+            <Label Locale="zh_CN" Label="关于车辆配置索引(Vehicle Configuration Index ({VCI}))的要求" />
+            <Label Locale="zh_TW" Label="車輛配置索引要求（{VCI}）" />
+            <Label Locale="cs" Label="Žádost o index konfigurace vozidla ({VCI})" />
+            <Label Locale="da" Label="Forespørgsel om konfigurationsindeks til køretøj ({VCI})" />
+            <Label Locale="de" Label="VCI-Anforderung (nur unterstützte Modelle)" />
+            <Label Locale="el" Label="Αίτημα για Ευρετήριο διαμόρφωσης οχήματος ({VCI})" />
+            <Label Locale="en" Label="Request for VCI (only supported models)" />
+            <Label Locale="es" Label="Solicitud del índice de configuración del vehículo ({VCI})" />
+            <Label Locale="fi" Label="Ajoneuvon kokoonpanoluettelon ({VCI}) pyyntö" />
+            <Label Locale="fr" Label="Demande de l'index de configuration véhicule ({VCI})" />
+            <Label Locale="hr" Label="Zahtjev za Popis za konfiguraciju vozila ({VCI})" />
+            <Label Locale="hu" Label="Gépjármű konfigurációs index kérelem (VCI)" />
+            <Label Locale="it" Label="Richiesta Indice di configurazione del veicolo ({VCI})" />
+            <Label Locale="ja" Label="車両構成インテックス（{VCI}）のリクエスト" />
+            <Label Locale="ko" Label="차량 구성 지수({VCI}) 요청" />
+            <Label Locale="nl" Label="Aanvraag voor voertuigconfiguratie-index ({VCI})" />
+            <Label Locale="no" Label="Forespørsel til Bilkonfigurasjonsregister ({VCI})" />
+            <Label Locale="pl" Label="Prośba o podanie indeksu konfiguracji pojazdu ({VCI})" />
+            <Label Locale="pt_BR" Label="Solicitação de índice de configuração de veículo ({VCI})" />
+            <Label Locale="pt" Label="Pedido de Índice de Configuração do Veículo ({VCI})" />
+            <Label Locale="ro" Label="Solicitare pentru indexul de configurare a vehiculului ({VCI})" />
+            <Label Locale="ru" Label="Запрос индекса конфигурации автомобиля ({VCI})" />
+            <Label Locale="sl" Label="Zahteva za indeks konfiguracije vozila ({VCI})" />
+            <Label Locale="sv" Label="Begäran om fordonskonfigurationsindex ({VCI})" />
+            <Label Locale="th" Label="การแจ้งขอดัชนีการกำหนดค่าของรถ ({VCI})" />
+            <Label Locale="tr" Label="Araç Konfigürasyon İndeksi ({VCI}) için talep" />
+            <Label Locale="vi" Label="" />
+        </VCIReqType>
+        <Image Name="opel" Source="opel_vauxhall-neu.png" Width="150"></Image>
+        
+        <Settings>
+            <Label Locale="bg" Label="" Bold="true" />
+            <Label Locale="zh_CN" Label="" Bold="true" />
+            <Label Locale="zh_TW" Label="" Bold="true" />
+            <Label Locale="cs" Label="" Bold="true" />
+            <Label Locale="da" Label="" Bold="true" />
+            <Label Locale="de" Label="" Bold="true" />
+            <Label Locale="el" Label="" Bold="true" />
+            <Label Locale="en" Label="" Bold="true" />
+            <Label Locale="es" Label="" Bold="true" />
+            <Label Locale="fi" Label="" Bold="true" />
+            <Label Locale="fr" Label="" Bold="true" />
+            <Label Locale="hr" Label="" Bold="true" />
+            <Label Locale="hu" Label="" Bold="true" />
+            <Label Locale="it" Label="" Bold="true" />
+            <Label Locale="ja" Label="" Bold="true" />
+            <Label Locale="ko" Label="" Bold="true" />
+            <Label Locale="nl" Label="" Bold="true" />
+            <Label Locale="no" Label="" Bold="true" />
+            <Label Locale="pl" Label="" Bold="true" />
+            <Label Locale="pt_BR" Label="" Bold="true" />
+            <Label Locale="pt" Label="" Bold="true" />
+            <Label Locale="ro" Label="" Bold="true" />
+            <Label Locale="ru" Label="" Bold="true" />
+            <Label Locale="sl" Label="" Bold="true" />
+            <Label Locale="sv" Label="" Bold="true" />
+            <Label Locale="th_TH" Label="" Bold="true" />
+            <Label Locale="tr_TR" Label="" Bold="true" />
+            <Label Locale="vi" Label="" Bold="true" />
+            <Group>
+                <Setting ItemID="Country" />
+                <Setting ItemID="Locale" />
+                <Setting ItemID="ApplicationVersion" />
+		<Setting ItemID="Server" />
+	</Group>
+	<Group>
+                <!--new Items-->
+                <Setting ItemID="DB_Version" />
+                <Setting ItemID="Adapter" />
+                <Setting ItemID="Date" />
+            </Group>
+        </Settings>	  
+    <VCIReqProcessing EMail="uwe.kleinwaechter@gm.com" />		
+    </VCIReqHeader>
+        
+    <VCIReqBody>
+        <VCIReqGroup ID="vcireq-intro">   
+         <HTMLObject Locale="bg">   <!--<p><b>Моля, попълнете всички полета - не можем да обработваме непълни заявки</b><br>Задължителните полета (*) трябва да бъдат попълнени, преди да изпращате формуляра за обратна връзка.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="zh_CN">   <!--<p><b>请填写所有栏目 - 不完整的申请表将无法加以处理</b><br>在寄出反馈表格之前，请填写必填栏目(*)。</p>-->          </HTMLObject> 
+         <HTMLObject Locale="zh_TW">   <!--<p><b>請填寫所有欄目 - 沒有填完整的要求無法處理</b><br>必填欄目（標*號者）都必須填寫，才能發送出反饋意見表格。</p>-->          </HTMLObject> 
+         <HTMLObject Locale="cs">   <!--<p><b>Vyplňte prosím všechna pole - neúplné požadavky nelze zpracovat</b><br>Před odesláním formuláře musíte vyplnit povinná pole (*).</p>-->          </HTMLObject> 
+         <HTMLObject Locale="da">   <!--<p><b>Udfyld venligst alle felter - ufuldstændige anmodninger kan ikke behandles</b><br>Obligatoriske felter (*) skal udfyldes, før feedbackformularen returneres.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="de">   <!--<p><b>Bitte alle Felder sorgfältig ausfüllen - unvollständige Anfragen können nicht bearbeitet werden</b><br>Vor Versenden des Formulares müssen alle mit (*) gekennzeichneten Pflichtfelder ausgefüllt sein.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="el">   <!--<p><b>Παρακαλούμε συμπληρώστε όλα τα πεδία - δεν μπορεί να γίνει επεξεργασία σε ελλιπή αιτήματα</b><br>Τα υποχρεωτικά πεδία (*) πρέπει να συμπληρώνονται πριν αποσταλεί η φόρμα σχολίων.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="en">   <!--<p><b>Please fill all fields - incomplete requests can not be processed</b><br>Mandatory fields (*) must be filled out before sending the feedback form.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="es">   <!--<p><b>Rellene todos los campos - las solicitudes incompletas no se pueden procesar</b><br>Los campos obligatorios (*) deben rellenarse antes de enviar el formulario de comentarios.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="fi">   <!--<p><b>Täytä kaikki kentät - epätäydellisiä pyyntöjä ei voida käsitellä</b><br>Pakolliset kentät (*) on täytettävä ennen palautelomakkeen lähettämistä.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="fr">   <!--<p><b>Veuillez remplir tous les champs. Les demandes incomplètes ne seront pas traitées.</b><br>Les champs obligatoires (*) doivent être remplis avant d'envoyer le formulaire de feed-back.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="hr">   <!--<p><b>Molim da popunite sva polja - nepopunjeni zahtjevi ne mogu se obraditi</b><br>Prije slanja obrasca za povratnu informaciju, moraju se ispuniti obvezna polja (*).</p>-->          </HTMLObject> 
+         <HTMLObject Locale="hu">   <!--<p><b>Kérjük töltse ki az összes mezőt - a hiányos megrendeléseket nem tudjuk feldolgozni</b><br>A kötelezően kitöltendő mezőket (*) a visszacsatolási űrlap a elküldése előtt ki kell tölteni.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="it">   <!--<p><b>Compilare tutti i campi: le richieste incomplete non saranno elaborate</b><br>Compilare i campi obbligatori (*) prima di inviare il modulo di feedback.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="ja">   <!--<p><b>必ず全項目に記入してください - 不完全な請求は受理されません</b><br>フィードバックフォームを送信する前に、必須フィールド（*）に記入しなければいけません。</p>-->          </HTMLObject> 
+         <HTMLObject Locale="ko">   <!--<p><b>-모든 칸에 기입하십시오 - 불완전한 요청은 처리될 수 없습니다</b><br>피드백 용지를 보내기 전에 꼭 의무적으로 기입해야 하는 칸(*)이 있습니다.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="nl">   <!--<p><b>Alle velden invullen a.u.b. - onvolledige verzoeken kunnen niet worden verwerkt</b><br>Verplichte velden (*) moeten worden ingevuld voordat het feedbackformulier wordt verstuurd.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="no">   <!--<p><b>Fyll ut alle feltene - ufullstendig forespørsel kan ikke behandles</b><br>Obligatoriske felt (*) må fylles ut før innsending av tilbakemeldingsskjemaet.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="pl">   <!--<p><b>Prosimy wypełnić wszystkie pola - niekompletne wnioski nie będą przetwarzane</b><br>Przed wysłaniem formularza z uwagami należy wypełnić pola obowiązkowe (*).</p>-->          </HTMLObject> 
+         <HTMLObject Locale="pt_BR">   <!--<p><b>Preencha todos os campos - Solicitações incompletas não podem ser processadas.</b><br>Os campos obrigatórios (*) devem ser preenchidos antes de enviar o formulário de comentários.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="pt">   <!--<p><b>Por favor, preencha todos os campos - não é possível processar pedidos incompletos</b><br>Os campos obrigatórios (*) devem ser preenchidos antes de enviar o formulário de retorno.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="ro">   <!--<p><b>Completaţi toate câmpurile - solicitările incomplete nu pot fi procesate</b><br>Câmpurile obligatorii (*) se vor completa înainte de trimiterea formularului de răspuns.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="ru">   <!--<p><b>Пожалуйста, заполните все поля: запросы с пропусками не могут быть обработаны</b><br>Перед отправкой бланка с замечаниями и предложениями должны быть заполнены обязательные поля (*).</p>-->          </HTMLObject> 
+         <HTMLObject Locale="sl">   <!--<p><b>Prosimo, izpolnite vsa polja - nepopolne zahteve ne bodo obravnavane</b><br>Obvezna polja (*) morate obvezno izpolniti, preden lahko pošljete obrazec za povratne informacije.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="sv">   <!--<p><b>Fyll i alla fält - ofullständiga framställningar kan inte behandlas</b><br>Obligatoriska fält (*) måste fyllas i innan feedbackformuläret skickas.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="th_TH">   <!--<p><b>โปรดกรอกข้อมูลลงในทุกช่อง - ไม่สามารถประมวลผลแบบฟอร์มร้องขอที่ไม่สมบูรณ์ได้</b><br>ก่อนที่จะส่งแบบฟอร์มแสดงข้อคิดเห็น ต้องกรอกข้อมูลลงในช่องที่บังคับให้กรอกข้อมูล (*) ทั้งหมดให้ครบถ้วน</p>-->          </HTMLObject> 
+         <HTMLObject Locale="tr_TR">   <!--<p><b>Bütün alanları doldurunuz - eksik olan talepler işlenemez</b><br>Geribesleme formu gönderilmeden önce zorunlu alanlar (*) doldurulmalıdır.</p>-->          </HTMLObject> 
+         <HTMLObject Locale="vi">   <!--<p><b></b><br></p>-->          </HTMLObject> 
+	 </VCIReqGroup>
+
+        <VCIReqGroup ID="vcireq-methods">
+            <TableHeaderTag Width="35%"></TableHeaderTag>
+            <TableHeaderTag Width="15%">
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="bg" Label="Tech2 Legacy Pass-Thru" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="zh_CN" Label="Tech 2 Legacy Pass-Thru（直通传递）" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="zh_TW" Label="Tech 2 合法通行" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="cs" Label="Tech 2 Legacy Pass-Thru" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="da" Label="Tech 2  Legacy Pass-Thru" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="de" Label="Tech 2 Legacy Pass-Thru" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="el" Label="Διαβίβαση Κληροδότησης με το Tech 2" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="en" Label="Tech 2 Legacy Pass-Thru" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="es" Label="Programación ''Pass Thru' con Tech 2" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="fi" Label="Tech 2 Legacy Pass-Thru" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="fr" Label="Procédure de programmation de service 'Pass-Thru'" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="hr" Label="Tech 2 prolaz nasljeđa" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="hu" Label="Tech 2 örökölt átmenő" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="it" Label="Tech 2 'Pass Thru'" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="ja" Label="Tech2レガシーパススルー" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="ko" Label="Tech 2 레거시 패스-스루" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="nl" Label="Tech 2  Legacy pass-thru" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="no" Label="Tech 2 arvet viderekopling" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="pl" Label="Tech 2 - Przekaz przejściowy" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="pt_BR" Label="'Pass-Thru' anterior do Tech 2" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="pt" Label="Tech 2 Legacy Pass-Thru" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="ro" Label="Tech 2 Legacy Pass-Thru" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="ru" Label="Tech 2 транзитная передача существующих данных" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="sl" Label="Tech 2 podedovan Pass-Thru" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="sv" Label="Tech 2 Legacy Pass-Thru" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="th_TH" Label="Tech 2  Legacy Pass-Thru" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="tr_TR" Label="Tech 2  Miras Düz-Geçiş" />
+                 <LabelElement ForAttr="vcireq-methods_header1" Align="center" Locale="vi" Label="Tech 2 Legacy Pass-Thru" />
+                </TableHeaderTag>
+            <TableHeaderTag Width="15%">
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="bg" Label="Tech 2 дистанционно" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="zh_CN" Label="Tech 2 远程" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="zh_TW" Label="Tech 2 遙控" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="cs" Label="Tech 2 Remote" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="da" Label="Tech 2 Remote" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="de" Label="Tech 2 Remote" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="el" Label="Απομακρυσμένη μέσω του Tech 2" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="en" Label="Tech 2 Remote" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="es" Label="Programación remota con Tech 2" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="fi" Label="Tech 2 Remote" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="fr" Label="Procédure de programmation 'Remote'" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="hr" Label="Tech 2 daljinski" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="hu" Label="Tech 2 távoli" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="it" Label="Tech 2 Remoto" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="ja" Label="Tech2リモート" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="ko" Label="Tech 2 원격" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="nl" Label="Tech 2 extern" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="no" Label="Tech 2 fjernstyrt" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="pl" Label="Tech 2 - Zdalne" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="pt_BR" Label="Tech 2 Remoto" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="pt" Label="Tech 2 Remote" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="ro" Label="Tech2 la distanţă:" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="ru" Label="Удаленное программирование Tech 2" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="sl" Label="Tech 2 Oddaljeno" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="sv" Label="Tech 2 fjärrstyrning" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="th_TH" Label="Tech 2 Remote" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="tr_TR" Label="Tech 2 Uzaktan" />
+                       <LabelElement ForAttr="vcireq-methods_header2" Align="center" Locale="vi" Label="Tech 2 Từ xa" />
+                </TableHeaderTag>
+            <TableHeaderTag Width="15%">
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="bg" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="zh_CN" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="zh_TW" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="cs" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="da" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="de" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="el" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="en" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="es" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="fi" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="fr" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="hr" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="hu" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="it" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="ja" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="ko" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="nl" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="no" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="pl" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="pt_BR" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="pt" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="ro" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="ru" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="sl" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="sv" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="th_TH" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="tr_TR" Label="J2534 Tech 2" />
+                                <LabelElement ForAttr="vcireq-methods_header3" Align="center" Locale="vi" Label="J2534 Tech 2" />
+                           </TableHeaderTag>
+            <TableHeaderTag Width="15%">
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="bg" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="zh_CN" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="zh_TW" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="cs" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="da" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="de" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="el" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="en" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="es" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="fi" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="fr" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="hr" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="hu" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="it" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="ja" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="ko" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="nl" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="no" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="pl" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="pt_BR" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="pt" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="ro" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="ru" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="sl" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="sv" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="th_TH" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="tr_TR" Label="J2534 MDI" />
+                               <LabelElement ForAttr="vcireq-methods_header4" Align="center" Locale="vi" Label="J2534 MDI" />
+            </TableHeaderTag>
+            
+            <VCIReqElements ID="vcireq-methods_answer">
+                <VCIReqElement ID="vcireq-methods_answer">
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="bg" Label="Моля, кажете ни кои методи за SPS програмиране вече сте изпробвали безуспешно.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="zh_CN" Label="请告诉我们，您已试过哪种SPS编程设定方式而不成功。."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="zh_TW" Label="請通知我們有哪些SPS（維修程式設定系統）程式設定方法您已經試驗過而沒有成功。."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="cs" Label="Sdělte nám prosím, o jaké způsoby programování SPS jste se již neúspěšně pokusili.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="da" Label="Angiv hvilke SPS-programmeringsmetoder, du allerede har forsøgt uden held.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="de" Label="Mit welchen Programmiermethoden haben Sie bisher erfolglos versucht, dieses Steuergerät zu programmieren?."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="el" Label="Πείτε μας ποιες μεθόδους προγραμματισμού SPS δοκιμάσατε χωρίς επιτυχία.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="en" Label="Please tell us which SPS programming methods you already tried without success.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="es" Label="Indique que métodos de programación SPS ya ha intentado sin éxito.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="fi" Label="Ilmoita, mitä SPS:n ohjelmointimenetelmiä olet jo yrittänyt ilman menestystä.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="fr" Label="Veuillez nous indiquer quelles sont les méthodes de programmation SPS (système de programmation de service) que vous avez déjà essayées sans succès.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="hr" Label="Molimo recite nam koje ste metode SPS programiranja već bezuspješno isprobali.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="hu" Label="Kérjük, adja meg, melyik SPS programozási módokat próbálta sikertelenül.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="it" Label="Comunicare quali metodi di programmazione SPS sono già stati utilizzati senza successo.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="ja" Label="SPSのプログラミング法で、やってみたがうまくいかなかったものは次のうちのどれですか。."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="ko" Label="어떤 SPS 프로그래밍 방식을 사용해 보고 실패했는지 알려 주기 바랍니다.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="nl" Label="Vertel ons welke SPS-programmeringsmethoden u al zonder succes hebt geprobeerd.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="no" Label="Vennligst oppgi hvilke SPS-programmeringsmetoder du har allerede har prøvd uten hell.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="pl" Label="Prosimy o przekazanie nam informacji o wypróbowanych już metodach programowania SPS zakończonych niepowodzeniem.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="pt_BR" Label="Informe quais métodos de programação do SPS você já tentou sem sucesso.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="pt" Label="Informe-nos sobre os métodos de programação do SPS que já tentou utilizar sem sucesso.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="ro" Label="Vă rugăm să ne comunicaţi metodele de programare pentru SPS încercate deja şi nereuşite.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="ru" Label="Пожалуйста, укажите, какие методы программирования SPS Вы уже испробовали, но не добились успеха.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="sl" Label="Prosimo, obvestite nas o programskih metodah SPS (sistem programiranega servisa), ki ste jih že neuspešno preizkusili.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="sv" Label="Meddela vilka SPS-programmeringsmetoder du har provat utan att lyckas.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="th_TH" Label="โปรดแจ้งให้เราทราบว่าท่านได้ลองใช้วิธีการตั้งโปรแกม SPS แบบใดไปแล้ว โดยที่ไม่สามารถทำให้สำเร็จได้."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="tr_TR" Label="Önceden deneyip başarısız olduğunuz SPS programlama yöntemlerini söyleyiniz.."></LabelElement>
+                    <LabelElement ForAttr="vcireq-methods_answer" Locale="vi" Label="."></LabelElement>
+                 </VCIReqElement>
+                <VCIReqElement ID="vcireq-methods_answer1" Mandatory="true">
+                    <CheckBoxObject ID="vcireq-methods_answer1" Value="1" Name="vcireq-methods1"></CheckBoxObject>
+                </VCIReqElement>
+                <VCIReqElement ID="vcireq-methods_answer2" Mandatory="true">
+                    <CheckBoxObject ID="vcireq-methods_answer2" Value="2" Name="vcireq-methods1"></CheckBoxObject>
+                </VCIReqElement>
+                <VCIReqElement ID="vcireq-methods_answer3" Mandatory="true">
+                    <CheckBoxObject ID="vcireq-methods_answer3" Value="3" Name="vcireq-methods1"></CheckBoxObject>
+                </VCIReqElement>
+                <VCIReqElement ID="vcireq-methods_answer4" Mandatory="true">
+                    <CheckBoxObject ID="vcireq-methods_answer4" Value="4" Name="vcireq-methods1"></CheckBoxObject>
+                </VCIReqElement>
+             </VCIReqElements>
+        </VCIReqGroup>
+        
+        <VCIReqGroup ID="vcireq-hr1">   
+            <HTMLObject Locale="bg"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="zh_CN"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="zh_TW"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="cs"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="da"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="de"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="el"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="en"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="es"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="fi"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="fr"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="hr"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="hu"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="it"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="ja"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="ko"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="nl"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="no"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="pl"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="pt_BR"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="pt"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="ro"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="ru"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="sl"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="sv"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="th_TH"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="tr_TR"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="vi"> <!--<hr>-->        </HTMLObject> 
+        </VCIReqGroup>
+      
+        <VCIReqGroup ID="vcireq-details">
+            <Label Locale="bg" Label="SPS Programming Details"></Label>
+            <Label Locale="zh_CN" Label="SPS Programming Details"></Label>
+            <Label Locale="zh_TW" Label="SPS Programming Details"></Label>
+            <Label Locale="cs" Label="SPS Programming Details"></Label>
+            <Label Locale="da" Label="SPS Programming Details"></Label>
+            <Label Locale="de" Label="SPS Programming Details"></Label>
+            <Label Locale="el" Label="SPS Programming Details"></Label>
+            <Label Locale="en" Label="SPS Programming Details"></Label>
+            <Label Locale="es" Label="SPS Programming Details"></Label>
+            <Label Locale="fi" Label="SPS Programming Details"></Label>
+            <Label Locale="fr" Label="SPS Programming Details"></Label>
+            <Label Locale="hr" Label="SPS Programming Details"></Label>
+            <Label Locale="hu" Label="SPS Programming Details"></Label>
+            <Label Locale="it" Label="SPS Programming Details"></Label>
+            <Label Locale="ja" Label="SPS Programming Details"></Label>
+            <Label Locale="ko" Label="SPS Programming Details"></Label>
+            <Label Locale="nl" Label="SPS Programming Details"></Label>
+            <Label Locale="no" Label="SPS Programming Details"></Label>
+            <Label Locale="pl" Label="SPS Programming Details"></Label>
+            <Label Locale="pt_BR" Label="SPS Programming Details"></Label>
+            <Label Locale="pt" Label="SPS Programming Details"></Label>
+            <Label Locale="ro" Label="SPS Programming Details"></Label>
+            <Label Locale="ru" Label="SPS Programming Details"></Label>
+            <Label Locale="sl" Label="SPS Programming Details"></Label>
+            <Label Locale="sv" Label="SPS Programming Details"></Label>
+            <Label Locale="th_TH" Label="SPS Programming Details"></Label>
+            <Label Locale="tr_TR" Label="SPS Programming Details"></Label>
+            <Label Locale="vi" Label="SPS Programming Details"></Label>
+            <HTMLObject Locale="bg"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="zh_CN"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="zh_TW"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="cs"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="da"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="de"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="el"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="en"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="es"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="fi"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="fr"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="hr"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="hu"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="it"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="ja"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="ko"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="nl"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="no"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="pl"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="pt_BR"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="pt"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="ro"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="ru"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="sl"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="sv"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="th_TH"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="tr_TR"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <HTMLObject Locale="vi"> <!--If the listed data is incorrect, please enter the correct values!-->        </HTMLObject> 
+            <TableHeaderTag Width="15%"></TableHeaderTag>
+            <TableHeaderTag Width="75%"></TableHeaderTag>
+                          
+            <VCIReqElements ID="vcireq-details1_vin">
+                <VCIReqElement ID="vcireq-details1_vin">
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="bg" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="zh_CN" Label="车辆出厂号：*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="zh_TW" Label="VIN車輛識別號：*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="cs" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="da" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="de" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="el" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="en" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="es" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="fi" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="fr" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="hr" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="hu" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="it" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="ja" Label="VIN(シャシー番号）:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="ko" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="nl" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="no" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="pl" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="pt_BR" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="pt" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="ro" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="ru" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="sl" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="sv" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="th_TH" Label="หมายเลขโครงรถยนต์:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="tr_TR" Label="VIN:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details1_vin" Locale="vi" Label="*"></LabelElement>
+                </VCIReqElement>
+                <VCIReqElement ID="vin" Mandatory="true" IsApplicationAttr="true">
+                    <TextObject  Columns="35"></TextObject>
+                </VCIReqElement>
+            </VCIReqElements>
+            
+            <VCIReqElements ID="vcireq-details2_salesmake">
+                <VCIReqElement ID="vcireq-details2_salesmake">
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="bg" Label=" *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="zh_CN" Label="销售厂商: *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="zh_TW" Label="廠牌： *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="cs" Label="Znacka *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="da" Label="Bilmærke: *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="de" Label="Hersteller: *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="el" Label="Μάρκα: *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="en" Label="Salesmake: *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="es" Label="Marca: *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="fi" Label="Salesmake: *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="fr" Label="Marque : *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="hr" Label=" *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="hu" Label="Termék *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="it" Label="Marca: *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="ja" Label="メーカー: *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="ko" Label="Salesmake: *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="nl" Label="Merk: *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="no" Label="Merke: *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="pl" Label="Marka: *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="pt_BR" Label="Fabricante: *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="pt" Label="Marca Comercial: *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="ro" Label=" *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="ru" Label="Изготовитель: *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="sl" Label=" *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="sv" Label="Försäljning: *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="th_TH" Label="Salesmake (ซอฟต์แวร์สำหรับฝ่ายขาย): *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="tr_TR" Label="Marka *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details2_salesmake" Locale="vi" Label=" *"></LabelElement>
+                </VCIReqElement>
+                <VCIReqElement ID="salesmake" Mandatory="true" IsApplicationAttr="true">
+                    <TextObject  Columns="35"></TextObject>
+                </VCIReqElement>
+            </VCIReqElements>
+            
+            <VCIReqElements>
+                <VCIReqElement ID="vcireq-details3_controller">
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="bg" Label="Контролер *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="zh_CN" Label="控制器 *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="zh_TW" Label="控制器 *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="cs" Label="Řadič *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="da" Label="Styreenhed *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="de" Label="Steuergerät *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="el" Label="Ελεγκτής *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="en" Label="Controller *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="es" Label="Controlador *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="fi" Label="Ohjain *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="fr" Label="Contrôleur *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="hr" Label="Upravljački sklop *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="hu" Label="Vezérlő *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="it" Label="Regolatore *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="ja" Label="コントローラー *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="ko" Label="컨트롤러 *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="nl" Label="Controller *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="no" Label="Kontroller *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="pl" Label="Sterownik *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="pt_BR" Label="Controlador *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="pt" Label="Controlador *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="ro" Label="Controler *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="ru" Label="Контроллер *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="sl" Label="Krmilnik *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="sv" Label="Styrenhet *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="th_TH" Label="ตัวควบคุม *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="tr_TR" Label="Kontrol Cihazı *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details3_controller" Locale="vi" Label=" *"></LabelElement>
+                </VCIReqElement>
+                <VCIReqElement ID="controller" Mandatory="true" IsApplicationAttr="true">
+                    <TextObject  Columns="35"></TextObject>
+                </VCIReqElement>
+            </VCIReqElements>
+            
+            <VCIReqElements>
+                <VCIReqElement ID="vcireq-details4_function">
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="bg" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="zh_CN" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="zh_TW" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="cs" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="da" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="de" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="el" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="en" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="es" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="fi" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="fr" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="hr" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="hu" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="it" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="ja" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="ko" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="nl" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="no" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="pl" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="pt_BR" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="pt" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="ro" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="ru" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="sl" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="sv" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="th_TH" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="tr_TR" Label="Function/Sequence *"></LabelElement>
+                    <LabelElement ForAttr="vcireq-details4_function" Locale="vi" Label="Function/Sequence *"></LabelElement>
+                </VCIReqElement>
+                <VCIReqElement ID="function" Mandatory="true" IsApplicationAttr="true">
+                    <TextObject  Columns="55"></TextObject>
+                </VCIReqElement>
+                
+            </VCIReqElements>
+        </VCIReqGroup>
+        
+        
+        
+        <VCIReqGroup ID="vcireq-hr2">   
+            <HTMLObject Locale="bg"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="zh_CN"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="zh_TW"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="cs"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="da"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="de"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="el"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="en"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="es"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="fi"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="fr"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="hr"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="hu"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="it"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="ja"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="ko"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="nl"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="no"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="pl"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="pt_BR"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="pt"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="ro"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="ru"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="sl"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="sv"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="th_TH"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="tr_TR"> <!--<hr>-->        </HTMLObject> 
+            <HTMLObject Locale="vi"> <!--<hr>-->        </HTMLObject> 
+        </VCIReqGroup>
+        
+        <VCIReqGroup ID="vcireq-comment1">  
+            <HTMLObject Locale="bg"> <!--If additional information is available, explain the situation in your own words. За по-бърз отговор, пишете на английски.-->        </HTMLObject>
+            <HTMLObject Locale="zh_CN"> <!--If additional information is available, explain the situation in your own words. 请使用英语，以便加快反馈。-->        </HTMLObject>
+            <HTMLObject Locale="zh_TW"> <!--If additional information is available, explain the situation in your own words. 使用英語可加快反應。-->        </HTMLObject>
+            <HTMLObject Locale="cs"> <!--If additional information is available, explain the situation in your own words. Budeme rychleji reagovat, pokud nám napíšete anglicky.-->        </HTMLObject>
+            <HTMLObject Locale="da"> <!--If additional information is available, explain the situation in your own words. Benyt engelsk for hurtigere svar.-->        </HTMLObject>
+            <HTMLObject Locale="de"> <!--If additional information is available, explain the situation in your own words. -->        </HTMLObject>
+            <HTMLObject Locale="el"> <!--If additional information is available, explain the situation in your own words. Χρησιμοποιήστε αγγλικά για να λάβετε απάντηση πιο γρήγορα.-->        </HTMLObject>
+            <HTMLObject Locale="en"> <!--If additional information is available, explain the situation in your own words. Use English for faster response.-->        </HTMLObject>
+            <HTMLObject Locale="es"> <!--If additional information is available, explain the situation in your own words. Para una respuesta más rápida, utilice el inglés.-->        </HTMLObject>
+            <HTMLObject Locale="fi"> <!--If additional information is available, explain the situation in your own words. Käytä englannin kieltä vastauksen saamiseksi nopeammin.-->        </HTMLObject>
+            <HTMLObject Locale="fr"> <!--If additional information is available, explain the situation in your own words. Écrivez en anglais pour recevoir une réponse plus rapidement.-->        </HTMLObject>
+            <HTMLObject Locale="hr"> <!--If additional information is available, explain the situation in your own words. Koristite engleski zbog bržeg odgovora.-->        </HTMLObject>
+            <HTMLObject Locale="hu"> <!--If additional information is available, explain the situation in your own words. A gyorsabb válasz érdekében angolul írjon.-->        </HTMLObject>
+            <HTMLObject Locale="it"> <!--If additional information is available, explain the situation in your own words. Utilizzare la lingua inglese per avere una risposta più sollecita.-->        </HTMLObject>
+            <HTMLObject Locale="ja"> <!--If additional information is available, explain the situation in your own words. 迅速な対処のため、できれば英語でご記入ください。-->        </HTMLObject>
+            <HTMLObject Locale="ko"> <!--If additional information is available, explain the situation in your own words. 신속한 응답을 얻으려면 영어를 사용하십시오.-->        </HTMLObject>
+            <HTMLObject Locale="nl"> <!--If additional information is available, explain the situation in your own words. Gebruik Engels voor een snellere reactie.-->        </HTMLObject>
+            <HTMLObject Locale="no"> <!--If additional information is available, explain the situation in your own words. Bruk engelsk for å få raskere svar.-->        </HTMLObject>
+            <HTMLObject Locale="pl"> <!--If additional information is available, explain the situation in your own words. Aby szybciej otrzymać odpowiedź, użyć języka angielskiego.-->        </HTMLObject>
+            <HTMLObject Locale="pt_BR"> <!--If additional information is available, explain the situation in your own words. Escreva em inglês para obter uma resposta mais rápida.-->        </HTMLObject>
+            <HTMLObject Locale="pt"> <!--If additional information is available, explain the situation in your own words. Para obter uma resposta mais rápida utilize o inglês.-->        </HTMLObject>
+            <HTMLObject Locale="ro"> <!--If additional information is available, explain the situation in your own words. Folosiţi limba engleză pentru un răspuns mai rapid.-->        </HTMLObject>
+            <HTMLObject Locale="ru"> <!--If additional information is available, explain the situation in your own words. Чтобы получить ответ быстрее, используйте английский язык.-->        </HTMLObject>
+            <HTMLObject Locale="sl"> <!--If additional information is available, explain the situation in your own words. Za hitrejši odziv uporabite angleščino.-->        </HTMLObject>
+            <HTMLObject Locale="sv"> <!--If additional information is available, explain the situation in your own words. Använd engelska för snabbare svar.-->        </HTMLObject>
+            <HTMLObject Locale="th_TH"> <!--If additional information is available, explain the situation in your own words. หากต้องการให้ตอบสนองได้เร็วยิ่งขึ้น ให้ใช้ภาษาอังกฤษ-->        </HTMLObject>
+            <HTMLObject Locale="tr_TR"> <!--If additional information is available, explain the situation in your own words. Daha çabuk yanıt almak için İngilizce kullanın.-->        </HTMLObject>
+            <HTMLObject Locale="vi"> <!--If additional information is available, explain the situation in your own words. -->        </HTMLObject>
+            <VCIReqElement ID="vcireq-comment1">
+                <Label Locale="bg" Label="Допълнителни коментари"></Label>
+                <Label Locale="zh_CN" Label="附加评论"></Label>
+                <Label Locale="zh_TW" Label="附加說明"></Label>
+                <Label Locale="cs" Label="Doplňkové poznámky"></Label>
+                <Label Locale="da" Label="Yderligere kommentarer"></Label>
+                <Label Locale="de" Label="Zusätzliche Kommentare (wenn möglich)"></Label>
+                <Label Locale="el" Label="Πρόσθετα Σχόλια"></Label>
+                <Label Locale="en" Label="Additional Comments"></Label>
+                <Label Locale="es" Label="Comentarios adicionales"></Label>
+                <Label Locale="fi" Label="Lisäselitykset"></Label>
+                <Label Locale="fr" Label="Autres commentaires"></Label>
+                <Label Locale="hr" Label="Dodatni komentari"></Label>
+                <Label Locale="hu" Label="Kiegészítő megjegyzések"></Label>
+                <Label Locale="it" Label="Altri commenti"></Label>
+                <Label Locale="ja" Label="追加コメント"></Label>
+                <Label Locale="ko" Label="보충 의견"></Label>
+                <Label Locale="nl" Label="Aanvullende opmerkingen"></Label>
+                <Label Locale="no" Label="Tilleggsmerknader"></Label>
+                <Label Locale="pl" Label="Komentarz dodatkowy"></Label>
+                <Label Locale="pt_BR" Label="Comentários adicionais"></Label>
+                <Label Locale="pt" Label="Comentários Adicionais"></Label>
+                <Label Locale="ro" Label="Comentarii suplimentare"></Label>
+                <Label Locale="ru" Label="Дополнительные примечания"></Label>
+                <Label Locale="sl" Label="Dodatni komentarji"></Label>
+                <Label Locale="sv" Label="Ytterligare kommentarer"></Label>
+                <Label Locale="th_TH" Label="หมายเหตุเพิ่มเติม"></Label>
+                <Label Locale="tr_TR" Label="İlave Yorumlar"></Label>
+                <Label Locale="vi" Label=""></Label>
+                 <TextAreaObject Rows="8" Columns="80"></TextAreaObject>
+                </VCIReqElement>   
+        </VCIReqGroup>
+        
+        <VCIReqGroup ID="vcireq-hr3">   
+            <HTMLObject Locale="bg"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="zh_CN"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="zh_TW"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="cs"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="da"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="de"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="el"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="en"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="es"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="fi"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="fr"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="hr"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="hu"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="it"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="ja"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="ko"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="nl"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="no"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="pl"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="pt_BR"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="pt"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="ro"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="ru"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="sl"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="sv"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="th_TH"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="tr_TR"> <!--<hr>--></HTMLObject> 
+            <HTMLObject Locale="vi"> <!--<hr>--></HTMLObject> 
+        </VCIReqGroup>
+        
+               
+        <VCIReqGroup ID="vcireq-contact">
+            <Label Locale="bg" Label="Контакт"></Label>
+            <Label Locale="zh_CN" Label="联系"></Label>
+            <Label Locale="zh_TW" Label="聯絡"></Label>
+            <Label Locale="cs" Label="Kontakt"></Label>
+            <Label Locale="da" Label="Kontakt"></Label>
+            <Label Locale="de" Label="Kontakt"></Label>
+            <Label Locale="el" Label="Επικοινωνία"></Label>
+            <Label Locale="en" Label="Contact"></Label>
+            <Label Locale="es" Label="Contacto"></Label>
+            <Label Locale="fi" Label="Yhteydenotto"></Label>
+            <Label Locale="fr" Label="Contact"></Label>
+            <Label Locale="hr" Label="Contact"></Label>
+            <Label Locale="hu" Label="Kapcsolatfelvétel"></Label>
+            <Label Locale="it" Label="Contatti"></Label>
+            <Label Locale="ja" Label="問い合わせ"></Label>
+            <Label Locale="ko" Label="문의"></Label>
+            <Label Locale="nl" Label="Contact"></Label>
+            <Label Locale="no" Label="Kontakt"></Label>
+            <Label Locale="pl" Label="Kontakt"></Label>
+            <Label Locale="pt_BR" Label="Contato"></Label>
+            <Label Locale="pt" Label="Contacto"></Label>
+            <Label Locale="ro" Label="Contact"></Label>
+            <Label Locale="ru" Label="Контакты"></Label>
+            <Label Locale="sl" Label="Contact"></Label>
+            <Label Locale="sv" Label="Kontakta"></Label>
+            <Label Locale="th_TH" Label="ติดต่อ"></Label>
+            <Label Locale="tr_TR" Label="Temas kurun"></Label>
+            <Label Locale="vi" Label=""></Label>
+            <TableHeaderTag Width="15%"></TableHeaderTag>
+            <TableHeaderTag Width="75%"></TableHeaderTag>
+           
+            <VCIReqElements ID="vcireq-contact_dealercode">
+                <VCIReqElement ID="vcireq-contact_dealercode_question1">
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="bg" Label="Код на дилъра::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="zh_CN" Label="经销商代码：:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="zh_TW" Label="經銷商代碼：:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="cs" Label="Kód prodejce::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="da" Label="Forhandlerkode::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="de" Label="Händlernummer::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="el" Label="Κωδικός εμπόρου::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="en" Label="Dealer Code::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="es" Label="Código del concesionario::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="fi" Label="Piirimyyjän koodi::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="fr" Label="Code concessionnaire ::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="hr" Label="Kodna oznaka prodavača::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="hu" Label="Kereskedő kódja::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="it" Label="Codice Concessionario::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="ja" Label="ディーラーコード::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="ko" Label="딜러 코드::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="nl" Label="Dealercode::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="no" Label="Forhandlerkode::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="pl" Label="Kod Dealera::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="pt_BR" Label="Código da concessionária::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="pt" Label="Código do Comerciante::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="ro" Label="Cod dealer::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="ru" Label="Код дилера::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="sl" Label="Koda trgovcu::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="sv" Label="Återförsäljarkod::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="th_TH" Label="รหัสตัวแทนจำหน่าย::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="tr_TR" Label="Satıcı Kodu::*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_dealercode_question1" Locale="vi" Label=":*"></LabelElement>
+                </VCIReqElement>
+                <VCIReqElement ID="vcireq-contact_dealercode_answer1" Mandatory="true" IsCookieAttr="true" >
+                    <TextObject  Columns="35"></TextObject>
+                </VCIReqElement>
+            </VCIReqElements>
+            
+            <VCIReqElements ID="vcireq-contact_company">
+                <VCIReqElement ID="vcireq-contact_company_question1">
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="bg" Label="Фирма:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="zh_CN" Label="公司：*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="zh_TW" Label="公司名稱：*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="cs" Label="Společnost:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="da" Label="Virksomhed:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="de" Label="Firma:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="el" Label="Εταιρία:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="en" Label="Company:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="es" Label="Empresa:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="fi" Label="Yritys:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="fr" Label="Société :*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="hr" Label="Company:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="hu" Label="Cég:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="it" Label="Società:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="ja" Label="会社:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="ko" Label="회사:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="nl" Label="Bedrijf:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="no" Label="Firma:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="pl" Label="Firma:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="pt_BR" Label="Companhia:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="pt" Label="Empresa:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="ro" Label="Companie:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="ru" Label="Организация:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="sl" Label="Company:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="sv" Label="Företag:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="th_TH" Label="บริษัท:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="tr_TR" Label="Şirket:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_company_question1" Locale="vi" Label="*"></LabelElement>
+                </VCIReqElement>
+                <VCIReqElement ID="vcireq-contact_company_answer1" Mandatory="true" IsCookieAttr="true">
+                    <TextObject Columns="35"></TextObject>
+                </VCIReqElement>
+            </VCIReqElements>
+            
+            <VCIReqElements ID="vcireq-contact_person">
+                <VCIReqElement ID="vcireq-contact_person_question1">
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="bg" Label="Лице за връзка:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="zh_CN" Label="联系人:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="zh_TW" Label="聯絡人:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="cs" Label="Kontaktní osoba:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="da" Label="Kontaktperson:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="de" Label="Kontaktperson:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="el" Label="Πρόσωπο επικοινωνίας:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="en" Label="Contact Person:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="es" Label="Persona de contacto:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="fi" Label="Yhteyshenkilö:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="fr" Label="Nom du contact:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="hr" Label="Osoba za kontakt:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="hu" Label="Kapcsolati személy:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="it" Label="Referente:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="ja" Label="連絡先氏名:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="ko" Label="문의자:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="nl" Label="Contactpersoon:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="no" Label="Kontaktperson:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="pl" Label="Osoba kontaktowa:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="pt_BR" Label="Pessoa de contato:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="pt" Label="Pessoa Contacto:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="ro" Label="Persoană de contact:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="ru" Label="Ответственный за связь:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="sl" Label="Kontaktna oseba:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="sv" Label="Kontaktperson:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="th_TH" Label="บุคคลที่สามารถติดต่อได้:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="tr_TR" Label="İrtibat Görevlisi:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_person_question1" Locale="vi" Label=":*"></LabelElement>
+                </VCIReqElement>
+                <VCIReqElement ID="vcireq-contact_person_answer1" Mandatory="true" IsCookieAttr="true">
+                    <TextObject Columns="35"></TextObject>
+                </VCIReqElement>
+            </VCIReqElements>
+            
+            <VCIReqElements ID="vcireq-contact_street">
+                <VCIReqElement ID="vcireq-contact_street_question1">
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="bg" Label="Улица:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="zh_CN" Label="街道：*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="zh_TW" Label="街道名：*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="cs" Label="Ulice:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="da" Label="Gade:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="de" Label="Straße:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="el" Label="Οδός:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="en" Label="Street:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="es" Label="Calle:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="fi" Label="Katu:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="fr" Label="Rue :*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="hr" Label="Street:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="hu" Label="Utca, házszám:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="it" Label="Via:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="ja" Label="番地等:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="ko" Label="주소:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="nl" Label="Straatnaam:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="no" Label="Gate:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="pl" Label="Ulica:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="pt_BR" Label="Rua:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="pt" Label="Rua:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="ro" Label="Strada:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="ru" Label="Улица:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="sl" Label="Street:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="sv" Label="Gatuadress:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="th_TH" Label="ถนน:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="tr_TR" Label="Cadde:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_street_question1" Locale="vi" Label="*"></LabelElement>
+                </VCIReqElement>
+                <VCIReqElement ID="vcireq-contact_street_answer1" Mandatory="true" IsCookieAttr="true">
+                    <TextObject  Columns="35"></TextObject>
+                </VCIReqElement>
+            </VCIReqElements>
+            
+            <VCIReqElements ID="vcireq-contact_zip">
+                <VCIReqElement ID="vcireq-contact_zip_question1">
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="bg" Label="Пощенски код:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="zh_CN" Label="ZIP/邮政编码：*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="zh_TW" Label="ZIP/郵政編碼：*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="cs" Label="PSČ:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="da" Label="Postnummer:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="de" Label="Postleitzahl:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="el" Label="Ταχυδρομικός κώδικας:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="en" Label="ZIP/PostalCode:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="es" Label="ZIP/Código Postal:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="fi" Label="Postinumero:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="fr" Label="Code postal :*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="hr" Label="ZIP/PostalCode:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="hu" Label="Postai irányítószám:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="it" Label="CAP:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="ja" Label="郵便番号:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="ko" Label="우편번호:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="nl" Label="Postcode:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="no" Label="Postnummer:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="pl" Label="Kod pocztowy:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="pt_BR" Label="CEP:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="pt" Label="ZIP/Código Postal:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="ro" Label="Cod poştal:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="ru" Label="ZIP/Почтовый индекс:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="sl" Label="ZIP/PostalCode:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="sv" Label="Postnummer:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="th_TH" Label="รหัสไปรษณีย์:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="tr_TR" Label="ZIP/Posta Kodu:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_zip_question1" Locale="vi" Label="*"></LabelElement>
+                </VCIReqElement>
+                <VCIReqElement ID="vcireq-contact_zip_answer1" Mandatory="true" IsCookieAttr="true">
+                    <TextObject  Columns="35"></TextObject>
+                </VCIReqElement>
+            </VCIReqElements>
+            
+            <VCIReqElements ID="vcireq-contact_city">
+                <VCIReqElement ID="vcireq-contact_city_question1">
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="bg" Label="Град:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="zh_CN" Label="城市：*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="zh_TW" Label="城市名：*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="cs" Label="Město:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="da" Label="By:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="de" Label="Ort:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="el" Label="Πόλη:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="en" Label="City:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="es" Label="Ciudad:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="fi" Label="Kaupunki:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="fr" Label="Ville :*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="hr" Label="City:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="hu" Label="Város:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="it" Label="Città:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="ja" Label="市町村等:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="ko" Label="도시명:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="nl" Label="Plaats:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="no" Label="By:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="pl" Label="Miasto:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="pt_BR" Label="Cidade:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="pt" Label="Cidade:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="ro" Label="Oraş:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="ru" Label="Город:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="sl" Label="City:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="sv" Label="Postadress:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="th_TH" Label="ที่ตั้ง:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="tr_TR" Label="Şehir:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_city_question1" Locale="vi" Label="*"></LabelElement>
+                </VCIReqElement>
+                <VCIReqElement ID="vcireq-contact_city_answer1" Mandatory="true" IsCookieAttr="true">
+                    <TextObject  Columns="35"></TextObject>
+                </VCIReqElement>
+            </VCIReqElements>
+            
+            <VCIReqElements ID="vcireq-contact_country">
+                <VCIReqElement ID="vcireq-contact._contry_question1">
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="bg" Label="Държава:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="zh_CN" Label="国家：*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="zh_TW" Label="國家名：*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="cs" Label="Země:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="da" Label="Land:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="de" Label="Land:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="el" Label="Χώρα:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="en" Label="Country:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="es" Label="País:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="fi" Label="Maa:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="fr" Label="Pays :*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="hr" Label="Country:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="hu" Label="Ország:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="it" Label="Paese:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="ja" Label="国:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="ko" Label="국가명:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="nl" Label="Land:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="no" Label="Land:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="pl" Label="Kraj:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="pt_BR" Label="País:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="pt" Label="País:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="ro" Label="Ţara:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="ru" Label="Страна:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="sl" Label="Country:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="sv" Label="Land:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="th_TH" Label="ประเทศ:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="tr_TR" Label="Ülke:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact._contry_question1" Locale="vi" Label="*"></LabelElement>
+                </VCIReqElement>
+                <VCIReqElement ID="vcireq-contact._contry_answer1" Mandatory="true" IsCookieAttr="true">
+                    <TextObject  Columns="35"></TextObject>
+                </VCIReqElement>
+            </VCIReqElements>
+            
+            <VCIReqElements ID="vcireq-contact_phone">
+                <VCIReqElement ID="vcireq-contact_phone_question1">
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="bg" Label="Телефон:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="zh_CN" Label="电话:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="zh_TW" Label="電話:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="cs" Label="Telefon:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="da" Label="Telefon:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="de" Label="Telefon:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="el" Label="Τηλέφωνο:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="en" Label="Phone:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="es" Label="Teléfono:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="fi" Label="Puhelin:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="fr" Label="Numéro de téléphone:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="hr" Label="Telefon:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="hu" Label="Telefon:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="it" Label="Telefono:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="ja" Label="電話番号:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="ko" Label="전화:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="nl" Label="Telefoon:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="no" Label="Telefon:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="pl" Label="Telefon:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="pt_BR" Label="Tel.:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="pt" Label="Telefone:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="ro" Label="Telefon:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="ru" Label="Телефон:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="sl" Label="Telefon:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="sv" Label="Telefon:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="th_TH" Label="หมายเลขโทรศัพท์:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="tr_TR" Label="Telefon:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_phone_question1" Locale="vi" Label=":*"></LabelElement>
+                </VCIReqElement>
+                <VCIReqElement ID="vcireq-contact_phone_answer1" Mandatory="true" IsCookieAttr="true">
+                    <TextObject  Columns="35"></TextObject>
+                </VCIReqElement>
+            </VCIReqElements>
+            
+            <VCIReqElements ID="vcireq-contact_fax">
+                <VCIReqElement ID="vcireq-contact_fax_question1">
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="bg" Label="Факс номер:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="zh_CN" Label="传真号码：*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="zh_TW" Label="傳真號碼：*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="cs" Label="Fax:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="da" Label="Fax-nummer:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="de" Label="Fax-Nummer:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="el" Label="Αριθμός φαξ:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="en" Label="Fax-Number:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="es" Label="Núm. de fax:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="fi" Label="Faksinumero:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="fr" Label="Numéro de fax :*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="hr" Label="Fax-Number:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="hu" Label="Fax-szám:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="it" Label="Numero fax:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="ja" Label="FAX番号:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="ko" Label="팩스 번호:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="nl" Label="Faxnummer:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="no" Label="Faksnummer:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="pl" Label="Numer faksu:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="pt_BR" Label="Fax:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="pt" Label="Número de Fax:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="ro" Label="Număr de fax:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="ru" Label="Факс:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="sl" Label="Fax-Number:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="sv" Label="Faxnummer:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="th_TH" Label="หมายเลขแฟ็กซ์:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="tr_TR" Label="Faks-Numarası:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_fax_question1" Locale="vi" Label="*"></LabelElement>
+                </VCIReqElement>
+                <VCIReqElement ID="vcireq-contact_fax_answer1" Mandatory="true" IsCookieAttr="true">
+                    <TextObject  Columns="35"></TextObject>
+                </VCIReqElement>
+            </VCIReqElements>
+            
+            <VCIReqElements ID="vcireq-contact_email">
+                <VCIReqElement ID="vcireq-contact_email_question1">
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="bg" Label="Имейл:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="zh_CN" Label="电子邮件：*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="zh_TW" Label="電子郵址：*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="cs" Label="e-mail:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="da" Label="E-mail:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="de" Label="E-Mail:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="el" Label="Ηλεκτρονικό ταχυδρομείο:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="en" Label="E-Mail:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="es" Label="Correo-e:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="fi" Label="Sähköposti:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="fr" Label="E-mail :*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="hr" Label="E-Mail:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="hu" Label="E-mail:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="it" Label="Indirizzo E-mail:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="ja" Label="電子メール:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="ko" Label="이메일:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="nl" Label="E-mail:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="no" Label="E-post:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="pl" Label="E-mail:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="pt_BR" Label="Email:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="pt" Label="E-Mail:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="ro" Label="E-mail:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="ru" Label="Электронная почта:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="sl" Label="E-Mail:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="sv" Label="E-post:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="th_TH" Label="อีเมล์:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="tr_TR" Label="E-Posta:*"></LabelElement>
+                    <LabelElement ForAttr="vcireq-contact_email_question1" Locale="vi" Label="*"></LabelElement>
+                </VCIReqElement>
+                <VCIReqElement ID="vcireq-contact_email_answer1" Mandatory="true" IsCookieAttr="true">
+                    <TextObject Columns="35"></TextObject>
+                </VCIReqElement>
+            </VCIReqElements>
+   
+            </VCIReqGroup>
+                   
+        <VCIReqGroup ID="vcireq-response">   
+		<HTMLObject Locale="bg"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="zh_CN"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="zh_TW"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="cs"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="da"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="de"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="el"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="en"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="es"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="fi"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="fr"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="hr"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="hu"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="it"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="ja"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="ko"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="nl"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="no"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="pl"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="pt_BR"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="pt"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="ro"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="ru"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="sl"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="sv"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="th_TH"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="tr_TR"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+		<HTMLObject Locale="vi"> <!--<b>We will send a response mail, if we successfully received your VCI request with correct data.</b>-->        </HTMLObject> 
+            </VCIReqGroup>
+    </VCIReqBody>
+    </VCIReq>
+        
+            

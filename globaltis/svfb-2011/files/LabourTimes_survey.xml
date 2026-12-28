@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--DocVersion:gme_survey-lt_20110929-->
+<Survey Version="0.0">
+    <SurveyHeader>
+      <SurveyType SurveyTypeID="gme_survey-lt_20110929">
+       <Label Locale="de_DE" Label="Arbeitswerte (AW)" Bold="true" />
+       <Label Locale="en_GB" Label="Labour Times (LT)" Bold="true" />
+       </SurveyType>
+     <Image Name="opel" Source="opel_vauxhall-neu.png" Width="250"></Image>
+	   
+       <Settings>
+           <Group>
+                <Setting ItemID="Country" />
+                <Setting ItemID="Locale" />
+	            <Setting ItemID="ApplicationVersion" />
+	            <Setting ItemID="Server" />
+			</Group>
+       </Settings>	      
+   </SurveyHeader>
+
+  
+   <SurveyBody>
+       
+<SurveyGroup ID="lt-intro">   
+	<HTMLObject Locale="de_DE"> <!--<p align=left>Ihre Meinung ist uns sehr wichtig! Um die Qualität der einzelnen TIS2Web Inhalte zu verbessern, möchten wir Sie bitten, diesen Fragebogen auszufüllen.</p> <p align=left>Regelmäßiges Feedback ist wichtig für das stetige Überwachen unserer Bemühungen, Ihnen die benötigten Informationen rechtzeitig zur Verfügung zu stellen.</p>-->        </HTMLObject> 
+	<HTMLObject Locale="en_GB"> <!--<p align=left>Your feedback is important for us! In order to improve the quality of TIS2Web, we would ask that you take some time to fill out this survey.</p> <p align=left>Regular feedback is essential to us, as this will enable us to monitor our progress in providing you with the relevant information in a timely manner.</p>-->        </HTMLObject> 
+</SurveyGroup>
+
+<SurveyGroup ID="lt-heading">   
+     <HTMLObject Locale="de_DE"> <!--<h2>Arbeitswerte (AW)</h2>-->        </HTMLObject> 
+     <HTMLObject Locale="en_GB"> <!--<h2>Labour Times (LT)</h2>-->        </HTMLObject> 
+    </SurveyGroup>
+
+<SurveyGroup ID="lt-base">
+<TableHeaderTag Width="25%"></TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="lt-base_header1" Align="center " Locale="de_DE" Label="Sehr zufrieden"></LabelElement>
+        <LabelElement ForAttr="lt-base_header1" Align="center " Locale="en_GB" Label="Very satisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="lt-base_header2" Align="center " Locale="de_DE" Label="Überwiegend zufrieden"></LabelElement>
+        <LabelElement ForAttr="lt-base_header2" Align="center " Locale="en_GB" Label="Somewhat satisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="lt-base_header3" Align="center " Locale="de_DE" Label="Zufrieden"></LabelElement>
+        <LabelElement ForAttr="lt-base_header3" Align="center " Locale="en_GB" Label="Satisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="lt-base_header4" Align="center " Locale="de_DE" Label="Überwiegend unzufrieden"></LabelElement>
+        <LabelElement ForAttr="lt-base_header4" Align="center " Locale="en_GB" Label="Somewhat dissatisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="lt-base_header5" Align="center " Locale="de_DE" Label="Sehr unzufrieden"></LabelElement>
+        <LabelElement ForAttr="lt-base_header5" Align="center " Locale="en_GB" Label="Very dissatisfied"></LabelElement>
+</TableHeaderTag>
+
+ <SurveyElements ID="lt-base1">
+ <SurveyElement ID="lt-base1_answer">
+ <LabelElement ForAttr="lt-base1_answerx" Locale="de_DE" Label="Wie zufrieden sind Sie mit der Anwendung 'Arbeitswerte' im Großen und Ganzen?"></LabelElement>
+ <LabelElement ForAttr="lt-base1_answerx" Locale="en_GB" Label="Overall, how satisfied are you with the current 'Labour Times (LT)' application?"></LabelElement>
+</SurveyElement> 
+<SurveyElement ID="lt-base1_answer1" Mandatory="true">
+    <RadioBoxObject ID="lt-base1_answer1x" Value="1" Name="lt-base1"></RadioBoxObject>
+ </SurveyElement>
+ <SurveyElement ID="lt-base1_answer2" Mandatory="true">
+    <RadioBoxObject ID="lt-base1_answer2x" Value="2" Name="lt-base1"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="lt-base1_answer3" Mandatory="true">
+    <RadioBoxObject ID="lt-base1_answer3x" Value="3" Name="lt-base1"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="lt-base1_answer4" Mandatory="true">
+    <RadioBoxObject ID="lt-base1_answer4x" Value="4" Name="lt-base1"></RadioBoxObject>
+ </SurveyElement>
+   <SurveyElement ID="lt-base1_answer5" Mandatory="true">
+    <RadioBoxObject ID="lt-base1_answer5x" Value="5" Name="lt-base1"></RadioBoxObject>
+ </SurveyElement>
+  </SurveyElements>
+  </SurveyGroup>
+
+  
+
+  <SurveyGroup ID="lt-app">
+   <Label Locale="de_DE" Label="Wie beurteilen Sie die Anwendung 'Arbeitswerte' hinsichtlich:" Bold="true" />  
+   <Label Locale="en_GB" Label="How do you rate the 'Labour Times (LT)' application in relation to:" Bold="true" />  
+   <TableHeaderTag Width="25%"></TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="lt-app_header1" Align="center " Locale="de_DE" Label="Sehr zufrieden"></LabelElement>
+        <LabelElement ForAttr="lt-app_header1" Align="center " Locale="en_GB" Label="Very satisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="lt-app_header2" Align="center " Locale="de_DE" Label="Überwiegend zufrieden"></LabelElement>
+        <LabelElement ForAttr="lt-app_header2" Align="center " Locale="en_GB" Label="Somewhat satisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="lt-app_header3" Align="center " Locale="de_DE" Label="Zufrieden"></LabelElement>
+        <LabelElement ForAttr="lt-app_header3" Align="center " Locale="en_GB" Label="Satisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="lt-app_header4" Align="center " Locale="de_DE" Label="Überwiegend unzufrieden"></LabelElement>
+        <LabelElement ForAttr="lt-app_header4" Align="center " Locale="en_GB" Label="Somewhat dissatisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="lt-app_header5" Align="center " Locale="de_DE" Label="Sehr unzufrieden"></LabelElement>
+        <LabelElement ForAttr="lt-app_header5" Align="center " Locale="en_GB" Label="Very dissatisfied"></LabelElement>
+</TableHeaderTag>
+ <SurveyElements ID="lt-app1">
+ <SurveyElement ID="lt-app1_answer">
+ <LabelElement ForAttr="lt-app1_answerx" Locale="de_DE" Label="rechtzeitiger Verfügbarkeit des Inhalts"></LabelElement>
+ <LabelElement ForAttr="lt-app1_answerx" Locale="en_GB" Label="Content available on time"></LabelElement>
+ </SurveyElement>
+<SurveyElement ID="lt-app1_answer1" Mandatory="true">
+    <RadioBoxObject ID="lt-app1_answer1x" Value="1" Name="lt-app1"></RadioBoxObject>
+ </SurveyElement>
+ <SurveyElement ID="lt-app1_answer2" Mandatory="true">
+    <RadioBoxObject ID="lt-app1_answer2x" Value="2" Name="lt-app1"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="lt-app1_answer3" Mandatory="true">
+    <RadioBoxObject ID="lt-app1_answer3x" Value="3" Name="lt-app1"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="lt-app1_answer4" Mandatory="true">
+    <RadioBoxObject ID="lt-app1_answer4x" Value="4" Name="lt-app1"></RadioBoxObject>
+ </SurveyElement>
+   <SurveyElement ID="lt-app1_answer5" Mandatory="true">
+    <RadioBoxObject ID="lt-app1_answer5x" Value="5" Name="lt-app1"></RadioBoxObject>
+ </SurveyElement>
+  </SurveyElements>
+ <SurveyElements ID="lt-app2">
+  <SurveyElement ID="lt-app2_answer">
+ <LabelElement ForAttr="lt-app2_answerx" Locale="de_DE" Label="Nützlichkeit des Inhalts (zielführend, geeignet)"></LabelElement>
+ <LabelElement ForAttr="lt-app2_answerx" Locale="en_GB" Label="Content useful (suitable, appropriate)"></LabelElement>
+  </SurveyElement>
+<SurveyElement ID="lt-app2_answer1" Mandatory="true">
+    <RadioBoxObject ID="lt-app2_answer1x" Value="1" Name="lt-app2"></RadioBoxObject>
+ </SurveyElement>
+ <SurveyElement ID="lt-app2_answer2" Mandatory="true">
+    <RadioBoxObject ID="lt-app2_answer2x" Value="2" Name="lt-app2"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="lt-app2_answer3" Mandatory="true">
+    <RadioBoxObject ID="lt-app2_answer3x" Value="3" Name="lt-app2"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="lt-app2_answer4" Mandatory="true">
+    <RadioBoxObject ID="lt-app2_answer4x" Value="4" Name="lt-app2"></RadioBoxObject>
+ </SurveyElement>
+   <SurveyElement ID="lt-app2_answer5" Mandatory="true">
+    <RadioBoxObject ID="lt-app2_answer5x" Value="5" Name="lt-app2"></RadioBoxObject>
+ </SurveyElement>
+  </SurveyElements>  
+<SurveyElements ID="lt-app3">
+<SurveyElement ID="lt-app3_answer" Width="25%">
+ <LabelElement ForAttr="lt-app3_answerx" Locale="de_DE" Label="Ausdrucksweise (verständliche Beschreibung und Wortwahl)"></LabelElement>
+ <LabelElement ForAttr="lt-app3_answerx" Locale="en_GB" Label="Wording (comprehensive description and understandable phrasing)"></LabelElement>
+ </SurveyElement> 
+<SurveyElement ID="lt-app3_answer1" Mandatory="true">
+    <RadioBoxObject ID="lt-app3_answer1x" Value="1" Name="lt-app3"></RadioBoxObject>
+ </SurveyElement>
+ <SurveyElement ID="lt-app3_answer2" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="lt-app3_answer2x" Value="2" Name="lt-app3"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="lt-app3_answer3" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="lt-app3_answer3x" Value="3" Name="lt-app3"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="lt-app3_answer4" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="lt-app3-answer4x" Value="4" Name="lt-app3"></RadioBoxObject>
+ </SurveyElement>
+   <SurveyElement ID="lt-app3_answer5" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="lt-app3_answer5x" Value="5" Name="lt-app3"></RadioBoxObject>
+ </SurveyElement>
+  </SurveyElements>    
+  <SurveyElements ID="lt-app4">
+<SurveyElement ID="lt-app4_answer" Width="25%">
+ <LabelElement ForAttr="lt-app4_answerx" Locale="de_DE" Label="Navigation zum Auffinden der benötigten Information"></LabelElement>
+ <LabelElement ForAttr="lt-app4_answerx" Locale="en_GB" Label="Navigation to find the required information"></LabelElement>
+ </SurveyElement> 
+<SurveyElement ID="lt-app4_answer1" Mandatory="true">
+    <RadioBoxObject ID="lt-app4_answer1x" Value="1" Name="lt-app4"></RadioBoxObject>
+ </SurveyElement>
+ <SurveyElement ID="lt-app4_answer2" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="lt-app4_answer2x" Value="2" Name="lt-app4"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="lt-app4_answer3" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="lt-app4_answer3x" Value="3" Name="lt-app4"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="lt-app4_answer4" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="lt-app4-answer4x" Value="4" Name="lt-app4"></RadioBoxObject>
+ </SurveyElement>
+   <SurveyElement ID="lt-app4_answer5" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="lt-app4_answer5x" Value="5" Name="lt-app4"></RadioBoxObject>
+ </SurveyElement>
+  </SurveyElements> 
+
+  <SurveyElements ID="lt-app5">
+<SurveyElement ID="lt-app5_answer" Width="25%">
+ <LabelElement ForAttr="lt-app5_answerx" Locale="de_DE" Label="Verfügbare Funktionalitäten (Verlinkung, Abfolge)"></LabelElement>
+ <LabelElement ForAttr="lt-app5_answerx" Locale="en_GB" Label="Offered functionality (links, sequence)"></LabelElement>
+ </SurveyElement> 
+<SurveyElement ID="lt-app5_answer1" Mandatory="true">
+    <RadioBoxObject ID="lt-app5_answer1x" Value="1" Name="lt-app4"></RadioBoxObject>
+ </SurveyElement>
+ <SurveyElement ID="lt-app5_answer2" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="lt-app5_answer2x" Value="2" Name="lt-app4"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="lt-app5_answer3" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="lt-app5_answer3x" Value="3" Name="lt-app4"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="lt-app5_answer4" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="lt-app5-answer4x" Value="4" Name="lt-app4"></RadioBoxObject>
+ </SurveyElement>
+   <SurveyElement ID="lt-app5_answer5" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="lt-app5_answer5x" Value="5" Name="lt-app4"></RadioBoxObject>
+ </SurveyElement>
+  </SurveyElements>
+
+  </SurveyGroup>
+    
+    <SurveyGroup ID="lt-app_comment1">   
+     <SurveyElement ID="lt-app_comment1x">
+      <Label Locale="de_DE" Label="Weitere Anmerkungen/Begründungen zu 'Arbeitswerte'"></Label> 
+      <Label Locale="en_GB" Label="Any additional comments/reasons for 'Labour Times (LT)' application"></Label> 
+      <TextAreaObject Rows="15" Columns="80"></TextAreaObject>
+     </SurveyElement>   
+    </SurveyGroup>
+
+    <SurveyGroup ID="lt-hr1">   
+	    <HTMLObject Locale="de_DE"><!--<hr>--></HTMLObject> 
+	    <HTMLObject Locale="en_GB"><!--<hr>--></HTMLObject> 
+	    </SurveyGroup>
+
+
+    <SurveyGroup ID="ltsp-heading">   
+     <HTMLObject Locale="de_DE"> <!--<h2>Serviceplan</h2>-->        </HTMLObject> 
+     <HTMLObject Locale="en_GB"> <!--<h2>Serviceplan</h2>-->        </HTMLObject> 
+    </SurveyGroup>
+
+    <SurveyGroup ID="ltsp-base">
+<TableHeaderTag Width="25%"></TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="ltsp-base_header1" Align="center " Locale="de_DE" Label="Sehr zufrieden"></LabelElement>
+        <LabelElement ForAttr="ltsp-base_header1" Align="center " Locale="en_GB" Label="Very satisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="ltsp-base_header2" Align="center " Locale="de_DE" Label="Überwiegend zufrieden"></LabelElement>
+        <LabelElement ForAttr="ltsp-base_header2" Align="center " Locale="en_GB" Label="Somewhat satisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="ltsp-base_header3" Align="center " Locale="de_DE" Label="Zufrieden"></LabelElement>
+        <LabelElement ForAttr="ltsp-base_header3" Align="center " Locale="en_GB" Label="Satisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="ltsp-base_header4" Align="center " Locale="de_DE" Label="Überwiegend unzufrieden"></LabelElement>
+        <LabelElement ForAttr="ltsp-base_header4" Align="center " Locale="en_GB" Label="Somewhat dissatisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="ltsp-base_header5" Align="center " Locale="de_DE" Label="Sehr unzufrieden"></LabelElement>
+        <LabelElement ForAttr="ltsp-base_header5" Align="center " Locale="en_GB" Label="Very dissatisfied"></LabelElement>
+</TableHeaderTag>
+
+ <SurveyElements ID="ltsp-base1">
+ <SurveyElement ID="ltsp-base1_answer">
+ <LabelElement ForAttr="ltsp-base1_answerx" Locale="de_DE" Label="Wie zufrieden sind Sie mit den 'Serviceplänen' im Großen und Ganzen?"></LabelElement>
+ <LabelElement ForAttr="ltsp-base1_answerx" Locale="en_GB" Label="Overall, how satisfied are you with the 'Service Plans'?"></LabelElement>
+</SurveyElement> 
+<SurveyElement ID="ltsp-base1_answer1" Mandatory="true">
+    <RadioBoxObject ID="ltsp-base1_answer1x" Value="1" Name="ltsp-base1"></RadioBoxObject>
+ </SurveyElement>
+ <SurveyElement ID="ltsp-base1_answer2" Mandatory="true">
+    <RadioBoxObject ID="ltsp-base1_answer2x" Value="2" Name="ltsp-base1"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="ltsp-base1_answer3" Mandatory="true">
+    <RadioBoxObject ID="ltsp-base1_answer3x" Value="3" Name="ltsp-base1"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="ltsp-base1_answer4" Mandatory="true">
+    <RadioBoxObject ID="ltsp-base1_answer4x" Value="4" Name="ltsp-base1"></RadioBoxObject>
+ </SurveyElement>
+   <SurveyElement ID="ltsp-base1_answer5" Mandatory="true">
+    <RadioBoxObject ID="ltsp-base1_answer5x" Value="5" Name="ltsp-base1"></RadioBoxObject>
+ </SurveyElement>
+  </SurveyElements>
+  </SurveyGroup>
+
+  <SurveyGroup ID="ltsp-app_comment1">   
+     <SurveyElement ID="ltsp-app_comment1x">
+      <Label Locale="de_DE" Label="Weitere Anmerkungen/Begründungen zu 'Serviceplänen'"></Label> 
+      <Label Locale="en_GB" Label="Any additional comments/reasons for 'Serviceplans'"></Label> 
+      <TextAreaObject Rows="15" Columns="80"></TextAreaObject>
+     </SurveyElement>   
+    </SurveyGroup>
+
+    
+	    
+
+    <SurveyGroup ID="lt-hr1">   
+	    <HTMLObject Locale="de_DE"> <!--<hr>-->        </HTMLObject> 
+	    <HTMLObject Locale="en_GB"> <!--<hr>-->        </HTMLObject> 
+</SurveyGroup>
+  
+	  <SurveyGroup ID="lt-t2w">   
+		  <Label Locale="de_DE" Label="Wie beurteilen Sie TIS2Web hinsichtlich Verfügbarkeit und Geschwindigkeit:" Bold="true" />
+		  <Label Locale="en_GB" Label="How do you rate the TIS2Web System in relation to availability and performance:" Bold="true" />
+<TableHeaderTag Width="25%"></TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="lt-t2w_header1" Align="center " Locale="de_DE" Label="Ich stimme voll und ganz zu"></LabelElement>
+        <LabelElement ForAttr="lt-t2w_header1" Align="center " Locale="en_GB" Label="I agree completely"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="lt-t2w_header2" Align="center " Locale="de_DE" Label="Ich stimme meist zu"></LabelElement>
+        <LabelElement ForAttr="lt-t2w_header2" Align="center " Locale="en_GB" Label="I agree for most cases"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="lt-t2w_header3" Align="center " Locale="de_DE" Label="Ich stimme zu"></LabelElement>
+        <LabelElement ForAttr="lt-t2w_header3" Align="center " Locale="en_GB" Label="I agree"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="lt-t2w_header4" Align="center " Locale="de_DE" Label="Ich stimme manchmal zu"></LabelElement>
+        <LabelElement ForAttr="lt-t2w_header4" Align="center " Locale="en_GB" Label="I agree only somewhat"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="lt-t2w_header5" Align="center " Locale="de_DE" Label="Ich stimme überhaupt nicht zu"></LabelElement>
+        <LabelElement ForAttr="lt-t2w_header5" Align="center " Locale="en_GB" Label="I do not agree at all"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="lt-t2w_header6" Align="center " Locale="de_DE" Label="Ich stimme überhaupt nicht zu"></LabelElement>
+        <LabelElement ForAttr="lt-t2w_header6" Align="center " Locale="en_GB" Label="I do not agree at all"></LabelElement>
+</TableHeaderTag>
+ <SurveyElements ID="lt-t2w1">
+	 <SurveyElement ID="lt-t2w1_answer">
+ <LabelElement ForAttr="lt-t2w1_answerx" Locale="de_DE" Label="TIS2Web steht uneingeschränkt zur Verfügung"></LabelElement>
+ <LabelElement ForAttr="lt-t2w1_answerx" Locale="en_GB" Label="TIS2Web is always available"></LabelElement>
+ </SurveyElement>
+<SurveyElement ID="lt-t2w1_answer1" Mandatory="true">
+    <RadioBoxObject ID="t2w1_answer1x" Value="1" Name="lt-t2w1"></RadioBoxObject>
+ </SurveyElement>
+ <SurveyElement ID="lt-t2w1_answer2" Mandatory="true">
+    <RadioBoxObject ID="lt-t2w1_answer2x" Value="2" Name="lt-t2w1"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="lt-t2w1_answer3" Mandatory="true">
+    <RadioBoxObject ID="lt-t2w1_answer3x" Value="3" Name="lt-t2w1"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="lt-t2w1_answer4" Mandatory="true">
+    <RadioBoxObject ID="lt-t2w1_answer4x" Value="4" Name="lt-t2w1"></RadioBoxObject>
+ </SurveyElement>
+   <SurveyElement ID="lt-t2w1_answer5" Mandatory="true">
+    <RadioBoxObject ID="lt-t2w1_answer5x" Value="5" Name="lt-t2w1"></RadioBoxObject>
+ </SurveyElement>
+  </SurveyElements>
+ 
+  </SurveyGroup> 
+
+<SurveyGroup ID="lt-internet">   
+<TableHeaderTag Width="25%"></TableHeaderTag>
+<TableHeaderTag Width="10%">
+        <LabelElement ForAttr="lt-internet_header1" Align="center " Locale="de_DE" Label="JA"></LabelElement>
+        <LabelElement ForAttr="lt-internet_header1" Align="center " Locale="en_GB" Label="YES"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="10%">
+        <LabelElement ForAttr="lt-internet_header2" Align="center " Locale="de_DE" Label="NEIN"></LabelElement>
+        <LabelElement ForAttr="lt-internet_header2" Align="center " Locale="en_GB" Label="NO"></LabelElement>
+</TableHeaderTag>
+
+ <SurveyElements ID="lt-internet1">
+	 <SurveyElement ID="lt-t2w1_answer">
+ <LabelElement ForAttr="lt-internet1_answerx" Locale="de_DE" Label="Ist im Werkstattbetrieb Ihres Betriebes Zugang zum Internet und somit zu TIS2Web vorhanden?"></LabelElement>
+ <LabelElement ForAttr="lt-internet1_answerx" Locale="en_GB" Label="Do you have access to the Internet and consequently access to TIS2Web in the service area of your company?"></LabelElement>
+ </SurveyElement>
+<SurveyElement ID="lt-internet1_answer1" Mandatory="true">
+    <RadioBoxObject ID="internet1_answer1x" Value="1" Name="lt-t2w1"></RadioBoxObject>
+ </SurveyElement>
+ <SurveyElement ID="lt-internet1_answer2" Mandatory="true">
+    <RadioBoxObject ID="lt-internet1_answer2x" Value="2" Name="lt-t2w1"></RadioBoxObject>
+ </SurveyElement>
+  </SurveyElements>
+</SurveyGroup>   
+
+
+<SurveyGroup ID="lt-t2w_comment1">   
+  <SurveyElement ID="lt-t2w_comment1x">
+	  <Label Locale="de_DE" Label="Weitere Anmerkungen/Begründungen zu TIS2Web"></Label> 
+	  <Label Locale="en_GB" Label="Any additional comments/reasons for TIS2Web"></Label> 
+    <TextAreaObject Rows="15" Columns="80"></TextAreaObject>
+ </SurveyElement>   
+</SurveyGroup>
+
+<SurveyGroup ID="lt-hr2">   
+	    <HTMLObject Locale="de_DE"> <!--<hr>-->        </HTMLObject> 
+	    <HTMLObject Locale="en_GB"> <!--<hr>-->        </HTMLObject> 
+</SurveyGroup>
+
+<SurveyGroup ID="lt-mailaddress">
+<SurveyElement ID="lt-mailaddress" >
+     <Label Locale="de_DE" Label="E-Mail:" Bold="true" />
+     <Label Locale="en_GB" Label="E-Mail:" Bold="true" />
+     <TextObject  Columns="25"></TextObject>
+</SurveyElement>   
+</SurveyGroup>
+
+<SurveyGroup ID="lt-sendinfo">   
+	<HTMLObject Locale="de_DE"> <!--Sobald Sie alle Fragen beantwortet haben, drücken Sie bitte auf "Senden".  Danke, für Ihre Unterstützung! -->        </HTMLObject> 
+	<HTMLObject Locale="en_GB"> <!--Once you have answered all questions, please choose the "Send" button. Thank you for your support! -->        </HTMLObject> 
+</SurveyGroup>
+
+</SurveyBody>
+</Survey>

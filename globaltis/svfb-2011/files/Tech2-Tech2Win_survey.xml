@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--DocVersion:gme_survey-swdl_20110929-->
+<Survey Version="0.0">
+    <SurveyHeader>
+      <SurveyType SurveyTypeID="gme_survey-swdl_20110929">
+       <Label Locale="de_DE" Label="Tech 2 / Tech2Win" Bold="true" />
+       <Label Locale="en_GB" Label="Tech 2 / Tech2Win" Bold="true" />
+       </SurveyType>
+     <Image Name="opel" Source="opel_vauxhall-neu.png" Width="250"></Image>
+	   
+       <Settings>
+           <Group>
+                <Setting ItemID="Country" />
+                <Setting ItemID="Locale" />
+	            <Setting ItemID="ApplicationVersion" />
+	            <Setting ItemID="Server" />
+			</Group>
+       </Settings>	      
+   </SurveyHeader>
+
+  
+   <SurveyBody>
+       
+<SurveyGroup ID="swdl-intro">   
+	<HTMLObject Locale="de_DE"> <!--<p align=left>Ihre Meinung ist uns sehr wichtig! Um die Qualität der einzelnen TIS2Web Inhalte zu verbessern, möchten wir Sie bitten, diesen Fragebogen auszufüllen.</p> <p align=left>Regelmäßiges Feedback ist wichtig für das stetige Überwachen unserer Bemühungen, Ihnen die benötigten Informationen rechtzeitig zur Verfügung zu stellen.</p>-->        </HTMLObject> 
+	<HTMLObject Locale="en_GB"> <!--<p align=left>Your feedback is important for us! In order to improve the quality of TIS2Web, we would ask that you take some time to fill out this survey.</p> <p align=left>Regular feedback is essential to us, as this will enable us to monitor our progress in providing you with the relevant information in a timely manner.</p>-->        </HTMLObject> 
+</SurveyGroup>
+
+<SurveyGroup ID="swdl-base">
+<TableHeaderTag Width="25%"></TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="swdl-base_header1" Align="center " Locale="de_DE" Label="Sehr zufrieden"></LabelElement>
+        <LabelElement ForAttr="swdl-base_header1" Align="center " Locale="en_GB" Label="Very satisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="swdl-base_header2" Align="center " Locale="de_DE" Label="Überwiegend zufrieden"></LabelElement>
+        <LabelElement ForAttr="swdl-base_header2" Align="center " Locale="en_GB" Label="Somewhat satisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="swdl-base_header3" Align="center " Locale="de_DE" Label="Zufrieden"></LabelElement>
+        <LabelElement ForAttr="swdl-base_header3" Align="center " Locale="en_GB" Label="Satisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="swdl-base_header4" Align="center " Locale="de_DE" Label="Überwiegend unzufrieden"></LabelElement>
+        <LabelElement ForAttr="swdl-base_header4" Align="center " Locale="en_GB" Label="Somewhat dissatisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="swdl-base_header5" Align="center " Locale="de_DE" Label="Sehr unzufrieden"></LabelElement>
+        <LabelElement ForAttr="swdl-base_header5" Align="center " Locale="en_GB" Label="Very dissatisfied"></LabelElement>
+</TableHeaderTag>
+
+ <SurveyElements ID="swdl-base1">
+ <SurveyElement ID="swdl-base1_answer">
+ <LabelElement ForAttr="swdl-base1_answerx" Locale="de_DE" Label="Wie zufrieden sind Sie mit der Anwendung 'Tech 2/Tech2Win' im Großen und Ganzen?"></LabelElement>
+ <LabelElement ForAttr="swdl-base1_answerx" Locale="en_GB" Label="Overall, how satisfied are you with the current 'Tech 2/Tech2Win' application?"></LabelElement>
+</SurveyElement> 
+<SurveyElement ID="swdl-base1_answer1" Mandatory="true">
+    <RadioBoxObject ID="swdl-base1_answer1x" Value="1" Name="swdl-base1"></RadioBoxObject>
+ </SurveyElement>
+ <SurveyElement ID="swdl-base1_answer2" Mandatory="true">
+    <RadioBoxObject ID="swdl-base1_answer2x" Value="2" Name="swdl-base1"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="swdl-base1_answer3" Mandatory="true">
+    <RadioBoxObject ID="swdl-base1_answer3x" Value="3" Name="swdl-base1"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="swdl-base1_answer4" Mandatory="true">
+    <RadioBoxObject ID="swdl-base1_answer4x" Value="4" Name="swdl-base1"></RadioBoxObject>
+ </SurveyElement>
+   <SurveyElement ID="swdl-base1_answer5" Mandatory="true">
+    <RadioBoxObject ID="swdl-base1_answer5x" Value="5" Name="swdl-base1"></RadioBoxObject>
+ </SurveyElement>
+  </SurveyElements>
+  </SurveyGroup>
+
+  <SurveyGroup ID="swdl-app">
+   <Label Locale="de_DE" Label="Wie beurteilen Sie 'Tech 2 / Tech2Win' hinsichtlich:" Bold="true" />  
+   <Label Locale="en_GB" Label="How do you rate the 'Tech 2 / Tech2Win' application in relation to:" Bold="true" />  
+   <TableHeaderTag Width="25%"></TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="swdl-app_header1" Align="center " Locale="de_DE" Label="Sehr zufrieden"></LabelElement>
+        <LabelElement ForAttr="swdl-app_header1" Align="center " Locale="en_GB" Label="Very satisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="swdl-app_header2" Align="center " Locale="de_DE" Label="Überwiegend zufrieden"></LabelElement>
+        <LabelElement ForAttr="swdl-app_header2" Align="center " Locale="en_GB" Label="Somewhat satisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="swdl-app_header3" Align="center " Locale="de_DE" Label="Zufrieden"></LabelElement>
+        <LabelElement ForAttr="swdl-app_header3" Align="center " Locale="en_GB" Label="Satisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="swdl-app_header4" Align="center " Locale="de_DE" Label="Überwiegend unzufrieden"></LabelElement>
+        <LabelElement ForAttr="swdl-app_header4" Align="center " Locale="en_GB" Label="Somewhat dissatisfied"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="swdl-app_header5" Align="center " Locale="de_DE" Label="Sehr unzufrieden"></LabelElement>
+        <LabelElement ForAttr="swdl-app_header5" Align="center " Locale="en_GB" Label="Very dissatisfied"></LabelElement>
+</TableHeaderTag>
+ <SurveyElements ID="swdl-app1">
+ <SurveyElement ID="swdl-app1_answer">
+ <LabelElement ForAttr="swdl-app1_answerx" Locale="de_DE" Label="rechtzeitiger Verfügbarkeit des Inhalts"></LabelElement>
+ <LabelElement ForAttr="swdl-app1_answerx" Locale="en_GB" Label="Content available on time"></LabelElement>
+ </SurveyElement>
+<SurveyElement ID="swdl-app1_answer1" Mandatory="true">
+    <RadioBoxObject ID="swdl-app1_answer1x" Value="1" Name="swdl-app1"></RadioBoxObject>
+ </SurveyElement>
+ <SurveyElement ID="swdl-app1_answer2" Mandatory="true">
+    <RadioBoxObject ID="swdl-app1_answer2x" Value="2" Name="swdl-app1"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="swdl-app1_answer3" Mandatory="true">
+    <RadioBoxObject ID="swdl-app1_answer3x" Value="3" Name="swdl-app1"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="swdl-app1_answer4" Mandatory="true">
+    <RadioBoxObject ID="swdl-app1_answer4x" Value="4" Name="swdl-app1"></RadioBoxObject>
+ </SurveyElement>
+   <SurveyElement ID="swdl-app1_answer5" Mandatory="true">
+    <RadioBoxObject ID="swdl-app1_answer5x" Value="5" Name="swdl-app1"></RadioBoxObject>
+ </SurveyElement>
+  </SurveyElements>
+ <SurveyElements ID="swdl-app2">
+  <SurveyElement ID="swdl-app2_answer">
+ <LabelElement ForAttr="swdl-app2_answerx" Locale="de_DE" Label="Nützlichkeit des Inhalts (zielführend, geeignet)"></LabelElement>
+ <LabelElement ForAttr="swdl-app2_answerx" Locale="en_GB" Label="Content useful (suitable, appropriate)"></LabelElement>
+  </SurveyElement>
+<SurveyElement ID="swdl-app2_answer1" Mandatory="true">
+    <RadioBoxObject ID="swdl-app2_answer1x" Value="1" Name="swdl-app2"></RadioBoxObject>
+ </SurveyElement>
+ <SurveyElement ID="swdl-app2_answer2" Mandatory="true">
+    <RadioBoxObject ID="swdl-app2_answer2x" Value="2" Name="swdl-app2"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="swdl-app2_answer3" Mandatory="true">
+    <RadioBoxObject ID="swdl-app2_answer3x" Value="3" Name="swdl-app2"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="swdl-app2_answer4" Mandatory="true">
+    <RadioBoxObject ID="swdl-app2_answer4x" Value="4" Name="swdl-app2"></RadioBoxObject>
+ </SurveyElement>
+   <SurveyElement ID="swdl-app2_answer5" Mandatory="true">
+    <RadioBoxObject ID="swdl-app2_answer5x" Value="5" Name="swdl-app2"></RadioBoxObject>
+ </SurveyElement>
+  </SurveyElements>  
+<SurveyElements ID="swdl-app3">
+<SurveyElement ID="swdl-app3_answer" Width="25%">
+ <LabelElement ForAttr="swdl-app3_answerx" Locale="de_DE" Label="Tech2/Tech2Win Funktionalität z.B. Datenliste, Liniendiagramme"></LabelElement>
+ <LabelElement ForAttr="swdl-app3_answerx" Locale="en_GB" Label="Tech2/Tech2Win functionality e.g. Data List, Linegraphs"></LabelElement>
+ </SurveyElement> 
+<SurveyElement ID="swdl-app3_answer1" Mandatory="true">
+    <RadioBoxObject ID="swdl-app3_answer1x" Value="1" Name="swdl-app3"></RadioBoxObject>
+ </SurveyElement>
+ <SurveyElement ID="swdl-app3_answer2" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="swdl-app3_answer2x" Value="2" Name="swdl-app3"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="swdl-app3_answer3" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="swdl-app3_answer3x" Value="3" Name="swdl-app3"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="swdl-app3_answer4" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="swdl-app3-answer4x" Value="4" Name="swdl-app3"></RadioBoxObject>
+ </SurveyElement>
+   <SurveyElement ID="swdl-app3_answer5" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="swdl-app3_answer5x" Value="5" Name="swdl-app3"></RadioBoxObject>
+ </SurveyElement>
+  </SurveyElements>    
+  <SurveyElements ID="swdl-app4">
+<SurveyElement ID="swdl-app4_answer" Width="25%">
+ <LabelElement ForAttr="swdl-app4_answerx" Locale="de_DE" Label="Ausdrucksweise (verständliche Beschreibung und Wortwahl)"></LabelElement>
+ <LabelElement ForAttr="swdl-app4_answerx" Locale="en_GB" Label="Wording (comprehensive description and understandable phrasing)"></LabelElement>
+ </SurveyElement> 
+<SurveyElement ID="swdl-app4_answer1" Mandatory="true">
+    <RadioBoxObject ID="swdl-app4_answer1x" Value="1" Name="swdl-app4"></RadioBoxObject>
+ </SurveyElement>
+ <SurveyElement ID="swdl-app4_answer2" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="swdl-app4_answer2x" Value="2" Name="swdl-app4"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="swdl-app4_answer3" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="swdl-app4_answer3x" Value="3" Name="swdl-app4"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="swdl-app4_answer4" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="swdl-app4-answer4x" Value="4" Name="swdl-app4"></RadioBoxObject>
+ </SurveyElement>
+   <SurveyElement ID="swdl-app4_answer5" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="swdl-app4_answer5x" Value="5" Name="swdl-app4"></RadioBoxObject>
+ </SurveyElement>
+  </SurveyElements> 
+   <SurveyElements ID="swdl-app5">
+<SurveyElement ID="swdl-app5_answer" Width="25%">
+ <LabelElement ForAttr="swdl-app5_answerx" Locale="de_DE" Label="Menüführung z.B. Fragestellungen"></LabelElement>
+ <LabelElement ForAttr="swdl-app5_answerx" Locale="en_GB" Label="Navigation path"></LabelElement>
+ </SurveyElement> 
+<SurveyElement ID="swdl-app5_answer1" Mandatory="true">
+    <RadioBoxObject ID="swdl-app5_answer1x" Value="1" Name="swdl-app5"></RadioBoxObject>
+ </SurveyElement>
+ <SurveyElement ID="swdl-app5_answer2" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="swdl-app5_answer2x" Value="2" Name="swdl-app5"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="swdl-app5_answer3" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="swdl-app5_answer3x" Value="3" Name="swdl-app5"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="swdl-app5_answer4" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="swdl-app5-answer4x" Value="4" Name="swdl-app5"></RadioBoxObject>
+ </SurveyElement>
+   <SurveyElement ID="swdl-app5_answer5" Mandatory="true" Width="15%">
+    <RadioBoxObject ID="swdl-app5_answer5x" Value="5" Name="swdl-app5"></RadioBoxObject>
+ </SurveyElement>
+  </SurveyElements> 
+  </SurveyGroup>
+    
+    <SurveyGroup ID="swdl-app_comment1">   
+     <SurveyElement ID="swdl-app_comment1x">
+      <Label Locale="de_DE" Label="Weitere Anmerkungen/Begründungen zu 'Tech 2/Tech2Win'"></Label> 
+      <Label Locale="en_GB" Label="Any additional comments/reasons for 'Tech 2/Tech2Win' application"></Label> 
+      <TextAreaObject Rows="15" Columns="80"></TextAreaObject>
+     </SurveyElement>   
+    </SurveyGroup>
+
+    <SurveyGroup ID="swdl-hr1">   
+	    <HTMLObject Locale="de_DE"> <!--<hr>-->        </HTMLObject> 
+	    <HTMLObject Locale="en_GB"> <!--<hr>-->        </HTMLObject> 
+</SurveyGroup>
+  
+	  <SurveyGroup ID="swdl-t2w">   
+		  <Label Locale="de_DE" Label="Wie beurteilen Sie TIS2Web hinsichtlich Verfügbarkeit und Geschwindigkeit:" Bold="true" />
+		  <Label Locale="en_GB" Label="How do you rate the TIS2Web System in relation to availability and performance:" Bold="true" />
+<TableHeaderTag Width="25%"></TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="swdl-t2w_header1" Align="center " Locale="de_DE" Label="Ich stimme voll und ganz zu"></LabelElement>
+        <LabelElement ForAttr="swdl-t2w_header1" Align="center " Locale="en_GB" Label="I agree completely"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="swdl-t2w_header2" Align="center " Locale="de_DE" Label="Ich stimme meist zu"></LabelElement>
+        <LabelElement ForAttr="swdl-t2w_header2" Align="center " Locale="en_GB" Label="I agree for most cases"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="swdl-t2w_header3" Align="center " Locale="de_DE" Label="Ich stimme zu"></LabelElement>
+        <LabelElement ForAttr="swdl-t2w_header3" Align="center " Locale="en_GB" Label="I agree"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="swdl-t2w_header4" Align="center " Locale="de_DE" Label="Ich stimme manchmal zu"></LabelElement>
+        <LabelElement ForAttr="swdl-t2w_header4" Align="center " Locale="en_GB" Label="I agree only somewhat"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="15%">
+        <LabelElement ForAttr="swdl-t2w_header5" Align="center " Locale="de_DE" Label="Ich stimme überhaupt nicht zu"></LabelElement>
+        <LabelElement ForAttr="swdl-t2w_header5" Align="center " Locale="en_GB" Label="I do not agree at all"></LabelElement>
+</TableHeaderTag>
+ <SurveyElements ID="swdl-t2w1">
+	 <SurveyElement ID="swdl-t2w1_answer">
+ <LabelElement ForAttr="swdl-t2w1_answerx" Locale="de_DE" Label="TIS2Web steht uneingeschränkt zur Verfügung"></LabelElement>
+ <LabelElement ForAttr="swdl-t2w1_answerx" Locale="en_GB" Label="TIS2Web is always available"></LabelElement>
+ </SurveyElement>
+<SurveyElement ID="swdl-t2w1_answer1" Mandatory="true">
+    <RadioBoxObject ID="t2w1_answer1x" Value="1" Name="swdl-t2w1"></RadioBoxObject>
+ </SurveyElement>
+ <SurveyElement ID="swdl-t2w1_answer2" Mandatory="true">
+    <RadioBoxObject ID="swdl-t2w1_answer2x" Value="2" Name="swdl-t2w1"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="swdl-t2w1_answer3" Mandatory="true">
+    <RadioBoxObject ID="swdl-t2w1_answer3x" Value="3" Name="swdl-t2w1"></RadioBoxObject>
+ </SurveyElement>
+  <SurveyElement ID="swdl-t2w1_answer4" Mandatory="true">
+    <RadioBoxObject ID="swdl-t2w1_answer4x" Value="4" Name="swdl-t2w1"></RadioBoxObject>
+ </SurveyElement>
+   <SurveyElement ID="swdl-t2w1_answer5" Mandatory="true">
+    <RadioBoxObject ID="swdl-t2w1_answer5x" Value="5" Name="swdl-t2w1"></RadioBoxObject>
+ </SurveyElement>
+  </SurveyElements>
+ 
+  </SurveyGroup> 
+
+<SurveyGroup ID="swdl-internet">   
+<TableHeaderTag Width="25%"></TableHeaderTag>
+<TableHeaderTag Width="10%">
+        <LabelElement ForAttr="swdl-internet_header1" Align="center " Locale="de_DE" Label="JA"></LabelElement>
+        <LabelElement ForAttr="swdl-internet_header1" Align="center " Locale="en_GB" Label="YES"></LabelElement>
+</TableHeaderTag>
+<TableHeaderTag Width="10%">
+        <LabelElement ForAttr="swdl-internet_header2" Align="center " Locale="de_DE" Label="NEIN"></LabelElement>
+        <LabelElement ForAttr="swdl-internet_header2" Align="center " Locale="en_GB" Label="NO"></LabelElement>
+</TableHeaderTag>
+
+ <SurveyElements ID="swdl-internet1">
+	 <SurveyElement ID="swdl-t2w1_answer">
+ <LabelElement ForAttr="swdl-internet1_answerx" Locale="de_DE" Label="Ist im Werkstattbetrieb Ihres Betriebes Zugang zum Internet und somit zu TIS2Web vorhanden?"></LabelElement>
+ <LabelElement ForAttr="swdl-internet1_answerx" Locale="en_GB" Label="Do you have access to the Internet and consequently access to TIS2Web in the service area of your company?"></LabelElement>
+ </SurveyElement>
+<SurveyElement ID="swdl-internet1_answer1" Mandatory="true">
+    <RadioBoxObject ID="internet1_answer1x" Value="1" Name="swdl-t2w1"></RadioBoxObject>
+ </SurveyElement>
+ <SurveyElement ID="swdl-internet1_answer2" Mandatory="true">
+    <RadioBoxObject ID="swdl-internet1_answer2x" Value="2" Name="swdl-t2w1"></RadioBoxObject>
+ </SurveyElement>
+  </SurveyElements>
+</SurveyGroup>   
+
+
+<SurveyGroup ID="swdl-t2w_comment1">   
+  <SurveyElement ID="swdl-t2w_comment1x">
+	  <Label Locale="de_DE" Label="Weitere Anmerkungen/Begründungen zu TIS2Web"></Label> 
+	  <Label Locale="en_GB" Label="Any additional comments/reasons for TIS2Web"></Label> 
+    <TextAreaObject Rows="15" Columns="80"></TextAreaObject>
+ </SurveyElement>   
+</SurveyGroup>
+
+<SurveyGroup ID="swdl-hr2">   
+	    <HTMLObject Locale="de_DE"> <!--<hr>-->        </HTMLObject> 
+	    <HTMLObject Locale="en_GB"> <!--<hr>-->        </HTMLObject> 
+</SurveyGroup>
+
+<SurveyGroup ID="swdl-mailaddress">
+<SurveyElement ID="swdl-mailaddress" >
+     <Label Locale="de_DE" Label="E-Mail:" Bold="true" />
+     <Label Locale="en_GB" Label="E-Mail:" Bold="true" />
+     <TextObject  Columns="25"></TextObject>
+</SurveyElement>   
+</SurveyGroup>
+
+<SurveyGroup ID="swdl-sendinfo">   
+	<HTMLObject Locale="de_DE"> <!--Sobald Sie alle Fragen beantwortet haben, drücken Sie bitte auf "Senden".  Danke, für Ihre Unterstützung! -->        </HTMLObject> 
+	<HTMLObject Locale="en_GB"> <!--Once you have answered all questions, please choose the "Send" button. Thank you for your support! -->        </HTMLObject> 
+</SurveyGroup>
+
+</SurveyBody>
+</Survey>

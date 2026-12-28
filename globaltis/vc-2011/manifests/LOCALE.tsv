@@ -1,0 +1,30 @@
+LOCALE_ID	LOCALE	TLA_ENCODING	SCDS_ENCODING	LOCALE_DESCRIPTION
+1	cs_CZ	CSY	C	Czech
+2	da_DK	DAN	K	Danish
+3	de_DE	DEU	D	German
+4	el_GR	ELL	Z	Greek
+5	en_GB	ENU	G	English
+6	es_ES	ESN	E	Spanish (Europe)
+7	fi_FI	FIN	U	Finnish
+8	fr_FR	FRA	F	French
+9	hr_HR	HRV	Q	Croatian
+10	hu_HU	HUN	H	Hungarian
+11	id_ID	BAH	M	Bahasa (Indonesia)
+12	it_IT	ITA	I	Italian
+13	ja_JP	JPN	W	Japanese
+14	ko_KR	KOR	O	Korean
+15	nl_NL	NLD	L	Dutch
+16	no_NO	NON	N	Norwegian
+17	pl_PL	PLK	J	Polish
+18	pt_BR	PTB	B	Portuguese (Brazil)
+19	pt_PT	PTG	P	Portuguese (Europe)
+20	ru_RU	RUS	R	Russian
+21	sv_SE	SVE	S	Swedish
+22	th_TH	THA	A	Thai
+23	tr_TR	TRK	T	Turkish
+24	zh_CN	CHS	X	Chinese (simplified)
+25	zh_TW	CHT	Y	Chinese (traditional)
+26	sl_SI	SLV	V	Slovenian
+27	bg_BG	BGR	1	Bulgarian
+28	ro_RO	ROM	2	Romanian
+29	vi_VN	VIT	3	Vietnamese

@@ -1,0 +1,25 @@
+CLASSIFIER_ID	CLASSIFIER	USAGE
+1	GDS	# application level
+2	SPS	# application level
+3	PDT	# GDS 2 application
+40	J2534Driver	# common (SPS) J2534 driver
+50	SmartStartInstaller	# GDS specific
+100	KSS	# GDS specific
+101	KCS	# GDS specific
+102	KDD	# GDS specific
+103	DDDescriptor	# GDS specific
+104	MDI	# GDS/SPS
+105	JRE	# GDS specific
+200	PCS	# GDS 2 Core
+202	PDD	# GDS 2 Data Deliverable
+203	PDDDescriptor	# GDS 2 Data Deliverable Descriptor
+500	T2WPROXY	# TIS2Web Connectivity Proxy Implementation
+600	J2534_Tech2	# SPS specific
+601	J2534_Scan100	# SPS specific
+700	TECH2WIN	# SWDL specific
+800	ICOPCLIENT	# LT ICOP client application
+900	SPEEDTEST	# Akamai download speed test
+1000	HELP_NEWS	# Downloads from Help/News
+100001	GDS_HIDDEN	# CANNOT BE DOWNLOADED
+100100	KSS_HIDDEN	# CANNOT BE DOWNLOADED
+100101	KCS_HIDDEN	# CANNOT BE DOWNLOADED

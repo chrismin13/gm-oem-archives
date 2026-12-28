@@ -1,0 +1,864 @@
+LANGUAGE_ID	JAVA_LANGUAGE	NATIVE_LANGUAGE_DESC
+BG	bg	Български
+BG	cs	Bulgarian
+BG	da	Bulgarian
+BG	de	Bulgarisch
+BG	el	Bulgarian
+BG	en	Bulgarian
+BG	es	Bulgarian
+BG	fi	Bulgarian
+BG	fr	Bulgarian
+BG	hr	Bulgarian
+BG	hu	Bulgarian
+BG	it	Bulgarian
+BG	ja	Bulgarian
+BG	ko	Bulgarian
+BG	nl	Bulgarian
+BG	no	Bulgarian
+BG	null	Bulgarian
+BG	pl	Bulgarian
+BG	pt	Bulgarian
+BG	pt_BR	Bulgarian
+BG	ro	Bulgară
+BG	ru	Bulgarian
+BG	sl_SI	Bulgarian
+BG	sv	Bulgarian
+BG	th	Bulgarian
+BG	tr	Bulgarian
+BG	zh_CN	Bulgarian
+BG	zh_TW	Bulgarian
+CR	cs	Chorvatština
+CR	da	Kroatisk
+CR	de	Kroatisch
+CR	el	Κροατικά
+CR	en	Croatian
+CR	es	Croata
+CR	fi	Kroatia
+CR	fr	Croate
+CR	hu	Horvát
+CR	it	Croato
+CR	ja	クロアチア語
+CR	ko	크로아티아어
+CR	nl	Kroatisch
+CR	no	Kroatisk
+CR	pl	chorwacki
+CR	pt	Croata
+CR	pt_BR	Croata
+CR	ru	Хорватский
+CR	sv	Kroatiska
+CR	th	ภาษาโครเอเชีย
+CR	tr	Hırvatça
+CR	zh_CN	克罗地亚文
+CR	zh_TW	克羅埃西亞文
+CS	bg	Чешки
+CS	cs	Čeština
+CS	da	Tjekkisk
+CS	de	Tschechisch
+CS	el	Τσέχικα
+CS	en	Czech
+CS	es	Checo
+CS	fi	Tšekki
+CS	fr	Tchèque
+CS	hr	Čehoslovački
+CS	hu	Cseh
+CS	it	Ceco
+CS	ja	チェコ語
+CS	ko	체코어
+CS	nl	Tsjechisch
+CS	no	Tsjekkisk
+CS	null	Чешки
+CS	pl	czeski
+CS	pt	Checo
+CS	pt_BR	Checo
+CS	ro	Cehă
+CS	ru	Чешский
+CS	sl_SI	Češčina
+CS	sv	Tjeckiska
+CS	th	ภาษาเชค
+CS	tr	çekçe
+CS	zh_CN	捷克
+CS	zh_TW	捷克文
+DA	bg	Датски
+DA	cs	Dánština
+DA	da	Dansk
+DA	de	Dänisch
+DA	el	Δανέζικα
+DA	en	Danish
+DA	es	Danés
+DA	fi	Tanska
+DA	fr	Danois
+DA	hr	Danski
+DA	hu	Dán
+DA	it	Danese
+DA	ja	デンマーク語
+DA	ko	덴마크어
+DA	nl	Deens
+DA	no	Dansk
+DA	null	Датски
+DA	pl	duński
+DA	pt	Dinamarquês
+DA	pt_BR	Dinamarquês
+DA	ro	Daneză
+DA	ru	Датский
+DA	sl_SI	Danščina
+DA	sv	Danska
+DA	th	ภาษาเดนมาร์ก
+DA	tr	Danca
+DA	zh_CN	丹麦文
+DA	zh_TW	丹麥文
+DE	bg	Немски
+DE	cs	Němčina
+DE	da	Tysk
+DE	de	Deutsch
+DE	el	Γερμανικά
+DE	en	German
+DE	es	Alemán
+DE	fi	Saksa
+DE	fr	Allemand
+DE	hr	Njemački
+DE	hu	Német
+DE	it	Tedesco
+DE	ja	ドイツ語
+DE	ko	독일어
+DE	nl	Duits
+DE	no	Tysk
+DE	null	Немски
+DE	pl	niemiecki
+DE	pt	Alemão
+DE	pt_BR	Alemão
+DE	ro	Germană
+DE	ru	Немецкий
+DE	sl_SI	Nemščina
+DE	sv	Tyska
+DE	th	ภาษาเยอรมัน
+DE	tr	Almanca
+DE	zh_CN	德文
+DE	zh_TW	德文
+EA	bg	_Испански
+EA	cs	Španělština
+EA	da	Spansk
+EA	de	Spanisch
+EA	el	Ισπανικά
+EA	en	Spanish
+EA	es	Español
+EA	fi	Espanja
+EA	fr	Espagnol
+EA	hr	_Španjolski
+EA	hu	Spanyol
+EA	it	Spagnolo
+EA	ja	スペイン語
+EA	ko	스페인어
+EA	nl	Spaans
+EA	no	Spansk
+EA	null	_Испански
+EA	pl	hiszpański
+EA	pt	Espanhol
+EA	pt_BR	Espanhol
+EA	ro	_Spaniolă
+EA	ru	Испанский
+EA	sl_SI	_Španščina
+EA	sv	Spanska
+EA	th	ภาษาสเปน
+EA	tr	İspanyolca
+EA	zh_CN	西班牙文
+EA	zh_TW	西班牙文
+EL	bg	Гръцки
+EL	cs	Řečtina
+EL	da	Græsk
+EL	de	Griechisch
+EL	el	Ελληνικά
+EL	en	Greek
+EL	es	Griego
+EL	fi	Kreikka
+EL	fr	Grec
+EL	hr	Grčki
+EL	hu	Görög
+EL	it	Greco
+EL	ja	ギリシャ語
+EL	ko	그리이스어
+EL	nl	Grieks
+EL	no	Gresk
+EL	null	Гръцки
+EL	pl	grecki
+EL	pt	Grego
+EL	pt_BR	Grego
+EL	ro	Greacă
+EL	ru	Греческий
+EL	sl_SI	Grščina
+EL	sv	Grekiska
+EL	th	ภาษากรีก
+EL	tr	Yunanca
+EL	zh_CN	希腊
+EL	zh_TW	希臘文
+EN	bg	Английски
+EN	cs	Angličtina
+EN	da	Engelsk
+EN	de	Englisch
+EN	el	Αγγλικά
+EN	en	English
+EN	es	Inglés
+EN	fi	Englanti
+EN	fr	Anglais
+EN	hr	Engleski
+EN	hu	Angol
+EN	it	Inglese
+EN	ja	英語
+EN	ko	영어
+EN	nl	Engels
+EN	no	Engelsk
+EN	null	Английски
+EN	pl	angielski
+EN	pt	Inglês
+EN	pt_BR	Inglês
+EN	ro	Engleză
+EN	ru	Английский
+EN	sl_SI	Angleščina
+EN	sv	Engelska
+EN	th	ภาษาอังกฤษ
+EN	tr	İngilizce
+EN	zh_CN	英文
+EN	zh_TW	英文
+ES	bg	Испански
+ES	cs	Španělština
+ES	da	Spansk
+ES	de	Spanisch
+ES	el	Ισπανικά
+ES	en	Spanish
+ES	es	Español
+ES	fi	Espanja
+ES	fr	Espagnol
+ES	hr	Španjolski
+ES	hu	Spanyol
+ES	it	Spagnolo
+ES	ja	スペイン語
+ES	ko	스페인어
+ES	nl	Spaans
+ES	no	Spansk
+ES	null	Испански
+ES	pl	hiszpański
+ES	pt	Espanhol
+ES	pt_BR	Espanhol
+ES	ro	Spaniolă
+ES	ru	Испанский
+ES	sl_SI	Španščina
+ES	sv	Spanska
+ES	th	ภาษาสเปน
+ES	tr	İspanyolca
+ES	zh_CN	西班牙文
+ES	zh_TW	西班牙文
+FC	bg	French Canada
+FC	cs	Francouzština Canada
+FC	da	Fransk Canada
+FC	de	Französisch Kanada
+FC	el	Γαλλικά Canada
+FC	en	French Canada
+FC	es	Francés Canada
+FC	fi	Ranska Canada
+FC	fr	Français Canada
+FC	hr	French Canadian
+FC	hu	Francia Canada
+FC	it	Francese Canada
+FC	ja	フランス語 Canada
+FC	ko	프랑스어 Canada
+FC	nl	Frans Canada
+FC	no	Fransk Canada
+FC	null	French Canada
+FC	pl	francuski Canada
+FC	pt	Francês Canada
+FC	pt_BR	Francês Canada
+FC	ro	Franceză Canadiană
+FC	ru	Французский Canada
+FC	sl_SI	French Canadian
+FC	sv	Franska Canada
+FC	th	ภาษาฝรั่งเศส Canada
+FC	tr	Fransızca Canada
+FC	zh_CN	法文 Canadian
+FC	zh_TW	法文 Canada
+FI	bg	Финландски
+FI	cs	Finština
+FI	da	Finsk
+FI	de	Finnisch
+FI	el	Φιλανδικά
+FI	en	Finnish
+FI	es	Finlandés
+FI	fi	Suomi
+FI	fr	Finlandais
+FI	hr	Finski
+FI	hu	Finn
+FI	it	Finlandese
+FI	ja	フィンランド語
+FI	ko	핀란드어
+FI	nl	Fins
+FI	no	Finsk
+FI	null	Финландски
+FI	pl	fiński
+FI	pt	Finlandês
+FI	pt_BR	Finlandês
+FI	ro	Finlandeză
+FI	ru	Финский
+FI	sl_SI	Finščina
+FI	sv	Finska
+FI	th	ภาษาฟินแลนด์
+FI	tr	Fince
+FI	zh_CN	芬兰文
+FI	zh_TW	芬蘭文
+FR	bg	Френски
+FR	cs	Francouzština
+FR	da	Fransk
+FR	de	Französisch
+FR	el	Γαλλικά
+FR	en	French
+FR	es	Francés
+FR	fi	Ranska
+FR	fr	Français
+FR	hr	Francuski
+FR	hu	Francia
+FR	it	Francese
+FR	ja	フランス語
+FR	ko	프랑스어
+FR	nl	Frans
+FR	no	Fransk
+FR	null	Френски
+FR	pl	francuski
+FR	pt	Francês
+FR	pt_BR	Francês
+FR	ro	Franceză
+FR	ru	Французский
+FR	sl_SI	Francoščina
+FR	sv	Franska
+FR	th	ภาษาฝรั่งเศส
+FR	tr	Fransızca
+FR	zh_CN	法文
+FR	zh_TW	法文
+HR	bg	Хърватски
+HR	cs	Chorvatština
+HR	da	Kroatisk
+HR	de	Kroatisch
+HR	el	Κροατικά
+HR	en	Croatian
+HR	es	Croata
+HR	fi	Kroatia
+HR	fr	Croate
+HR	hr	Hrvatski
+HR	hu	Horvát
+HR	it	Croato
+HR	ja	クロアチア語
+HR	ko	크로아티아어
+HR	nl	Kroatisch
+HR	no	Kroatisk
+HR	null	Хърватски
+HR	pl	chorwacki
+HR	pt	Croata
+HR	pt_BR	Croata
+HR	ro	Croată
+HR	ru	Хорватский
+HR	sl_SI	Hrvaščina
+HR	sv	Kroatiska
+HR	th	ภาษาโครเอเชีย
+HR	tr	Hırvatça
+HR	zh_CN	克罗地亚文
+HR	zh_TW	克羅埃西亞文
+HU	bg	Унгарски
+HU	cs	Maďarština
+HU	da	Ungarsk
+HU	de	Ungarisch
+HU	el	Ουγγρικά
+HU	en	Hungarian
+HU	es	Húngaro
+HU	fi	Unkari
+HU	fr	Hungrois
+HU	hr	Mađarski
+HU	hu	Magyar
+HU	it	Ungherese
+HU	ja	ハンガリー語
+HU	ko	헝가리어
+HU	nl	Hongaars
+HU	no	Ungarsk
+HU	null	Унгарски
+HU	pl	węgierski
+HU	pt	Húngaro
+HU	pt_BR	Húngaro
+HU	ro	Maghiară
+HU	ru	Венгерский
+HU	sl_SI	Madžarščina
+HU	sv	Ungerska
+HU	th	ภาษาฮังการี
+HU	tr	Macarca
+HU	zh_CN	匈牙利文
+HU	zh_TW	匈牙利文
+IN	bg	Малайски
+IN	cs	Bahasa
+IN	da	Bahasa
+IN	de	Indonesisch
+IN	el	Μπαχάζα (Ινδονησία)
+IN	en	Bahasa
+IN	es	Bahasa (indonesio)
+IN	fi	Bahasa
+IN	fr	Bahasa
+IN	hr	Bahasa indonezijski
+IN	hu	Bahasa (indonéz)
+IN	it	Bahasa
+IN	ja	インドネシア語
+IN	ko	인도네시아어
+IN	nl	Indonesisch
+IN	no	Bahasa
+IN	null	Малайски
+IN	pl	Bahasa
+IN	pt	Bahasa
+IN	pt_BR	Bahasa
+IN	ro	Bahasa
+IN	ru	Бахаса
+IN	sl_SI	Indonezijski jezik bahasa
+IN	sv	Indonesiska
+IN	th	ภาษาบาฮาซา
+IN	tr	Bahaca
+IN	zh_CN	印尼文
+IN	zh_TW	印尼文
+IT	bg	Италиански
+IT	cs	Italština
+IT	da	Italiensk
+IT	de	Italienisch
+IT	el	Ιταλικά
+IT	en	Italian
+IT	es	Italiano
+IT	fi	Italia
+IT	fr	Italien
+IT	hr	Talijanski
+IT	hu	Olasz
+IT	it	Italiano
+IT	ja	イタリア語
+IT	ko	이태리어
+IT	nl	Italiaans
+IT	no	Italiensk
+IT	null	Италиански
+IT	pl	włoski
+IT	pt	Italiano
+IT	pt_BR	Italiano
+IT	ro	Italiană
+IT	ru	Итальянский
+IT	sl_SI	Italijanščina
+IT	sv	Italienska
+IT	th	ภาษาอิตาลี
+IT	tr	İtalyanca
+IT	zh_CN	意大利文
+IT	zh_TW	義大利文
+JA	bg	Японски
+JA	cs	Japonština
+JA	da	Japansk
+JA	de	Japanisch
+JA	el	Ιαπωνικά
+JA	en	Japanese
+JA	es	Japonés
+JA	fi	Japani
+JA	fr	Japonais
+JA	hr	Japanski
+JA	hu	Japán
+JA	it	Giapponese
+JA	ja	日本語
+JA	ko	일본어
+JA	nl	Japans
+JA	no	Japansk
+JA	null	Японски
+JA	pl	japoński
+JA	pt	Japonês
+JA	pt_BR	Japonês
+JA	ro	Japoneză
+JA	ru	Японский
+JA	sl_SI	Japonščina
+JA	sv	Japanska
+JA	th	ภาษาญี่ปุ่น
+JA	tr	Japonca
+JA	zh_CN	日文
+JA	zh_TW	日文
+KO	bg	Корейски
+KO	cs	Korejština
+KO	da	Koreansk
+KO	de	Koreanisch
+KO	el	Κορεάτικα
+KO	en	Korean
+KO	es	Coreano
+KO	fi	Korea
+KO	fr	Coréen
+KO	hr	Korejski
+KO	hu	Koreai
+KO	it	Coreano
+KO	ja	韓国語
+KO	ko	한국어
+KO	nl	Koreaans
+KO	no	Koreansk
+KO	null	Корейски
+KO	pl	koreański
+KO	pt	Coreano
+KO	pt_BR	Coreano
+KO	ro	Coreeană
+KO	ru	Корейский
+KO	sl_SI	Korejščina
+KO	sv	Koreanska
+KO	th	ภาษาโคเรียน
+KO	tr	Korece
+KO	zh_CN	韩文
+KO	zh_TW	韓國文
+NL	bg	Нидерландски
+NL	cs	Holandština
+NL	da	Hollandsk
+NL	de	Niederländisch
+NL	el	Ολλανδικά
+NL	en	Dutch
+NL	es	Holandés
+NL	fi	Hollanti
+NL	fr	Néerlandais
+NL	hr	Holandski
+NL	hu	Holland
+NL	it	Olandese
+NL	ja	オランダ語
+NL	ko	네덜란드어
+NL	nl	Nederlands
+NL	no	Nederlandsk
+NL	null	Нидерландски
+NL	pl	holenderski
+NL	pt	Neerlandês
+NL	pt_BR	Holandês
+NL	ro	Olandeză
+NL	ru	Голландский
+NL	sl_SI	Nizozemščina
+NL	sv	Holländska
+NL	th	ภาษาดัตช์
+NL	tr	Hollandaca
+NL	zh_CN	荷兰文
+NL	zh_TW	荷蘭文
+NO	bg	Норвежки
+NO	cs	Norština
+NO	da	Norsk
+NO	de	Norwegisch
+NO	el	Νορβηγικά
+NO	en	Norwegian
+NO	es	Noruego
+NO	fi	Norja
+NO	fr	Norvégien
+NO	hr	Norveški
+NO	hu	Norvég
+NO	it	Norvegese
+NO	ja	ノルウェー語
+NO	ko	노르웨이어
+NO	nl	Noors
+NO	no	Norsk
+NO	null	Норвежки
+NO	pl	norweski
+NO	pt	Norueguês
+NO	pt_BR	Norueguês
+NO	ro	Norvegiană
+NO	ru	Норвежский
+NO	sl_SI	Norveščina
+NO	sv	Norska
+NO	th	ภาษานอร์เวย์
+NO	tr	Norveççe
+NO	zh_CN	挪威文
+NO	zh_TW	挪威文
+PB	bg	Португалски (Бразилия)
+PB	cs	Portugalština(Brazílie)
+PB	da	Portugisisk (brasiliansk)
+PB	de	Portugiesisch (Brasilien)
+PB	el	Πορτογαλικά (Βραζιλία)
+PB	en	Portuguese (Brasil)
+PB	es	Portugués (de Brasil)
+PB	fi	Portugali (Brasilia)
+PB	fr	Portuguais (Brésil)
+PB	hr	Portugalski (Brazil)
+PB	hu	Portugál (brazil)
+PB	it	Portoghese (brasiliano)
+PB	ja	ポルトガル語 (ブラジル)
+PB	ko	포르투갈어(브라질)
+PB	nl	Portugees (Brazilië)
+PB	no	Portugisisk (Brasil)
+PB	null	Португалски (Бразилия)
+PB	pl	portugalski (Brazylia)
+PB	pt	Português (Brasil)
+PB	pt_BR	Português (Brasil)
+PB	ro	Portugheză (Brazilia)
+PB	ru	Португальский (Бразилия)
+PB	sl_SI	Portugalščina (Brazilija)
+PB	sv	Portugisiska (brasiliansk)
+PB	th	ภาษาโปรตุเกส (บราซิล)
+PB	tr	Portekizce (Brezilya)
+PB	zh_CN	葡萄牙文（巴西）
+PB	zh_TW	葡萄牙文 (巴西)
+PL	bg	Полски
+PL	cs	Polština
+PL	da	Polsk
+PL	de	Polnisch
+PL	el	Πολωνικά
+PL	en	Polish
+PL	es	Polaco
+PL	fi	Puola
+PL	fr	Polonais
+PL	hr	Poljski
+PL	hu	Lengyel
+PL	it	Polacco
+PL	ja	ポーランド語
+PL	ko	폴란드어
+PL	nl	Pools
+PL	no	Polsk
+PL	null	Полски
+PL	pl	polski
+PL	pt	Polaco
+PL	pt_BR	Polaco
+PL	ro	Poloneză
+PL	ru	Польский
+PL	sl_SI	Poljščina
+PL	sv	Polska
+PL	th	ภาษาโปแลนด์
+PL	tr	Polonyaca
+PL	zh_CN	波兰文
+PL	zh_TW	波蘭文
+PT	bg	Португалски
+PT	cs	Portugalština
+PT	da	Portugisisk
+PT	de	Portugiesisch
+PT	el	Πορτογαλικά
+PT	en	Portuguese
+PT	es	Portugués
+PT	fi	Portugali
+PT	fr	Portuguais
+PT	hr	Portugalski
+PT	hu	Portugál
+PT	it	Portoghese
+PT	ja	ポルトガル語
+PT	ko	포르투갈어
+PT	nl	Portugees
+PT	no	Portugisisk
+PT	null	Португалски
+PT	pl	portugalski
+PT	pt	Português
+PT	pt_BR	Português
+PT	ro	Portugheză
+PT	ru	Португальский
+PT	sl_SI	Portugalščina
+PT	sv	Portugisiska
+PT	th	ภาษาโปรตุเกส
+PT	tr	Portekizce
+PT	zh_CN	葡萄牙文
+PT	zh_TW	葡萄牙文
+RO	bg	Румънски
+RO	cs	Romanian
+RO	da	Romanian
+RO	de	Rumänisch
+RO	el	Romanian
+RO	en	Romanian
+RO	es	Romanian
+RO	fi	Romanian
+RO	fr	Romanian
+RO	hr	Romanian
+RO	hu	Romanian
+RO	it	Romanian
+RO	ja	Romanian
+RO	ko	Romanian
+RO	nl	Romanian
+RO	no	Romanian
+RO	null	Romanian
+RO	pl	Romanian
+RO	pt	Romanian
+RO	pt_BR	Romanian
+RO	ro	Română
+RO	ru	Romanian
+RO	sl_SI	Romanian
+RO	sv	Romanian
+RO	th	Romanian
+RO	tr	Romanian
+RO	zh_CN	Romanian
+RO	zh_TW	Romanian
+RU	bg	Руски
+RU	cs	Ruština
+RU	da	Russisk
+RU	de	Russisch
+RU	el	Ρώσικα
+RU	en	Russian
+RU	es	Ruso
+RU	fi	Venäjä
+RU	fr	Russe
+RU	hr	Ruski
+RU	hu	Orosz
+RU	it	Russo
+RU	ja	ロシア語
+RU	ko	러시아어
+RU	nl	Russisch
+RU	no	Russisk
+RU	null	Руски
+RU	pl	rosyjski
+RU	pt	Russo
+RU	pt_BR	Russo
+RU	ro	Rusă
+RU	ru	Русский
+RU	sl_SI	Ruščina
+RU	sv	Ryska
+RU	th	ภาษารัสเซีย
+RU	tr	Rusça
+RU	zh_CN	俄文
+RU	zh_TW	俄語
+SL	bg	Словенски
+SL	cs	Slovinsky
+SL	da	Slovensk
+SL	de	Slowenisch
+SL	el	Σλοβενικό
+SL	en	Slovakian
+SL	es	Esloveno
+SL	fi	Slovenia
+SL	fr	Slovène
+SL	hr	Slovenski
+SL	hu	Szlovén
+SL	it	Sloveno
+SL	ja	スロベニア語
+SL	ko	슬로베니아
+SL	nl	Sloveens
+SL	no	Slovensk
+SL	null	Словенски
+SL	pl	słoweński
+SL	pt	Esloveno
+SL	pt_BR	Esloveno
+SL	ro	Slovenă
+SL	ru	Словенский
+SL	sl_SI	Slovenščina
+SL	sv	Slovenien
+SL	th	สโลวีเนียน
+SL	tr	Sloven
+SL	zh_CN	斯洛文尼亚
+SL	zh_TW	斯洛文尼亞
+SV	bg	Шведски
+SV	cs	Švédština
+SV	da	Svensk
+SV	de	Schwedisch
+SV	el	Σουηδικά
+SV	en	Swedish
+SV	es	Sueco
+SV	fi	Ruotsi
+SV	fr	Suédois
+SV	hr	Švedski
+SV	hu	Svéd
+SV	it	Svedese
+SV	ja	スウェーデン語
+SV	ko	스웨덴어
+SV	nl	Zweeds
+SV	no	Svensk
+SV	null	Шведски
+SV	pl	szwedzki
+SV	pt	Sueco
+SV	pt_BR	Sueco
+SV	ro	Suedeză
+SV	ru	Шведский
+SV	sl_SI	Švedščina
+SV	sv	Svenska
+SV	th	ภาษาสวีเดน
+SV	tr	İsveççe
+SV	zh_CN	瑞典文
+SV	zh_TW	瑞典文
+TH	bg	Тайски
+TH	cs	Thajština
+TH	da	Thai
+TH	de	Thailändisch
+TH	el	Ταϋλανδέζικα
+TH	en	Thai
+TH	es	Tai
+TH	fi	Thai
+TH	fr	Thailandais
+TH	hr	Tajlandski
+TH	hu	Tájföldi
+TH	it	Thailandese
+TH	ja	タイ語
+TH	ko	태국어
+TH	nl	Thais
+TH	no	Thailandsk
+TH	null	Тайски
+TH	pl	tajski
+TH	pt	Tailandês
+TH	pt_BR	Tailandês
+TH	ro	Thailandeză
+TH	ru	Тайский
+TH	sl_SI	Tajščina
+TH	sv	Thailändska
+TH	th	ภาษาไทย
+TH	tr	Tayca
+TH	zh_CN	泰文
+TH	zh_TW	泰文
+TR	bg	Турски
+TR	cs	Turečtina
+TR	da	Tyrkisk
+TR	de	Türkisch
+TR	el	Τούρκικα
+TR	en	Turkish
+TR	es	Turco
+TR	fi	Turkki
+TR	fr	Turc
+TR	hr	Turski
+TR	hu	Török
+TR	it	Turco
+TR	ja	トルコ語
+TR	ko	터키어
+TR	nl	Turks
+TR	no	Tyrkisk
+TR	null	Турски
+TR	pl	turecki
+TR	pt	Turco
+TR	pt_BR	Turco
+TR	ro	Turcă
+TR	ru	Турецкий
+TR	sl_SI	Turščina
+TR	sv	Turkiska
+TR	th	ภาษาตุรกี
+TR	tr	Türkçe
+TR	zh_CN	土耳其文
+TR	zh_TW	土耳其文
+ZH	bg	Традиционен китайски
+ZH	cs	Tradiční čínština
+ZH	da	Kinesisk (traditionelt)
+ZH	de	Chinesisch (Trad.)
+ZH	el	Παραδοσιακά Κινέζικα
+ZH	en	Traditional Chinese
+ZH	es	Chino tradicional
+ZH	fi	Perinteinen kiina
+ZH	fr	Chinois traditionnel
+ZH	hr	Tradicionalni kineski
+ZH	hu	Hagyományos kínai
+ZH	it	Cinese tradizionale
+ZH	ja	繁体中国語
+ZH	ko	번체 중국어
+ZH	nl	Traditioneel Chinees
+ZH	no	Tradisjonell kinesisk
+ZH	null	Традиционен китайски
+ZH	pl	chiński tradycyjny
+ZH	pt	Chinês tradicional
+ZH	pt_BR	Chinês tradicional
+ZH	ro	Chineză tradiţională
+ZH	ru	Традиционный китайский
+ZH	sl_SI	Tradicionalna kitajščina
+ZH	sv	Traditionell kinesiska
+ZH	th	ภาษาจีนดั้งเดิม
+ZH	tr	Geleneksel Çince
+ZH	zh_CN	繁体中文
+ZH	zh_TW	繁體中文
+ZS	bg	Опростен китайски
+ZS	cs	Zjednodušená čínština
+ZS	da	Kinesisk (forenklet)
+ZS	de	Chinesisch (Vereinf.)
+ZS	el	Απλοποιημένα Κινέζικα
+ZS	en	Simplified Chinese
+ZS	es	Chino abreviado
+ZS	fi	Yksinkertaistettu kiina
+ZS	fr	Chinois simplifié
+ZS	hr	Pojednostavljeni kineski
+ZS	hu	Egyszerú kínai
+ZS	it	Cinese semplificato
+ZS	ja	簡体中国語
+ZS	ko	간체 중국어
+ZS	nl	Vereenvoudigd Chinees
+ZS	no	Forenklet kinesisk
+ZS	null	Опростен китайски
+ZS	pl	chiński uproszczony
+ZS	pt	Chinês simplificado
+ZS	pt_BR	Chinês simplificado
+ZS	ro	Chineză simplificată
+ZS	ru	Упрощенный китайский
+ZS	sl_SI	Poenostavljena kitajščina
+ZS	sv	Förenklad kinesiska
+ZS	th	ภาษาจีนแบบง่าย
+ZS	tr	Basitleştirilmiş Çince
+ZS	zh_CN	简体中文
+ZS	zh_TW	簡體中文
