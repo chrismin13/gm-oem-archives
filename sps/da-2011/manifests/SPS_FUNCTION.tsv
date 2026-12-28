@@ -1,0 +1,1093 @@
+FUNCTIONID	LANGUAGEID	DESCRIPTION	CONTROLLERID	SHORTDESCR
+17	bg_BG	Програмиране	8	ECM - Prog
+17	cs_CZ	Programování	8	ECM - Prog
+17	da_DK	Programmering	8	ECM - Prog
+17	de_DE	Programmierung	8	ECM - Prog
+17	el_GR	Προγραμματισμός	8	ECM - Prog
+17	en_GB	Programming	8	ECM - Prog
+17	es_ES	Programación	8	ECM - Prog
+17	fi_FI	Ohjelmointi	8	ECM - Prog
+17	fr_FR	Programmation	8	ECM - Prog
+17	hr_HR	Programiranje	8	ECM - Prog
+17	hu_HU	Programozás	8	ECM - Prog
+17	it_IT	Programmazione	8	ECM - Prog
+17	ja_JP	プログラミング	8	ECM - Prog
+17	ko_KR	프로그래밍	8	ECM - Prog
+17	nl_NL	Programmeren	8	ECM - Prog
+17	no_NO	Programmering	8	ECM - Prog
+17	pl_PL	Programowanie	8	ECM - Prog
+17	pt_BR	Programação	8	ECM - Prog
+17	pt_PT	Programação	8	ECM - Prog
+17	ro_RO	Programare	8	ECM - Prog
+17	ru_RU	программирование	8	ECM - Prog
+17	sl_SI	Programiranje	8	ECM - Prog
+17	sv_SE	Programmering	8	ECM - Prog
+17	th_TH	การตั้งโปรแกรม	8	ECM - Prog
+17	tr_TR	Programlama	8	ECM - Prog
+17	vi_VN	Programming	8	ECM - Prog
+17	zh_CN	编程	8	ECM - Prog
+17	zh_TW	程式設定	8	ECM - Prog
+24	bg_BG	Програмиране	21	TCM - Prog
+24	cs_CZ	Programování	21	TCM - Prog
+24	da_DK	Programmering	21	TCM - Prog
+24	de_DE	Programmierung	21	TCM - Prog
+24	el_GR	Προγραμματισμός	21	TCM - Prog
+24	en_GB	Programming	21	TCM - Prog
+24	es_ES	Programación	21	TCM - Prog
+24	fi_FI	Ohjelmointi	21	TCM - Prog
+24	fr_FR	Programmation	21	TCM - Prog
+24	hr_HR	Programiranje	21	TCM - Prog
+24	hu_HU	Programozás	21	TCM - Prog
+24	it_IT	Programmazione	21	TCM - Prog
+24	ja_JP	プログラミング	21	TCM - Prog
+24	ko_KR	프로그래밍	21	TCM - Prog
+24	nl_NL	Programmeren	21	TCM - Prog
+24	no_NO	Programmering	21	TCM - Prog
+24	pl_PL	Programowanie	21	TCM - Prog
+24	pt_BR	Programação	21	TCM - Prog
+24	pt_PT	Programação	21	TCM - Prog
+24	ro_RO	Programare	21	TCM - Prog
+24	ru_RU	программирование	21	TCM - Prog
+24	sl_SI	Programiranje	21	TCM - Prog
+24	sv_SE	Programmering	21	TCM - Prog
+24	th_TH	การตั้งโปรแกรม	21	TCM - Prog
+24	tr_TR	Programlama	21	TCM - Prog
+24	vi_VN	Programming	21	TCM - Prog
+24	zh_CN	编程	21	TCM - Prog
+24	zh_TW	程式設定	21	TCM - Prog
+5506691	bg_BG	Програмиране	5	EBCM-VC - Prog
+5506691	cs_CZ	Programování	5	EBCM-VC - Prog
+5506691	da_DK	Programmering	5	EBCM-VC - Prog
+5506691	de_DE	Programmierung	5	EBCM-VC - Prog
+5506691	el_GR	Προγραμματισμός	5	EBCM-VC - Prog
+5506691	en_GB	Programming	5	EBCM-VC - Prog
+5506691	es_ES	Programación	5	EBCM-VC - Prog
+5506691	fi_FI	Ohjelmointi	5	EBCM-VC - Prog
+5506691	fr_FR	Programmation	5	EBCM-VC - Prog
+5506691	hr_HR	Programiranje	5	EBCM-VC - Prog
+5506691	hu_HU	Programozás	5	EBCM-VC - Prog
+5506691	it_IT	Programmazione	5	EBCM-VC - Prog
+5506691	ja_JP	プログラミング	5	EBCM-VC - Prog
+5506691	ko_KR	프로그래밍	5	EBCM-VC - Prog
+5506691	nl_NL	Programmeren	5	EBCM-VC - Prog
+5506691	no_NO	Programmering	5	EBCM-VC - Prog
+5506691	pl_PL	Programowanie	5	EBCM-VC - Prog
+5506691	pt_BR	Programação	5	EBCM-VC - Prog
+5506691	pt_PT	Programação	5	EBCM-VC - Prog
+5506691	ro_RO	Programare	5	EBCM-VC - Prog
+5506691	ru_RU	программирование	5	EBCM-VC - Prog
+5506691	sl_SI	Programiranje	5	EBCM-VC - Prog
+5506691	sv_SE	Programmering	5	EBCM-VC - Prog
+5506691	th_TH	การตั้งโปรแกรม	5	EBCM-VC - Prog
+5506691	tr_TR	Programlama	5	EBCM-VC - Prog
+5506691	vi_VN	Programming	5	EBCM-VC - Prog
+5506691	zh_CN	编程	5	EBCM-VC - Prog
+5506691	zh_TW	程式設定	5	EBCM-VC - Prog
+5506768	bg_BG	Програмиране	15	RDM - Prog
+5506768	cs_CZ	Programování	15	RDM - Prog
+5506768	da_DK	Programmering	15	RDM - Prog
+5506768	de_DE	Programmierung	15	RDM - Prog
+5506768	el_GR	Προγραμματισμός	15	RDM - Prog
+5506768	en_GB	Programming	15	RDM - Prog
+5506768	es_ES	Programación	15	RDM - Prog
+5506768	fi_FI	Ohjelmointi	15	RDM - Prog
+5506768	fr_FR	Programmation	15	RDM - Prog
+5506768	hr_HR	Programiranje	15	RDM - Prog
+5506768	hu_HU	Programozás	15	RDM - Prog
+5506768	it_IT	Programmazione	15	RDM - Prog
+5506768	ja_JP	プログラミング	15	RDM - Prog
+5506768	ko_KR	프로그래밍	15	RDM - Prog
+5506768	nl_NL	Programmeren	15	RDM - Prog
+5506768	no_NO	Programmering	15	RDM - Prog
+5506768	pl_PL	Programowanie	15	RDM - Prog
+5506768	pt_BR	Programação	15	RDM - Prog
+5506768	pt_PT	Programação	15	RDM - Prog
+5506768	ro_RO	Programare	15	RDM - Prog
+5506768	ru_RU	программирование	15	RDM - Prog
+5506768	sl_SI	Programiranje	15	RDM - Prog
+5506768	sv_SE	Programmering	15	RDM - Prog
+5506768	th_TH	การตั้งโปรแกรม	15	RDM - Prog
+5506768	tr_TR	Programlama	15	RDM - Prog
+5506768	vi_VN	Programming	15	RDM - Prog
+5506768	zh_CN	编程	15	RDM - Prog
+5506768	zh_TW	程式設定	15	RDM - Prog
+5507047	bg_BG	Програмиране	12	IPC - Prog
+5507047	cs_CZ	Programování	12	IPC - Prog
+5507047	da_DK	Programmering	12	IPC - Prog
+5507047	de_DE	Programmierung	12	IPC - Prog
+5507047	el_GR	Προγραμματισμός	12	IPC - Prog
+5507047	en_GB	Programming	12	IPC - Prog
+5507047	es_ES	Programación	12	IPC - Prog
+5507047	fi_FI	Ohjelmointi	12	IPC - Prog
+5507047	fr_FR	Programmation	12	IPC - Prog
+5507047	hr_HR	Programiranje	12	IPC - Prog
+5507047	hu_HU	Programozás	12	IPC - Prog
+5507047	it_IT	Programmazione	12	IPC - Prog
+5507047	ja_JP	プログラミング	12	IPC - Prog
+5507047	ko_KR	프로그래밍	12	IPC - Prog
+5507047	nl_NL	Programmeren	12	IPC - Prog
+5507047	no_NO	Programmering	12	IPC - Prog
+5507047	pl_PL	Programowanie	12	IPC - Prog
+5507047	pt_BR	Programação	12	IPC - Prog
+5507047	pt_PT	Programação	12	IPC - Prog
+5507047	ro_RO	Programare	12	IPC - Prog
+5507047	ru_RU	программирование	12	IPC - Prog
+5507047	sl_SI	Programiranje	12	IPC - Prog
+5507047	sv_SE	Programmering	12	IPC - Prog
+5507047	th_TH	การตั้งโปรแกรม	12	IPC - Prog
+5507047	tr_TR	Programlama	12	IPC - Prog
+5507047	vi_VN	Programming	12	IPC - Prog
+5507047	zh_CN	编程	12	IPC - Prog
+5507047	zh_TW	程式設定	12	IPC - Prog
+5507169	bg_BG	Програмиране	2	BCM - Prog
+5507169	cs_CZ	Programování	2	BCM - Prog
+5507169	da_DK	Programmering	2	BCM - Prog
+5507169	de_DE	Programmierung	2	BCM - Prog
+5507169	el_GR	Προγραμματισμός	2	BCM - Prog
+5507169	en_GB	Programming	2	BCM - Prog
+5507169	es_ES	Programación	2	BCM - Prog
+5507169	fi_FI	Ohjelmointi	2	BCM - Prog
+5507169	fr_FR	Programmation	2	BCM - Prog
+5507169	hr_HR	Programiranje	2	BCM - Prog
+5507169	hu_HU	Programozás	2	BCM - Prog
+5507169	it_IT	Programmazione	2	BCM - Prog
+5507169	ja_JP	プログラミング	2	BCM - Prog
+5507169	ko_KR	프로그래밍	2	BCM - Prog
+5507169	nl_NL	Programmeren	2	BCM - Prog
+5507169	no_NO	Programmering	2	BCM - Prog
+5507169	pl_PL	Programowanie	2	BCM - Prog
+5507169	pt_BR	Programação	2	BCM - Prog
+5507169	pt_PT	Programação	2	BCM - Prog
+5507169	ro_RO	Programare	2	BCM - Prog
+5507169	ru_RU	программирование	2	BCM - Prog
+5507169	sl_SI	Programiranje	2	BCM - Prog
+5507169	sv_SE	Programmering	2	BCM - Prog
+5507169	th_TH	การตั้งโปรแกรม	2	BCM - Prog
+5507169	tr_TR	Programlama	2	BCM - Prog
+5507169	vi_VN	Programming	2	BCM - Prog
+5507169	zh_CN	编程	2	BCM - Prog
+5507169	zh_TW	程式設定	2	BCM - Prog
+5507170	bg_BG	Програмиране	17	SDM - Prog
+5507170	cs_CZ	Programování	17	SDM - Prog
+5507170	da_DK	Programmering	17	SDM - Prog
+5507170	de_DE	Programmierung	17	SDM - Prog
+5507170	el_GR	Προγραμματισμός	17	SDM - Prog
+5507170	en_GB	Programming	17	SDM - Prog
+5507170	es_ES	Programación	17	SDM - Prog
+5507170	fi_FI	Ohjelmointi	17	SDM - Prog
+5507170	fr_FR	Programmation	17	SDM - Prog
+5507170	hr_HR	Programiranje	17	SDM - Prog
+5507170	hu_HU	Programozás	17	SDM - Prog
+5507170	it_IT	Programmazione	17	SDM - Prog
+5507170	ja_JP	プログラミング	17	SDM - Prog
+5507170	ko_KR	프로그래밍	17	SDM - Prog
+5507170	nl_NL	Programmeren	17	SDM - Prog
+5507170	no_NO	Programmering	17	SDM - Prog
+5507170	pl_PL	Programowanie	17	SDM - Prog
+5507170	pt_BR	Programação	17	SDM - Prog
+5507170	pt_PT	Programação	17	SDM - Prog
+5507170	ro_RO	Programare	17	SDM - Prog
+5507170	ru_RU	программирование	17	SDM - Prog
+5507170	sl_SI	Programiranje	17	SDM - Prog
+5507170	sv_SE	Programmering	17	SDM - Prog
+5507170	th_TH	การตั้งโปรแกรม	17	SDM - Prog
+5507170	tr_TR	Programlama	17	SDM - Prog
+5507170	vi_VN	Programming	17	SDM - Prog
+5507170	zh_CN	编程	17	SDM - Prog
+5507170	zh_TW	程式設定	17	SDM - Prog
+5507171	bg_BG	Програмиране	10	XBCM - Prog
+5507171	cs_CZ	Programování	10	XBCM - Prog
+5507171	da_DK	Programmering	10	XBCM - Prog
+5507171	de_DE	Programmierung	10	XBCM - Prog
+5507171	el_GR	Προγραμματισμός	10	XBCM - Prog
+5507171	en_GB	Programming	10	XBCM - Prog
+5507171	es_ES	Programación	10	XBCM - Prog
+5507171	fi_FI	Ohjelmointi	10	XBCM - Prog
+5507171	fr_FR	Programmation	10	XBCM - Prog
+5507171	hr_HR	Programiranje	10	XBCM - Prog
+5507171	hu_HU	Programozás	10	XBCM - Prog
+5507171	it_IT	Programmazione	10	XBCM - Prog
+5507171	ja_JP	プログラミング	10	XBCM - Prog
+5507171	ko_KR	프로그래밍	10	XBCM - Prog
+5507171	nl_NL	Programmeren	10	XBCM - Prog
+5507171	no_NO	Programmering	10	XBCM - Prog
+5507171	pl_PL	Programowanie	10	XBCM - Prog
+5507171	pt_BR	Programação	10	XBCM - Prog
+5507171	pt_PT	Programação	10	XBCM - Prog
+5507171	ro_RO	Programare	10	XBCM - Prog
+5507171	ru_RU	программирование	10	XBCM - Prog
+5507171	sl_SI	Programiranje	10	XBCM - Prog
+5507171	sv_SE	Programmering	10	XBCM - Prog
+5507171	th_TH	การตั้งโปรแกรม	10	XBCM - Prog
+5507171	tr_TR	Programlama	10	XBCM - Prog
+5507171	vi_VN	Programming	10	XBCM - Prog
+5507171	zh_CN	编程	10	XBCM - Prog
+5507171	zh_TW	程式設定	10	XBCM - Prog
+5507172	bg_BG	Програмиране	16	RFA - Prog
+5507172	cs_CZ	Programování	16	RFA - Prog
+5507172	da_DK	Programmering	16	RFA - Prog
+5507172	de_DE	Programmierung	16	RFA - Prog
+5507172	el_GR	Προγραμματισμός	16	RFA - Prog
+5507172	en_GB	Programming	16	RFA - Prog
+5507172	es_ES	Programación	16	RFA - Prog
+5507172	fi_FI	Ohjelmointi	16	RFA - Prog
+5507172	fr_FR	Programmation	16	RFA - Prog
+5507172	hr_HR	Programiranje	16	RFA - Prog
+5507172	hu_HU	Programozás	16	RFA - Prog
+5507172	it_IT	Programmazione	16	RFA - Prog
+5507172	ja_JP	プログラミング	16	RFA - Prog
+5507172	ko_KR	프로그래밍	16	RFA - Prog
+5507172	nl_NL	Programmeren	16	RFA - Prog
+5507172	no_NO	Programmering	16	RFA - Prog
+5507172	pl_PL	Programowanie	16	RFA - Prog
+5507172	pt_BR	Programação	16	RFA - Prog
+5507172	pt_PT	Programação	16	RFA - Prog
+5507172	ro_RO	Programare	16	RFA - Prog
+5507172	ru_RU	программирование	16	RFA - Prog
+5507172	sl_SI	Programiranje	16	RFA - Prog
+5507172	sv_SE	Programmering	16	RFA - Prog
+5507172	th_TH	การตั้งโปรแกรม	16	RFA - Prog
+5507172	tr_TR	Programlama	16	RFA - Prog
+5507172	vi_VN	Programming	16	RFA - Prog
+5507172	zh_CN	编程	16	RFA - Prog
+5507172	zh_TW	程式設定	16	RFA - Prog
+5507174	bg_BG	Програмиране	19	TDM - Prog
+5507174	cs_CZ	Programování	19	TDM - Prog
+5507174	da_DK	Programmering	19	TDM - Prog
+5507174	de_DE	Programmierung	19	TDM - Prog
+5507174	el_GR	Προγραμματισμός	19	TDM - Prog
+5507174	en_GB	Programming	19	TDM - Prog
+5507174	es_ES	Programación	19	TDM - Prog
+5507174	fi_FI	Ohjelmointi	19	TDM - Prog
+5507174	fr_FR	Programmation	19	TDM - Prog
+5507174	hr_HR	Programiranje	19	TDM - Prog
+5507174	hu_HU	Programozás	19	TDM - Prog
+5507174	it_IT	Programmazione	19	TDM - Prog
+5507174	ja_JP	プログラミング	19	TDM - Prog
+5507174	ko_KR	프로그래밍	19	TDM - Prog
+5507174	nl_NL	Programmeren	19	TDM - Prog
+5507174	no_NO	Programmering	19	TDM - Prog
+5507174	pl_PL	Programowanie	19	TDM - Prog
+5507174	pt_BR	Programação	19	TDM - Prog
+5507174	pt_PT	Programação	19	TDM - Prog
+5507174	ro_RO	Programare	19	TDM - Prog
+5507174	ru_RU	программирование	19	TDM - Prog
+5507174	sl_SI	Programiranje	19	TDM - Prog
+5507174	sv_SE	Programmering	19	TDM - Prog
+5507174	th_TH	การตั้งโปรแกรม	19	TDM - Prog
+5507174	tr_TR	Programlama	19	TDM - Prog
+5507174	vi_VN	Programming	19	TDM - Prog
+5507174	zh_CN	编程	19	TDM - Prog
+5507174	zh_TW	程式設定	19	TDM - Prog
+5507240	bg_BG	Програмиране	24	VTD - Prog
+5507240	cs_CZ	Programování	24	VTD - Prog
+5507240	da_DK	Programmering	24	VTD - Prog
+5507240	de_DE	Programmierung	24	VTD - Prog
+5507240	el_GR	Προγραμματισμός	24	VTD - Prog
+5507240	en_GB	Programming	24	VTD - Prog
+5507240	es_ES	Programación	24	VTD - Prog
+5507240	fi_FI	Ohjelmointi	24	VTD - Prog
+5507240	fr_FR	Programmation	24	VTD - Prog
+5507240	hr_HR	Programiranje	24	VTD - Prog
+5507240	hu_HU	Programozás	24	VTD - Prog
+5507240	it_IT	Programmazione	24	VTD - Prog
+5507240	ja_JP	プログラミング	24	VTD - Prog
+5507240	ko_KR	프로그래밍	24	VTD - Prog
+5507240	nl_NL	Programmeren	24	VTD - Prog
+5507240	no_NO	Programmering	24	VTD - Prog
+5507240	pl_PL	Programowanie	24	VTD - Prog
+5507240	pt_BR	Programação	24	VTD - Prog
+5507240	pt_PT	Programação	24	VTD - Prog
+5507240	ro_RO	Programare	24	VTD - Prog
+5507240	ru_RU	программирование	24	VTD - Prog
+5507240	sl_SI	Programiranje	24	VTD - Prog
+5507240	sv_SE	Programmering	24	VTD - Prog
+5507240	th_TH	การตั้งโปรแกรม	24	VTD - Prog
+5507240	tr_TR	Programlama	24	VTD - Prog
+5507240	vi_VN	Programming	24	VTD - Prog
+5507240	zh_CN	编程	24	VTD - Prog
+5507240	zh_TW	程式設定	24	VTD - Prog
+5640111	bg_BG	Програмиране	18	SF - Prog
+5640111	cs_CZ	Programování	18	SF - Prog
+5640111	da_DK	Programmering	18	SF - Prog
+5640111	de_DE	Programmierung	18	SF - Prog
+5640111	el_GR	Προγραμματισμός	18	SF - Prog
+5640111	en_GB	Programming	18	SF - Prog
+5640111	es_ES	Programación	18	SF - Prog
+5640111	fi_FI	Ohjelmointi	18	SF - Prog
+5640111	fr_FR	Programmation	18	SF - Prog
+5640111	hr_HR	Programiranje	18	SF - Prog
+5640111	hu_HU	Programozás	18	SF - Prog
+5640111	it_IT	Programmazione	18	SF - Prog
+5640111	ja_JP	プログラミング	18	SF - Prog
+5640111	ko_KR	프로그래밍	18	SF - Prog
+5640111	nl_NL	Programmeren	18	SF - Prog
+5640111	no_NO	Programmering	18	SF - Prog
+5640111	pl_PL	Programowanie	18	SF - Prog
+5640111	pt_BR	Programação	18	SF - Prog
+5640111	pt_PT	Programação	18	SF - Prog
+5640111	ro_RO	Programare	18	SF - Prog
+5640111	ru_RU	программирование	18	SF - Prog
+5640111	sl_SI	Programiranje	18	SF - Prog
+5640111	sv_SE	Programmering	18	SF - Prog
+5640111	th_TH	การตั้งโปรแกรม	18	SF - Prog
+5640111	tr_TR	Programlama	18	SF - Prog
+5640111	vi_VN	Programming	18	SF - Prog
+5640111	zh_CN	编程	18	SF - Prog
+5640111	zh_TW	程式設定	18	SF - Prog
+5702006	bg_BG	Програмиране	4	EBCM - Prog
+5702006	cs_CZ	Programování	4	EBCM - Prog
+5702006	da_DK	Programmering	4	EBCM - Prog
+5702006	de_DE	Programmierung	4	EBCM - Prog
+5702006	el_GR	Προγραμματισμός	4	EBCM - Prog
+5702006	en_GB	Programming	4	EBCM - Prog
+5702006	es_ES	Programación	4	EBCM - Prog
+5702006	fi_FI	Ohjelmointi	4	EBCM - Prog
+5702006	fr_FR	Programmation	4	EBCM - Prog
+5702006	hr_HR	Programiranje	4	EBCM - Prog
+5702006	hu_HU	Programozás	4	EBCM - Prog
+5702006	it_IT	Programmazione	4	EBCM - Prog
+5702006	ja_JP	プログラミング	4	EBCM - Prog
+5702006	ko_KR	프로그래밍	4	EBCM - Prog
+5702006	nl_NL	Programmeren	4	EBCM - Prog
+5702006	no_NO	Programmering	4	EBCM - Prog
+5702006	pl_PL	Programowanie	4	EBCM - Prog
+5702006	pt_BR	Programação	4	EBCM - Prog
+5702006	pt_PT	Programação	4	EBCM - Prog
+5702006	ro_RO	Programare	4	EBCM - Prog
+5702006	ru_RU	программирование	4	EBCM - Prog
+5702006	sl_SI	Programiranje	4	EBCM - Prog
+5702006	sv_SE	Programmering	4	EBCM - Prog
+5702006	th_TH	การตั้งโปรแกรม	4	EBCM - Prog
+5702006	tr_TR	Programlama	4	EBCM - Prog
+5702006	vi_VN	Programming	4	EBCM - Prog
+5702006	zh_CN	编程	4	EBCM - Prog
+5702006	zh_TW	程式設定	4	EBCM - Prog
+5702007	bg_BG	Програмиране	3	ECM-VC - Prog
+5702007	cs_CZ	Programování	3	ECM-VC - Prog
+5702007	da_DK	Programmering	3	ECM-VC - Prog
+5702007	de_DE	Programmierung	3	ECM-VC - Prog
+5702007	el_GR	Προγραμματισμός	3	ECM-VC - Prog
+5702007	en_GB	Programming	3	ECM-VC - Prog
+5702007	es_ES	Programación	3	ECM-VC - Prog
+5702007	fi_FI	Ohjelmointi	3	ECM-VC - Prog
+5702007	fr_FR	Programmation	3	ECM-VC - Prog
+5702007	hr_HR	Programiranje	3	ECM-VC - Prog
+5702007	hu_HU	Programozás	3	ECM-VC - Prog
+5702007	it_IT	Programmazione	3	ECM-VC - Prog
+5702007	ja_JP	プログラミング	3	ECM-VC - Prog
+5702007	ko_KR	프로그래밍	3	ECM-VC - Prog
+5702007	nl_NL	Programmeren	3	ECM-VC - Prog
+5702007	no_NO	Programmering	3	ECM-VC - Prog
+5702007	pl_PL	Programowanie	3	ECM-VC - Prog
+5702007	pt_BR	Programação	3	ECM-VC - Prog
+5702007	pt_PT	Programação	3	ECM-VC - Prog
+5702007	ro_RO	Programare	3	ECM-VC - Prog
+5702007	ru_RU	программирование	3	ECM-VC - Prog
+5702007	sl_SI	Programiranje	3	ECM-VC - Prog
+5702007	sv_SE	Programmering	3	ECM-VC - Prog
+5702007	th_TH	การตั้งโปรแกรม	3	ECM-VC - Prog
+5702007	tr_TR	Programlama	3	ECM-VC - Prog
+5702007	vi_VN	Programming	3	ECM-VC - Prog
+5702007	zh_CN	编程	3	ECM-VC - Prog
+5702007	zh_TW	程式設定	3	ECM-VC - Prog
+5702008	bg_BG	Програмиране	25	ECM-WC - Prog
+5702008	cs_CZ	Programování	25	ECM-WC - Prog
+5702008	da_DK	Programmering	25	ECM-WC - Prog
+5702008	de_DE	Programmierung	25	ECM-WC - Prog
+5702008	el_GR	Προγραμματισμός	25	ECM-WC - Prog
+5702008	en_GB	Programming	25	ECM-WC - Prog
+5702008	es_ES	Programación	25	ECM-WC - Prog
+5702008	fi_FI	Ohjelmointi	25	ECM-WC - Prog
+5702008	fr_FR	Programmation	25	ECM-WC - Prog
+5702008	hr_HR	Programiranje	25	ECM-WC - Prog
+5702008	hu_HU	Programozás	25	ECM-WC - Prog
+5702008	it_IT	Programmazione	25	ECM-WC - Prog
+5702008	ja_JP	プログラミング	25	ECM-WC - Prog
+5702008	ko_KR	프로그래밍	25	ECM-WC - Prog
+5702008	nl_NL	Programmeren	25	ECM-WC - Prog
+5702008	no_NO	Programmering	25	ECM-WC - Prog
+5702008	pl_PL	Programowanie	25	ECM-WC - Prog
+5702008	pt_BR	Programação	25	ECM-WC - Prog
+5702008	pt_PT	Programação	25	ECM-WC - Prog
+5702008	ro_RO	Programare	25	ECM-WC - Prog
+5702008	ru_RU	программирование	25	ECM-WC - Prog
+5702008	sl_SI	Programiranje	25	ECM-WC - Prog
+5702008	sv_SE	Programmering	25	ECM-WC - Prog
+5702008	th_TH	การตั้งโปรแกรม	25	ECM-WC - Prog
+5702008	tr_TR	Programlama	25	ECM-WC - Prog
+5702008	vi_VN	Programming	25	ECM-WC - Prog
+5702008	zh_CN	编程	25	ECM-WC - Prog
+5702008	zh_TW	程式設定	25	ECM-WC - Prog
+5819782	bg_BG	Програмиране	6	ECC - Prog
+5819782	cs_CZ	Programování	6	ECC - Prog
+5819782	da_DK	Programmering	6	ECC - Prog
+5819782	de_DE	Programmierung	6	ECC - Prog
+5819782	el_GR	Προγραμματισμός	6	ECC - Prog
+5819782	en_GB	Programming	6	ECC - Prog
+5819782	es_ES	Programación	6	ECC - Prog
+5819782	fi_FI	Ohjelmointi	6	ECC - Prog
+5819782	fr_FR	Programmation	6	ECC - Prog
+5819782	hr_HR	Programiranje	6	ECC - Prog
+5819782	hu_HU	Programozás	6	ECC - Prog
+5819782	it_IT	Programmazione	6	ECC - Prog
+5819782	ja_JP	プログラミング	6	ECC - Prog
+5819782	ko_KR	프로그래밍	6	ECC - Prog
+5819782	nl_NL	Programmeren	6	ECC - Prog
+5819782	no_NO	Programmering	6	ECC - Prog
+5819782	pl_PL	Programowanie	6	ECC - Prog
+5819782	pt_BR	Programação	6	ECC - Prog
+5819782	pt_PT	Programação	6	ECC - Prog
+5819782	ro_RO	Programare	6	ECC - Prog
+5819782	ru_RU	программирование	6	ECC - Prog
+5819782	sl_SI	Programiranje	6	ECC - Prog
+5819782	sv_SE	Programmering	6	ECC - Prog
+5819782	th_TH	การตั้งโปรแกรม	6	ECC - Prog
+5819782	tr_TR	Programlama	6	ECC - Prog
+5819782	vi_VN	Programming	6	ECC - Prog
+5819782	zh_CN	编程	6	ECC - Prog
+5819782	zh_TW	程式設定	6	ECC - Prog
+5834832	bg_BG	Програмиране	22	UPA - Prog
+5834832	cs_CZ	Programování	22	UPA - Prog
+5834832	da_DK	Programmering	22	UPA - Prog
+5834832	de_DE	Programmierung	22	UPA - Prog
+5834832	el_GR	Προγραμματισμός	22	UPA - Prog
+5834832	en_GB	Programming	22	UPA - Prog
+5834832	es_ES	Programación	22	UPA - Prog
+5834832	fi_FI	Ohjelmointi	22	UPA - Prog
+5834832	fr_FR	Programmation	22	UPA - Prog
+5834832	hr_HR	Programiranje	22	UPA - Prog
+5834832	hu_HU	Programozás	22	UPA - Prog
+5834832	it_IT	Programmazione	22	UPA - Prog
+5834832	ja_JP	プログラミング	22	UPA - Prog
+5834832	ko_KR	프로그래밍	22	UPA - Prog
+5834832	nl_NL	Programmeren	22	UPA - Prog
+5834832	no_NO	Programmering	22	UPA - Prog
+5834832	pl_PL	Programowanie	22	UPA - Prog
+5834832	pt_BR	Programação	22	UPA - Prog
+5834832	pt_PT	Programação	22	UPA - Prog
+5834832	ro_RO	Programare	22	UPA - Prog
+5834832	ru_RU	программирование	22	UPA - Prog
+5834832	sl_SI	Programiranje	22	UPA - Prog
+5834832	sv_SE	Programmering	22	UPA - Prog
+5834832	th_TH	การตั้งโปรแกรม	22	UPA - Prog
+5834832	tr_TR	Programlama	22	UPA - Prog
+5834832	vi_VN	Programming	22	UPA - Prog
+5834832	zh_CN	编程	22	UPA - Prog
+5834832	zh_TW	程式設定	22	UPA - Prog
+5872191	bg_BG	Програмиране	20	TPMS - Prog
+5872191	cs_CZ	Programování	20	TPMS - Prog
+5872191	da_DK	Programmering	20	TPMS - Prog
+5872191	de_DE	Programmierung	20	TPMS - Prog
+5872191	el_GR	Προγραμματισμός	20	TPMS - Prog
+5872191	en_GB	Programming	20	TPMS - Prog
+5872191	es_ES	Programación	20	TPMS - Prog
+5872191	fi_FI	Ohjelmointi	20	TPMS - Prog
+5872191	fr_FR	Programmation	20	TPMS - Prog
+5872191	hr_HR	Programiranje	20	TPMS - Prog
+5872191	hu_HU	Programozás	20	TPMS - Prog
+5872191	it_IT	Programmazione	20	TPMS - Prog
+5872191	ja_JP	プログラミング	20	TPMS - Prog
+5872191	ko_KR	프로그래밍	20	TPMS - Prog
+5872191	nl_NL	Programmeren	20	TPMS - Prog
+5872191	no_NO	Programmering	20	TPMS - Prog
+5872191	pl_PL	Programowanie	20	TPMS - Prog
+5872191	pt_BR	Programação	20	TPMS - Prog
+5872191	pt_PT	Programação	20	TPMS - Prog
+5872191	ro_RO	Programare	20	TPMS - Prog
+5872191	ru_RU	программирование	20	TPMS - Prog
+5872191	sl_SI	Programiranje	20	TPMS - Prog
+5872191	sv_SE	Programmering	20	TPMS - Prog
+5872191	th_TH	การตั้งโปรแกรม	20	TPMS - Prog
+5872191	tr_TR	Programlama	20	TPMS - Prog
+5872191	vi_VN	Programming	20	TPMS - Prog
+5872191	zh_CN	编程	20	TPMS - Prog
+5872191	zh_TW	程式設定	20	TPMS - Prog
+5966126	bg_BG	Програмиране	23	VCIM - Prog
+5966126	cs_CZ	Programování	23	VCIM - Prog
+5966126	da_DK	Programmering	23	VCIM - Prog
+5966126	de_DE	Programmierung	23	VCIM - Prog
+5966126	el_GR	Προγραμματισμός	23	VCIM - Prog
+5966126	en_GB	Programming	23	VCIM - Prog
+5966126	es_ES	Programación	23	VCIM - Prog
+5966126	fi_FI	Ohjelmointi	23	VCIM - Prog
+5966126	fr_FR	Programmation	23	VCIM - Prog
+5966126	hr_HR	Programiranje	23	VCIM - Prog
+5966126	hu_HU	Programozás	23	VCIM - Prog
+5966126	it_IT	Programmazione	23	VCIM - Prog
+5966126	ja_JP	プログラミング	23	VCIM - Prog
+5966126	ko_KR	프로그래밍	23	VCIM - Prog
+5966126	nl_NL	Programmeren	23	VCIM - Prog
+5966126	no_NO	Programmering	23	VCIM - Prog
+5966126	pl_PL	Programowanie	23	VCIM - Prog
+5966126	pt_BR	Programação	23	VCIM - Prog
+5966126	pt_PT	Programação	23	VCIM - Prog
+5966126	ro_RO	Programare	23	VCIM - Prog
+5966126	ru_RU	программирование	23	VCIM - Prog
+5966126	sl_SI	Programiranje	23	VCIM - Prog
+5966126	sv_SE	Programmering	23	VCIM - Prog
+5966126	th_TH	การตั้งโปรแกรม	23	VCIM - Prog
+5966126	tr_TR	Programlama	23	VCIM - Prog
+5966126	vi_VN	Programming	23	VCIM - Prog
+5966126	zh_CN	编程	23	VCIM - Prog
+5966126	zh_TW	程式設定	23	VCIM - Prog
+6048754	bg_BG	Програмиране	13	PPSU - Prog
+6048754	cs_CZ	Programování	13	PPSU - Prog
+6048754	da_DK	Programmering	13	PPSU - Prog
+6048754	de_DE	Programmierung	13	PPSU - Prog
+6048754	el_GR	Προγραμματισμός	13	PPSU - Prog
+6048754	en_GB	Programming	13	PPSU - Prog
+6048754	es_ES	Programación	13	PPSU - Prog
+6048754	fi_FI	Ohjelmointi	13	PPSU - Prog
+6048754	fr_FR	Programmation	13	PPSU - Prog
+6048754	hr_HR	Programiranje	13	PPSU - Prog
+6048754	hu_HU	Programozás	13	PPSU - Prog
+6048754	it_IT	Programmazione	13	PPSU - Prog
+6048754	ja_JP	プログラミング	13	PPSU - Prog
+6048754	ko_KR	프로그래밍	13	PPSU - Prog
+6048754	nl_NL	Programmeren	13	PPSU - Prog
+6048754	no_NO	Programmering	13	PPSU - Prog
+6048754	pl_PL	Programowanie	13	PPSU - Prog
+6048754	pt_BR	Programação	13	PPSU - Prog
+6048754	pt_PT	Programação	13	PPSU - Prog
+6048754	ro_RO	Programare	13	PPSU - Prog
+6048754	ru_RU	программирование	13	PPSU - Prog
+6048754	sl_SI	Programiranje	13	PPSU - Prog
+6048754	sv_SE	Programmering	13	PPSU - Prog
+6048754	th_TH	การตั้งโปรแกรม	13	PPSU - Prog
+6048754	tr_TR	Programlama	13	PPSU - Prog
+6048754	vi_VN	Programming	13	PPSU - Prog
+6048754	zh_CN	编程	13	PPSU - Prog
+6048754	zh_TW	程式設定	13	PPSU - Prog
+6048782	bg_BG	Програмиране	9	ECM-L - Prog
+6048782	cs_CZ	Programování	9	ECM-L - Prog
+6048782	da_DK	Programmering	9	ECM-L - Prog
+6048782	de_DE	Programmierung	9	ECM-L - Prog
+6048782	el_GR	Προγραμματισμός	9	ECM-L - Prog
+6048782	en_GB	Programming	9	ECM-L - Prog
+6048782	es_ES	Programación	9	ECM-L - Prog
+6048782	fi_FI	Ohjelmointi	9	ECM-L - Prog
+6048782	fr_FR	Programmation	9	ECM-L - Prog
+6048782	hr_HR	Programiranje	9	ECM-L - Prog
+6048782	hu_HU	Programozás	9	ECM-L - Prog
+6048782	it_IT	Programmazione	9	ECM-L - Prog
+6048782	ja_JP	プログラミング	9	ECM-L - Prog
+6048782	ko_KR	프로그래밍	9	ECM-L - Prog
+6048782	nl_NL	Programmeren	9	ECM-L - Prog
+6048782	no_NO	Programmering	9	ECM-L - Prog
+6048782	pl_PL	Programowanie	9	ECM-L - Prog
+6048782	pt_BR	Programação	9	ECM-L - Prog
+6048782	pt_PT	Programação	9	ECM-L - Prog
+6048782	ro_RO	Programare	9	ECM-L - Prog
+6048782	ru_RU	программирование	9	ECM-L - Prog
+6048782	sl_SI	Programiranje	9	ECM-L - Prog
+6048782	sv_SE	Programmering	9	ECM-L - Prog
+6048782	th_TH	การตั้งโปรแกรม	9	ECM-L - Prog
+6048782	tr_TR	Programlama	9	ECM-L - Prog
+6048782	vi_VN	Programming	9	ECM-L - Prog
+6048782	zh_CN	编程	9	ECM-L - Prog
+6048782	zh_TW	程式設定	9	ECM-L - Prog
+6062220	bg_BG	Програмиране	1	BAM - Prog
+6062220	cs_CZ	Programování	1	BAM - Prog
+6062220	da_DK	Programmering	1	BAM - Prog
+6062220	de_DE	Programmierung	1	BAM - Prog
+6062220	el_GR	Προγραμματισμός	1	BAM - Prog
+6062220	en_GB	Programming	1	BAM - Prog
+6062220	es_ES	Programación	1	BAM - Prog
+6062220	fi_FI	Ohjelmointi	1	BAM - Prog
+6062220	fr_FR	Programmation	1	BAM - Prog
+6062220	hr_HR	Programiranje	1	BAM - Prog
+6062220	hu_HU	Programozás	1	BAM - Prog
+6062220	it_IT	Programmazione	1	BAM - Prog
+6062220	ja_JP	プログラミング	1	BAM - Prog
+6062220	ko_KR	프로그래밍	1	BAM - Prog
+6062220	nl_NL	Programmeren	1	BAM - Prog
+6062220	no_NO	Programmering	1	BAM - Prog
+6062220	pl_PL	Programowanie	1	BAM - Prog
+6062220	pt_BR	Programação	1	BAM - Prog
+6062220	pt_PT	Programação	1	BAM - Prog
+6062220	ro_RO	Programare	1	BAM - Prog
+6062220	ru_RU	программирование	1	BAM - Prog
+6062220	sl_SI	Programiranje	1	BAM - Prog
+6062220	sv_SE	Programmering	1	BAM - Prog
+6062220	th_TH	การตั้งโปรแกรม	1	BAM - Prog
+6062220	tr_TR	Programlama	1	BAM - Prog
+6062220	vi_VN	Programming	1	BAM - Prog
+6062220	zh_CN	编程	1	BAM - Prog
+6062220	zh_TW	程式設定	1	BAM - Prog
+6063450	bg_BG	Конфигуриране и настройка	8	ECM - Config
+6063450	cs_CZ	Konfigurace a setup	8	ECM - Config
+6063450	da_DK	Konfiguration & opsætning	8	ECM - Config
+6063450	de_DE	Konfiguration & Setup	8	ECM - Config
+6063450	el_GR	Διαμόρφωση & Ρύθμιση	8	ECM - Config
+6063450	en_GB	Configuration & Setup	8	ECM - Config
+6063450	es_ES	Configuración e instalación	8	ECM - Config
+6063450	fi_FI	Konfigurointi & Asetukset	8	ECM - Config
+6063450	fr_FR	Configuration et paramétrage	8	ECM - Config
+6063450	hr_HR	Konfiguracija i postavka	8	ECM - Config
+6063450	hu_HU	Konfiguráció és beállítás	8	ECM - Config
+6063450	it_IT	Configurazione e impostazione	8	ECM - Config
+6063450	ja_JP	コンフィギュレーション及びセットアップ	8	ECM - Config
+6063450	ko_KR	구성 및 설정	8	ECM - Config
+6063450	nl_NL	Configuratie en instelling	8	ECM - Config
+6063450	no_NO	Konfigurasjon og innstilling	8	ECM - Config
+6063450	pl_PL	Konfiguracja i ustawienie	8	ECM - Config
+6063450	pt_BR	Configuração e ajuste	8	ECM - Config
+6063450	pt_PT	Configuração e instalação	8	ECM - Config
+6063450	ro_RO	Configurare şi instalare	8	ECM - Config
+6063450	ru_RU	конфигурация и установка	8	ECM - Config
+6063450	sl_SI	Konfiguracija in nastavitev	8	ECM - Config
+6063450	sv_SE	Konfiguration och inställning	8	ECM - Config
+6063450	th_TH	การกำหนดค่าและการติดตั้ง	8	ECM - Config
+6063450	tr_TR	Konfigürasyon & Kurulum	8	ECM - Config
+6063450	vi_VN	Configuration & Setup	8	ECM - Config
+6063450	zh_CN	配置与设定	8	ECM - Config
+6063450	zh_TW	配置與設定	8	ECM - Config
+6076271	bg_BG	Конфигуриране и настройка	26	VCAP - Config
+6076271	cs_CZ	Konfigurace a setup	26	VCAP - Config
+6076271	da_DK	Konfiguration & opsætning	26	VCAP - Config
+6076271	de_DE	Konfiguration & Setup	26	VCAP - Config
+6076271	el_GR	Διαμόρφωση & Ρύθμιση	26	VCAP - Config
+6076271	en_GB	Configuration & Setup	26	VCAP - Config
+6076271	es_ES	Configuración e instalación	26	VCAP - Config
+6076271	fi_FI	Konfigurointi & Asetukset	26	VCAP - Config
+6076271	fr_FR	Configuration et paramétrage	26	VCAP - Config
+6076271	hr_HR	Konfiguracija i postavka	26	VCAP - Config
+6076271	hu_HU	Konfiguráció és beállítás	26	VCAP - Config
+6076271	it_IT	Configurazione e impostazione	26	VCAP - Config
+6076271	ja_JP	コンフィギュレーション及びセットアップ	26	VCAP - Config
+6076271	ko_KR	구성 및 설정	26	VCAP - Config
+6076271	nl_NL	Configuratie en instelling	26	VCAP - Config
+6076271	no_NO	Konfigurasjon og innstilling	26	VCAP - Config
+6076271	pl_PL	Konfiguracja i ustawienie	26	VCAP - Config
+6076271	pt_BR	Configuração e ajuste	26	VCAP - Config
+6076271	pt_PT	Configuração e instalação	26	VCAP - Config
+6076271	ro_RO	Configurare şi instalare	26	VCAP - Config
+6076271	ru_RU	конфигурация и установка	26	VCAP - Config
+6076271	sl_SI	Konfiguracija in nastavitev	26	VCAP - Config
+6076271	sv_SE	Konfiguration och inställning	26	VCAP - Config
+6076271	th_TH	การกำหนดค่าและการติดตั้ง	26	VCAP - Config
+6076271	tr_TR	Konfigürasyon & Kurulum	26	VCAP - Config
+6076271	vi_VN	Configuration & Setup	26	VCAP - Config
+6076271	zh_CN	配置与设定	26	VCAP - Config
+6076271	zh_TW	配置與設定	26	VCAP - Config
+6134712	bg_BG	Програмиране	11	FSCM - Prog
+6134712	cs_CZ	Programování	11	FSCM - Prog
+6134712	da_DK	Programmering	11	FSCM - Prog
+6134712	de_DE	Programmierung	11	FSCM - Prog
+6134712	el_GR	Προγραμματισμός	11	FSCM - Prog
+6134712	en_GB	Programming	11	FSCM - Prog
+6134712	es_ES	Programación	11	FSCM - Prog
+6134712	fi_FI	Ohjelmointi	11	FSCM - Prog
+6134712	fr_FR	Programmation	11	FSCM - Prog
+6134712	hr_HR	Programiranje	11	FSCM - Prog
+6134712	hu_HU	Programozás	11	FSCM - Prog
+6134712	it_IT	Programmazione	11	FSCM - Prog
+6134712	ja_JP	プログラミング	11	FSCM - Prog
+6134712	ko_KR	프로그래밍	11	FSCM - Prog
+6134712	nl_NL	Programmeren	11	FSCM - Prog
+6134712	no_NO	Programmering	11	FSCM - Prog
+6134712	pl_PL	Programowanie	11	FSCM - Prog
+6134712	pt_BR	Programação	11	FSCM - Prog
+6134712	pt_PT	Programação	11	FSCM - Prog
+6134712	ro_RO	Programare	11	FSCM - Prog
+6134712	ru_RU	программирование	11	FSCM - Prog
+6134712	sl_SI	Programiranje	11	FSCM - Prog
+6134712	sv_SE	Programmering	11	FSCM - Prog
+6134712	th_TH	การตั้งโปรแกรม	11	FSCM - Prog
+6134712	tr_TR	Programlama	11	FSCM - Prog
+6134712	vi_VN	Programming	11	FSCM - Prog
+6134712	zh_CN	编程	11	FSCM - Prog
+6134712	zh_TW	程式設定	11	FSCM - Prog
+6134841	bg_BG	Програмиране	7	EPB - Prog
+6134841	cs_CZ	Programování	7	EPB - Prog
+6134841	da_DK	Programmering	7	EPB - Prog
+6134841	de_DE	Programmierung	7	EPB - Prog
+6134841	el_GR	Προγραμματισμός	7	EPB - Prog
+6134841	en_GB	Programming	7	EPB - Prog
+6134841	es_ES	Programación	7	EPB - Prog
+6134841	fi_FI	Ohjelmointi	7	EPB - Prog
+6134841	fr_FR	Programmation	7	EPB - Prog
+6134841	hr_HR	Programiranje	7	EPB - Prog
+6134841	hu_HU	Programozás	7	EPB - Prog
+6134841	it_IT	Programmazione	7	EPB - Prog
+6134841	ja_JP	プログラミング	7	EPB - Prog
+6134841	ko_KR	프로그래밍	7	EPB - Prog
+6134841	nl_NL	Programmeren	7	EPB - Prog
+6134841	no_NO	Programmering	7	EPB - Prog
+6134841	pl_PL	Programowanie	7	EPB - Prog
+6134841	pt_BR	Programação	7	EPB - Prog
+6134841	pt_PT	Programação	7	EPB - Prog
+6134841	ro_RO	Programare	7	EPB - Prog
+6134841	ru_RU	программирование	7	EPB - Prog
+6134841	sl_SI	Programiranje	7	EPB - Prog
+6134841	sv_SE	Programmering	7	EPB - Prog
+6134841	th_TH	การตั้งโปรแกรม	7	EPB - Prog
+6134841	tr_TR	Programlama	7	EPB - Prog
+6134841	vi_VN	Programming	7	EPB - Prog
+6134841	zh_CN	编程	7	EPB - Prog
+6134841	zh_TW	程式設定	7	EPB - Prog
+6147094	bg_BG	Заучаване на имобилайзер	6147093	Immobilizer Learn
+6147094	cs_CZ	Učení imobilizéru	6147093	Immobilizer Learn
+6147094	da_DK	Indlæring af startspærre	6147093	Immobilizer Learn
+6147094	de_DE	Wegfahrsperre Lernvorgang	6147093	Immobilizer Learn
+6147094	el_GR	Εκμάθηση συστήματος ακινητοποίησης	6147093	Immobilizer Learn
+6147094	en_GB	Immobilizer Learn	6147093	Immobilizer Learn
+6147094	es_ES	Aprendizaje de inmovilizador	6147093	Immobilizer Learn
+6147094	fi_FI	Ajonestolaitteen ohjaustoiminto	6147093	Immobilizer Learn
+6147094	fr_FR	Apprentissage de l'équipement d'immobilisation	6147093	Immobilizer Learn
+6147094	hr_HR	Programiranje imobilizatora	6147093	Immobilizer Learn
+6147094	hu_HU	Indításgátló tanulása	6147093	Immobilizer Learn
+6147094	it_IT	Acquisizione immobilizzatore	6147093	Immobilizer Learn
+6147094	ja_JP	イモビライザー学習	6147093	Immobilizer Learn
+6147094	ko_KR	이모빌라이저 학습	6147093	Immobilizer Learn
+6147094	nl_NL	Startonderbreker inleren	6147093	Immobilizer Learn
+6147094	no_NO	Startsperre innlæring	6147093	Immobilizer Learn
+6147094	pl_PL	Wuczanie immobilizera	6147093	Immobilizer Learn
+6147094	pt_BR	Aprendizado do imobilizador	6147093	Immobilizer Learn
+6147094	pt_PT	Programar o imobilizador	6147093	Immobilizer Learn
+6147094	ro_RO	Memorare sistem de imobilizare	6147093	Immobilizer Learn
+6147094	ru_RU	Обучение иммобилизатора	6147093	Immobilizer Learn
+6147094	sl_SI	Odčitavanje imobilizatorja	6147093	Immobilizer Learn
+6147094	sv_SE	Programmering av startspärr	6147093	Immobilizer Learn
+6147094	th_TH	อ่านค่าอิมโมบิไลเซอร์	6147093	Immobilizer Learn
+6147094	tr_TR	Durdurucu Alıştırması	6147093	Immobilizer Learn
+6147094	vi_VN	Immobilizer Learn	6147093	Immobilizer Learn
+6147094	zh_CN	锁禁器学习	6147093	Immobilizer Learn
+6147094	zh_TW	制動器讀認	6147093	Immobilizer Learn
+6217036	bg_BG	Програмиране	6217035	IMMO Prog
+6217036	cs_CZ	Programování	6217035	IMMO Prog
+6217036	da_DK	Programmering	6217035	IMMO Prog
+6217036	de_DE	Programmierung	6217035	IMMO Prog
+6217036	el_GR	Προγραμματισμός	6217035	IMMO Prog
+6217036	en_GB	Programming	6217035	IMMO Prog
+6217036	es_ES	Programación	6217035	IMMO Prog
+6217036	fi_FI	Ohjelmointi	6217035	IMMO Prog
+6217036	fr_FR	Programmation	6217035	IMMO Prog
+6217036	hr_HR	Programiranje	6217035	IMMO Prog
+6217036	hu_HU	Programozás	6217035	IMMO Prog
+6217036	it_IT	Programmazione	6217035	IMMO Prog
+6217036	ja_JP	プログラミング	6217035	IMMO Prog
+6217036	ko_KR	프로그래밍	6217035	IMMO Prog
+6217036	nl_NL	Programmeren	6217035	IMMO Prog
+6217036	no_NO	Programmering	6217035	IMMO Prog
+6217036	pl_PL	Programowanie	6217035	IMMO Prog
+6217036	pt_BR	Programação	6217035	IMMO Prog
+6217036	pt_PT	Programação	6217035	IMMO Prog
+6217036	ro_RO	Programare	6217035	IMMO Prog
+6217036	ru_RU	программирование	6217035	IMMO Prog
+6217036	sl_SI	Programiranje	6217035	IMMO Prog
+6217036	sv_SE	Programmering	6217035	IMMO Prog
+6217036	th_TH	การตั้งโปรแกรม	6217035	IMMO Prog
+6217036	tr_TR	Programlama	6217035	IMMO Prog
+6217036	vi_VN	Programming	6217035	IMMO Prog
+6217036	zh_CN	编程	6217035	IMMO Prog
+6217036	zh_TW	程式設定	6217035	IMMO Prog
+6217099	bg_BG	Програмиране	6217097	SDM - Inflatable - Prog
+6217099	cs_CZ	Programování	6217097	SDM - Inflatable - Prog
+6217099	da_DK	Programmering	6217097	SDM - Inflatable - Prog
+6217099	de_DE	Programmierung	6217097	SDM - Inflatable - Prog
+6217099	el_GR	Προγραμματισμός	6217097	SDM - Inflatable - Prog
+6217099	en_GB	Programming	6217097	SDM - Inflatable - Prog
+6217099	es_ES	Programación	6217097	SDM - Inflatable - Prog
+6217099	fi_FI	Ohjelmointi	6217097	SDM - Inflatable - Prog
+6217099	fr_FR	Programmation	6217097	SDM - Inflatable - Prog
+6217099	hr_HR	Programiranje	6217097	SDM - Inflatable - Prog
+6217099	hu_HU	Programozás	6217097	SDM - Inflatable - Prog
+6217099	it_IT	Programmazione	6217097	SDM - Inflatable - Prog
+6217099	ja_JP	プログラミング	6217097	SDM - Inflatable - Prog
+6217099	ko_KR	프로그래밍	6217097	SDM - Inflatable - Prog
+6217099	nl_NL	Programmeren	6217097	SDM - Inflatable - Prog
+6217099	no_NO	Programmering	6217097	SDM - Inflatable - Prog
+6217099	pl_PL	Programowanie	6217097	SDM - Inflatable - Prog
+6217099	pt_BR	Programação	6217097	SDM - Inflatable - Prog
+6217099	pt_PT	Programação	6217097	SDM - Inflatable - Prog
+6217099	ro_RO	Programare	6217097	SDM - Inflatable - Prog
+6217099	ru_RU	программирование	6217097	SDM - Inflatable - Prog
+6217099	sl_SI	Programiranje	6217097	SDM - Inflatable - Prog
+6217099	sv_SE	Programmering	6217097	SDM - Inflatable - Prog
+6217099	th_TH	การตั้งโปรแกรม	6217097	SDM - Inflatable - Prog
+6217099	tr_TR	Programlama	6217097	SDM - Inflatable - Prog
+6217099	vi_VN	Programming	6217097	SDM - Inflatable - Prog
+6217099	zh_CN	编程	6217097	SDM - Inflatable - Prog
+6217099	zh_TW	程式設定	6217097	SDM - Inflatable - Prog
+6240572	bg_BG	Програмиране	6240571	RADIO - Prog
+6240572	cs_CZ	Programování	6240571	RADIO - Prog
+6240572	da_DK	Programmering	6240571	RADIO - Prog
+6240572	de_DE	Programmierung	6240571	RADIO - Prog
+6240572	el_GR	Προγραμματισμός	6240571	RADIO - Prog
+6240572	en_GB	Programming	6240571	RADIO - Prog
+6240572	es_ES	Programación	6240571	RADIO - Prog
+6240572	fi_FI	Ohjelmointi	6240571	RADIO - Prog
+6240572	fr_FR	Programmation	6240571	RADIO - Prog
+6240572	hr_HR	Programiranje	6240571	RADIO - Prog
+6240572	hu_HU	Programozás	6240571	RADIO - Prog
+6240572	it_IT	Programmazione	6240571	RADIO - Prog
+6240572	ja_JP	プログラミング	6240571	RADIO - Prog
+6240572	ko_KR	프로그래밍	6240571	RADIO - Prog
+6240572	nl_NL	Programmeren	6240571	RADIO - Prog
+6240572	no_NO	Programmering	6240571	RADIO - Prog
+6240572	pl_PL	Programowanie	6240571	RADIO - Prog
+6240572	pt_BR	Programação	6240571	RADIO - Prog
+6240572	pt_PT	Programação	6240571	RADIO - Prog
+6240572	ro_RO	Programare	6240571	RADIO - Prog
+6240572	ru_RU	программирование	6240571	RADIO - Prog
+6240572	sl_SI	Programiranje	6240571	RADIO - Prog
+6240572	sv_SE	Programmering	6240571	RADIO - Prog
+6240572	th_TH	การตั้งโปรแกรม	6240571	RADIO - Prog
+6240572	tr_TR	Programlama	6240571	RADIO - Prog
+6240572	vi_VN	Programming	6240571	RADIO - Prog
+6240572	zh_CN	编程	6240571	RADIO - Prog
+6240572	zh_TW	程式設定	6240571	RADIO - Prog
+6244507	bg_BG	DPF Сервизна регенерация	8	ECM - DPF Reg
+6244507	cs_CZ	Servisní regenerace DPF	8	ECM - DPF Reg
+6244507	da_DK	DPF Serviceregenerering	8	ECM - DPF Reg
+6244507	de_DE	DPF-Service-Regenerierung	8	ECM - DPF Reg
+6244507	el_GR	DPF 'Ανανέωση' σέρβις	8	ECM - DPF Reg
+6244507	en_GB	DPF Service Regeneration	8	ECM - DPF Reg
+6244507	es_ES	Regeneración de servicio del DPF	8	ECM - DPF Reg
+6244507	fi_FI	DPF Huoltotuoreistus	8	ECM - DPF Reg
+6244507	fr_FR	Régénération d'entretien de DPF	8	ECM - DPF Reg
+6244507	hr_HR	DPF servisna regeneracija	8	ECM - DPF Reg
+6244507	hu_HU	DPF Szervit-regeneráció	8	ECM - DPF Reg
+6244507	it_IT	DPF Rigenerazione assistenza	8	ECM - DPF Reg
+6244507	ja_JP	DPFサービス　再生	8	ECM - DPF Reg
+6244507	ko_KR	DPF 서비스 재생	8	ECM - DPF Reg
+6244507	nl_NL	DPF onderhoudsregeneratie	8	ECM - DPF Reg
+6244507	no_NO	DPF Serviceregenerering	8	ECM - DPF Reg
+6244507	pl_PL	Regeneracja serwisowa DPF	8	ECM - DPF Reg
+6244507	pt_BR	Regeneração de serviço do DPF	8	ECM - DPF Reg
+6244507	pt_PT	DPF Regeneração de Serviço	8	ECM - DPF Reg
+6244507	ro_RO	DPF Regenerare service	8	ECM - DPF Reg
+6244507	ru_RU	Сервисная регенерация DPF	8	ECM - DPF Reg
+6244507	sl_SI	Servisna regeneracija DPF	8	ECM - DPF Reg
+6244507	sv_SE	DPF Servicerensning	8	ECM - DPF Reg
+6244507	th_TH	การรีเจเนอเรชั่นบริการ DPF	8	ECM - DPF Reg
+6244507	tr_TR	DPF Servis Rejenerasyonu	8	ECM - DPF Reg
+6244507	vi_VN	DPF Service Regeneration	8	ECM - DPF Reg
+6244507	zh_CN	DPF 服务复新	8	ECM - DPF Reg
+6244507	zh_TW	DPF維修再生	8	ECM - DPF Reg
+6253612	bg_BG	Програмиране	6253611	CID Prog
+6253612	cs_CZ	Programování	6253611	CID Prog
+6253612	da_DK	Programmering	6253611	CID Prog
+6253612	de_DE	Programmierung	6253611	CID Prog
+6253612	el_GR	Προγραμματισμός	6253611	CID Prog
+6253612	en_GB	Programming	6253611	CID Prog
+6253612	es_ES	Programación	6253611	CID Prog
+6253612	fi_FI	Ohjelmointi	6253611	CID Prog
+6253612	fr_FR	Programmation	6253611	CID Prog
+6253612	hr_HR	Programiranje	6253611	CID Prog
+6253612	hu_HU	Programozás	6253611	CID Prog
+6253612	it_IT	Programmazione	6253611	CID Prog
+6253612	ja_JP	プログラミング	6253611	CID Prog
+6253612	ko_KR	프로그래밍	6253611	CID Prog
+6253612	nl_NL	Programmeren	6253611	CID Prog
+6253612	no_NO	Programmering	6253611	CID Prog
+6253612	pl_PL	Programowanie	6253611	CID Prog
+6253612	pt_BR	Programação	6253611	CID Prog
+6253612	pt_PT	Programação	6253611	CID Prog
+6253612	ro_RO	Programare	6253611	CID Prog
+6253612	ru_RU	программирование	6253611	CID Prog
+6253612	sl_SI	Programiranje	6253611	CID Prog
+6253612	sv_SE	Programmering	6253611	CID Prog
+6253612	th_TH	การตั้งโปรแกรม	6253611	CID Prog
+6253612	tr_TR	Programlama	6253611	CID Prog
+6253612	vi_VN	Programming	6253611	CID Prog
+6253612	zh_CN	编程	6253611	CID Prog
+6253612	zh_TW	程式設定	6253611	CID Prog
+6294679	bg_BG	Програмирайте одометър	12	IPC - Odo
+6294679	cs_CZ	Naprogramovat poèitadlo kilometrù	12	IPC - Odo
+6294679	da_DK	Programmér kilometertæller	12	IPC - Odo
+6294679	de_DE	Programmierung Kilometerstand	12	IPC - Odo
+6294679	el_GR	Προγραμματισμός οδόμετρου	12	IPC - Odo
+6294679	en_GB	Program Odometer	12	IPC - Odo
+6294679	es_ES	Odómetro programable	12	IPC - Odo
+6294679	fi_FI	Matkamittarin ohjelmointi	12	IPC - Odo
+6294679	fr_FR	Programmer totalisateur	12	IPC - Odo
+6294679	hr_HR	Programski odometar	12	IPC - Odo
+6294679	hu_HU	Kilométerszámláló programozás	12	IPC - Odo
+6294679	it_IT	Programma contachilometri	12	IPC - Odo
+6294679	ja_JP	ｵﾄﾞﾒｰﾀｰのﾌﾟﾛｸﾞﾗﾑ	12	IPC - Odo
+6294679	ko_KR	주행거리계 프로그래밍	12	IPC - Odo
+6294679	nl_NL	Dagteller programmeren	12	IPC - Odo
+6294679	no_NO	Programmer kilometerteller	12	IPC - Odo
+6294679	pl_PL	Zaprogramuj hodometr	12	IPC - Odo
+6294679	pt_BR	Programe o Hodômetro	12	IPC - Odo
+6294679	pt_PT	Programar conta-quilómetros	12	IPC - Odo
+6294679	ro_RO	Programaþi contorul de parcurs	12	IPC - Odo
+6294679	ru_RU	Программир. счетчика километров	12	IPC - Odo
+6294679	sl_SI	Programirajte števec prev. poti	12	IPC - Odo
+6294679	sv_SE	Programmera trippmätare	12	IPC - Odo
+6294679	th_TH	โปรแกรมมาตรวัดระยะทาง	12	IPC - Odo
+6294679	tr_TR	Odometre programý	12	IPC - Odo
+6294679	vi_VN	Program Odometer	12	IPC - Odo
+6294679	zh_CN	编程里程表	12	IPC - Odo
+6294679	zh_TW	設定里程錶程式	12	IPC - Odo
+6303694	bg_BG	?????????? ???????????? ????? ?? ????????	8	ECM - Prepare
+6303694	cs_CZ	Pr�prava r�dic�ho modulu na demont�	8	ECM - Prepare
+6303694	da_DK	Forbered styremodul for afmontering	8	ECM - Prepare
+6303694	de_DE	Steuerger�t f�r Demontage vorbereiten	8	ECM - Prepare
+6303694	el_GR	???et??�as?a �???da? e?????? ??a afa??es?	8	ECM - Prepare
+6303694	en_GB	Prepare Control Module for Removal	8	ECM - Prepare
+6303694	es_ES	Preparar el m�dulo de control para su desmontaje	8	ECM - Prepare
+6303694	fi_FI	Valmistele ohjausmoduuli irrottamista varten	8	ECM - Prepare
+6303694	fr_FR	Pr�parer le module de commande en vue de sa d�pose	8	ECM - Prepare
+6303694	hr_HR	Priprema upravljackog modula za skidanje	8	ECM - Prepare
+6303694	hu_HU	Vez�rloegys�g elok�sz�t�se az elt�vol�t�sra	8	ECM - Prepare
+6303694	it_IT	Preparazione centralina per la rimozione	8	ECM - Prepare
+6303694	ja_JP	?????????????????????	8	ECM - Prepare
+6303694	ko_KR	??? ?? ?? ?? ??	8	ECM - Prepare
+6303694	nl_NL	Regelmodule voorbereiden voor uitbouw	8	ECM - Prepare
+6303694	no_NO	Klargj�r kontrollmodul for demontering	8	ECM - Prepare
+6303694	pl_PL	Przygotowanie Modulu sterujacego do Demontazu	8	ECM - Prepare
+6303694	pt_BR	Prepara��o do m�dulo de controle para remo��o	8	ECM - Prepare
+6303694	pt_PT	Preparar o m�dulo de controlo para desmontagem	8	ECM - Prepare
+6303694	ro_RO	Pregatiti modulul de comanda pentru demontare	8	ECM - Prepare
+6303694	ru_RU	??????????? ?????? ?????????? ??? ?????????	8	ECM - Prepare
+6303694	sl_SI	Priprava krmilnega modula na demonta�o	8	ECM - Prepare
+6303694	sv_SE	F�rbered styrenheten f�r demontering	8	ECM - Prepare
+6303694	th_TH	?????????????????????????????	8	ECM - Prepare
+6303694	tr_TR	Kontrol Mod�l�n�n S�kme islemi i�in hazirlanmasi	8	ECM - Prepare
+6303694	vi_VN	Prepare Control Module for Removal	8	ECM - Prepare
+6303694	zh_CN	??????????	8	ECM - Prepare
+6303694	zh_TW	???????????	8	ECM - Prepare
+6303744	bg_BG	Конфигурация и настройка	21	TCM - Config
+6303744	cs_CZ	Konfigurace a nastavení	21	TCM - Config
+6303744	da_DK	Konfiguration & opsætning	21	TCM - Config
+6303744	de_DE	Konfiguration & Setup	21	TCM - Config
+6303744	el_GR	Παραμετροποίηση & ρύθμιση	21	TCM - Config
+6303744	en_GB	Configuration & Setup	21	TCM - Config
+6303744	es_ES	Configuración e instalación	21	TCM - Config
+6303744	fi_FI	Konfigurointi ja asetukset	21	TCM - Config
+6303744	fr_FR	Configuration et réglage	21	TCM - Config
+6303744	hr_HR	Konfiguracija i postavka	21	TCM - Config
+6303744	hu_HU	Konfiguráció és telepítés	21	TCM - Config
+6303744	it_IT	Configurazione e programmazione	21	TCM - Config
+6303744	ja_JP	コンフィギュレーション及び設定	21	TCM - Config
+6303744	ko_KR	구성 및 설정	21	TCM - Config
+6303744	nl_NL	Configuratie & instellingen	21	TCM - Config
+6303744	no_NO	Konfigurasjon & Oppsett	21	TCM - Config
+6303744	pl_PL	Konfiguracja i ustawienia	21	TCM - Config
+6303744	pt_BR	Configuração e instalação	21	TCM - Config
+6303744	pt_PT	Configuração e Definição	21	TCM - Config
+6303744	ro_RO	Configurare şi setare	21	TCM - Config
+6303744	ru_RU	Конфигурация и настройка	21	TCM - Config
+6303744	sl_SI	Konfiguracija in nastavitev	21	TCM - Config
+6303744	sv_SE	Konfiguration och inställning	21	TCM - Config
+6303744	th_TH	การกำหนดค่าและการติดตั้ง	21	TCM - Config
+6303744	tr_TR	Konfigürasyon & Kurulum	21	TCM - Config
+6303744	vi_VN	Configuration & Setup	21	TCM - Config
+6303744	zh_CN	配置与设定	21	TCM - Config
+6303744	zh_TW	配備與設定	21	TCM - Config
+6320178	bg_BG	Настройка на SDM номер на част в BCM	17	SDM - Setup
+6320178	cs_CZ	Nastavení čísla dílu SDM v modulu BCM	17	SDM - Setup
+6320178	da_DK	Indstil SDM komponentnummer i BCM	17	SDM - Setup
+6320178	de_DE	Setup der SDM-Teilenummer in BCM	17	SDM - Setup
+6320178	el_GR	Ορισμός αριθμού εξαρτήματος SDM στη μονάδα BCM	17	SDM - Setup
+6320178	en_GB	Setup SDM Part Number in BCM	17	SDM - Setup
+6320178	es_ES	Configurar el número de pieza del SDM en el BCM	17	SDM - Setup
+6320178	fi_FI	Asetukset SDM Osanumero BCM:ssä	17	SDM - Setup
+6320178	fr_FR	Réglage du numéro de pièce SDM dans BCM	17	SDM - Setup
+6320178	hr_HR	Postavka broja dijela SDM-a u BCM-u	17	SDM - Setup
+6320178	hu_HU	SDM cikkszám beállítása a BCM-ben	17	SDM - Setup
+6320178	it_IT	Impostazione codice articolo SDM nella BCM	17	SDM - Setup
+6320178	ja_JP	BCMのSDM部品番号セットアップ	17	SDM - Setup
+6320178	ko_KR	BCM에서 SDM 부품 번호 설정	17	SDM - Setup
+6320178	nl_NL	SDM-onderdeelnummer instellen in BCM	17	SDM - Setup
+6320178	no_NO	Oppsett SDM Delnummer i BCM	17	SDM - Setup
+6320178	pl_PL	Konfiguracja numeru części SDM w module BCM	17	SDM - Setup
+6320178	pt_BR	Definir número de peça SDM em BCM	17	SDM - Setup
+6320178	pt_PT	Configurar SDM Número de Peça no BCM	17	SDM - Setup
+6320178	ro_RO	Setare reper SDM în BCM	17	SDM - Setup
+6320178	ru_RU	Установка номера детали SDM в BCM	17	SDM - Setup
+6320178	sl_SI	Nastavitev številke dela za SDM v BCM	17	SDM - Setup
+6320178	sv_SE	Setup SDM Part Number in BCM	17	SDM - Setup
+6320178	th_TH	การตั้งค่าหมายเลขชิ้นส่วนของ SDM ใน BCM	17	SDM - Setup
+6320178	tr_TR	Kurulum SDM BCM de Parça Numarası	17	SDM - Setup
+6320178	vi_VN	Setup SDM Part Number in BCM	17	SDM - Setup
+6320178	zh_CN	在BCM中设置SDM零件号	17	SDM - Setup
+6320178	zh_TW	設定SDMBCM零件號	17	SDM - Setup
+6320179	bg_BG	Настройка на SDM номер на част в BCM	6217097	SDM - Inflatable - Setup
+6320179	cs_CZ	Nastavení čísla dílu SDM v modulu BCM	6217097	SDM - Inflatable - Setup
+6320179	da_DK	Indstil SDM komponentnummer i BCM	6217097	SDM - Inflatable - Setup
+6320179	de_DE	Setup der SDM-Teilenummer in BCM	6217097	SDM - Inflatable - Setup
+6320179	el_GR	Ορισμός αριθμού εξαρτήματος SDM στη μονάδα BCM	6217097	SDM - Inflatable - Setup
+6320179	en_GB	Setup SDM Part Number in BCM	6217097	SDM - Inflatable - Setup
+6320179	es_ES	Configurar el número de pieza del SDM en el BCM	6217097	SDM - Inflatable - Setup
+6320179	fi_FI	Asetukset SDM Osanumero BCM:ssä	6217097	SDM - Inflatable - Setup
+6320179	fr_FR	Réglage du numéro de pièce SDM dans BCM	6217097	SDM - Inflatable - Setup
+6320179	hr_HR	Postavka broja dijela SDM-a u BCM-u	6217097	SDM - Inflatable - Setup
+6320179	hu_HU	SDM cikkszám beállítása a BCM-ben	6217097	SDM - Inflatable - Setup
+6320179	it_IT	Impostazione codice articolo SDM nella BCM	6217097	SDM - Inflatable - Setup
+6320179	ja_JP	BCMのSDM部品番号セットアップ	6217097	SDM - Inflatable - Setup
+6320179	ko_KR	BCM에서 SDM 부품 번호 설정	6217097	SDM - Inflatable - Setup
+6320179	nl_NL	SDM-onderdeelnummer instellen in BCM	6217097	SDM - Inflatable - Setup
+6320179	no_NO	Oppsett SDM Delnummer i BCM	6217097	SDM - Inflatable - Setup
+6320179	pl_PL	Konfiguracja numeru części SDM w module BCM	6217097	SDM - Inflatable - Setup
+6320179	pt_BR	Definir número de peça SDM em BCM	6217097	SDM - Inflatable - Setup
+6320179	pt_PT	Configurar SDM Número de Peça no BCM	6217097	SDM - Inflatable - Setup
+6320179	ro_RO	Setare reper SDM în BCM	6217097	SDM - Inflatable - Setup
+6320179	ru_RU	Установка номера детали SDM в BCM	6217097	SDM - Inflatable - Setup
+6320179	sl_SI	Nastavitev številke dela za SDM v BCM	6217097	SDM - Inflatable - Setup
+6320179	sv_SE	Setup SDM Part Number in BCM	6217097	SDM - Inflatable - Setup
+6320179	th_TH	การตั้งค่าหมายเลขชิ้นส่วนของ SDM ใน BCM	6217097	SDM - Inflatable - Setup
+6320179	tr_TR	Kurulum SDM BCM de Parça Numarası	6217097	SDM - Inflatable - Setup
+6320179	vi_VN	Setup SDM Part Number in BCM	6217097	SDM - Inflatable - Setup
+6320179	zh_CN	在 BCM 中设置 SDM 零件号	6217097	SDM - Inflatable - Setup
+6320179	zh_TW	設定SDMBCM零件號	6217097	SDM - Inflatable - Setup
+6320235	bg_BG	Програмиране	6320234	UHP - Prog
+6320235	cs_CZ	Programování	6320234	UHP - Prog
+6320235	da_DK	Programmering	6320234	UHP - Prog
+6320235	de_DE	Programmierung	6320234	UHP - Prog
+6320235	el_GR	Προγραμματισμός	6320234	UHP - Prog
+6320235	en_GB	Programming	6320234	UHP - Prog
+6320235	es_ES	Programación	6320234	UHP - Prog
+6320235	fi_FI	Ohjelmointi	6320234	UHP - Prog
+6320235	fr_FR	Programmation	6320234	UHP - Prog
+6320235	hr_HR	Programiranje	6320234	UHP - Prog
+6320235	hu_HU	Programozás	6320234	UHP - Prog
+6320235	it_IT	Programmazione	6320234	UHP - Prog
+6320235	ja_JP	プログラミング	6320234	UHP - Prog
+6320235	ko_KR	프로그래밍	6320234	UHP - Prog
+6320235	nl_NL	Programmeren	6320234	UHP - Prog
+6320235	no_NO	Programmering	6320234	UHP - Prog
+6320235	pl_PL	Programowanie	6320234	UHP - Prog
+6320235	pt_BR	Programação	6320234	UHP - Prog
+6320235	pt_PT	Programação	6320234	UHP - Prog
+6320235	ro_RO	Programare	6320234	UHP - Prog
+6320235	ru_RU	программирование	6320234	UHP - Prog
+6320235	sl_SI	Programiranje	6320234	UHP - Prog
+6320235	sv_SE	Programmering	6320234	UHP - Prog
+6320235	th_TH	การตั้งโปรแกรม	6320234	UHP - Prog
+6320235	tr_TR	Programlama	6320234	UHP - Prog
+6320235	vi_VN	Programming	6320234	UHP - Prog
+6320235	zh_CN	编程	6320234	UHP - Prog
+6320235	zh_TW	程式設定	6320234	UHP - Prog
+6359174	bg_BG	Конфигурация и настройка	7	EPB - Config
+6359174	cs_CZ	Konfigurace a nastavení	7	EPB - Config
+6359174	da_DK	Konfiguration & opsætning	7	EPB - Config
+6359174	de_DE	Konfiguration & Setup	7	EPB - Config
+6359174	el_GR	Παραμετροποίηση & ρύθμιση	7	EPB - Config
+6359174	en_GB	Configuration & Setup	7	EPB - Config
+6359174	es_ES	Configuración e instalación	7	EPB - Config
+6359174	fi_FI	Konfigurointi ja asetukset	7	EPB - Config
+6359174	fr_FR	Configuration et réglage	7	EPB - Config
+6359174	hr_HR	Konfiguracija i postavka	7	EPB - Config
+6359174	hu_HU	Konfiguráció és telepítés	7	EPB - Config
+6359174	it_IT	Configurazione e programmazione	7	EPB - Config
+6359174	ja_JP	コンフィギュレーション及び設定	7	EPB - Config
+6359174	ko_KR	구성 및 설정	7	EPB - Config
+6359174	nl_NL	Configuratie & instellingen	7	EPB - Config
+6359174	no_NO	Konfigurasjon & Oppsett	7	EPB - Config
+6359174	pl_PL	Konfiguracja i ustawienia	7	EPB - Config
+6359174	pt_BR	Configuração e instalação	7	EPB - Config
+6359174	pt_PT	Configuração e Definição	7	EPB - Config
+6359174	ro_RO	Configurare şi setare	7	EPB - Config
+6359174	ru_RU	Конфигурация и настройка	7	EPB - Config
+6359174	sl_SI	Konfiguracija in nastavitev	7	EPB - Config
+6359174	sv_SE	Konfiguration och inställning	7	EPB - Config
+6359174	th_TH	การกำหนดค่าและการติดตั้ง	7	EPB - Config
+6359174	tr_TR	Konfigürasyon & Kurulum	7	EPB - Config
+6359174	vi_VN	Configuration & Setup	7	EPB - Config
+6359174	zh_CN	配置与设置	7	EPB - Config
+6359174	zh_TW	配備與設定	7	EPB - Config

@@ -1,0 +1,1081 @@
+CONTROLLERID	LANGUAGEID	DESCRIPTION	SHORTDESCR
+16	bg_BG	Контролен модул на давигателя	ECM
+16	cs_CZ	Řídicí modul motoru	ECM
+16	da_DK	Motorkontrolmodul	ECM
+16	de_DE	Motorsteuergerät	ECM
+16	el_GR	Ηλεκτρονική μονάδα Ελέγχου Κινητήρα	ECM
+16	en_GB	Engine Control Module	ECM
+16	es_ES	Módulo de control del motor	ECM
+16	fi_FI	Moottorin ohjausmoduuli	ECM
+16	fr_FR	Module de Contrôle Moteur	ECM
+16	hr_HR	Modul za upravljanje motorom	ECM
+16	hu_HU	Motorvezérlő egység	ECM
+16	it_IT	Centralina motore	ECM
+16	ja_JP	ボディ コントロールモジュール	ECM
+16	ko_KR	엔진 제어 모듈	ECM
+16	nl_NL	Motorregelmodule	ECM
+16	no_NO	Kontrollmodul motor	ECM
+16	pl_PL	Moduł sterujący silnika	ECM
+16	pt_BR	Módulo de controle do motor	ECM
+16	pt_PT	Módulo de Controlo do Motor	ECM
+16	ro_RO	Modul control motor	ECM
+16	ru_RU	Блок управления двигателем	ECM
+16	sl_SI	Kontrolni modul motorja	ECM
+16	sv_SE	Motorstyrenhet	ECM
+16	th_TH	มอดูลควบคุมเครื่องยนต์	ECM
+16	tr_TR	Motor Kontrol Modülü	ECM
+16	zh_CN	发动机控制模块	ECM
+16	zh_TW	車身控制模組	ECM
+24	bg_BG	Контролен модул на скоростната кутия	TCM
+24	cs_CZ	Řídicí modul převodovky	TCM
+24	da_DK	Gearkontrolmodul	TCM
+24	de_DE	Getriebesteuergerät	TCM
+24	el_GR	Ηλεκτρονική μονάδα Ελέγχου Κιβωτίου Ταχυτήτων	TCM
+24	en_GB	Transmission Control Module	TCM
+24	es_ES	Módulo de control del cambio	TCM
+24	fi_FI	Vaihteiston ohjausmoduuli	TCM
+24	fr_FR	Module de Contrôle Boîte de Vitesse	TCM
+24	hr_HR	Modul za upravljanje mjenjačem	TCM
+24	hu_HU	Sebességváltó vezérlőmodul	TCM
+24	it_IT	Centralina cambio	TCM
+24	ja_JP	トランスミッション コントロールモジュール	TCM
+24	ko_KR	자동 변속기 제어 모듈	TCM
+24	nl_NL	Transmissieregelmodule	TCM
+24	no_NO	Kontrollmodul girkasse	TCM
+24	pl_PL	Moduł sterujący skrzyni biegów	TCM
+24	pt_BR	Módulo de controle da transmissão	TCM
+24	pt_PT	Módulo de Controlo da Caixa de Velocidades	TCM
+24	ro_RO	Modul control transmisie	TCM
+24	ru_RU	Блок управления коробкой передач	TCM
+24	sl_SI	Kontrolni modul menjalnika	TCM
+24	sv_SE	Styrenhet växellåda	TCM
+24	th_TH	มอดูลควบคุมระบบส่งกำลัง	TCM
+24	tr_TR	Şanzıman Kontrol Modülü	TCM
+24	zh_CN	变速箱控制模块	TCM
+24	zh_TW	變速箱控制模組	TCM
+247	bg_BG	Контролен модул на трансмисия	PCM
+247	cs_CZ	Řídicí modul hnací jednotky	PCM
+247	da_DK	Transmission kontrolmodul	PCM
+247	de_DE	Steuergerät Motor-/Getriebeeinheit	PCM
+247	el_GR	Μονάδα Ελέγχου Συστήματος Μετάδοσης Κίνησης	PCM
+247	en_GB	Powertrain Control Module	PCM
+247	es_ES	Módulo de control de la cadena cinemática	PCM
+247	fi_FI	Voimansiirron ohjainmoduuli	PCM
+247	fr_FR	Module de Contrôle Transmission	PCM
+247	hr_HR	Modul za upravljanje pogonskim nizom	PCM
+247	hu_HU	Hajtáslánc vezérlőmodul	PCM
+247	it_IT	Centralina catena cinematica	PCM
+247	ja_JP	パワートレイ�コ�トロールモジ�..ール	PCM
+247	ko_KR	파워�r)*뮌�제3/4�모듈	PCM
+247	nl_NL	Aandrijflijnregelmodule	PCM
+247	no_NO	Kontrollmodul effektoverføring	PCM
+247	pl_PL	Moduł sterujący zespołu napędowego	PCM
+247	pt_BR	Módulo de controle do trem de acionamento	PCM
+247	pt_PT	Módulo de Controlo do Conjunto Motor-transmissão	PCM
+247	ro_RO	Modul control motopropulsor	PCM
+247	ru_RU	Модуль управления трансмиссией	PCM
+247	sl_SI	Kontrolni modul pogonskega sistema	PCM
+247	sv_SE	Styrenhet drivlina	PCM
+247	th_TH	มอดูลควบคุมกลไกถ่ายทอดกำลัง	PCM
+247	tr_TR	Transmisyon Kontrol Modülü	PCM
+247	zh_CN	�动系控制模块	PCM
+247	zh_TW	Powertrain Control Module	PCM
+7310864	bg_BG	Модул, вграден в колоната	CIM
+7310864	cs_CZ	Modul integrovaný ve sloupku	CIM
+7310864	da_DK	Modul integreret i ratstamme	CIM
+7310864	de_DE	Lenksäulenintegriertes Steuergerät	CIM
+7310864	el_GR	Μονάδα ελέγχου κολόνας τιμονιού	CIM
+7310864	en_GB	Column Integrated Module	CIM
+7310864	es_ES	Módulo integrado en la columna de dirección	CIM
+7310864	fi_FI	Ohjauspylvääseen integroitu moduuli	CIM
+7310864	fr_FR	Module de colonne intégré	CIM
+7310864	hr_HR	Integrirani modul stupa	CIM
+7310864	hu_HU	Kormányszög érzékelő	CIM
+7310864	it_IT	Centralina integrata nel piantone	CIM
+7310864	ja_JP	コラム"搓�ｃW�..ール	CIM
+7310864	ko_KR	컬럼 통합 모듈	CIM
+7310864	nl_NL	Stuurkolommodule	CIM
+7310864	no_NO	Rattstammemodul	CIM
+7310864	pl_PL	Moduł wbudowany w kolumnę kierowniczą	CIM
+7310864	pt_BR	Módulo integrado da coluna	CIM
+7310864	pt_PT	Módulo integrado na coluna	CIM
+7310864	ro_RO	Modul integrat coloană de direcţie	CIM
+7310864	ru_RU	Встроенный модуль колонки	CIM
+7310864	sl_SI	Integriran modul volanskega droga	CIM
+7310864	sv_SE	Kolonnintegrerad enhet	CIM
+7310864	th_TH	มอดูลรวมคอลัมน์	CIM
+7310864	tr_TR	Kolona Entegre Modül	CIM
+7310864	zh_CN	Column Integrated Module	CIM
+7310864	zh_TW	Column Integrated Module	CIM
+7310865	bg_BG	Клъстер на контролното табло	IPC
+7310865	cs_CZ	Skupina přístrojové desky	IPC
+7310865	da_DK	Instrumentbrætgruppe	IPC
+7310865	de_DE	Kombiinstrument	IPC
+7310865	el_GR	Πίνακας οργάνων ταμπλό	IPC
+7310865	en_GB	Instrument Panel Cluster	IPC
+7310865	es_ES	Cuadro de instrumentos	IPC
+7310865	fi_FI	Mittaristo	IPC
+7310865	fr_FR	Bloc du tableau de bord	IPC
+7310865	hr_HR	Skup ploča s instrumentima	IPC
+7310865	hu_HU	Műszerfalelemek	IPC
+7310865	it_IT	Gruppo quadro strumenti	IPC
+7310865	ja_JP	イ�ストルメ�トパネルクラスター	IPC
+7310865	ko_KR	계기판	IPC
+7310865	nl_NL	Instrumentenpaneelcluster	IPC
+7310865	no_NO	Instrumentpanelenhet	IPC
+7310865	pl_PL	Zestaw wskaźników tablicy rozdzielczej	IPC
+7310865	pt_BR	Grupo do painel de instrumentos	IPC
+7310865	pt_PT	Agregado do painel de instrumentos	IPC
+7310865	ro_RO	Panou de instrumente	IPC
+7310865	ru_RU	Комбинация приборов	IPC
+7310865	sl_SI	Sklop armaturnih instrumentov	IPC
+7310865	sv_SE	Instrumentpanelsats	IPC
+7310865	th_TH	ชุดแ1/4งหน้า"ัด	IPC
+7310865	tr_TR	Alet Tablosu kümesi	IPC
+7310865	zh_CN	仪表板组	IPC
+7310865	zh_TW	儀表組	IPC
+7310866	bg_BG	Цветен/графичен информационен дисплей	CID/GID
+7310866	cs_CZ	Barevný/grafický informační displej	CID/GID
+7310866	da_DK	Farve-/grafisk informationsdisplay	CID/GID
+7310866	de_DE	Farb-/Grafik-Informationsdisplay	CID/GID
+7310866	el_GR	Έγχρωμη/Με γραφικά Οθόνη πληροφοριών	CID/GID
+7310866	en_GB	Colour/Graphic Information Display	CID/GID
+7310866	es_ES	Pantalla de información gráfica / en color	CID/GID
+7310866	fi_FI	Värillinen/graafinen tietonäyttö	CID/GID
+7310866	fr_FR	Affichage graphique/couleur des Informations	CID/GID
+7310866	hr_HR	Kolor/grafički info zaslon	CID/GID
+7310866	hu_HU	Színes / grafikus információ kijelző	CID/GID
+7310866	it_IT	Display grafico a colori	CID/GID
+7310866	ja_JP	カラー/グラフィックイ�フォメーショ�ディスプレイ	CID/GID
+7310866	ko_KR	Colour/Graphic Information Display	CID/GID
+7310866	nl_NL	Kleuren/Grafisch infodisplay	CID/GID
+7310866	no_NO	Farge/grafikk-informasjonsdisplay	CID/GID
+7310866	pl_PL	Wyświetlacz informacji kolorowy/graficzny	CID/GID
+7310866	pt_BR	Visor de informações coloridas/gráficas	CID/GID
+7310866	pt_PT	Mostrador de Informação Gráfica/a Cores	CID/GID
+7310866	ro_RO	Ecran afişare informaţii color/grafic	CID/GID
+7310866	ru_RU	Цветной/графический информационный дисплей	CID/GID
+7310866	sl_SI	Barvni/grafični informacijski zaslon	CID/GID
+7310866	sv_SE	Färg-/grafisk informationsdisplay	CID/GID
+7310866	th_TH	จอแสดงข้อมูลสี/รู"ภา3/4	CID/GID
+7310866	tr_TR	Renkli/Grafik Bilgi Görüntüleme Ekranı	CID/GID
+7310866	zh_CN	颜�/�/4像信息显�/4	CID/GID
+7310866	zh_TW	Colour/Graphic Information Display	CID/GID
+7310867	bg_BG	Модул на телематика	TM
+7310867	cs_CZ	Modul Telematic	TM
+7310867	da_DK	Telematikmodul	TM
+7310867	de_DE	Telematik-Modul	TM
+7310867	el_GR	Μονάδα Τηλεματικής	TM
+7310867	en_GB	Telematics Module	TM
+7310867	es_ES	Módulo de telemática	TM
+7310867	fi_FI	Telematiikkamoduuli	TM
+7310867	fr_FR	Module Télématique	TM
+7310867	hr_HR	Telematički modul	TM
+7310867	hu_HU	Telematikai modul	TM
+7310867	it_IT	Modulo impianto telematico	TM
+7310867	ja_JP	テレマチックモジュール	TM
+7310867	ko_KR	텔레마틱 모듈	TM
+7310867	nl_NL	Telematicamodule	TM
+7310867	no_NO	Telematikkmodul	TM
+7310867	pl_PL	Moduł Telematics	TM
+7310867	pt_BR	Módulo de telemática	TM
+7310867	pt_PT	Módulo Telemático	TM
+7310867	ro_RO	Modul telematică	TM
+7310867	ru_RU	Модуль телематики	TM
+7310867	sl_SI	Modul Telematics	TM
+7310867	sv_SE	Telematicsmodul	TM
+7310867	th_TH	โมดูลเทเลมาติกส์	TM
+7310867	tr_TR	Telematik Modülü	TM
+7310867	zh_CN	远程通讯模组	TM
+7310867	zh_TW	遠程通訊模組	TM
+7342486	bg_BG	Имобилайзер	IMMO
+7342486	cs_CZ	Imobilizér	IMMO
+7342486	da_DK	Startspærre	IMMO
+7342486	de_DE	Wegfahrsperre	IMMO
+7342486	el_GR	Σύστημα ακινητοποίησης κινητήρα	IMMO
+7342486	en_GB	Immobiliser	IMMO
+7342486	es_ES	Inmovilizador	IMMO
+7342486	fi_FI	Ajonestolaite	IMMO
+7342486	fr_FR	Système d'immobilisation	IMMO
+7342486	hr_HR	Imobilizator	IMMO
+7342486	hu_HU	Indításgátló	IMMO
+7342486	it_IT	Immobilizzatore	IMMO
+7342486	ja_JP	イモビライザー	IMMO
+7342486	ko_KR	이모빌라이져	IMMO
+7342486	nl_NL	Startonderbreker	IMMO
+7342486	no_NO	Startsperre	IMMO
+7342486	pl_PL	Immobilizer	IMMO
+7342486	pt_BR	Imobilizador	IMMO
+7342486	pt_PT	Imobilizador	IMMO
+7342486	ro_RO	Imobilizator	IMMO
+7342486	ru_RU	Иммобилайзер	IMMO
+7342486	sl_SI	Imobilizator	IMMO
+7342486	sv_SE	Startspärr	IMMO
+7342486	th_TH	ระบบป้องกันการโจรกรรม	IMMO
+7342486	tr_TR	İmmobilizör	IMMO
+7342486	zh_CN	发动机防盗锁止系统	IMMO
+7342486	zh_TW	起動鎖禁器	IMMO
+7342487	bg_BG	Отопление, вентилация и охлаждане	HVAC
+7342487	cs_CZ	Topení, větrání a chlazení	HVAC
+7342487	da_DK	Varme, ventilation og køling	HVAC
+7342487	de_DE	Heizung, Belüftung und Klimaanlage	HVAC
+7342487	el_GR	Θέρμανση Εξαερισμός και Ψύξη	HVAC
+7342487	en_GB	Heating Ventilation And Cooling	HVAC
+7342487	es_ES	Sistema de calefacción, ventilación y aire acondicionado	HVAC
+7342487	fi_FI	Lämmitys, tuuletus ja jäähdytys	HVAC
+7342487	fr_FR	Chauffage, Ventilation et Air Conditionné	HVAC
+7342487	hr_HR	Grijanje, provjetravanje i hlađenje	HVAC
+7342487	hu_HU	Fűtés, szellőzés és hűtés	HVAC
+7342487	it_IT	Ventilazione, riscaldamento e raffreddamento	HVAC
+7342487	ja_JP	暖房、換気、冷房	HVAC
+7342487	ko_KR	난방 환기 및 냉방	HVAC
+7342487	nl_NL	Verwarming,ventilatie en airco	HVAC
+7342487	no_NO	Varme, ventilasjon og kjøling	HVAC
+7342487	pl_PL	Ogrzewanie, wentylacja i chłodzenie	HVAC
+7342487	pt_BR	Aquecimento, ventilação e resfriamento	HVAC
+7342487	pt_PT	Ventilação de Aquecimento e Refrigeração	HVAC
+7342487	ro_RO	Ventilaţie şi răcire sistem de încălzire	HVAC
+7342487	ru_RU	Система обогрева, вентиляции и охлаждения	HVAC
+7342487	sl_SI	Ogrevanje, prezračevanje in hlajenje	HVAC
+7342487	sv_SE	Värme, ventilation och kylning	HVAC
+7342487	th_TH	การระบายความร้อนและการทำความเย็น	HVAC
+7342487	tr_TR	Isıtma Havalandırma ve Soğutma	HVAC
+7342487	zh_CN	加热通风与冷却	HVAC
+7342487	zh_TW	加熱通風與冷卻	HVAC
+7342488	bg_BG	Дистанционен изпълнителен механизъм за функция	RFA
+7342488	cs_CZ	Dálkové ovládání funkcí	RFA
+7342488	da_DK	Aktuator for fjernfunktion	RFA
+7342488	de_DE	Stellglied Fernbedienung	RFA
+7342488	el_GR	Ενεργοποιητής λειτουργίας με τηλεχειρισμό	RFA
+7342488	en_GB	Remote Function Actuator	RFA
+7342488	es_ES	Actuador de la función de mando a distancia	RFA
+7342488	fi_FI	kaukokäytön toimilaite	RFA
+7342488	fr_FR	Actionneur de la Fonction Télécommande	RFA
+7342488	hr_HR	izvršni članak daljinske funkcije	RFA
+7342488	hu_HU	távirányításos funkció vezérlőeleme	RFA
+7342488	it_IT	Attuatore Funzione Remota	RFA
+7342488	ja_JP	リモート機"\\アクチ�..エーター	RFA
+7342488	ko_KR	원격 제어 모듈	RFA
+7342488	nl_NL	externe functie-actuator	RFA
+7342488	no_NO	Utløser fjernkontrollfunksjon	RFA
+7342488	pl_PL	Zdalnie sterowane urządzenie uruchamiające	RFA
+7342488	pt_BR	atuador de função remota	RFA
+7342488	pt_PT	Actuador de Função Remota	RFA
+7342488	ro_RO	Actuator la distanţă	RFA
+7342488	ru_RU	Привод дистанционного управления	RFA
+7342488	sl_SI	Sprožilec upravljanja na daljavo	RFA
+7342488	sv_SE	fjärrkontroll	RFA
+7342488	th_TH	ตัวกระตุ้นการทำงานระยะไกล	RFA
+7342488	tr_TR	Uzaktan Çalıştırma Kumandası	RFA
+7342488	zh_CN	ㄒ？毓δ茏鞫鳎(c)	RFA
+7342488	zh_TW	（""控功能作動3/4飽^	RFA
+7342489	bg_BG	Електрически контролен модул на спирачките	EBCM
+7342489	cs_CZ	Elektronický brzdový řídicí modul	EBCM
+7342489	da_DK	Kontrolmodul for elektronisk bremse	EBCM
+7342489	de_DE	Elektronisches Bremskraftverteilermodul	EBCM
+7342489	el_GR	Ηλεκτρονική Μονάδα Ελέγχου Φρένων	EBCM
+7342489	en_GB	Electronic Brake Control Module	EBCM
+7342489	es_ES	Módulo de control electrónico de frenos	EBCM
+7342489	fi_FI	Elektroninen jarrujen ohjainmoduuli	EBCM
+7342489	fr_FR	Module de Contrôle de Freinage Electronique	EBCM
+7342489	hr_HR	Elektronički upravljački modul kočnice	EBCM
+7342489	hu_HU	Elektronikus fékvezérlő egység	EBCM
+7342489	it_IT	Centralina Freno Elettronico	EBCM
+7342489	ja_JP	エレクトリックブレーキコントロールモジュール	EBCM
+7342489	ko_KR	전자 브레이크 제어 모듈	EBCM
+7342489	nl_NL	Elektronisch remstuurapparaat	EBCM
+7342489	no_NO	Elektrisk bremsekontrollmodul	EBCM
+7342489	pl_PL	Elektroniczny moduł sterujący hamulców	EBCM
+7342489	pt_BR	Módulo de controle eletrônico do freio	EBCM
+7342489	pt_PT	Módulo Electrónico de Controlo dos Travões	EBCM
+7342489	ro_RO	Modul control frână electrică	EBCM
+7342489	ru_RU	Электронный модуль управления тормозной системой	EBCM
+7342489	sl_SI	Kontrolni modul elektronske zavore	EBCM
+7342489	sv_SE	Elektronisk bromsstyrningsenhet	EBCM
+7342489	th_TH	โมดูลควบคุมเบรกเชิงอิเล็กทรอนิกส์	EBCM
+7342489	tr_TR	Elektronik Fren Kontrol Modülü	EBCM
+7342489	zh_CN	电子煞车控制模组	EBCM
+7342489	zh_TW	電子煞車控制模組	EBCM
+7342490	bg_BG	Аудио система - Програмиране на	IRC
+7342490	cs_CZ	Audio systém - Programování	IRC
+7342490	da_DK	Audiosystem - Programmering	IRC
+7342490	de_DE	Audioanlage - -Programmierung	IRC
+7342490	el_GR	Ηχοσύστημα - Προγραμματισμός	IRC
+7342490	en_GB	Audio System - Programming	IRC
+7342490	es_ES	Audio System - Programación	IRC
+7342490	fi_FI	Audiojärjestelmä - :n ohjelmointi	IRC
+7342490	fr_FR	Système audio - Programmation	IRC
+7342490	hr_HR	Audio sustav - programiranje	IRC
+7342490	hu_HU	Hangrendszer - programozás	IRC
+7342490	it_IT	Impianto audio - Programmazione	IRC
+7342490	ja_JP	オーディオシステム - プログラミング	IRC
+7342490	ko_KR	오디오 시스템 - 프로그래밍	IRC
+7342490	nl_NL	Audiosysteem - -programmering	IRC
+7342490	no_NO	Lydsystem - programmering	IRC
+7342490	pl_PL	System audio - Programowanie	IRC
+7342490	pt_BR	Sistema de áudio - Programação	IRC
+7342490	pt_PT	Sistema Áudio - Programação do	IRC
+7342490	ro_RO	Sistem audio - Programare	IRC
+7342490	ru_RU	Аудиосистема - Программирование	IRC
+7342490	sl_SI	Avdio sistem - Programiranje	IRC
+7342490	sv_SE	Ljudsystem - Programmering	IRC
+7342490	th_TH	ระบบเสียง - การตั้งโปรแกรม	IRC
+7342490	tr_TR	Ses Sistemi - Programlaması	IRC
+7342490	zh_CN	音响系统 - 编程	IRC
+7342490	zh_TW	音響系統 - 程式設定	IRC
+7342491	bg_BG	Развлекателна система за задната седалка	RSE
+7342491	cs_CZ	Zábavní systém pro zadní sedadla	RSE
+7342491	da_DK	Underholdning til bagsæde	RSE
+7342491	de_DE	Rücksitz-Entertainmentsystem	RSE
+7342491	el_GR	Σύστημα ψυχαγωγίας στο πίσω κάθισμα	RSE
+7342491	en_GB	Rear Seat Entertainment	RSE
+7342491	es_ES	Sistema de entretenimiento en asientos traseros	RSE
+7342491	fi_FI	takaistuimen viihdejärjestelmä	RSE
+7342491	fr_FR	Audio-Vidéo du Siège Arrière	RSE
+7342491	hr_HR	centar za zabavu stražnjeg sjedala	RSE
+7342491	hu_HU	hátsó ülés szórakoztató rendszer	RSE
+7342491	it_IT	Sistema Intrattenimenti al Sedile Posteriore	RSE
+7342491	ja_JP	リアシートエ�ターテイメ�ト	RSE
+7342491	ko_KR	뒷좌석 오디오 모듈	RSE
+7342491	nl_NL	entertainmentsysteem achterpassagiers	RSE
+7342491	no_NO	Bakseteunderholdning	RSE
+7342491	pl_PL	System rozrywki dla pasażerów tylnych siedzeń	RSE
+7342491	pt_BR	entretenimento para o assento traseiro	RSE
+7342491	pt_PT	Sistema de Entretenimento do Banco Traseiro	RSE
+7342491	ro_RO	Sistem divertisment pentru locurile din spate	RSE
+7342491	ru_RU	Информационно-развлекательная система для пассажиров задних сидений	RSE
+7342491	sl_SI	Sistem za zabavo na zadnjem sedežu	RSE
+7342491	sv_SE	underhållningssystem för baksätet	RSE
+7342491	th_TH	ระบบความบันเทิงเบาะนั่งหลัง	RSE
+7342491	tr_TR	Arka Koltuk Eğlence	RSE
+7342491	zh_CN	（后座娱乐系统资讯�c)	RSE
+7342491	zh_TW	（"�r)y(r)T1/4眹t統）	RSE
+7342492	bg_BG	Информационен дисплей за водача	DID
+7342492	cs_CZ	Informační displej řidiče	DID
+7342492	da_DK	Førerinformationsdisplay	DID
+7342492	de_DE	Fahrer-Info-Display	DID
+7342492	el_GR	Οθόνη πληροφοριών οδηγού	DID
+7342492	en_GB	Driver Information Display	DID
+7342492	es_ES	Pantalla de información del conductor	DID
+7342492	fi_FI	Kuljettajan infonäyttö	DID
+7342492	fr_FR	Afficheur d'informations pour conducteur	DID
+7342492	hr_HR	Vozačev informacijski zaslon	DID
+7342492	hu_HU	Vezetőinformációs kijelző	DID
+7342492	it_IT	Display informativo di guida	DID
+7342492	ja_JP	ドライバーインフォメーションディスプレイ	DID
+7342492	ko_KR	운전자 정보 창	DID
+7342492	nl_NL	Bestuurdersinformatiedisplay	DID
+7342492	no_NO	Førerinformasjonsdisplay	DID
+7342492	pl_PL	Wyświetlacz informacyjny kierowcy	DID
+7342492	pt_BR	Display de informações do motorista	DID
+7342492	pt_PT	Visor de Informações do Condutor	DID
+7342492	ro_RO	Afişaj informaţii şofer	DID
+7342492	ru_RU	Информационный дисплей водителя	DID
+7342492	sl_SI	Voznikov informacijski zaslon	DID
+7342492	sv_SE	Förarens informationsdisplay	DID
+7342492	th_TH	หน้าจอแสดงข้อมูลคนขับ	DID
+7342492	tr_TR	Sürücü Bilgi Ekranı	DID
+7342492	zh_CN	驾驶员信息显示器	DID
+7342492	zh_TW	駕駛人資訊顯示器	DID
+7342493	bg_BG	Модул на асистента за паркиране	PAM
+7342493	cs_CZ	Park Assist Module	PAM
+7342493	da_DK	Park Assist Module	PAM
+7342493	de_DE	Park Assist Module	PAM
+7342493	el_GR	Park Assist Module	PAM
+7342493	en_GB	Parking Assist Control Module	PAM
+7342493	es_ES	Park Assist Module	PAM
+7342493	fi_FI	Park Assist Module	PAM
+7342493	fr_FR	Park Assist Module	PAM
+7342493	hr_HR	Park Assist Module	PAM
+7342493	hu_HU	Park Assist Module	PAM
+7342493	it_IT	Park Assist Module	PAM
+7342493	ja_JP	Park Assist Module	PAM
+7342493	ko_KR	주차 보조 모듈	PAM
+7342493	nl_NL	Park Assist Module	PAM
+7342493	no_NO	Park Assist Module	PAM
+7342493	pl_PL	Park Assist Module	PAM
+7342493	pt_BR	Park Assist Module	PAM
+7342493	pt_PT	Park Assist Module	PAM
+7342493	ro_RO	Modul sitem de parcare asistată	PAM
+7342493	ru_RU	Park Assist Module	PAM
+7342493	sl_SI	Park Assist Module	PAM
+7342493	sv_SE	Park Assist Module	PAM
+7342493	th_TH	Park Assist Module	PAM
+7342493	tr_TR	Park Assist Module	PAM
+7342493	zh_CN	Park Assist Module	PAM
+7342493	zh_TW	Park Assist Module	PAM
+7342505	bg_BG	Модул за управление на каросерията	BCM
+7342505	cs_CZ	Modul řízení karosérie	BCM
+7342505	da_DK	Karosserielektronikmodul	BCM
+7342505	de_DE	Karosserieelektronikmodul	BCM
+7342505	el_GR	Μονάδα ελέγχου αμαξώματος	BCM
+7342505	en_GB	Body Control Module	BCM
+7342505	es_ES	Módulo de control de la carrocería	BCM
+7342505	fi_FI	Korin ohjausmoduuli	BCM
+7342505	fr_FR	Module de commande de carrosserie	BCM
+7342505	hr_HR	Upravljački modul karoserije	BCM
+7342505	hu_HU	Karosszéria vezérlőmodul	BCM
+7342505	it_IT	Centralina carrozzeria	BCM
+7342505	ja_JP	ボディ コントロールモジュール	BCM
+7342505	ko_KR	차체 제어 모듈	BCM
+7342505	nl_NL	Regelmodule carrosserie	BCM
+7342505	no_NO	Karosseri kontrollmodul	BCM
+7342505	pl_PL	Moduł sterujący nadwozia	BCM
+7342505	pt_BR	Módulo de controle da carroceria	BCM
+7342505	pt_PT	Módulo de controlo da carroçaria	BCM
+7342505	ro_RO	Modul control caroserie	BCM
+7342505	ru_RU	Модуль управления кузовным оборудованием	BCM
+7342505	sl_SI	Krmilni modul karoserije	BCM
+7342505	sv_SE	Karosstyrenhet	BCM
+7342505	th_TH	มอดูลควบคุมตัวถัง	BCM
+7342505	tr_TR	Karoseri Kontrol Modülü	BCM
+7342505	zh_CN	车身控制模块	BCM
+7342505	zh_TW	車身控制模組	BCM
+7387963	bg_BG	Електронна програма за устойчивост	ESP
+7387963	cs_CZ	Elektronický program stability	ESP
+7387963	da_DK	Elektronisk stabiliseringsprogram	ESP
+7387963	de_DE	Elektronisches Stabilitätsprogramm	ESP
+7387963	el_GR	Ηλεκτρονικό πρόγραμμα ελέγχου ευστάθειας	ESP
+7387963	en_GB	Electronic Stability Program	ESP
+7387963	es_ES	Programa electrónico de estabilidad	ESP
+7387963	fi_FI	elektroninen ajonvakautusohjelma	ESP
+7387963	fr_FR	Programme de Stabilité Electronique	ESP
+7387963	hr_HR	elektronički program za stabilnost	ESP
+7387963	hu_HU	elektronikus stabilizáló program	ESP
+7387963	it_IT	Programma Elettronico di Stabilità	ESP
+7387963	ja_JP	エレクトロニックスタビリティプログラム	ESP
+7387963	ko_KR	전자 3/4횰�프로그램	ESP
+7387963	nl_NL	elektronisch stabiliteitsprogramma	ESP
+7387963	no_NO	Elektronisk stabilitetsprogram	ESP
+7387963	pl_PL	Elektroniczny układ stabilizacji toru jazdy	ESP
+7387963	pt_BR	programa de estabilidade eletrônico	ESP
+7387963	pt_PT	Programa Electrónico de Estabilidade	ESP
+7387963	ro_RO	Program stabilitate electronică	ESP
+7387963	ru_RU	Электронная система курсовой устойчивости	ESP
+7387963	sl_SI	Elektronski program stabilnosti	ESP
+7387963	sv_SE	elektroniskt stabilitetsprogram	ESP
+7387963	th_TH	โ"รแกรมเสถียรภา3/4อิเล็กทรอนิกส์	ESP
+7387963	tr_TR	Elektronik Stabilite Programı	ESP
+7387963	zh_CN	（电子稳定程�/2�c)	ESP
+7387963	zh_TW	（電子穩(c)w程式）	ESP
+7419973	bg_BG	Управляващ модул на електронна спирачка (променливо кодиране)	EBCM-VC
+7419973	cs_CZ	Řídicí modul elektronického brzdového systému (kódování varianty)	EBCM-VC
+7419973	da_DK	Elektronisk bremsekontrolmodul (variant kodesætning)	EBCM-VC
+7419973	de_DE	Elektronisches Bremsanlagensteuergerät (Variantenkodierung)	EBCM-VC
+7419973	el_GR	Ηλεκτρονική Μονάδα Ελέγχου Φρένων (Κωδικοποίηση Έκδοσης Μοντέλου)	EBCM-VC
+7419973	en_GB	Electronic Brake Control Module (Variant Coding)	EBCM-VC
+7419973	es_ES	Módulo de control electrónico de frenos (codificación de variantes)	EBCM-VC
+7419973	fi_FI	Elektroninen jarrujen ohjausmoduuli (versiokoodaus)	EBCM-VC
+7419973	fr_FR	Module de Contrôle de Freinage Electronique (Variante de codage)	EBCM-VC
+7419973	hr_HR	Elektronički upravljački modul kočnice (kodiranje varijante)	EBCM-VC
+7419973	hu_HU	Elektronikus fékvezérlő egység (változat kódolás)	EBCM-VC
+7419973	it_IT	Centralina freni elettronici (codifica variante)	EBCM-VC
+7419973	ja_JP	エレクトロニックブレーキコントロールモジュール (モデルコード化)	EBCM-VC
+7419973	ko_KR	전자 브레이크 제어 모듈 (종류 코딩)	EBCM-VC
+7419973	nl_NL	Elektronische remregelmodule (variantcodering)	EBCM-VC
+7419973	no_NO	Elektronisk bremsekontrollmodul (variantkoding)	EBCM-VC
+7419973	pl_PL	Elektroniczny moduł sterujący hamowania (Kodowanie wariantowe)	EBCM-VC
+7419973	pt_BR	Módulo de controle eletrônico do freio (codificação de variante)	EBCM-VC
+7419973	pt_PT	Módulo de Controlo do Sistema de Travagem Electrónico (Mostrador de Informação Gráfica)	EBCM-VC
+7419973	ro_RO	Modul de comandă frână electronică (Variant Coding)	EBCM-VC
+7419973	ru_RU	Электронный модуль управления тормозной системой (Кодировка варианта)	EBCM-VC
+7419973	sl_SI	Kontrolni modul elektronske zavore (kodiranje različic)	EBCM-VC
+7419973	sv_SE	Elektronisk bromsstyrenhet (variantkodning)	EBCM-VC
+7419973	th_TH	มอดูลควบคุมเบรกอิเล็กทรอนิกส์ (การเข้ารหัสรุ่น)	EBCM-VC
+7419973	tr_TR	Elektronik Fren Kontrol Modülü (Değişken Kodlama)	EBCM-VC
+7419973	zh_CN	电子制动控制模块（变量编码）	EBCM-VC
+7419973	zh_TW	電子煞車控制模組（款式代碼）	EBCM-VC
+7420032	bg_BG	Модул за задно задвижване	RDM
+7420032	cs_CZ	Modul zadního pohonu	RDM
+7420032	da_DK	Baghjulstrækmodul	RDM
+7420032	de_DE	Modul Hinterradantrieb	RDM
+7420032	el_GR	Μονάδα ελέγχου Κίνησης στους Πίσω Τροχούς	RDM
+7420032	en_GB	Rear Drive Module	RDM
+7420032	es_ES	Módulo de tracción trasera	RDM
+7420032	fi_FI	Takavetomoduuli	RDM
+7420032	fr_FR	Module Traction Arrière	RDM
+7420032	hr_HR	Stražnji pogonski modul	RDM
+7420032	hu_HU	Hátsókerékhajtó modul	RDM
+7420032	it_IT	Centralina trazione posteriore	RDM
+7420032	ja_JP	リアドライブモジ�..ール	RDM
+7420032	ko_KR	후미 구동 모듈	RDM
+7420032	nl_NL	Achterwielaandrijvingsmodule	RDM
+7420032	no_NO	Bakre driftsmodul	RDM
+7420032	pl_PL	Moduł tylnego napędu	RDM
+7420032	pt_BR	Módulo de tração traseira	RDM
+7420032	pt_PT	Módulo do Accionamento Traseiro	RDM
+7420032	ro_RO	Modul acţionare spate	RDM
+7420032	ru_RU	Модуль заднего привода	RDM
+7420032	sl_SI	Modul pogona na zadnji kolesi	RDM
+7420032	sv_SE	Bakre drivenhet	RDM
+7420032	th_TH	มอดูลตัวขับเคลื่อนด้านหลัง	RDM
+7420032	tr_TR	Arkadan Tahrik Modülü	RDM
+7420032	zh_CN	后驱动模块	RDM
+7420032	zh_TW	Rear Drive Module	RDM
+7631272	bg_BG	Контролен модул за удължена каросерия	XBCM
+7631272	cs_CZ	Extended Body Control Module	XBCM
+7631272	da_DK	Extended Body Control Module	XBCM
+7631272	de_DE	Extended Body Control Module	XBCM
+7631272	el_GR	Extended Body Control Module	XBCM
+7631272	en_GB	Extended Body Control Module	XBCM
+7631272	es_ES	Extended Body Control Module	XBCM
+7631272	fi_FI	Extended Body Control Module	XBCM
+7631272	fr_FR	Extended Body Control Module	XBCM
+7631272	hr_HR	Extended Body Control Module	XBCM
+7631272	hu_HU	Extended Body Control Module	XBCM
+7631272	it_IT	Extended Body Control Module	XBCM
+7631272	ja_JP	Extended Body Control Module	XBCM
+7631272	ko_KR	Extended Body Control Module	XBCM
+7631272	nl_NL	Extended Body Control Module	XBCM
+7631272	no_NO	Extended Body Control Module	XBCM
+7631272	pl_PL	Extended Body Control Module	XBCM
+7631272	pt_BR	Extended Body Control Module	XBCM
+7631272	pt_PT	Extended Body Control Module	XBCM
+7631272	ro_RO	Modul control caroserie extinsă	XBCM
+7631272	ru_RU	Extended Body Control Module	XBCM
+7631272	sl_SI	Extended Body Control Module	XBCM
+7631272	sv_SE	Extended Body Control Module	XBCM
+7631272	th_TH	Extended Body Control Module	XBCM
+7631272	tr_TR	Extended Body Control Module	XBCM
+7631272	zh_CN	Extended Body Control Module	XBCM
+7631272	zh_TW	Extended Body Control Module	XBCM
+7631318	bg_BG	Сензорен и диагностичен модул на надуваеми ограничители	SDM
+7631318	cs_CZ	Snímací a diagnostický modul nafukovacího zádržného systému	SDM
+7631318	da_DK	Airbagføler- og diagnosemodul	SDM
+7631318	de_DE	Sensor- und Diagnosemodul Aufblasbare Rückhaltesysteme	SDM
+7631318	el_GR	Μονάδα εντοπισμού και διαγνωστικού ελέγχου πλευστού συστήματος συγκράτησης	SDM
+7631318	en_GB	Inflatable Restraint Sensing and Diagnostic Module	SDM
+7631318	es_ES	Módulo de detección y diagnóstico del sistema de seguridad inflable	SDM
+7631318	fi_FI	Täyteen puhallettava rajoituksen tunnistava ja diagnosoiva moduuli	SDM
+7631318	fr_FR	Module de détection de retenue gonflable et de diagnostic	SDM
+7631318	hr_HR	Osjetilni i dijagnostički modul zračnih jastuka	SDM
+7631318	hu_HU	Légzsák érzékelő és diagnosztikai modul	SDM
+7631318	it_IT	Centralina rilevamento e diagnostica dispositivi di sicurezza a trattenuta gonfiabili	SDM
+7631318	ja_JP	膨張式拘束装置感知および診断モジュール	SDM
+7631318	ko_KR	팽창식 에어백 감지 및 진단 모듈	SDM
+7631318	nl_NL	Sensor- en diagnosemodule airbags	SDM
+7631318	no_NO	Oppblåsbart sikkerhetssystem føler og diagnosemodul	SDM
+7631318	pl_PL	Moduł czujnikowy i diagnostyczny poduszek powietrznych	SDM
+7631318	pt_BR	Módulo sensor e de diagnóstico da restrição inflável	SDM
+7631318	pt_PT	Módulo de sensores e diagnóstico sistema de retenção	SDM
+7631318	ro_RO	Modul diagnostic şi detecţie airbag	SDM
+7631318	ru_RU	Сенсорно-диагностический модуль надувной системы безопасности	SDM
+7631318	sl_SI	Zaznavanje napihljivega zadrževanja in diagnostični modul	SDM
+7631318	sv_SE	Sensor- och diagnosenhet uppblåsbart säkerhetssystem	SDM
+7631318	th_TH	มอดูลการตรวจจับและการวินิจฉัยของระบบถุงลมนิรภัยและเข็มขัดนิรภัยแบบพองตัวได้	SDM
+7631318	tr_TR	Şişirilebilir Emniyet Algılama ve Diyagnostik Modülü	SDM
+7631318	zh_CN	气囊保护传感和故障诊断控制模块	SDM
+7631318	zh_TW	氣囊保護傳感和故障診斷模組	SDM
+7736413	bg_BG	Портал за мобилни телефони	UHP
+7736413	cs_CZ	Portál mobilního telefonu	UHP
+7736413	da_DK	Mobiltelefonportal	UHP
+7736413	de_DE	Mobiltelefonportal	UHP
+7736413	el_GR	Είσοδος κινητού τηλεφώνου	UHP
+7736413	en_GB	Mobile Phone Portal	UHP
+7736413	es_ES	Portal de teléfonos móviles	UHP
+7736413	fi_FI	Matkapuhelinportaali	UHP
+7736413	fr_FR	Prise téléphone portable	UHP
+7736413	hr_HR	Ulaz za mobilni telefon	UHP
+7736413	hu_HU	Mobiltelefonportál	UHP
+7736413	it_IT	Portale telefono cellulare	UHP
+7736413	ja_JP	携帯電話ポータル	UHP
+7736413	ko_KR	핸드폰 포탈	UHP
+7736413	nl_NL	Mobiel telefoon-portaal	UHP
+7736413	no_NO	Mobiltelefonportal	UHP
+7736413	pl_PL	Port telefonu komórkowego	UHP
+7736413	pt_BR	Portal para telefone móvel	UHP
+7736413	pt_PT	Portal de Telefone Móvel	UHP
+7736413	ro_RO	Portal pentru telefon mobil	UHP
+7736413	ru_RU	Портал мобильного телефона	UHP
+7736413	sl_SI	Portal mobilnega tel.	UHP
+7736413	sv_SE	Mobiltelefonportal	UHP
+7736413	th_TH	ช่องต่อโทรศัพท์เคลื่อนที่	UHP
+7736413	tr_TR	Cep Telefonu Girişi	UHP
+7736413	zh_CN	移动电话控制模块	UHP
+7736413	zh_TW	移動電話控制模組	UHP
+8097666	bg_BG	Навигационен интерфейсен модул	NIM
+8097666	cs_CZ	Modul navigačního rozhraní	NIM
+8097666	da_DK	Navigationsinterfacemodul	NIM
+8097666	de_DE	Navigations-Schnittstellenmodul	NIM
+8097666	el_GR	Μονάδα Διασύνδεσης Πλοήγησης	NIM
+8097666	en_GB	Navigation Interface Module	NIM
+8097666	es_ES	Módulo de interfaz de navegación	NIM
+8097666	fi_FI	Navigoinnin liitäntämoduuli	NIM
+8097666	fr_FR	Module d'interface de navigation	NIM
+8097666	hr_HR	Modul sučelja za navigaciju	NIM
+8097666	hu_HU	Navigációs interfész modul	NIM
+8097666	it_IT	Modulo interfaccia navigazione	NIM
+8097666	ja_JP	ナビゲーションインターフェースモジュール	NIM
+8097666	ko_KR	네비게이션 인터페이스 모듈	NIM
+8097666	nl_NL	Navigatie-interfacemodule	NIM
+8097666	no_NO	Grensesnittmodul for navigasjon	NIM
+8097666	pl_PL	Moduł interfejsu nawigacji	NIM
+8097666	pt_BR	Modul navigacijskega vmesnika	NIM
+8097666	pt_PT	Módulo da Interface de Navegação	NIM
+8097666	ro_RO	Modul interfaţă de navigare	NIM
+8097666	ru_RU	Модуль интерфейса навигации	NIM
+8097666	sl_SI	Modul navigacijskega vmesnika	NIM
+8097666	sv_SE	Navigeringsgränssnittsmodul	NIM
+8097666	th_TH	มอดูลตัวประสานการค้นหาทิศทาง	NIM
+8097666	tr_TR	Navigasyon Arayüzey Modülü	NIM
+8097666	zh_CN	导航接口模件	NIM
+8097666	zh_TW	導向界面模組	NIM
+8116988	bg_BG	Електронен климатичен контрол	ECC
+8116988	cs_CZ	Elektronické řízení klimatizace	ECC
+8116988	da_DK	Elektronisk klimastyring	ECC
+8116988	de_DE	Elektronische Klimaanlagenregelung	ECC
+8116988	el_GR	Ηλεκτρονικός Έλεγχος Κλιματισμού	ECC
+8116988	en_GB	Electronic Climate Control	ECC
+8116988	es_ES	Control electrónico de climatización	ECC
+8116988	fi_FI	Elektroninen lämmityksen ja ilmanvaihdon ohjaus	ECC
+8116988	fr_FR	Climatisation électronique	ECC
+8116988	hr_HR	Elektronička regulacija klime	ECC
+8116988	hu_HU	Elektronikus klímaberendezés	ECC
+8116988	it_IT	Climatizzatore	ECC
+8116988	ja_JP	エレクトロニッククライメートコントロール	ECC
+8116988	ko_KR	전자식 차내 기온 제어장치	ECC
+8116988	nl_NL	Elektronische klimaatregeling	ECC
+8116988	no_NO	Elektronisk klimakontroll	ECC
+8116988	pl_PL	Elektronicznie sterowana klimatyzacja	ECC
+8116988	pt_BR	Elektronski klimatski nadzor	ECC
+8116988	pt_PT	Ar Condicionado Automático	ECC
+8116988	ro_RO	Control electronic al climatului interior	ECC
+8116988	ru_RU	Электронное регулирование климата	ECC
+8116988	sl_SI	Elektronski klimatski nadzor	ECC
+8116988	sv_SE	Elektronisk klimatkontroll	ECC
+8116988	th_TH	ระบบควบคุมอากาศแบบอิเล็กทรอนิกส์	ECC
+8116988	tr_TR	Elektronik İklim Kontrolu	ECC
+8116988	zh_CN	遥控加热器和空调控制模块	ECC
+8116988	zh_TW	電子溫控制	ECC
+8117272	bg_BG	Модул за електронно управление на окачването	ESC
+8117272	cs_CZ	Elektronický řídicí modul zavěšení	ESC
+8117272	da_DK	Styremodul for elektronisk ophængsmodul	ESC
+8117272	de_DE	Elektronisches Federungsmodul	ESC
+8117272	el_GR	Ηλεκτρονική Μονάδα Ελέγχου Ανάρτησης	ESC
+8117272	en_GB	Electronic Suspension Control Module	ESC
+8117272	es_ES	Módulo de control electrónico de la suspensión	ESC
+8117272	fi_FI	Elektroninen jousituksen ohjainmoduuli	ESC
+8117272	fr_FR	Module de commande de suspension électronique	ESC
+8117272	hr_HR	Elektronički upravljački modul ovjesa	ESC
+8117272	hu_HU	Elektronikus felfüggesztés vezérlő egység	ESC
+8117272	it_IT	Centralina sospensione elettronica	ESC
+8117272	ja_JP	エレクトロニックサスペンションコントロールモジュール	ESC
+8117272	ko_KR	전자 서스펜션 제어 모듈	ESC
+8117272	nl_NL	Elektronisch ophangingsstuurapparaat	ESC
+8117272	no_NO	Elektronisk opphengskontrollmodul	ESC
+8117272	pl_PL	Elektroniczny moduł sterujący zawieszenia	ESC
+8117272	pt_BR	Módulo de controle eletrônico da suspensão	ESC
+8117272	pt_PT	Módulo Electrónico de Controlo da Suspensão	ESC
+8117272	ro_RO	Modul de comandă a suspensiei electronice	ESC
+8117272	ru_RU	Электронный модуль управления подвеской	ESC
+8117272	sl_SI	Kontrolni modul elektronskega vzmetenja	ESC
+8117272	sv_SE	Elektronisk fjädringsstyrenhet	ESC
+8117272	th_TH	โมดูลควบคุมระบบกันสะเทือนเชิงอิเล็กทรอนิกส์	ESC
+8117272	tr_TR	Elektronik Süspansiyon Kontrol Modülü	ESC
+8117272	zh_CN	电子悬架控制模组	ESC
+8117272	zh_TW	電子懸置控制模組	ESC
+8338700	bg_BG	Модул на системата за предотвратяване на кражба	TDM
+8338700	cs_CZ	Modul ochrany před krádeží	TDM
+8338700	da_DK	Tyverisikringsmodul	TDM
+8338700	de_DE	Steuergerät Diebstahlsicherungsanlage	TDM
+8338700	el_GR	Μονάδα αποτροπής κλοπής	TDM
+8338700	en_GB	Theft Deterrent Module	TDM
+8338700	es_ES	Módulo antirrobo	TDM
+8338700	fi_FI	Varkaudenestomoduuli	TDM
+8338700	fr_FR	Module Dissuasif Antivol	TDM
+8338700	hr_HR	Protuprovalni modul	TDM
+8338700	hu_HU	Lopásgátló modul	TDM
+8338700	it_IT	Centralina Antifurto	TDM
+8338700	ja_JP	盗難防止モジュール	TDM
+8338700	ko_KR	도난방지 모듈	TDM
+8338700	nl_NL	Diefstalmodule	TDM
+8338700	no_NO	Tyverisikringsmodul	TDM
+8338700	pl_PL	Moduł systemu przeciwwłamaniowego	TDM
+8338700	pt_BR	Módulo imobilizador	TDM
+8338700	pt_PT	Módulo do Sistema de Alarme Anti-roubo	TDM
+8338700	ro_RO	Modul anti-furt	TDM
+8338700	ru_RU	Модуль противоугонной системы	TDM
+8338700	sl_SI	Modul za svarilo pred krajo	TDM
+8338700	sv_SE	Stöldlarmmodul	TDM
+8338700	th_TH	มอดูลป้องกันขโมย	TDM
+8338700	tr_TR	Hırsız Caydırıcı Modül	TDM
+8338700	zh_CN	防盗威慑模组	TDM
+8338700	zh_TW	防盜威懾模組	TDM
+8338701	bg_BG	Ултразвукова асистенция при паркиране	UPA
+8338701	cs_CZ	Ultrazvukový parkovací asistent	UPA
+8338701	da_DK	Parkeringsassistent med ultralyd	UPA
+8338701	de_DE	Ultraschall-Einparkhilfe	UPA
+8338701	el_GR	Υποβοήθηση στάθμευσης με υπέρηχους	UPA
+8338701	en_GB	Ultrasonic Park Assist	UPA
+8338701	es_ES	Sistema de aparcamiento asistido, con sensores de ultrasonido	UPA
+8338701	fi_FI	Ultraääniperuutustutka	UPA
+8338701	fr_FR	Aide au stationnement à ultrasons	UPA
+8338701	hr_HR	Ultrazvučna pomoć pri parkiranju	UPA
+8338701	hu_HU	Ultrahangos tolatóradar	UPA
+8338701	it_IT	Park Assist a ultrasuoni	UPA
+8338701	ja_JP	超音波パークアシスト	UPA
+8338701	ko_KR	초음파 주차 보조장치	UPA
+8338701	nl_NL	Ultrasone parkeerhulp	UPA
+8338701	no_NO	Ultralyd parkeringsradar	UPA
+8338701	pl_PL	Ultradźwiękowa Pomoc przy parkowaniu	UPA
+8338701	pt_BR	Sistema de auxílio ao estacionamento com ultra-som	UPA
+8338701	pt_PT	Sistema Auxiliar de Estacionamento de Ultra-sons	UPA
+8338701	ro_RO	Sistem de asistenţă parcare Ultrasonic	UPA
+8338701	ru_RU	Ультразвуковая система облегчения парковки	UPA
+8338701	sl_SI	Ultrazvočna pomoč pri parkiranju	UPA
+8338701	sv_SE	Parkeringshjälp med ultraljud	UPA
+8338701	th_TH	ตัวช่วยการจอดแบบอุลตราโซนิก	UPA
+8338701	tr_TR	Ultrasonik Park Yardımı	UPA
+8338701	zh_CN	驻车辅助控制模块	UPA
+8338701	zh_TW	超聲波駐車輔助	UPA
+8436032	bg_BG	Специални функции	SF
+8436032	cs_CZ	Speciální funkce	SF
+8436032	da_DK	Specialfunktioner	SF
+8436032	de_DE	Sonderfunktionen	SF
+8436032	el_GR	Ειδικές λειτουργίες	SF
+8436032	en_GB	Special Functions	SF
+8436032	es_ES	Funciones especiales	SF
+8436032	fi_FI	Erikoistoiminnot	SF
+8436032	fr_FR	Fonctions spéciales	SF
+8436032	hr_HR	Specijalne funkcije	SF
+8436032	hu_HU	Különleges funkciók	SF
+8436032	it_IT	Funzioni speciali	SF
+8436032	ja_JP	特別な機能	SF
+8436032	ko_KR	특수 기능들	SF
+8436032	nl_NL	Speciale functies	SF
+8436032	no_NO	Spesialfunksjoner	SF
+8436032	pl_PL	Funkcje specjalne	SF
+8436032	pt_BR	Funções especiais	SF
+8436032	pt_PT	Funções Especiais	SF
+8436032	ro_RO	Funcţii speciale	SF
+8436032	ru_RU	Специальные функции	SF
+8436032	sl_SI	Posebne funkcije	SF
+8436032	sv_SE	Specialfunktioner	SF
+8436032	th_TH	การทำงานพิเศษต่างๆ	SF
+8436032	tr_TR	Özel İşlevler	SF
+8436032	zh_CN	特殊功能	SF
+8436032	zh_TW	特別功能	SF
+8520029	bg_BG	Контролер за твърд покрив	HTC
+8520029	cs_CZ	Ovládání pevné střechy.	HTC
+8520029	da_DK	Hardtop-controller	HTC
+8520029	de_DE	Steuerung Hardtop	HTC
+8520029	el_GR	Ελεγκτής σκληρής οροφής	HTC
+8520029	en_GB	Hard Top Controller	HTC
+8520029	es_ES	Controlador del techo duro	HTC
+8520029	fi_FI	Kovan katon ohjain	HTC
+8520029	fr_FR	Contrôleur de toit ouvrant	HTC
+8520029	hr_HR	Regulator za pomični čvrsti krov	HTC
+8520029	hu_HU	Hard Top kontroller	HTC
+8520029	it_IT	Controller Hard Top	HTC
+8520029	ja_JP	ハードトップコントローラー	HTC
+8520029	ko_KR	하드 톱 컨트롤러	HTC
+8520029	nl_NL	Hardtopregelaar	HTC
+8520029	no_NO	Kontroller for bil med metalltak	HTC
+8520029	pl_PL	Sterownik dachu Hard Top	HTC
+8520029	pt_BR	Controlador da capota rígida	HTC
+8520029	pt_PT	Controlador do Tecto Rígido	HTC
+8520029	ro_RO	Controler hard top	HTC
+8520029	ru_RU	Контроллер жесткого верха	HTC
+8520029	sl_SI	Krmilnik za trdo streho	HTC
+8520029	sv_SE	Hardtop styrenhet	HTC
+8520029	th_TH	ตัวควบคุมฮาร์ดท็อป	HTC
+8520029	tr_TR	Hard Top Kontrol Cihazı	HTC
+8520029	zh_CN	硬顶控制器	HTC
+8520029	zh_TW	硬車頂控制器	HTC
+8848259	bg_BG	Модул за регулиране на горивната система	FSCM
+8848259	cs_CZ	Řídicí modul palivového systému	FSCM
+8848259	da_DK	Brændstofsystemsstyremodul	FSCM
+8848259	de_DE	Steuergerät Kraftstoffanlage	FSCM
+8848259	el_GR	Μονάδα ελέγχου συστήματος καυσίμων	FSCM
+8848259	en_GB	Fuel System Control Module	FSCM
+8848259	es_ES	Módulo de control del sistema de combustible	FSCM
+8848259	fi_FI	Polttoainejärjestelmän ohjausmoduuli	FSCM
+8848259	fr_FR	Module de commande de système de carburant	FSCM
+8848259	hr_HR	Upravljački modul sustava za gorivo	FSCM
+8848259	hu_HU	Üzemanyagrendszer vezérlőmodul	FSCM
+8848259	it_IT	Modulo di comando impianto alimentazione carburante	FSCM
+8848259	ja_JP	フューエルシステムコントロールモジュール	FSCM
+8848259	ko_KR	연료 시스템 제어 모듈	FSCM
+8848259	nl_NL	Regelmodule brandstofsysteem	FSCM
+8848259	no_NO	Drivstoffsystem kontrollmodul	FSCM
+8848259	pl_PL	Moduł sterujący układu paliwowego	FSCM
+8848259	pt_BR	Módulo de controle do sistema de combustível	FSCM
+8848259	pt_PT	Módulo de Controlo do Sistema de combustível	FSCM
+8848259	ro_RO	Modul control instalaţie de combustibil	FSCM
+8848259	ru_RU	Модуль управления топливной системой	FSCM
+8848259	sl_SI	Kontrolni modul sistema goriva	FSCM
+8848259	sv_SE	Bränslesystemstyrenhet	FSCM
+8848259	th_TH	โมดูลควบคุมระบบน้ำมันเชื้อเพลิง	FSCM
+8848259	tr_TR	Yakıt Sistemi Kontrol Modülü	FSCM
+8848259	zh_CN	燃油系统控制模块	FSCM
+8848259	zh_TW	燃油系統控制模組	FSCM
+8911953	bg_BG	_Улавяне на идентификационни данни за ECU от целия автомобил - Конфигуриране и настройка	VCAP
+8911953	cs_CZ	_Sběr identifikačních dat ECU z celého vozidla - Konfigurace a setup	VCAP
+8911953	da_DK	_Optagelse af ECU identifikationsdata for hele bilen - Konfiguration & opsætning	VCAP
+8911953	de_DE	_Fahrzeugweite Erfassung von ECU Kennungsdaten - Konfiguration & Setup	VCAP
+8911953	el_GR	Ευρεία καταγραφή δεδομένων αναγνώρισης ECU οχήματος - Διαμόρφωση & Ρύθμιση	VCAP
+8911953	en_GB	_Vehicle wide Capture of ECU Identification Data - Configuration & Setup	VCAP
+8911953	es_ES	_Captura de datos de identificación de ECU en todo el vehículo - Configuración e instalación	VCAP
+8911953	fi_FI	_Ajoneuvokohtainen tunnustietojen ECU kaappaus - Konfigurointi & Asetukset	VCAP
+8911953	fr_FR	_Véhicule large, capture de données d´identification ECU - Configuration et paramétrage	VCAP
+8911953	hr_HR	_Vozilo sa spremanjem ECU identifikacijskih podataka - Konfiguracija i postavka	VCAP
+8911953	hu_HU	_ECU azonosító adatok teljes járműszélességű befogása - Konfiguráció és beállítás	VCAP
+8911953	it_IT	_Ampia acquisizione dati identificazione ECU - Configurazione e impostazione	VCAP
+8911953	ja_JP	_車両ECUIDデータのワイドキャプチャ - コンフィギュレーション及びセットアップ	VCAP
+8911953	ko_KR	_차량 전반에 걸친 ECU 식별 데이터 캡쳐 - 구성 및 설정	VCAP
+8911953	nl_NL	_Voertuigbreed vastleggen van ECU-identificatiegegevens - Configuratie en instelling	VCAP
+8911953	no_NO	_Bred innsamling av ECU identifikasjonsdata for bil - Konfigurasjon og innstilling	VCAP
+8911953	pl_PL	_Wychwytywanie z całego pojazdu danych identyfikacyjnych ECU - Konfiguracja i ustawienie	VCAP
+8911953	pt_BR	_Captura ampla do veículo de dados de identificação da ECU - Configuração e ajuste	VCAP
+8911953	pt_PT	_Grande captura de dados de identificação da ECU - Configuração e instalação	VCAP
+8911953	ro_RO	_Captură la scară largă vehicul pentru date de identificare ECU - Configurare şi instalare	VCAP
+8911953	ru_RU	_Сбор идентифицирующих данных ECU всего автомобиля - конфигурация и установка	VCAP
+8911953	sl_SI	_Široko zajemanje vozila identifikacijskih podatkov ECU - Konfiguracija in nastavitev	VCAP
+8911953	sv_SE	_Registrering av ECU identifieringsdata för hela bilen - Konfiguration och inställning	VCAP
+8911953	th_TH	_การตรวจจับข้อมูลการระบุเอกลักษณ์ ECU ของรถในมุมกว้าง - การกำหนดค่าและการติดตั้ง	VCAP
+8911953	tr_TR	_Araç geniş ECU Tanımlama Verileri Yakalaması - Konfigürasyon & Kurulum	VCAP
+8911953	zh_CN	车辆宽泛获取ECU识别数据 - 配置与设定	VCAP
+8911953	zh_TW	車寬 ECU 識別數據獲取 - 配置與設定	VCAP
+9147154	bg_BG	Контролен модул на давигателя - Конфигуриране и настройка	ECM
+9147154	cs_CZ	Řídicí modul motoru - Konfigurace a setup	ECM
+9147154	da_DK	Motorkontrolmodul - Konfiguration & opsætning	ECM
+9147154	de_DE	Motorsteuergerät - Konfiguration & Setup	ECM
+9147154	el_GR	Ηλεκτρονική μονάδα Ελέγχου Κινητήρα - Διαμόρφωση & Ρύθμιση	ECM
+9147154	en_GB	Engine Control Module - Configuration & Setup	ECM
+9147154	es_ES	Módulo de control del motor - Configuración e instalación	ECM
+9147154	fi_FI	Moottorin ohjausmoduuli - Konfigurointi & Asetukset	ECM
+9147154	fr_FR	Module de Contrôle Moteur - Configuration et paramétrage	ECM
+9147154	hr_HR	Modul za upravljanje motorom - Konfiguracija i postavka	ECM
+9147154	hu_HU	Motorvezérlő egység - Konfiguráció és beállítás	ECM
+9147154	it_IT	Centralina motore - Configurazione e impostazione	ECM
+9147154	ja_JP	ボディ コントロールモジュール - コンフィギュレーション及びセットアップ	ECM
+9147154	ko_KR	엔진 제어 모듈 - 구성 및 설정	ECM
+9147154	nl_NL	Motorregelmodule - Configuratie en instelling	ECM
+9147154	no_NO	Kontrollmodul motor - Konfigurasjon og innstilling	ECM
+9147154	pl_PL	Moduł sterujący silnika - Konfiguracja i ustawienie	ECM
+9147154	pt_BR	Módulo de controle do motor - Configuração e ajuste	ECM
+9147154	pt_PT	Módulo de Controlo do Motor - Configuração e instalação	ECM
+9147154	ro_RO	Modul control motor - Configurare şi instalare	ECM
+9147154	ru_RU	Блок управления двигателем - конфигурация и установка	ECM
+9147154	sl_SI	Kontrolni modul motorja - Konfiguracija in nastavitev	ECM
+9147154	sv_SE	Motorstyrenhet - Konfiguration och inställning	ECM
+9147154	th_TH	มอดูลควบคุมเครื่องยนต์ - การกำหนดค่าและการติดตั้ง	ECM
+9147154	tr_TR	Motor Kontrol Modülü - Konfigürasyon & Kurulum	ECM
+9147154	zh_CN	发动机控制模块 - 配置与设定	ECM
+9147154	zh_TW	車身控制模組 - 配置與設定	ECM
+9147155	bg_BG	Контролен модул на давигателя - Подгответе управляващия модул за препрограмиране или демонтаж	ECM
+9147155	cs_CZ	Řídicí modul motoru - příprava řídicího modulu na opětovné programování nebo demontáž	ECM
+9147155	da_DK	Motorkontrolmodul - Forbered styremodul for omprogrammering eller afmontering	ECM
+9147155	de_DE	Motorsteuergerät - Steuergerät für Reprogrammierung oder Demontage vorbereiten	ECM
+9147155	el_GR	Ηλεκτρονική μονάδα Ελέγχου Κινητήρα - Προετοιμασία μονάδας ελέγχου για επαναπρογραμματισμό ή αφαίρεση	ECM
+9147155	en_GB	Engine Control Module - Prepare Control Module for Reprogramming or Removal	ECM
+9147155	es_ES	Módulo de control del motor - Preparar el módulo de control para su reprogramación o desmontaje	ECM
+9147155	fi_FI	Moottorin ohjausmoduuli - Valmistele ohjausmoduuli uudelleenohjelmointia tai irrotusta varten	ECM
+9147155	fr_FR	Module de Contrôle Moteur - préparer le module de commande en vue de sa reprogrammation ou dépose	ECM
+9147155	hr_HR	Modul za upravljanje motorom - priprema upravljačkog modula za reprogramiranje ili vađenje	ECM
+9147155	hu_HU	Motorvezérlő egység - Vezérlőegység előkészítése az újraprogramozásra vagy eltávolításra	ECM
+9147155	it_IT	Centralina motore - Preparare la centralina per la riprogrammazione o lo smontaggio	ECM
+9147155	ja_JP	ボディ コントロールモジュール - 再プログラミングまたは取り外しのためにコントロールモジュールを準備	ECM
+9147155	ko_KR	엔진 제어 모듈 - 재프로그래밍 및 탈거용 제어 모듈 준비	ECM
+9147155	nl_NL	Motorregelmodule - regelmodule voorbereiden voor opnieuw programmeren of verwijdering	ECM
+9147155	no_NO	Kontrollmodul motor - Klargjør styreenhet for ny programmering eller demontering	ECM
+9147155	pl_PL	Moduł sterujący silnika - przygotowanie Modułu sterującego do przeprogramowania lub demontażu	ECM
+9147155	pt_BR	Módulo de controle do motor - Preparação do módulo de controle para reprogramação ou remoção	ECM
+9147155	pt_PT	Módulo de Controlo do Motor - Preparar o módulo de controlo para nova programação ou desmontagem	ECM
+9147155	ro_RO	Modul control motor - pregătiţi modulul de comandă pentru reprogramare sau demontare	ECM
+9147155	ru_RU	Блок управления двигателем - Подготовить модуль управления к перепрограммированию или демонтажу	ECM
+9147155	sl_SI	Kontrolni modul motorja - priprava krmilnega modula na ponovno programiranje ali demontažo	ECM
+9147155	sv_SE	Motorstyrenhet - förbered styrenheten för omprogrammering eller demontering	ECM
+9147155	th_TH	มอดูลควบคุมเครื่องยนต์ - เตรียมโมดูลควบคุมสำหรับการตั้งโปรแกรมใหม่หรือการถอดออก	ECM
+9147155	tr_TR	Motor Kontrol Modülü - Tekrar Programlama veya Sökme işlemi için Kontrol Modülünün hazırlanması	ECM
+9147155	zh_CN	发动机控制模块 - 为重新设定或拆卸控制组件做准备	ECM
+9147155	zh_TW	車身控制模組 - 準備好控制模組以便重新程式設定或拆卸	ECM
+9147157	bg_BG	Модул за управление на каросерията - Конфигурация и настройка (Моля, завъртете ключа в позиция 'Аксесоари')	BCM
+9147157	cs_CZ	Modul řízení karosérie - konfigurace a nastavení (přepněte prosím zapalování do polohy pro napájení příslušenství)	BCM
+9147157	da_DK	Karosserielektronikmodul - Konfiguration & opsætning (sæt tændingen i positionen Acessory)	BCM
+9147157	de_DE	Karosserieelektronikmodul - Konfiguration & Setup (Zündung bitte auf Position ACC (Nebenverbraucher) stellen)	BCM
+9147157	el_GR	Μονάδα ελέγχου αμαξώματος - Παραμετροποίηση & ρύθμιση (Γυρίστε το διακόπτη ανάφλεξης στη θέση Acc)	BCM
+9147157	en_GB	Body Control Module - Configuration & Setup (Please turn Ignition to Position Accessory)	BCM
+9147157	es_ES	Módulo de control de la carrocería - Configuración e instalación (gire la llave del encendido a la posición de accesorios)	BCM
+9147157	fi_FI	Korin ohjausmoduuli - Konfiguraatio & Asetukset (Käännä virta-avain lisälaiteasentoon)	BCM
+9147157	fr_FR	Module de commande de carrosserie - Configuration et paramétrage (mettez le contact pour positionner les accessoires)	BCM
+9147157	hr_HR	Upravljački modul karoserije - konfiguracija i instalacija (okrenite paljenje u položaj pomoćnog napajanja (Accessory))	BCM
+9147157	hu_HU	Karosszéria vezérlőmodul - konfigurálás és beállítás (kapcsolja a gyújtást 'kiegészítők' (Accessory) állásba)	BCM
+9147157	it_IT	Centralina carrozzeria - Configurazione e impostazione (portare l'accensione su Accessori)	BCM
+9147157	ja_JP	ボディ コントロールモジュール - コンフィギュレーションとセットアップ(イグニッションをアクセサリ位置に回してください)	BCM
+9147157	ko_KR	차체 제어 모듈 - 구성 및 설정(Position Accessory로 점화 스위치 회전 요망)	BCM
+9147157	nl_NL	Regelmodule carrosserie - configuratie en instelling (zet het contact in de stand Accessoire)	BCM
+9147157	no_NO	Karosseri kontrollmodul - Konfigurering og oppsett (vri tenningen til posisjonen Accessory)	BCM
+9147157	pl_PL	Moduł sterujący nadwozia - konfiguracja i ustawienie (proszę ustawić zapłon w pozycji ACC)	BCM
+9147157	pt_BR	Módulo de controle da carroceria - Configuração e instalação (gire a ignição até a posição Accessory (Acessório))	BCM
+9147157	pt_PT	Módulo de controlo da carroçaria - Configuração & Setup (Coloque a ignição na Posição Acessório)	BCM
+9147157	ro_RO	Modul control caroserie - onfigurare şi setare (Rotiţi aprinderea la poziţia Accesoriu)	BCM
+9147157	ru_RU	Модуль управления кузовным оборудованием - Конфигурация и установка (Пожалуйста, поверните ключ зажигания в положение вспомогательного оборудования 'Accessory')	BCM
+9147157	sl_SI	Krmilni modul karoserije - konfiguracija in nastavitev (vžig preklopite na položaj za napajanje dodatkov)	BCM
+9147157	sv_SE	Karosstyrenhet - Konfiguration och inställning (Var god vrid tändningslåset till radioläge)	BCM
+9147157	th_TH	มอดูลควบคุมตัวถัง - การกำหนดค่าและการตั้งค่า (โปรดบิดกุญแจสตาร์ทไปยังตำแหน่งอุปกรณ์เสริม)	BCM
+9147157	tr_TR	Karoseri Kontrol Modülü - Konfigürasyon & Kurulum (Lütfen Kontağı Aksesuar Pozisyonuna çevirin)	BCM
+9147157	zh_CN	车身控制模块 - 配置与设定（请将点火装置转到附属设备位置）	BCM
+9147157	zh_TW	車身控制模組 - 配置與設定（請將點火開關轉到附件位置）	BCM
+9147159	bg_BG	Електрически контролен модул на спирачките - Конфигуриране и настройка	EBCM
+9147159	cs_CZ	Elektronický brzdový řídicí modul - Konfigurace a setup	EBCM
+9147159	da_DK	Kontrolmodul for elektronisk bremse - Konfiguration & opsætning	EBCM
+9147159	de_DE	Elektronisches Bremskraftverteilermodul - Konfiguration & Setup	EBCM
+9147159	el_GR	Ηλεκτρονική Μονάδα Ελέγχου Φρένων - Διαμόρφωση & Ρύθμιση	EBCM
+9147159	en_GB	Electronic Brake Control Module - Configuration & Setup	EBCM
+9147159	es_ES	Módulo de control electrónico de frenos - Configuración e instalación	EBCM
+9147159	fi_FI	Elektroninen jarrujen ohjainmoduuli - Konfigurointi & Asetukset	EBCM
+9147159	fr_FR	Module de Contrôle de Freinage Electronique - Configuration et paramétrage	EBCM
+9147159	hr_HR	Elektronički upravljački modul kočnice - Konfiguracija i postavka	EBCM
+9147159	hu_HU	Elektronikus fékvezérlő egység - Konfiguráció és beállítás	EBCM
+9147159	it_IT	Centralina Freno Elettronico - Configurazione e impostazione	EBCM
+9147159	ja_JP	エレクトリックブレーキコントロールモジュール - コンフィギュレーション及びセットアップ	EBCM
+9147159	ko_KR	전자 브레이크 제어 모듈 - 구성 및 설정	EBCM
+9147159	nl_NL	Elektronisch remstuurapparaat - Configuratie en instelling	EBCM
+9147159	no_NO	Elektrisk bremsekontrollmodul - Konfigurasjon og innstilling	EBCM
+9147159	pl_PL	Elektroniczny moduł sterujący hamulców - Konfiguracja i ustawienie	EBCM
+9147159	pt_BR	Módulo de controle eletrônico do freio - Configuração e ajuste	EBCM
+9147159	pt_PT	Módulo Electrónico de Controlo dos Travões - Configuração e instalação	EBCM
+9147159	ro_RO	Modul control frână electrică - Configurare şi instalare	EBCM
+9147159	ru_RU	Электронный модуль управления тормозной системой - конфигурация и установка	EBCM
+9147159	sl_SI	Kontrolni modul elektronske zavore - Konfiguracija in nastavitev	EBCM
+9147159	sv_SE	Elektronisk bromsstyrningsenhet - Konfiguration och inställning	EBCM
+9147159	th_TH	โมดูลควบคุมเบรกเชิงอิเล็กทรอนิกส์ - การกำหนดค่าและการติดตั้ง	EBCM
+9147159	tr_TR	Elektronik Fren Kontrol Modülü - Konfigürasyon & Kurulum	EBCM
+9147159	zh_CN	电子煞车控制模组 - 配置与设定	EBCM
+9147159	zh_TW	電子煞車控制模組 - 配置與設定	EBCM
+9154698	bg_BG	Модул за управление на каросерията - Програмиране (Моля, завъртете ключа в позиция 'Аксесоари')	BCM
+9154698	cs_CZ	Modul řízení karosérie - programování (přepněte prosím zapalování do polohy pro napájení příslušenství)	BCM
+9154698	da_DK	Karosserielektronikmodul - Programmering (sæt tændingen i positionen Acessory)	BCM
+9154698	de_DE	Karosserieelektronikmodul - Programmierung (Zündung bitte auf Position ACC (Nebenverbraucher) stellen)	BCM
+9154698	el_GR	Μονάδα ελέγχου αμαξώματος - Προγραμματισμός (Γυρίστε το διακόπτη ανάφλεξης στη θέση Acc)	BCM
+9154698	en_GB	Body Control Module - Programming (Please turn Ignition to Position Accessory)	BCM
+9154698	es_ES	Módulo de control de la carrocería - Programación (gire la llave del encendido a la posición de accesorios)	BCM
+9154698	fi_FI	Korin ohjausmoduuli - Ohjelmointi (Käännä virtaavain lisälaiteasentoon)	BCM
+9154698	fr_FR	Module de commande de carrosserie - Programmation (mettez le contact pour positionner les accessoires)	BCM
+9154698	hr_HR	Upravljački modul karoserije - programiranje (okrenite paljenje u položaj pomoćnog napajanja (Accessory))	BCM
+9154698	hu_HU	Karosszéria vezérlőmodul - programozás (kapcsolja a gyújtást 'kiegészítők' (Accessory) állásba)	BCM
+9154698	it_IT	Centralina carrozzeria - Programmazione (portare l'accensione su Accessori)	BCM
+9154698	ja_JP	ボディ コントロールモジュール - プログラミング(イグニッションをアクセサリ位置に回してください)	BCM
+9154698	ko_KR	차체 제어 모듈 - 프로그래밍(Position Accessory로 점화 스위치 회전 요망)	BCM
+9154698	nl_NL	Regelmodule carrosserie - programmering (zet het contact in de stand Accessoire)	BCM
+9154698	no_NO	Karosseri kontrollmodul - Programmering (vri tenningen til posisjonen Accessory)	BCM
+9154698	pl_PL	Moduł sterujący nadwozia - programowanie (proszę ustawić zapłon w pozycji ACC)	BCM
+9154698	pt_BR	Módulo de controle da carroceria - Programação (gire a ignição até a posição Accessory (Acessório))	BCM
+9154698	pt_PT	Módulo de controlo da carroçaria - Programação (Coloque a ignição na Posição Acessório)	BCM
+9154698	ro_RO	Modul control caroserie - Programare (Rotiţi aprinderea la poziţia Accesoriu)	BCM
+9154698	ru_RU	Модуль управления кузовным оборудованием - Программирование (Пожалуйста, поверните ключ зажигания в положение вспомогательного оборудования 'Accessory')	BCM
+9154698	sl_SI	Krmilni modul karoserije - programiranje (vžig preklopite na položaj za napajanje dodatkov)	BCM
+9154698	sv_SE	Karosstyrenhet - Programmering (Var god vrid tändningslåset till radioläge)	BCM
+9154698	th_TH	มอดูลควบคุมตัวถัง - การตั้งโปรแกรม (โปรดบิดกุญแจสตาร์ทไปยังตำแหน่งอุปกรณ์เสริม)	BCM
+9154698	tr_TR	Karoseri Kontrol Modülü - Programlama (Lütfen Kontağı Aksesuar Pozisyonuna çevirin)	BCM
+9154698	zh_CN	车身控制模块 - 编程（请将点火装置转到附属设备位置）	BCM
+9154698	zh_TW	車身控制模組 - 編程（請將點火開關轉到附件位置）	BCM
+9216664	bg_BG	Заучаване на имобилайзер (Моля, поставете ключа в позиция 'Аксесоари')	IMMO
+9216664	cs_CZ	Učení imobilizéru (přepněte prosím zapalování do polohy Příslušenství)	IMMO
+9216664	da_DK	Startspærreindlæring (sæt tænding til positionen Accessory)	IMMO
+9216664	de_DE	Wegfahrsperre Lernfunktion (Bitte Zündung auf Position Nebenverbraucher drehen)	IMMO
+9216664	el_GR	Απομνημόνευση συστήματος ακινητοποίησης (Γυρίστε το διακόπτη ανάφλεξης στη θέση Accessory)	IMMO
+9216664	en_GB	Immobiliser Learn (Please turn Ignition to Position Accessory)	IMMO
+9216664	es_ES	Immobiliser Learn (Please turn Ignition to Position Accessory)	IMMO
+9216664	fi_FI	Ajonestolaitteen oppimistoiminto (Kierrä virta-avain lisälaiteasentoon)	IMMO
+9216664	fr_FR	Apprentissage du système d'immobilisation (mettre le contact pour positionner les accessoires)	IMMO
+9216664	hr_HR	Usvajanje imobilizatora (okrenite prekidač paljenja u položaj pomoćnog napajanja (Accessory))	IMMO
+9216664	hu_HU	Indításgátló betanítása (Kérjük, a gyújtást állítsa Tartozék pozícióra)	IMMO
+9216664	it_IT	Programmazione dell'Immobiliser (portare l'accensione in posizione accessori)	IMMO
+9216664	ja_JP	イモビライザー学習（イグニッションをアクセサリー位置に回してください）	IMMO
+9216664	ko_KR	이모빌라이저 학습(점화 스위치를 Accessory 위치로 돌려 주십시오).	IMMO
+9216664	nl_NL	Startonderbreker inleren (zet contact in de stand Accessoire)	IMMO
+9216664	no_NO	Startsperre læring (vri tenningen til Accessory-posisjon)	IMMO
+9216664	pl_PL	Wuczanie immoblizera (ustaw kluczyk zapłonu do położenia Akcesoria)	IMMO
+9216664	pt_BR	Imobilizador Aprende (Favor girar a Ignição para Posição acessório)	IMMO
+9216664	pt_PT	Programação do Imobilizador (Gire a Ignição para a Posição Acessória)	IMMO
+9216664	ro_RO	Memorare imobilizator (treceţi aprinderea pe poziţia Accesoriu)	IMMO
+9216664	ru_RU	Получение данных иммобилизатора (повернуть ключ зажигания в положение 'Аксессуары')	IMMO
+9216664	sl_SI	Pomnjenje sistema proti kraji vozila (preklopite stikalo vžiga v položaj Accessory (Dodatni porabniki))	IMMO
+9216664	sv_SE	Startspärr programmering (ställ tändningslåset i tillbehörsläge)	IMMO
+9216664	th_TH	การเรียนรู้อิมโมบิไลเซอร์ (โปรดบิดสวิตช์กุญแจสตาร์ทไปยังตำแหน่งอุปกรณ์เสริม)	IMMO
+9216664	tr_TR	İmmobilizör Alışması (Kontağı Aksesuar Pozisyonuna çevirin)	IMMO
+9216664	zh_CN	锁禁器学习(请将点火开关旋至Accessory位置)	IMMO
+9216664	zh_TW	起動抑制器學習（請將點火開關轉到檔位“配件”）	IMMO
+9357564	bg_BG	Аудио система - Копиране на файлове в устройство с памет	IRC
+9357564	cs_CZ	Audio systém - Zkopírovat soubory do paměťového zařízení	IRC
+9357564	da_DK	Audiosystem - Kopier filer til hukommelsesenhed	IRC
+9357564	de_DE	Audioanlage - Dateien in Speichergerät kopieren	IRC
+9357564	el_GR	Ηχοσύστημα - Αντιγραφή αρχείων στο αποθηκευτικό μέσο	IRC
+9357564	en_GB	Audio System - 1. Copy Files to Memory Device	IRC
+9357564	es_ES	Audio System - Copiar archivos a dispositivo de memoria	IRC
+9357564	fi_FI	Audiojärjestelmä - Kopioi tiedostot muistilaitteeseen	IRC
+9357564	fr_FR	Système audio - Copier fichiers sur dispositif de mémorisation	IRC
+9357564	hr_HR	Audio sustav - Kopiranje datoteka na memorijski uređaj	IRC
+9357564	hu_HU	Hangrendszer - Fájlok másolása a memóriaeszközre	IRC
+9357564	it_IT	Impianto audio - Copia dei file sul dispositivo di memoria	IRC
+9357564	ja_JP	オーディオシステム - メモリデバイスにファイルをコピーしてください	IRC
+9357564	ko_KR	오디오 시스템 - 메모리 장치로 파일 복사	IRC
+9357564	nl_NL	Audiosysteem - Kopieer bestanden naar geheugenapparaat	IRC
+9357564	no_NO	Lydsystem - Kopiere filer til minneenhet	IRC
+9357564	pl_PL	System audio - Kopiuj pliki do urządzenia pamięci	IRC
+9357564	pt_BR	Sistema de áudio - Copiar arquivos no dispositivo de memória	IRC
+9357564	pt_PT	Sistema Áudio - Copiar ficheiros para o Dispositivo de Memória	IRC
+9357564	ro_RO	Sistem audio - Copiere fişiere în dispozitivul de memorie	IRC
+9357564	ru_RU	Аудиосистема - Копировать файлы на устройство памяти	IRC
+9357564	sl_SI	Avdio sistem - Kopiraj datoteke na pomnilniško napravo	IRC
+9357564	sv_SE	Ljudsystem - Kopiera filer till minne	IRC
+9357564	th_TH	ระบบเสียง - คัดลอกไฟล์ไปยังอุปกรณ์หน่วยความจำ	IRC
+9357564	tr_TR	Ses Sistemi - Dosyaları Bellek Cihazına kopyalayın	IRC
+9357564	zh_CN	音响系统 - 将文件拷贝至记忆装置	IRC
+9357564	zh_TW	音響系統 - 將文檔復制到記憶裝置上	IRC
+9365380	bg_BG	Аудио система - 3. Конфигурация и настройка	IRC
+9365380	cs_CZ	Audio systém - 3. Konfigurace a nastavení	IRC
+9365380	da_DK	Audiosystem - 3. Konfiguration & opsætning	IRC
+9365380	de_DE	Audioanlage - 3. Konfiguration & Setup	IRC
+9365380	el_GR	Ηχοσύστημα - 3. Παραμετροποίηση & ρύθμιση	IRC
+9365380	en_GB	Audio System - 3. Configuration & Setup	IRC
+9365380	es_ES	Audio System - 3. Configuración e instalación	IRC
+9365380	fi_FI	Audiojärjestelmä - 3. Konfigurointi ja asetukset	IRC
+9365380	fr_FR	Système audio - 3. Configuration et réglage	IRC
+9365380	hr_HR	Audio sustav - 3. Konfiguracija i postavka	IRC
+9365380	hu_HU	Hangrendszer - 3. Konfiguráció és telepítés	IRC
+9365380	it_IT	Impianto audio - 3. Configurazione e programmazione	IRC
+9365380	ja_JP	オーディオシステム - 3. コンフィギュレーション及び設定	IRC
+9365380	ko_KR	오디오 시스템 - 3. 구성 및 설정	IRC
+9365380	nl_NL	Audiosysteem - 3. Configuratie & instellingen	IRC
+9365380	no_NO	Lydsystem - 3. Konfigurasjon & Oppsett	IRC
+9365380	pl_PL	System audio - 3. Konfiguracja i ustawienia	IRC
+9365380	pt_BR	Sistema de áudio - 3. Configuração e instalação	IRC
+9365380	pt_PT	Sistema Áudio - 3. Configuração e Definição	IRC
+9365380	ro_RO	Sistem audio - 3. Configurare şi setare	IRC
+9365380	ru_RU	Аудиосистема - 3. Конфигурация и настройка	IRC
+9365380	sl_SI	Avdio sistem - 3. Konfiguracija in nastavitev	IRC
+9365380	sv_SE	Ljudsystem - 3. Konfiguration och inställning	IRC
+9365380	th_TH	ระบบเสียง - 3. การกำหนดค่าและการติดตั้ง	IRC
+9365380	tr_TR	Ses Sistemi - 3. Konfigürasyon & Kurulum	IRC
+9365380	zh_CN	音响系统 - 3. 配置与设定	IRC
+9365380	zh_TW	音響系統 - 3. 配備與設定	IRC
+9412395	bg_BG	Аудио система - 2. Програмиране	IRC
+9412395	cs_CZ	Audio systém - 2. Programování	IRC
+9412395	da_DK	Audiosystem - 2. Programmering	IRC
+9412395	de_DE	Audioanlage - 2. Programmierung	IRC
+9412395	el_GR	Ηχοσύστημα - 2. Προγραμματισμός	IRC
+9412395	en_GB	Audio System - 2. Programming	IRC
+9412395	es_ES	Audio System - 2. Programación	IRC
+9412395	fi_FI	Audiojärjestelmä - 2. Ohjelmointi	IRC
+9412395	fr_FR	Système audio - 2. Programmation	IRC
+9412395	hr_HR	Audio sustav - 2. programiranje	IRC
+9412395	hu_HU	Hangrendszer - 2. programozás	IRC
+9412395	it_IT	Impianto audio - 2. Programmazione	IRC
+9412395	ja_JP	オーディオシステム - 2. プログラミング	IRC
+9412395	ko_KR	오디오 시스템 - 2. 프로그래밍	IRC
+9412395	nl_NL	Audiosysteem - 2. Programmering	IRC
+9412395	no_NO	Lydsystem - 2. programmering	IRC
+9412395	pl_PL	System audio - 2. Programowanie	IRC
+9412395	pt_BR	Sistema de áudio - 2. Programação	IRC
+9412395	pt_PT	Sistema Áudio - 2. Programação	IRC
+9412395	ro_RO	Sistem audio - 2. Programare	IRC
+9412395	ru_RU	Аудиосистема - 2. Программирование	IRC
+9412395	sl_SI	Avdio sistem - 2. Programiranje	IRC
+9412395	sv_SE	Ljudsystem - 2. Programmering	IRC
+9412395	th_TH	ระบบเสียง - 2. การตั้งโปรแกรม	IRC
+9412395	tr_TR	Ses Sistemi - 2. Programlaması	IRC
+9412395	zh_CN	音响系统 - 2. 编程	IRC
+9412395	zh_TW	音響系統 - 2. 程式設定	IRC

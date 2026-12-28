@@ -1,0 +1,13 @@
+ITEM	VERSION
+ExportDB	spas_io@SSCHILL-NB
+ExportDate	06.10.10 14:26
+ExportSettings1	SMIDS=null;Models=null;MY=null;ST=null
+ExportSettings2	RelDateFrom=;RelDateTo=;ModDateFrom=;ModDateTo=;AND;Released only
+ExportSettings3	VCRelDateFrom=;VCRelDateTo=;VCModDateFrom=;VCModDateTo=;AND;VC Released only
+ExportSettings4	Blobs=true;AsBuilt=true;AB Released only
+JRE Version	1.6.0_20
+Label	IO_GT25.0(40.0)_06102010_B
+SPAS	4.10.0.6
+SPAS_Version	V4.10.0.6
+SPS_DBModel	2.5.1.0
+T2W_DBModel	2.6.0.0

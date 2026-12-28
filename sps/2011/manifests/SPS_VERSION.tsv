@@ -1,0 +1,13 @@
+ITEM	VERSION
+ExportDB	spas_io@SPSTB6
+ExportDate	01.12.11 11:11
+ExportSettings1	SMIDS=null;Models=null;MY=null;ST=null
+ExportSettings2	RelDateFrom=;RelDateTo=;ModDateFrom=;ModDateTo=;AND;Released only
+ExportSettings3	VCRelDateFrom=;VCRelDateTo=;VCModDateFrom=;VCModDateTo=;AND;VC Released only
+ExportSettings4	Blobs=true;AsBuilt=true;AB Released only
+JRE Version	1.6.0_29
+Label	IO_SPS_GT30.0(48.0)_01122011_A
+SPAS	4.10.0.24
+SPAS_Version	V4.10.0.26
+SPS_DBModel	2.7.3.0
+T2W_DBModel	2.7.3.0

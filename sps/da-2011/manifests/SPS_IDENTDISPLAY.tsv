@@ -1,0 +1,4397 @@
+IDENTTYPE	LANGUAGEID	DISPLAY
+1	bg_BG	ECU SW Number
+1	cs_CZ	ECU SW Number
+1	da_DK	ECU SW Number
+1	de_DE	ECU SW-Nummer
+1	el_GR	ECU SW Number
+1	en_GB	ECU SW Number
+1	es_ES	Número de SW de la ECU
+1	fi_FI	ECU SW Number
+1	fr_FR	Numéro de logiciel de l`ECU
+1	hr_HR	ECU SW Number
+1	hu_HU	ECU SW Number
+1	it_IT	Codice software ECU
+1	ja_JP	ECUソフトウェア番号
+1	ko_KR	ECU SW Number
+1	nl_NL	ECU-softwarenummer
+1	no_NO	ECU SW Number
+1	pl_PL	ECU SW Number
+1	pt_BR	ECU SW Number
+1	pt_PT	ECU SW Number
+1	ro_RO	ECU SW Number
+1	ru_RU	ECU SW Number
+1	sl_SI	ECU SW Number
+1	sv_SE	ECU SW Number
+1	th_TH	ECU SW Number
+1	tr_TR	ECU SW Number
+1	vi_VN	ECU SW Number
+1	zh_CN	ECU SW号码
+1	zh_TW	ECU SW Number
+3	bg_BG	ECU SW Number
+3	cs_CZ	ECU SW Number
+3	da_DK	ECU SW Number
+3	de_DE	ECU SW-Nummer
+3	el_GR	ECU SW Number
+3	en_GB	ECU SW Number
+3	es_ES	Número de SW de la ECU
+3	fi_FI	ECU SW Number
+3	fr_FR	Numéro de logiciel de l`ECU
+3	hr_HR	ECU SW Number
+3	hu_HU	ECU SW Number
+3	it_IT	Codice software ECU
+3	ja_JP	ECUソフトウェア番号
+3	ko_KR	ECU SW Number
+3	nl_NL	ECU-softwarenummer
+3	no_NO	ECU SW Number
+3	pl_PL	ECU SW Number
+3	pt_BR	ECU SW Number
+3	pt_PT	ECU SW Number
+3	ro_RO	ECU SW Number
+3	ru_RU	ECU SW Number
+3	sl_SI	ECU SW Number
+3	sv_SE	ECU SW Number
+3	th_TH	ECU SW Number
+3	tr_TR	ECU SW Number
+3	vi_VN	ECU SW Number
+3	zh_CN	ECU SW号码
+3	zh_TW	ECU SW Number
+4	bg_BG	ECU SW Version
+4	cs_CZ	ECU SW Version
+4	da_DK	ECU SW Version
+4	de_DE	ECU SW-Version
+4	el_GR	ECU SW Version
+4	en_GB	ECU SW Version
+4	es_ES	Versión de SW de la ECU
+4	fi_FI	ECU SW Version
+4	fr_FR	Version du logiciel de l`ECU
+4	hr_HR	ECU SW Version
+4	hu_HU	ECU SW Version
+4	it_IT	Versione software ECU
+4	ja_JP	ECUソフトウェアバージョン
+4	ko_KR	ECU SW Version
+4	nl_NL	ECU-softwareversie
+4	no_NO	ECU SW Version
+4	pl_PL	ECU SW Version
+4	pt_BR	ECU SW Version
+4	pt_PT	ECU SW Version
+4	ro_RO	ECU SW Version
+4	ru_RU	ECU SW Version
+4	sl_SI	ECU SW Version
+4	sv_SE	ECU SW Version
+4	th_TH	ECU SW Version
+4	tr_TR	ECU SW Version
+4	vi_VN	ECU SW Version
+4	zh_CN	ECU SW版本
+4	zh_TW	ECU SW Version
+5	bg_BG	Calibration ID
+5	cs_CZ	Calibration ID
+5	da_DK	Calibration ID
+5	de_DE	Kalibrierung ID
+5	el_GR	Calibration ID
+5	en_GB	Calibration ID
+5	es_ES	ID de calibración
+5	fi_FI	Calibration ID
+5	fr_FR	ID d`étalonnage
+5	hr_HR	Calibration ID
+5	hu_HU	Calibration ID
+5	it_IT	ID taratura
+5	ja_JP	キャリブレーションID
+5	ko_KR	Calibration ID
+5	nl_NL	IJkings-ID
+5	no_NO	Calibration ID
+5	pl_PL	Calibration ID
+5	pt_BR	Calibration ID
+5	pt_PT	Calibration ID
+5	ro_RO	Calibration ID
+5	ru_RU	Calibration ID
+5	sl_SI	Calibration ID
+5	sv_SE	Calibration ID
+5	th_TH	Calibration ID
+5	tr_TR	Calibration ID
+5	vi_VN	Calibration ID
+5	zh_CN	校准ID
+5	zh_TW	Calibration ID
+6	bg_BG	ECU SW Version
+6	cs_CZ	ECU SW Version
+6	da_DK	ECU SW Version
+6	de_DE	ECU SW-Version
+6	el_GR	ECU SW Version
+6	en_GB	ECU SW Version
+6	es_ES	Versión de SW de la ECU
+6	fi_FI	ECU SW Version
+6	fr_FR	Version du logiciel de l`ECU
+6	hr_HR	ECU SW Version
+6	hu_HU	ECU SW Version
+6	it_IT	Versione software ECU
+6	ja_JP	ECUソフトウェアバージョン
+6	ko_KR	ECU SW Version
+6	nl_NL	ECU-softwareversie
+6	no_NO	ECU SW Version
+6	pl_PL	ECU SW Version
+6	pt_BR	ECU SW Version
+6	pt_PT	ECU SW Version
+6	ro_RO	ECU SW Version
+6	ru_RU	ECU SW Version
+6	sl_SI	ECU SW Version
+6	sv_SE	ECU SW Version
+6	th_TH	ECU SW Version
+6	tr_TR	ECU SW Version
+6	vi_VN	ECU SW Version
+6	zh_CN	ECU SW版本
+6	zh_TW	ECU SW Version
+7	bg_BG	ECU SW Number
+7	cs_CZ	ECU SW Number
+7	da_DK	ECU SW Number
+7	de_DE	ECU SW-Nummer
+7	el_GR	ECU SW Number
+7	en_GB	ECU SW Number
+7	es_ES	Número de SW de la ECU
+7	fi_FI	ECU SW Number
+7	fr_FR	Numéro de logiciel de l`ECU
+7	hr_HR	ECU SW Number
+7	hu_HU	ECU SW Number
+7	it_IT	Codice software ECU
+7	ja_JP	ECUソフトウェア番号
+7	ko_KR	ECU SW Number
+7	nl_NL	ECU-softwarenummer
+7	no_NO	ECU SW Number
+7	pl_PL	ECU SW Number
+7	pt_BR	ECU SW Number
+7	pt_PT	ECU SW Number
+7	ro_RO	ECU SW Number
+7	ru_RU	ECU SW Number
+7	sl_SI	ECU SW Number
+7	sv_SE	ECU SW Number
+7	th_TH	ECU SW Number
+7	tr_TR	ECU SW Number
+7	vi_VN	ECU SW Number
+7	zh_CN	ECU SW号码
+7	zh_TW	ECU SW Number
+8	bg_BG	Calibration SW Number
+8	cs_CZ	Calibration SW Number
+8	da_DK	Calibration SW Number
+8	de_DE	Kalibrierung SW-Nummer
+8	el_GR	Calibration SW Number
+8	en_GB	Calibration SW Number
+8	es_ES	Número de SW de calibración
+8	fi_FI	Calibration SW Number
+8	fr_FR	Numéro de logiciel d`étalonnage
+8	hr_HR	Calibration SW Number
+8	hu_HU	Calibration SW Number
+8	it_IT	Codice software taratura
+8	ja_JP	キャリブレーションソフトウェア番号
+8	ko_KR	Calibration SW Number
+8	nl_NL	IJking softwarenummer
+8	no_NO	Calibration SW Number
+8	pl_PL	Calibration SW Number
+8	pt_BR	Calibration SW Number
+8	pt_PT	Calibration SW Number
+8	ro_RO	Calibration SW Number
+8	ru_RU	Calibration SW Number
+8	sl_SI	Calibration SW Number
+8	sv_SE	Calibration SW Number
+8	th_TH	Calibration SW Number
+8	tr_TR	Calibration SW Number
+8	vi_VN	Calibration SW Number
+8	zh_CN	校准SW号码
+8	zh_TW	Calibration SW Number
+10	bg_BG	Software Partnumber
+10	cs_CZ	Software Partnumber
+10	da_DK	Software Partnumber
+10	de_DE	Software-Teilenummer
+10	el_GR	Software Partnumber
+10	en_GB	Software Partnumber
+10	es_ES	Número de pieza del software
+10	fi_FI	Software Partnumber
+10	fr_FR	Numéro de pièce du logiciel
+10	hr_HR	Software Partnumber
+10	hu_HU	Software Partnumber
+10	it_IT	Codice software
+10	ja_JP	ソフトウェアパーツナンバー
+10	ko_KR	Software Partnumber
+10	nl_NL	Softwareonderdeelnummer
+10	no_NO	Software Partnumber
+10	pl_PL	Software Partnumber
+10	pt_BR	Software Partnumber
+10	pt_PT	Software Partnumber
+10	ro_RO	Software Partnumber
+10	ru_RU	Software Partnumber
+10	sl_SI	Software Partnumber
+10	sv_SE	Software Partnumber
+10	th_TH	Software Partnumber
+10	tr_TR	Software Partnumber
+10	vi_VN	Software Partnumber
+10	zh_CN	软件零件号
+10	zh_TW	Software Partnumber
+11	bg_BG	Calibration Partnumber
+11	cs_CZ	Calibration Partnumber
+11	da_DK	Calibration Partnumber
+11	de_DE	Kalibrierungs-Teilenummer
+11	el_GR	Calibration Partnumber
+11	en_GB	Calibration Partnumber
+11	es_ES	Número de pieza de la calibración
+11	fi_FI	Calibration Partnumber
+11	fr_FR	Numéro de pièce de l'étalonnage
+11	hr_HR	Calibration Partnumber
+11	hu_HU	Calibration Partnumber
+11	it_IT	Codice taratura
+11	ja_JP	キャリブレーションパーツナンバー
+11	ko_KR	Calibration Partnumber
+11	nl_NL	IJkingsonderdeelnummer
+11	no_NO	Calibration Partnumber
+11	pl_PL	Calibration Partnumber
+11	pt_BR	Calibration Partnumber
+11	pt_PT	Calibration Partnumber
+11	ro_RO	Calibration Partnumber
+11	ru_RU	Calibration Partnumber
+11	sl_SI	Calibration Partnumber
+11	sv_SE	Calibration Partnumber
+11	th_TH	Calibration Partnumber
+11	tr_TR	Calibration Partnumber
+11	vi_VN	Calibration Partnumber
+11	zh_CN	校准零件号
+11	zh_TW	Calibration Partnumber
+12	bg_BG	CID Операционен софтуер
+12	cs_CZ	Operační software CID
+12	da_DK	CID Software til anvendelse
+12	de_DE	CID Betriebs-Software
+12	el_GR	Λογισμικό λειτουργίας CID
+12	en_GB	CID Operational Software
+12	es_ES	CID Software operativo
+12	fi_FI	CID Toiminnallinen ohjelmisto
+12	fr_FR	Logiciel opérationnel CID
+12	hr_HR	CID operativni softver
+12	hu_HU	CID operációs szoftver
+12	it_IT	Software operativo CID
+12	ja_JP	CIDオペレーションソフトウェア
+12	ko_KR	CID 작동 소프트웨어
+12	nl_NL	CID operationele software
+12	no_NO	CID Driftsprogramvare
+12	pl_PL	Oprogramowanie operacyjne CID
+12	pt_BR	CID Software operacional
+12	pt_PT	Software Operacional CID
+12	ro_RO	CID Software operaţional
+12	ru_RU	CID Рабочее программное обеспечение
+12	sl_SI	Operacijska programska oprema CID
+12	sv_SE	CID operativ programvara
+12	th_TH	ซอฟต์แวร์ปฏิบัติการ CID
+12	tr_TR	CID İşlem Yazılımı
+12	vi_VN	CID Operational Software
+12	zh_CN	CID操作软件
+12	zh_TW	CID操作軟體
+13	bg_BG	CID програмен модул
+13	cs_CZ	Programovací modul CID
+13	da_DK	CID Programmodul
+13	de_DE	CID-Programmmodul
+13	el_GR	CID Προγραμματισμός ηλεκτρονικής μονάδας
+13	en_GB	CID Program Module
+13	es_ES	Módulo de programa CID
+13	fi_FI	CID Ohjelmamoduuli
+13	fr_FR	Module de programme CID
+13	hr_HR	CID programski modul
+13	hu_HU	CID programmodul
+13	it_IT	Modulo programma CID
+13	ja_JP	CID プログラムモジュール
+13	ko_KR	CID 프로그램 모듈
+13	nl_NL	CID-programmeermodule
+13	no_NO	CID Programmodul
+13	pl_PL	Moduł programowania CID
+13	pt_BR	Módulo do Programa do CID
+13	pt_PT	CID Módulo de Programa
+13	ro_RO	Modul de program CID
+13	ru_RU	Программный модуль CID
+13	sl_SI	CID Programski modul
+13	sv_SE	CID Programmodul
+13	th_TH	โมดูลโปรแกรม CID
+13	tr_TR	CID Program Modülü
+13	vi_VN	CID Program Module
+13	zh_CN	CID 程序模块
+13	zh_TW	CID 程式模組
+14	bg_BG	CID Модул на калибриране
+14	cs_CZ	Modul kalibrace CID
+14	da_DK	CID Kalibreringsmodul
+14	de_DE	CID Kalibrierungsmodul
+14	el_GR	Μονάδα Βαθμονόμησης CID
+14	en_GB	CID Calibration Module
+14	es_ES	CID Módulo de calibración
+14	fi_FI	CID Kalibrointimoduuli
+14	fr_FR	Module d'étalonnage CID
+14	hr_HR	CID modul za kalibriranje
+14	hu_HU	CID kalibrálási modul
+14	it_IT	Modulo taratura CID
+14	ja_JP	CIDキャリブレーションモジュール
+14	ko_KR	CID 보정 모듈
+14	nl_NL	CID-ijkingsmodule
+14	no_NO	CID Kalibreringsmodul
+14	pl_PL	Moduł kalibracji CID
+14	pt_BR	CID Módulo de calibragem
+14	pt_PT	Módulo de Calibragem CID
+14	ro_RO	CID Modul calibrare
+14	ru_RU	CID Модуль калибровки
+14	sl_SI	Modul za umerjanje CID
+14	sv_SE	CID kalibreringsmodul
+14	th_TH	มอดูลการปรับเทียบ CID
+14	tr_TR	CID Kalibrasyon Modülü
+14	vi_VN	CID Calibration Module
+14	zh_CN	CID校准模块
+14	zh_TW	CID校正模組
+21	bg_BG	Software Module 1
+21	cs_CZ	Software Module 1
+21	da_DK	Software Module 1
+21	de_DE	Softwaremodul 1
+21	el_GR	Software Module 1
+21	en_GB	Software Module 1
+21	es_ES	Módulo de software 1
+21	fi_FI	Software Module 1
+21	fr_FR	Module logiciel 1
+21	hr_HR	Software Module 1
+21	hu_HU	Software Module 1
+21	it_IT	Modulo software 1
+21	ja_JP	ソフトウェアモジュール1
+21	ko_KR	Software Module 1
+21	nl_NL	Softwaremodule 1
+21	no_NO	Software Module 1
+21	pl_PL	Software Module 1
+21	pt_BR	Software Module 1
+21	pt_PT	Software Module 1
+21	ro_RO	Software Module 1
+21	ru_RU	Software Module 1
+21	sl_SI	Software Module 1
+21	sv_SE	Software Module 1
+21	th_TH	Software Module 1
+21	tr_TR	Software Module 1
+21	vi_VN	Software Module 1
+21	zh_CN	软件模组 1
+21	zh_TW	Software Module 1
+22	bg_BG	Software Module 2
+22	cs_CZ	Software Module 2
+22	da_DK	Software Module 2
+22	de_DE	Softwaremodul 2
+22	el_GR	Software Module 2
+22	en_GB	Software Module 2
+22	es_ES	Módulo de software 2
+22	fi_FI	Software Module 2
+22	fr_FR	Module logiciel 2
+22	hr_HR	Software Module 2
+22	hu_HU	Software Module 2
+22	it_IT	Modulo software 2
+22	ja_JP	ソフトウェアモジュール2
+22	ko_KR	Software Module 2
+22	nl_NL	Softwaremodule 2
+22	no_NO	Software Module 2
+22	pl_PL	Software Module 2
+22	pt_BR	Software Module 2
+22	pt_PT	Software Module 2
+22	ro_RO	Software Module 2
+22	ru_RU	Software Module 2
+22	sl_SI	Software Module 2
+22	sv_SE	Software Module 2
+22	th_TH	Software Module 2
+22	tr_TR	Software Module 2
+22	vi_VN	Software Module 2
+22	zh_CN	软件模组 2
+22	zh_TW	Software Module 2
+23	bg_BG	Software Module 3
+23	cs_CZ	Software Module 3
+23	da_DK	Software Module 3
+23	de_DE	Softwaremodul 3
+23	el_GR	Software Module 3
+23	en_GB	Software Module 3
+23	es_ES	Módulo de software 3
+23	fi_FI	Software Module 3
+23	fr_FR	Module logiciel 3
+23	hr_HR	Software Module 3
+23	hu_HU	Software Module 3
+23	it_IT	Modulo software 3
+23	ja_JP	ソフトウェアモジュール3
+23	ko_KR	Software Module 3
+23	nl_NL	Softwaremodule 3
+23	no_NO	Software Module 3
+23	pl_PL	Software Module 3
+23	pt_BR	Software Module 3
+23	pt_PT	Software Module 3
+23	ro_RO	Software Module 3
+23	ru_RU	Software Module 3
+23	sl_SI	Software Module 3
+23	sv_SE	Software Module 3
+23	th_TH	Software Module 3
+23	tr_TR	Software Module 3
+23	vi_VN	Software Module 3
+23	zh_CN	软件模组 3
+23	zh_TW	Software Module 3
+30	bg_BG	Boot Software
+30	cs_CZ	Boot Software
+30	da_DK	Boot Software
+30	de_DE	Bootsoftware
+30	el_GR	Boot Software
+30	en_GB	Boot Software
+30	es_ES	Software de arranque
+30	fi_FI	Boot Software
+30	fr_FR	Logiciel Amorce
+30	hr_HR	Boot Software
+30	hu_HU	Boot Software
+30	it_IT	Software avvio
+30	ja_JP	ブートソフトウェア
+30	ko_KR	Boot Software
+30	nl_NL	Opstartsoftware
+30	no_NO	Boot Software
+30	pl_PL	Boot Software
+30	pt_BR	Boot Software
+30	pt_PT	Boot Software
+30	ro_RO	Boot Software
+30	ru_RU	Boot Software
+30	sl_SI	Boot Software
+30	sv_SE	Boot Software
+30	th_TH	Boot Software
+30	tr_TR	Boot Software
+30	vi_VN	Boot Software
+30	zh_CN	导入软件
+30	zh_TW	Boot Software
+31	bg_BG	ECU Software
+31	cs_CZ	ECU Software
+31	da_DK	ECU Software
+31	de_DE	ECU-Software
+31	el_GR	ECU Software
+31	en_GB	ECU Software
+31	es_ES	Software de la ECU
+31	fi_FI	ECU Software
+31	fr_FR	Logiciel ECU
+31	hr_HR	ECU Software
+31	hu_HU	ECU Software
+31	it_IT	Software ECU
+31	ja_JP	ECUソフトウェア
+31	ko_KR	ECU Software
+31	nl_NL	ECU-software
+31	no_NO	ECU Software
+31	pl_PL	ECU Software
+31	pt_BR	ECU Software
+31	pt_PT	ECU Software
+31	ro_RO	ECU Software
+31	ru_RU	ECU Software
+31	sl_SI	ECU Software
+31	sv_SE	ECU Software
+31	th_TH	ECU Software
+31	tr_TR	ECU Software
+31	vi_VN	ECU Software
+31	zh_CN	ECU软件
+31	zh_TW	ECU Software
+32	bg_BG	Calibration
+32	cs_CZ	Calibration
+32	da_DK	Calibration
+32	de_DE	Kalibrierung
+32	el_GR	Calibration
+32	en_GB	Calibration
+32	es_ES	Calibración
+32	fi_FI	Calibration
+32	fr_FR	Etalonnage
+32	hr_HR	Calibration
+32	hu_HU	Calibration
+32	it_IT	Taratura
+32	ja_JP	キャリブレーション
+32	ko_KR	Calibration
+32	nl_NL	IJking
+32	no_NO	Calibration
+32	pl_PL	Calibration
+32	pt_BR	Calibration
+32	pt_PT	Calibration
+32	ro_RO	Calibration
+32	ru_RU	Calibration
+32	sl_SI	Calibration
+32	sv_SE	Calibration
+32	th_TH	Calibration
+32	tr_TR	Calibration
+32	vi_VN	Calibration
+32	zh_CN	校准
+32	zh_TW	Calibration
+34	bg_BG	Operational Software
+34	cs_CZ	Operational Software
+34	da_DK	Operational Software
+34	de_DE	Betriebs-Software
+34	el_GR	Operational Software
+34	en_GB	Operational Software
+34	es_ES	Software operativo
+34	fi_FI	Operational Software
+34	fr_FR	Logiciel opérationnel
+34	hr_HR	Operational Software
+34	hu_HU	Operational Software
+34	it_IT	Software operativo
+34	ja_JP	オペレーションソフトウェア
+34	ko_KR	Operational Software
+34	nl_NL	Operationele software
+34	no_NO	Operational Software
+34	pl_PL	Operational Software
+34	pt_BR	Operational Software
+34	pt_PT	Operational Software
+34	ro_RO	Operational Software
+34	ru_RU	Operational Software
+34	sl_SI	Operational Software
+34	sv_SE	Operational Software
+34	th_TH	Operational Software
+34	tr_TR	Operational Software
+34	vi_VN	Operational Software
+34	zh_CN	操作软件
+34	zh_TW	Operational Software
+35	bg_BG	Transmission Calibration
+35	cs_CZ	Transmission Calibration
+35	da_DK	Transmission Calibration
+35	de_DE	Kalibrierung Getriebe
+35	el_GR	Transmission Calibration
+35	en_GB	Transmission Calibration
+35	es_ES	Calibrado de la caja de cambios
+35	fi_FI	Transmission Calibration
+35	fr_FR	Calibrage de la transmission
+35	hr_HR	Transmission Calibration
+35	hu_HU	Transmission Calibration
+35	it_IT	Regolazione del cambio
+35	ja_JP	トランスミッション キャリブレーション
+35	ko_KR	Transmission Calibration
+35	nl_NL	Transmissiekalibratie
+35	no_NO	Transmission Calibration
+35	pl_PL	Transmission Calibration
+35	pt_BR	Transmission Calibration
+35	pt_PT	Transmission Calibration
+35	ro_RO	Transmission Calibration
+35	ru_RU	Transmission Calibration
+35	sl_SI	Transmission Calibration
+35	sv_SE	Transmission Calibration
+35	th_TH	Transmission Calibration
+35	tr_TR	Transmission Calibration
+35	vi_VN	Transmission Calibration
+35	zh_CN	变速箱校准
+35	zh_TW	Transmission Calibration
+36	bg_BG	Diag. Calibration
+36	cs_CZ	Diag. Calibration
+36	da_DK	Diag. Calibration
+36	de_DE	Diagnose-Kalibrierung
+36	el_GR	Diag. Calibration
+36	en_GB	Diag. Calibration
+36	es_ES	Calibración de diagnosis
+36	fi_FI	Diag. Calibration
+36	fr_FR	Etalonnage de diagnostic
+36	hr_HR	Diag. Calibration
+36	hu_HU	Diag. Calibration
+36	it_IT	Diag. taratura
+36	ja_JP	診断キャリブレーション
+36	ko_KR	Diag. Calibration
+36	nl_NL	Diagnose-ijking
+36	no_NO	Diag. Calibration
+36	pl_PL	Diag. Calibration
+36	pt_BR	Diag. Calibration
+36	pt_PT	Diag. Calibration
+36	ro_RO	Diag. Calibration
+36	ru_RU	Diag. Calibration
+36	sl_SI	Diag. Calibration
+36	sv_SE	Diag. Calibration
+36	th_TH	Diag. Calibration
+36	tr_TR	Diag. Calibration
+36	vi_VN	Diag. Calibration
+36	zh_CN	诊断校准
+36	zh_TW	Diag. Calibration
+37	bg_BG	System Calibration
+37	cs_CZ	System Calibration
+37	da_DK	System Calibration
+37	de_DE	Systemkalibrierung
+37	el_GR	System Calibration
+37	en_GB	System Calibration
+37	es_ES	Calibración del sistema
+37	fi_FI	System Calibration
+37	fr_FR	Etalonnage du système
+37	hr_HR	System Calibration
+37	hu_HU	System Calibration
+37	it_IT	Taratura sistema
+37	ja_JP	システムキャリブレーション
+37	ko_KR	System Calibration
+37	nl_NL	IJking systeem
+37	no_NO	System Calibration
+37	pl_PL	System Calibration
+37	pt_BR	System Calibration
+37	pt_PT	System Calibration
+37	ro_RO	System Calibration
+37	ru_RU	System Calibration
+37	sl_SI	System Calibration
+37	sv_SE	System Calibration
+37	th_TH	System Calibration
+37	tr_TR	System Calibration
+37	vi_VN	System Calibration
+37	zh_CN	系统校准
+37	zh_TW	System Calibration
+38	bg_BG	Заключване на ECM
+38	cs_CZ	Zamykání ECM
+38	da_DK	ECM Låsning
+38	de_DE	ECM Verriegelung
+38	el_GR	Κλείδωμα ECM
+38	en_GB	ECM Locking
+38	es_ES	ECM Bloqueo
+38	fi_FI	ECM-lukitus
+38	fr_FR	Verrouillage ECM
+38	hr_HR	ECM zaključavanje
+38	hu_HU	ECM rögzítés
+38	it_IT	Bloccaggio ECM
+38	ja_JP	ECMロック
+38	ko_KR	ECM 잠금
+38	nl_NL	ECM-vergrendeling
+38	no_NO	ECM Låsing
+38	pl_PL	Blokowanie ECM
+38	pt_BR	ECM Travamento
+38	pt_PT	Bloqueio do ECM
+38	ro_RO	ECM Blocare
+38	ru_RU	ECM Блокирование
+38	sl_SI	Zaklepanje ECM
+38	sv_SE	ECM-låsning
+38	th_TH	การล็อก ECM
+38	tr_TR	ECM Kilitleme
+38	vi_VN	ECM Locking
+38	zh_CN	ECM上锁
+38	zh_TW	ECM鎖定
+40	bg_BG	Software Partnumber
+40	cs_CZ	Software Partnumber
+40	da_DK	Software Partnumber
+40	de_DE	Software-Teilenummer
+40	el_GR	Software Partnumber
+40	en_GB	Software Partnumber
+40	es_ES	Número de pieza del software
+40	fi_FI	Software Partnumber
+40	fr_FR	Numéro de pièce du logiciel
+40	hr_HR	Software Partnumber
+40	hu_HU	Software Partnumber
+40	it_IT	Codice software
+40	ja_JP	ソフトウェアパーツナンバー
+40	ko_KR	Software Partnumber
+40	nl_NL	Softwareonderdeelnummer
+40	no_NO	Software Partnumber
+40	pl_PL	Software Partnumber
+40	pt_BR	Software Partnumber
+40	pt_PT	Software Partnumber
+40	ro_RO	Software Partnumber
+40	ru_RU	Software Partnumber
+40	sl_SI	Software Partnumber
+40	sv_SE	Software Partnumber
+40	th_TH	Software Partnumber
+40	tr_TR	Software Partnumber
+40	vi_VN	Software Partnumber
+40	zh_CN	软件零件号
+40	zh_TW	Software Partnumber
+41	bg_BG	Calibration Partnumber
+41	cs_CZ	Calibration Partnumber
+41	da_DK	Calibration Partnumber
+41	de_DE	Kalibrierungs-Teilenummer
+41	el_GR	Calibration Partnumber
+41	en_GB	Calibration Partnumber
+41	es_ES	Número de pieza de la calibración
+41	fi_FI	Calibration Partnumber
+41	fr_FR	Numéro de pièce de l'étalonnage
+41	hr_HR	Calibration Partnumber
+41	hu_HU	Calibration Partnumber
+41	it_IT	Codice taratura
+41	ja_JP	キャリブレーションパーツナンバー
+41	ko_KR	Calibration Partnumber
+41	nl_NL	IJkingsonderdeelnummer
+41	no_NO	Calibration Partnumber
+41	pl_PL	Calibration Partnumber
+41	pt_BR	Calibration Partnumber
+41	pt_PT	Calibration Partnumber
+41	ro_RO	Calibration Partnumber
+41	ru_RU	Calibration Partnumber
+41	sl_SI	Calibration Partnumber
+41	sv_SE	Calibration Partnumber
+41	th_TH	Calibration Partnumber
+41	tr_TR	Calibration Partnumber
+41	vi_VN	Calibration Partnumber
+41	zh_CN	校准零件号
+41	zh_TW	Calibration Partnumber
+42	bg_BG	Software Partnumber
+42	cs_CZ	Software Partnumber
+42	da_DK	Software Partnumber
+42	de_DE	Software-Teilenummer
+42	el_GR	Software Partnumber
+42	en_GB	Software Partnumber
+42	es_ES	Número de pieza del software
+42	fi_FI	Software Partnumber
+42	fr_FR	Numéro de pièce du logiciel
+42	hr_HR	Software Partnumber
+42	hu_HU	Software Partnumber
+42	it_IT	Codice software
+42	ja_JP	ソフトウェアパーツナンバー
+42	ko_KR	Software Partnumber
+42	nl_NL	Softwareonderdeelnummer
+42	no_NO	Software Partnumber
+42	pl_PL	Software Partnumber
+42	pt_BR	Software Partnumber
+42	pt_PT	Software Partnumber
+42	ro_RO	Software Partnumber
+42	ru_RU	Software Partnumber
+42	sl_SI	Software Partnumber
+42	sv_SE	Software Partnumber
+42	th_TH	Software Partnumber
+42	tr_TR	Software Partnumber
+42	vi_VN	Software Partnumber
+42	zh_CN	软件零件号
+42	zh_TW	Software Partnumber
+43	bg_BG	Calibration Partnumber
+43	cs_CZ	Calibration Partnumber
+43	da_DK	Calibration Partnumber
+43	de_DE	Kalibrierungs-Teilenummer
+43	el_GR	Calibration Partnumber
+43	en_GB	Calibration Partnumber
+43	es_ES	Número de pieza de la calibración
+43	fi_FI	Calibration Partnumber
+43	fr_FR	Numéro de pièce de l'étalonnage
+43	hr_HR	Calibration Partnumber
+43	hu_HU	Calibration Partnumber
+43	it_IT	Codice taratura
+43	ja_JP	キャリブレーションパーツナンバー
+43	ko_KR	Calibration Partnumber
+43	nl_NL	IJkingsonderdeelnummer
+43	no_NO	Calibration Partnumber
+43	pl_PL	Calibration Partnumber
+43	pt_BR	Calibration Partnumber
+43	pt_PT	Calibration Partnumber
+43	ro_RO	Calibration Partnumber
+43	ru_RU	Calibration Partnumber
+43	sl_SI	Calibration Partnumber
+43	sv_SE	Calibration Partnumber
+43	th_TH	Calibration Partnumber
+43	tr_TR	Calibration Partnumber
+43	vi_VN	Calibration Partnumber
+43	zh_CN	校准零件号
+43	zh_TW	Calibration Partnumber
+51	bg_BG	TCM Boot Software
+51	cs_CZ	TCM Boot Software
+51	da_DK	TCM Boot Software
+51	de_DE	TCM Bootsoftware
+51	el_GR	TCM Boot Software
+51	en_GB	TCM Boot Software
+51	es_ES	Software de arranque del TCM
+51	fi_FI	TCM Boot Software
+51	fr_FR	TCM Logiciel Amorce
+51	hr_HR	TCM Boot Software
+51	hu_HU	TCM Boot Software
+51	it_IT	Software avvio TCM
+51	ja_JP	TCMブートソフトウェア
+51	ko_KR	TCM Boot Software
+51	nl_NL	TCM Opstartsoftware
+51	no_NO	TCM Boot Software
+51	pl_PL	TCM Boot Software
+51	pt_BR	TCM Boot Software
+51	pt_PT	TCM Boot Software
+51	ro_RO	TCM Boot Software
+51	ru_RU	TCM Boot Software
+51	sl_SI	TCM Boot Software
+51	sv_SE	TCM Boot Software
+51	th_TH	TCM Boot Software
+51	tr_TR	TCM Boot Software
+51	vi_VN	TCM Boot Software
+51	zh_CN	TCM导入软件
+51	zh_TW	TCM Boot Software
+52	bg_BG	TCM Operational Software
+52	cs_CZ	TCM Operational Software
+52	da_DK	TCM Operational Software
+52	de_DE	TCM Betriebs-Software
+52	el_GR	TCM Operational Software
+52	en_GB	TCM Operational Software
+52	es_ES	Software operativo del TCM
+52	fi_FI	TCM Operational Software
+52	fr_FR	TCM Logiciel opérationnel
+52	hr_HR	TCM Operational Software
+52	hu_HU	TCM Operational Software
+52	it_IT	Software operativo TCM
+52	ja_JP	TCMオペレーションソフトウェア
+52	ko_KR	TCM Operational Software
+52	nl_NL	TCM Operationele software
+52	no_NO	TCM Operational Software
+52	pl_PL	TCM Operational Software
+52	pt_BR	TCM Operational Software
+52	pt_PT	TCM Operational Software
+52	ro_RO	TCM Operational Software
+52	ru_RU	TCM Operational Software
+52	sl_SI	TCM Operational Software
+52	sv_SE	TCM Operational Software
+52	th_TH	TCM Operational Software
+52	tr_TR	TCM Operational Software
+52	vi_VN	TCM Operational Software
+52	zh_CN	TCM操作软件
+52	zh_TW	TCM Operational Software
+53	bg_BG	TCM Calibration Module
+53	cs_CZ	TCM Calibration Module
+53	da_DK	TCM Calibration Module
+53	de_DE	TCM Kalibrierungsmodul
+53	el_GR	TCM Calibration Module
+53	en_GB	TCM Calibration Module
+53	es_ES	Módulo de calibración del TCM
+53	fi_FI	TCM Calibration Module
+53	fr_FR	TCM Module d'étalonnage
+53	hr_HR	TCM Calibration Module
+53	hu_HU	TCM Calibration Module
+53	it_IT	Modulo taratura TCM
+53	ja_JP	TCMキャリブレーションモジュール
+53	ko_KR	TCM Calibration Module
+53	nl_NL	TCM IJkingsmodule
+53	no_NO	TCM Calibration Module
+53	pl_PL	TCM Calibration Module
+53	pt_BR	TCM Calibration Module
+53	pt_PT	TCM Calibration Module
+53	ro_RO	TCM Calibration Module
+53	ru_RU	TCM Calibration Module
+53	sl_SI	TCM Calibration Module
+53	sv_SE	TCM Calibration Module
+53	th_TH	TCM Calibration Module
+53	tr_TR	TCM Calibration Module
+53	vi_VN	TCM Calibration Module
+53	zh_CN	TCM校准模块
+53	zh_TW	TCM Calibration Module
+54	bg_BG	ECM 2.0L Boot Software
+54	cs_CZ	ECM 2.0L Boot Software
+54	da_DK	ECM 2.0L Boot Software
+54	de_DE	ECM 2.0L Bootsoftware
+54	el_GR	ECM 2.0L Boot Software
+54	en_GB	ECM 2.0L Boot Software
+54	es_ES	Software de arranque del ECM 2.0L
+54	fi_FI	ECM 2.0L Boot Software
+54	fr_FR	ECM Logiciel Amorce 2.0L
+54	hr_HR	ECM 2.0L Boot Software
+54	hu_HU	ECM 2.0L Boot Software
+54	it_IT	Software avvio ECM 2.0L
+54	ja_JP	ECM 2.0L ブートソフトウェア
+54	ko_KR	ECM 2.0L Boot Software
+54	nl_NL	ECM 2.0L-opstartsoftware
+54	no_NO	ECM 2.0L Boot Software
+54	pl_PL	ECM 2.0L Boot Software
+54	pt_BR	ECM 2.0L Boot Software
+54	pt_PT	ECM 2.0L Boot Software
+54	ro_RO	ECM 2.0L Boot Software
+54	ru_RU	ECM 2.0L Boot Software
+54	sl_SI	ECM 2.0L Boot Software
+54	sv_SE	ECM 2.0L Boot Software
+54	th_TH	ECM 2.0L Boot Software
+54	tr_TR	ECM 2.0L Boot Software
+54	vi_VN	ECM 2.0L Boot Software
+54	zh_CN	ECM2.0L导入软件
+54	zh_TW	ECM 2.0L Boot Software
+55	bg_BG	ECM 2.0L Operational Software
+55	cs_CZ	ECM 2.0L Operational Software
+55	da_DK	ECM 2.0L Operational Software
+55	de_DE	ECM 2.0L Betriebs-Software
+55	el_GR	ECM 2.0L Operational Software
+55	en_GB	ECM 2.0L Operational Software
+55	es_ES	Software operativo del ECM 2.0L
+55	fi_FI	ECM 2.0L Operational Software
+55	fr_FR	ECM Logiciel opérationnel 2.0L
+55	hr_HR	ECM 2.0L Operational Software
+55	hu_HU	ECM 2.0L Operational Software
+55	it_IT	Software operativo ECM 2.0L
+55	ja_JP	ECM 2.0L オペレーションソフトウェア
+55	ko_KR	ECM 2.0L Operational Software
+55	nl_NL	ECM 2.0L operationele software
+55	no_NO	ECM 2.0L Operational Software
+55	pl_PL	ECM 2.0L Operational Software
+55	pt_BR	ECM 2.0L Operational Software
+55	pt_PT	ECM 2.0L Operational Software
+55	ro_RO	ECM 2.0L Operational Software
+55	ru_RU	ECM 2.0L Operational Software
+55	sl_SI	ECM 2.0L Operational Software
+55	sv_SE	ECM 2.0L Operational Software
+55	th_TH	ECM 2.0L Operational Software
+55	tr_TR	ECM 2.0L Operational Software
+55	vi_VN	ECM 2.0L Operational Software
+55	zh_CN	ECM2.0L运作软件
+55	zh_TW	ECM 2.0L Operational Software
+56	bg_BG	ECM 2.0L Calibration Module
+56	cs_CZ	ECM 2.0L Calibration Module
+56	da_DK	ECM 2.0L Calibration Module
+56	de_DE	ECM 2.0L Kalibrierungsmodul
+56	el_GR	ECM 2.0L Calibration Module
+56	en_GB	ECM 2.0L Calibration Module
+56	es_ES	Módulo de calibración del ECM 2.0L
+56	fi_FI	ECM 2.0L Calibration Module
+56	fr_FR	ECM  Module d'étalonnage 2.0L
+56	hr_HR	ECM 2.0L Calibration Module
+56	hu_HU	ECM 2.0L Calibration Module
+56	it_IT	Modulo taratura ECM 2.0L
+56	ja_JP	ECM 2.0L キャリブレーションモジュール
+56	ko_KR	ECM 2.0L Calibration Module
+56	nl_NL	ECM 2.0L ijkingsmodule
+56	no_NO	ECM 2.0L Calibration Module
+56	pl_PL	ECM 2.0L Calibration Module
+56	pt_BR	ECM 2.0L Calibration Module
+56	pt_PT	ECM 2.0L Calibration Module
+56	ro_RO	ECM 2.0L Calibration Module
+56	ru_RU	ECM 2.0L Calibration Module
+56	sl_SI	ECM 2.0L Calibration Module
+56	sv_SE	ECM 2.0L Calibration Module
+56	th_TH	ECM 2.0L Calibration Module
+56	tr_TR	ECM 2.0L Calibration Module
+56	vi_VN	ECM 2.0L Calibration Module
+56	zh_CN	ECM2.0L校准模块
+56	zh_TW	ECM 2.0L Calibration Module
+57	bg_BG	ECM 2.4L Operational Software
+57	cs_CZ	ECM 2.4L Operational Software
+57	da_DK	ECM 2.4L Operational Software
+57	de_DE	ECM 2.4L Betriebs-Software
+57	el_GR	ECM 2.4L Operational Software
+57	en_GB	ECM 2.4L Operational Software
+57	es_ES	Software operativo del ECM 2.4L
+57	fi_FI	ECM 2.4L Operational Software
+57	fr_FR	ECM Logiciel opérationnel 2.4L
+57	hr_HR	ECM 2.4L Operational Software
+57	hu_HU	ECM 2.4L Operational Software
+57	it_IT	Software operativo ECM 2.4L
+57	ja_JP	ECM 2.4L オペレーションソフトウェア
+57	ko_KR	ECM 2.4L Operational Software
+57	nl_NL	ECM 2.4L operationele software
+57	no_NO	ECM 2.4L Operational Software
+57	pl_PL	ECM 2.4L Operational Software
+57	pt_BR	ECM 2.4L Operational Software
+57	pt_PT	ECM 2.4L Operational Software
+57	ro_RO	ECM 2.4L Operational Software
+57	ru_RU	ECM 2.4L Operational Software
+57	sl_SI	ECM 2.4L Operational Software
+57	sv_SE	ECM 2.4L Operational Software
+57	th_TH	ECM 2.4L Operational Software
+57	tr_TR	ECM 2.4L Operational Software
+57	vi_VN	ECM 2.4L Operational Software
+57	zh_CN	ECM2.4L运作软件
+57	zh_TW	ECM 2.4L Operational Software
+58	bg_BG	ECM 2.4L Calibration Module
+58	cs_CZ	ECM 2.4L Calibration Module
+58	da_DK	ECM 2.4L Calibration Module
+58	de_DE	ECM 2.4L Kalibrierungsmodul
+58	el_GR	ECM 2.4L Calibration Module
+58	en_GB	ECM 2.4L Calibration Module
+58	es_ES	Módulo de calibración del ECM 2.4L
+58	fi_FI	ECM 2.4L Calibration Module
+58	fr_FR	ECM  Module d'étalonnage 2.4L
+58	hr_HR	ECM 2.4L Calibration Module
+58	hu_HU	ECM 2.4L Calibration Module
+58	it_IT	Modulo taratura ECM 2.4L
+58	ja_JP	ECM 2.4L キャリブレーションモジュール
+58	ko_KR	ECM 2.4L Calibration Module
+58	nl_NL	ECM 2.4L ijkingsmodule
+58	no_NO	ECM 2.4L Calibration Module
+58	pl_PL	ECM 2.4L Calibration Module
+58	pt_BR	ECM 2.4L Calibration Module
+58	pt_PT	ECM 2.4L Calibration Module
+58	ro_RO	ECM 2.4L Calibration Module
+58	ru_RU	ECM 2.4L Calibration Module
+58	sl_SI	ECM 2.4L Calibration Module
+58	sv_SE	ECM 2.4L Calibration Module
+58	th_TH	ECM 2.4L Calibration Module
+58	tr_TR	ECM 2.4L Calibration Module
+58	vi_VN	ECM 2.4L Calibration Module
+58	zh_CN	ECM2.4L校准模块
+58	zh_TW	ECM 2.4L Calibration Module
+59	bg_BG	ECM 3.2L Operational Software
+59	cs_CZ	ECM 3.2L Operational Software
+59	da_DK	ECM 3.2L Operational Software
+59	de_DE	ECM 3.2L Betriebs-Software
+59	el_GR	ECM 3.2L Operational Software
+59	en_GB	ECM 3.2L Operational Software
+59	es_ES	Software operativo del ECM 3.2L
+59	fi_FI	ECM 3.2L Operational Software
+59	fr_FR	ECM Logiciel opérationnel  3.2L
+59	hr_HR	ECM 3.2L Operational Software
+59	hu_HU	ECM 3.2L Operational Software
+59	it_IT	Software operativo ECM 3.2L
+59	ja_JP	ECM 3.2L オペレーションソフトウェア
+59	ko_KR	ECM 3.2L Operational Software
+59	nl_NL	ECM 3.2L operationele software
+59	no_NO	ECM 3.2L Operational Software
+59	pl_PL	ECM 3.2L Operational Software
+59	pt_BR	ECM 3.2L Operational Software
+59	pt_PT	ECM 3.2L Operational Software
+59	ro_RO	ECM 3.2L Operational Software
+59	ru_RU	ECM 3.2L Operational Software
+59	sl_SI	ECM 3.2L Operational Software
+59	sv_SE	ECM 3.2L Operational Software
+59	th_TH	ECM 3.2L Operational Software
+59	tr_TR	ECM 3.2L Operational Software
+59	vi_VN	ECM 3.2L Operational Software
+59	zh_CN	ECM3.2L运作软件
+59	zh_TW	ECM 3.2L Operational Software
+60	bg_BG	ECM 3.2L Engine Calibration Module
+60	cs_CZ	ECM 3.2L Engine Calibration Module
+60	da_DK	ECM 3.2L Engine Calibration Module
+60	de_DE	ECM 3.2L Motor-Kalibrierungsmodul
+60	el_GR	ECM 3.2L Engine Calibration Module
+60	en_GB	ECM 3.2L Engine Calibration Module
+60	es_ES	Módulo de calibración del motor ECM 3.2L
+60	fi_FI	ECM 3.2L Engine Calibration Module
+60	fr_FR	ECM  Module d'étalonnage moteur 3.2L
+60	hr_HR	ECM 3.2L Engine Calibration Module
+60	hu_HU	ECM 3.2L Engine Calibration Module
+60	it_IT	Modulo taratura motore ECM 3.2L
+60	ja_JP	ECM 3.2L エンジンキャリブレーションモジュール
+60	ko_KR	ECM 3.2L Engine Calibration Module
+60	nl_NL	ECM 3.2L motorijkingsmodule
+60	no_NO	ECM 3.2L Engine Calibration Module
+60	pl_PL	ECM 3.2L Engine Calibration Module
+60	pt_BR	ECM 3.2L Engine Calibration Module
+60	pt_PT	ECM 3.2L Engine Calibration Module
+60	ro_RO	ECM 3.2L Engine Calibration Module
+60	ru_RU	ECM 3.2L Engine Calibration Module
+60	sl_SI	ECM 3.2L Engine Calibration Module
+60	sv_SE	ECM 3.2L Engine Calibration Module
+60	th_TH	ECM 3.2L Engine Calibration Module
+60	tr_TR	ECM 3.2L Engine Calibration Module
+60	vi_VN	ECM 3.2L Engine Calibration Module
+60	zh_CN	ECM3.2L发动机校准模块
+60	zh_TW	ECM 3.2L Engine Calibration Module
+61	bg_BG	ECM 3.2L System Calibration Module
+61	cs_CZ	ECM 3.2L System Calibration Module
+61	da_DK	ECM 3.2L System Calibration Module
+61	de_DE	ECM 3.2L System-Kalibrierungsmodul
+61	el_GR	ECM 3.2L System Calibration Module
+61	en_GB	ECM 3.2L System Calibration Module
+61	es_ES	Módulo de calibración del sistema ECM 3.2L
+61	fi_FI	ECM 3.2L System Calibration Module
+61	fr_FR	ECM  Module d'étalonnage du Système 3.2L
+61	hr_HR	ECM 3.2L System Calibration Module
+61	hu_HU	ECM 3.2L System Calibration Module
+61	it_IT	Modulo taratura sistema ECM 3.2L
+61	ja_JP	ECM 3.2L システムキャリブレーションモジュール
+61	ko_KR	ECM 3.2L System Calibration Module
+61	nl_NL	ECM 3.2L systeemijkingsmodule
+61	no_NO	ECM 3.2L System Calibration Module
+61	pl_PL	ECM 3.2L System Calibration Module
+61	pt_BR	ECM 3.2L System Calibration Module
+61	pt_PT	ECM 3.2L System Calibration Module
+61	ro_RO	ECM 3.2L System Calibration Module
+61	ru_RU	ECM 3.2L System Calibration Module
+61	sl_SI	ECM 3.2L System Calibration Module
+61	sv_SE	ECM 3.2L System Calibration Module
+61	th_TH	ECM 3.2L System Calibration Module
+61	tr_TR	ECM 3.2L System Calibration Module
+61	vi_VN	ECM 3.2L System Calibration Module
+61	zh_CN	ECM3.2L系统校准模块
+61	zh_TW	ECM 3.2L System Calibration Module
+62	bg_BG	ECM 3.2L Speed Calibration Module
+62	cs_CZ	ECM 3.2L Speed Calibration Module
+62	da_DK	ECM 3.2L Speed Calibration Module
+62	de_DE	ECM 3.2L Geschwindigkeits-Kalibrierungsmodul
+62	el_GR	ECM 3.2L Speed Calibration Module
+62	en_GB	ECM 3.2L Speed Calibration Module
+62	es_ES	Módulo de calibración de velocidad ECM 3.2L
+62	fi_FI	ECM 3.2L Speed Calibration Module
+62	fr_FR	ECM  Module d'étalonnage de la Vitesse 3.2L
+62	hr_HR	ECM 3.2L Speed Calibration Module
+62	hu_HU	ECM 3.2L Speed Calibration Module
+62	it_IT	Modulo taratura velocità ECM 3.2L
+62	ja_JP	ECM 3.2L スピードキャリブレーションモジュール
+62	ko_KR	ECM 3.2L Speed Calibration Module
+62	nl_NL	ECM 3.2L snelheidsijkingsmodule
+62	no_NO	ECM 3.2L Speed Calibration Module
+62	pl_PL	ECM 3.2L Speed Calibration Module
+62	pt_BR	ECM 3.2L Speed Calibration Module
+62	pt_PT	ECM 3.2L Speed Calibration Module
+62	ro_RO	ECM 3.2L Speed Calibration Module
+62	ru_RU	ECM 3.2L Speed Calibration Module
+62	sl_SI	ECM 3.2L Speed Calibration Module
+62	sv_SE	ECM 3.2L Speed Calibration Module
+62	th_TH	ECM 3.2L Speed Calibration Module
+62	tr_TR	ECM 3.2L Speed Calibration Module
+62	vi_VN	ECM 3.2L Speed Calibration Module
+62	zh_CN	ECM3.2L速度校准模块
+62	zh_TW	ECM 3.2L Speed Calibration Module
+63	bg_BG	EBCM Variant Coding Module
+63	cs_CZ	EBCM Variant Coding Module
+63	da_DK	EBCM Variant Coding Module
+63	de_DE	Modul Variantenkodierung
+63	el_GR	EBCM Variant Coding Module
+63	en_GB	EBCM Variant Coding Module
+63	es_ES	Módulo de codificación de variantes
+63	fi_FI	EBCM Variant Coding Module
+63	fr_FR	Module Variante de Codage
+63	hr_HR	EBCM Variant Coding Module
+63	hu_HU	EBCM Variant Coding Module
+63	it_IT	Modulo codifica variante
+63	ja_JP	モデルコード化モジュール
+63	ko_KR	EBCM Variant Coding Module
+63	nl_NL	Variantcoderingsmodule
+63	no_NO	EBCM Variant Coding Module
+63	pl_PL	EBCM Variant Coding Module
+63	pt_BR	EBCM Variant Coding Module
+63	pt_PT	EBCM Variant Coding Module
+63	ro_RO	EBCM Variant Coding Module
+63	ru_RU	EBCM Variant Coding Module
+63	sl_SI	EBCM Variant Coding Module
+63	sv_SE	EBCM Variant Coding Module
+63	th_TH	EBCM Variant Coding Module
+63	tr_TR	EBCM Variant Coding Module
+63	vi_VN	EBCM Variant Coding Module
+63	zh_CN	变量编码模块
+63	zh_TW	EBCM Variant Coding Module
+64	bg_BG	RDM Operational Software
+64	cs_CZ	RDM Operational Software
+64	da_DK	RDM Operational Software
+64	de_DE	RDM Betriebs-Software
+64	el_GR	RDM Operational Software
+64	en_GB	RDM Operational Software
+64	es_ES	Software operativo del RDM
+64	fi_FI	RDM Operational Software
+64	fr_FR	RDM Logiciel opérationnel
+64	hr_HR	RDM Operational Software
+64	hu_HU	RDM Operational Software
+64	it_IT	Software operativo RDM
+64	ja_JP	RDMオペレーションソフトウェア
+64	ko_KR	RDM Operational Software
+64	nl_NL	RDM Operationele software
+64	no_NO	RDM Operational Software
+64	pl_PL	RDM Operational Software
+64	pt_BR	RDM Operational Software
+64	pt_PT	RDM Operational Software
+64	ro_RO	RDM Operational Software
+64	ru_RU	RDM Operational Software
+64	sl_SI	RDM Operational Software
+64	sv_SE	RDM Operational Software
+64	th_TH	RDM Operational Software
+64	tr_TR	RDM Operational Software
+64	vi_VN	RDM Operational Software
+64	zh_CN	RDM操作软件
+64	zh_TW	RDM Operational Software
+65	bg_BG	RDM Calibration Module
+65	cs_CZ	RDM Calibration Module
+65	da_DK	RDM Calibration Module
+65	de_DE	RDM Kalibrierungsmodul
+65	el_GR	RDM Calibration Module
+65	en_GB	RDM Calibration Module
+65	es_ES	Módulo de calibración del RDM
+65	fi_FI	RDM Calibration Module
+65	fr_FR	RDM Module d'étalonnage
+65	hr_HR	RDM Calibration Module
+65	hu_HU	RDM Calibration Module
+65	it_IT	Modulo taratura RDM
+65	ja_JP	RDMキャリブレーションモジュール
+65	ko_KR	RDM Calibration Module
+65	nl_NL	RDM IJkingsmodule
+65	no_NO	RDM Calibration Module
+65	pl_PL	RDM Calibration Module
+65	pt_BR	RDM Calibration Module
+65	pt_PT	RDM Calibration Module
+65	ro_RO	RDM Calibration Module
+65	ru_RU	RDM Calibration Module
+65	sl_SI	RDM Calibration Module
+65	sv_SE	RDM Calibration Module
+65	th_TH	RDM Calibration Module
+65	tr_TR	RDM Calibration Module
+65	vi_VN	RDM Calibration Module
+65	zh_CN	RDM校准模块
+65	zh_TW	RDM Calibration Module
+66	bg_BG	IPC Operational Software
+66	cs_CZ	IPC Operational Software
+66	da_DK	IPC Operational Software
+66	de_DE	IPC Betriebs-Software
+66	el_GR	IPC Operational Software
+66	en_GB	IPC Operational Software
+66	es_ES	Software operativo del IPC
+66	fi_FI	IPC Operational Software
+66	fr_FR	IPC Logiciel opérationnel
+66	hr_HR	IPC Operational Software
+66	hu_HU	IPC Operational Software
+66	it_IT	Software operativo IPC
+66	ja_JP	IPCオペレーションソフトウェア
+66	ko_KR	IPC Operational Software
+66	nl_NL	IPC Operationele software
+66	no_NO	IPC Operational Software
+66	pl_PL	IPC Operational Software
+66	pt_BR	IPC Operational Software
+66	pt_PT	IPC Operational Software
+66	ro_RO	IPC Operational Software
+66	ru_RU	IPC Operational Software
+66	sl_SI	IPC Operational Software
+66	sv_SE	IPC Operational Software
+66	th_TH	IPC Operational Software
+66	tr_TR	IPC Operational Software
+66	vi_VN	IPC Operational Software
+66	zh_CN	IPC操作软件
+66	zh_TW	IPC Operational Software
+67	bg_BG	IPC Calibration Module
+67	cs_CZ	IPC Calibration Module
+67	da_DK	IPC Calibration Module
+67	de_DE	IPC Kalibrierungsmodul
+67	el_GR	IPC Calibration Module
+67	en_GB	IPC Calibration Module
+67	es_ES	Módulo de calibración del IPC
+67	fi_FI	IPC Calibration Module
+67	fr_FR	IPC Module d'étalonnage
+67	hr_HR	IPC Calibration Module
+67	hu_HU	IPC Calibration Module
+67	it_IT	Modulo taratura IPC
+67	ja_JP	IPCキャリブレーションモジュール
+67	ko_KR	IPC Calibration Module
+67	nl_NL	IPC IJkingsmodule
+67	no_NO	IPC Calibration Module
+67	pl_PL	IPC Calibration Module
+67	pt_BR	IPC Calibration Module
+67	pt_PT	IPC Calibration Module
+67	ro_RO	IPC Calibration Module
+67	ru_RU	IPC Calibration Module
+67	sl_SI	IPC Calibration Module
+67	sv_SE	IPC Calibration Module
+67	th_TH	IPC Calibration Module
+67	tr_TR	IPC Calibration Module
+67	vi_VN	IPC Calibration Module
+67	zh_CN	IPC校准模块
+67	zh_TW	IPC Calibration Module
+70	bg_BG	PROM Identifier
+70	cs_CZ	PROM Identifier
+70	da_DK	PROM Identifier
+70	de_DE	PROM Kennung
+70	el_GR	PROM Identifier
+70	en_GB	PROM Identifier
+70	es_ES	Identificador PROM
+70	fi_FI	PROM Identifier
+70	fr_FR	PROM Identifiant
+70	hr_HR	PROM Identifier
+70	hu_HU	PROM Identifier
+70	it_IT	PROM Identificatore
+70	ja_JP	PROM識別子
+70	ko_KR	PROM Identifier
+70	nl_NL	PROM-identificatie
+70	no_NO	PROM Identifier
+70	pl_PL	PROM Identifier
+70	pt_BR	PROM Identifier
+70	pt_PT	PROM Identifier
+70	ro_RO	PROM Identifier
+70	ru_RU	PROM Identifier
+70	sl_SI	PROM Identifier
+70	sv_SE	PROM Identifier
+70	th_TH	PROM Identifier
+70	tr_TR	PROM Identifier
+70	vi_VN	PROM Identifier
+70	zh_CN	PROM识别器
+70	zh_TW	PROM Identifier
+90	bg_BG	ARM Приложение
+90	cs_CZ	Aplikace ARM
+90	da_DK	ARM Program
+90	de_DE	ARM Anwendung
+90	el_GR	Εφαρμογή ARM
+90	en_GB	ARM Application
+90	es_ES	Aplicación ARM
+90	fi_FI	ARM -sovellus
+90	fr_FR	Application ARM
+90	hr_HR	ARM aplikacija
+90	hu_HU	ARM alkalmazás
+90	it_IT	Applicazione ARM
+90	ja_JP	ARMアプリケーション
+90	ko_KR	ARM 애플리케이션
+90	nl_NL	ARM-toepassing
+90	no_NO	ARM-applikasjon
+90	pl_PL	Aplikacja ARM
+90	pt_BR	Aplicação ARM
+90	pt_PT	Aplicação do ARM
+90	ro_RO	Aplicaţie ARM
+90	ru_RU	Программа ARM
+90	sl_SI	Uporaba ARM
+90	sv_SE	ARM Användning
+90	th_TH	การใช้งาน ARM
+90	tr_TR	ARM Uygulama
+90	vi_VN	ARM Application
+90	zh_CN	ARM应用程序
+90	zh_TW	ARM應用程序
+91	bg_BG	DSP Приложение
+91	cs_CZ	Aplikace DSP
+91	da_DK	DSP Program
+91	de_DE	DSP Anwendung
+91	el_GR	Εφαρμογή DSP
+91	en_GB	DSP Application
+91	es_ES	Aplicación DSP
+91	fi_FI	DSP -sovellus
+91	fr_FR	Application DSP
+91	hr_HR	DSP aplikacija
+91	hu_HU	DSP alkalmazás
+91	it_IT	Applicazione DSP
+91	ja_JP	DSPアプリケーション
+91	ko_KR	DSP 애플리케이션
+91	nl_NL	DSP-toepassing
+91	no_NO	DSP-applikasjon
+91	pl_PL	Aplikacja DSP
+91	pt_BR	Aplicação DSP
+91	pt_PT	Aplicação do DSP
+91	ro_RO	Aplicaţie DSP
+91	ru_RU	Программа DSP
+91	sl_SI	Uporaba DSP
+91	sv_SE	DSP Användning
+91	th_TH	การใช้งาน DSP
+91	tr_TR	DSP Uygulama
+91	vi_VN	DSP Application
+91	zh_CN	DSP 应用程序
+91	zh_TW	DSP應用程序
+92	bg_BG	Немски език
+92	cs_CZ	Němčina
+92	da_DK	Tysk
+92	de_DE	Deutsche Sprache
+92	el_GR	Γερμανική Γλώσσα
+92	en_GB	German Language
+92	es_ES	Alemán
+92	fi_FI	Saksan kieli
+92	fr_FR	Langue allemande
+92	hr_HR	Njemački jezik
+92	hu_HU	Német nyelv
+92	it_IT	Lingua tedesca
+92	ja_JP	ドイツ語
+92	ko_KR	독어
+92	nl_NL	Duitse taal
+92	no_NO	Tysk språk
+92	pl_PL	Język niemiecki
+92	pt_BR	Idioma alemão
+92	pt_PT	Idioma Alemão
+92	ro_RO	Limba germană
+92	ru_RU	Немецкий язык
+92	sl_SI	Nemški jezik
+92	sv_SE	Tyska språket
+92	th_TH	ภาษาเยอรมัน
+92	tr_TR	Almanca Dili
+92	vi_VN	German Language
+92	zh_CN	德语
+92	zh_TW	德語
+93	bg_BG	Английски език
+93	cs_CZ	Angličtina
+93	da_DK	Engelsk
+93	de_DE	Englische Sprache
+93	el_GR	Αγγλική Γλώσσα
+93	en_GB	English Language
+93	es_ES	Inglés
+93	fi_FI	Englannin kieli
+93	fr_FR	Langue anglaise
+93	hr_HR	Engleski jezik
+93	hu_HU	Angol nyelv
+93	it_IT	Lingua inglese
+93	ja_JP	英語
+93	ko_KR	영어
+93	nl_NL	Engelse taal
+93	no_NO	Engelsk språk
+93	pl_PL	Język angielski
+93	pt_BR	Idioma inglês
+93	pt_PT	Idioma Inglês
+93	ro_RO	Limba engleză
+93	ru_RU	Английский язык
+93	sl_SI	Angleški jezik
+93	sv_SE	Engelska språket
+93	th_TH	ภาษาอังกฤษ
+93	tr_TR	İngilizce Dili
+93	vi_VN	English Language
+93	zh_CN	英语
+93	zh_TW	英語
+94	bg_BG	Френски език
+94	cs_CZ	Francouzština
+94	da_DK	Fransk
+94	de_DE	Französische Sprache
+94	el_GR	Γαλλική Γλώσσα
+94	en_GB	French Language
+94	es_ES	Francés
+94	fi_FI	Ranskan kieli
+94	fr_FR	Langue française
+94	hr_HR	Francuski jezik
+94	hu_HU	Francia nyelv
+94	it_IT	Lingua francese
+94	ja_JP	フランス語
+94	ko_KR	프랑스어
+94	nl_NL	Franse taal
+94	no_NO	Fransk språk
+94	pl_PL	Język francuski
+94	pt_BR	Idioma francês
+94	pt_PT	Idioma Francês
+94	ro_RO	Limba franceză
+94	ru_RU	Французский язык
+94	sl_SI	Francoski jezik
+94	sv_SE	Franska språket
+94	th_TH	ภาษาฝรั่งเศส
+94	tr_TR	Fransızca Dili
+94	vi_VN	French Language
+94	zh_CN	法语
+94	zh_TW	法語
+95	bg_BG	Италиански език
+95	cs_CZ	Italština
+95	da_DK	Italiensk
+95	de_DE	Italienische Sprache
+95	el_GR	Ιταλική Γλώσσα
+95	en_GB	Italian Language
+95	es_ES	Italiano
+95	fi_FI	Italian kieli
+95	fr_FR	Langue italienne
+95	hr_HR	Talijanski jezik
+95	hu_HU	Olasz nyelv
+95	it_IT	Lingua italiana
+95	ja_JP	イタリア語
+95	ko_KR	이태리어
+95	nl_NL	Italiaanse taal
+95	no_NO	Italiensk språk
+95	pl_PL	Język włoski
+95	pt_BR	Idioma italiano
+95	pt_PT	Idioma Italiano
+95	ro_RO	Limba italiană
+95	ru_RU	Итальянский язык
+95	sl_SI	Italijanski jezik
+95	sv_SE	Italienska språket
+95	th_TH	ภาษาอิตาเลียน
+95	tr_TR	İtalyanca Dili
+95	vi_VN	Italian Language
+95	zh_CN	意大利语
+95	zh_TW	義大利語
+96	bg_BG	Испански език
+96	cs_CZ	Španělština
+96	da_DK	Spansk
+96	de_DE	Spanische Sprache
+96	el_GR	Ισπανική Γλώσσα
+96	en_GB	Spanish Language
+96	es_ES	Español
+96	fi_FI	Espanjan kieli
+96	fr_FR	Langue espagnole
+96	hr_HR	Španjolski jezik
+96	hu_HU	Spanyol nyelv
+96	it_IT	Lingua spagnola
+96	ja_JP	スペイン語
+96	ko_KR	스페인어
+96	nl_NL	Spaanse taal
+96	no_NO	Spansk språk
+96	pl_PL	Język hiszpański
+96	pt_BR	Idioma espanhol
+96	pt_PT	Idioma Espanhol
+96	ro_RO	Limba spaniolă
+96	ru_RU	Испанский язык
+96	sl_SI	Španski jezik
+96	sv_SE	Spanska språket
+96	th_TH	ภาษาสเปน
+96	tr_TR	İspanyolca Dili
+96	vi_VN	Spanish Language
+96	zh_CN	西班牙语
+96	zh_TW	西班牙語
+97	bg_BG	Нидерландски език
+97	cs_CZ	Holandština
+97	da_DK	Hollandsk
+97	de_DE	Niederländische Sprache
+97	el_GR	Ολλανδική Γλώσσα
+97	en_GB	Dutch Language
+97	es_ES	Holandés
+97	fi_FI	Hollannin kieli
+97	fr_FR	Langue néerlandaise
+97	hr_HR	Nizozemski jezik
+97	hu_HU	Holland nyelv
+97	it_IT	Lingua olandese
+97	ja_JP	オランダ語
+97	ko_KR	네덜란드어
+97	nl_NL	Nederlandse taal
+97	no_NO	Nederlandsk språk
+97	pl_PL	Język holenderski
+97	pt_BR	Idioma holandês
+97	pt_PT	Idioma Holandês
+97	ro_RO	Limba olandeză
+97	ru_RU	Голландский язык
+97	sl_SI	Nizozemski jezik
+97	sv_SE	Holländska språket
+97	th_TH	ภาษาดัชต์
+97	tr_TR	Felemenkçe Dili
+97	vi_VN	Dutch Language
+97	zh_CN	荷兰语
+97	zh_TW	荷蘭語
+101	bg_BG	BOOT SW Number
+101	cs_CZ	BOOT SW Number
+101	da_DK	BOOT SW Number
+101	de_DE	BOOT SW Nummer
+101	el_GR	BOOT SW Number
+101	en_GB	BOOT SW Number
+101	es_ES	Número de software BOOT
+101	fi_FI	BOOT SW Number
+101	fr_FR	Numéro BOOT SW
+101	hr_HR	BOOT SW Number
+101	hu_HU	BOOT SW Number
+101	it_IT	Numero SW BOOT
+101	ja_JP	ブートソフトウェア番号
+101	ko_KR	BOOT SW Number
+101	nl_NL	BOOT-softwarenummer
+101	no_NO	BOOT SW Number
+101	pl_PL	BOOT SW Number
+101	pt_BR	BOOT SW Number
+101	pt_PT	BOOT SW Number
+101	ro_RO	BOOT SW Number
+101	ru_RU	BOOT SW Number
+101	sl_SI	BOOT SW Number
+101	sv_SE	BOOT SW Number
+101	th_TH	BOOT SW Number
+101	tr_TR	BOOT SW Number
+101	vi_VN	BOOT SW Number
+101	zh_CN	导入 SW 号码
+101	zh_TW	BOOT SW Number
+102	bg_BG	ECU SW Number
+102	cs_CZ	ECU SW Number
+102	da_DK	ECU SW Number
+102	de_DE	ECU SW Nummer
+102	el_GR	ECU SW Number
+102	en_GB	ECU SW Number
+102	es_ES	Número de software ECU
+102	fi_FI	ECU SW Number
+102	fr_FR	Numéro ECU SW
+102	hr_HR	ECU SW Number
+102	hu_HU	ECU SW Number
+102	it_IT	Numero SW ECU
+102	ja_JP	ECUソフトウェア番号
+102	ko_KR	ECU SW Number
+102	nl_NL	ECU-softwarenummer
+102	no_NO	ECU SW Number
+102	pl_PL	ECU SW Number
+102	pt_BR	ECU SW Number
+102	pt_PT	ECU SW Number
+102	ro_RO	ECU SW Number
+102	ru_RU	ECU SW Number
+102	sl_SI	ECU SW Number
+102	sv_SE	ECU SW Number
+102	th_TH	ECU SW Number
+102	tr_TR	ECU SW Number
+102	vi_VN	ECU SW Number
+102	zh_CN	ECU SW 号码
+102	zh_TW	ECU SW Number
+103	bg_BG	Calibration Number
+103	cs_CZ	Calibration Number
+103	da_DK	Calibration Number
+103	de_DE	Kalibrierungsnummer
+103	el_GR	Calibration Number
+103	en_GB	Calibration Number
+103	es_ES	Número de calibración
+103	fi_FI	Calibration Number
+103	fr_FR	Numéro d'étalonnage
+103	hr_HR	Calibration Number
+103	hu_HU	Calibration Number
+103	it_IT	Numero di taratura
+103	ja_JP	キャリブレーション番号
+103	ko_KR	Calibration Number
+103	nl_NL	IJkingsnummer
+103	no_NO	Calibration Number
+103	pl_PL	Calibration Number
+103	pt_BR	Calibration Number
+103	pt_PT	Calibration Number
+103	ro_RO	Calibration Number
+103	ru_RU	Calibration Number
+103	sl_SI	Calibration Number
+103	sv_SE	Calibration Number
+103	th_TH	Calibration Number
+103	tr_TR	Calibration Number
+103	vi_VN	Calibration Number
+103	zh_CN	校准号码
+103	zh_TW	Calibration Number
+110	bg_BG	ECU SW Number
+110	cs_CZ	ECU SW Number
+110	da_DK	ECU SW Number
+110	de_DE	ECU SW Nummer
+110	el_GR	ECU SW Number
+110	en_GB	ECU SW Number
+110	es_ES	Número de software ECU
+110	fi_FI	ECU SW Number
+110	fr_FR	Numéro ECU SW
+110	hr_HR	ECU SW Number
+110	hu_HU	ECU SW Number
+110	it_IT	Numero SW ECU
+110	ja_JP	ECUソフトウェア番号
+110	ko_KR	ECU SW Number
+110	nl_NL	ECU-softwarenummer
+110	no_NO	ECU SW Number
+110	pl_PL	ECU SW Number
+110	pt_BR	ECU SW Number
+110	pt_PT	ECU SW Number
+110	ro_RO	ECU SW Number
+110	ru_RU	ECU SW Number
+110	sl_SI	ECU SW Number
+110	sv_SE	ECU SW Number
+110	th_TH	ECU SW Number
+110	tr_TR	ECU SW Number
+110	vi_VN	ECU SW Number
+110	zh_CN	ECU SW 号码
+110	zh_TW	ECU SW Number
+111	bg_BG	ECU SW Version Number
+111	cs_CZ	ECU SW Version Number
+111	da_DK	ECU SW Version Number
+111	de_DE	ECU SW Versionsnummer
+111	el_GR	ECU SW Version Number
+111	en_GB	ECU SW Version Number
+111	es_ES	Número de versión de software ECU
+111	fi_FI	ECU SW Version Number
+111	fr_FR	Numéro de version ECU SW
+111	hr_HR	ECU SW Version Number
+111	hu_HU	ECU SW Version Number
+111	it_IT	Numero versione SW ECU
+111	ja_JP	ECUソフトウェアバージョン番号
+111	ko_KR	ECU SW Version Number
+111	nl_NL	ECU-softwareversienummer
+111	no_NO	ECU SW Version Number
+111	pl_PL	ECU SW Version Number
+111	pt_BR	ECU SW Version Number
+111	pt_PT	ECU SW Version Number
+111	ro_RO	ECU SW Version Number
+111	ru_RU	ECU SW Version Number
+111	sl_SI	ECU SW Version Number
+111	sv_SE	ECU SW Version Number
+111	th_TH	ECU SW Version Number
+111	tr_TR	ECU SW Version Number
+111	vi_VN	ECU SW Version Number
+111	zh_CN	ECU SW 版本号码
+111	zh_TW	ECU SW Version Number
+121	bg_BG	SDM Operational Software
+121	cs_CZ	SDM Operational Software
+121	da_DK	SDM Operational Software
+121	de_DE	SDM Betriebs-Software
+121	el_GR	SDM Operational Software
+121	en_GB	SDM Operational Software
+121	es_ES	Software operativo del SDM
+121	fi_FI	SDM Operational Software
+121	fr_FR	SDM Logiciel opérationnel
+121	hr_HR	SDM Operational Software
+121	hu_HU	SDM Operational Software
+121	it_IT	Software operativo SDM
+121	ja_JP	SDMオペレーションソフトウェア
+121	ko_KR	SDM Operational Software
+121	nl_NL	SDM Operationele software
+121	no_NO	SDM Operational Software
+121	pl_PL	SDM Operational Software
+121	pt_BR	SDM Operational Software
+121	pt_PT	SDM Operational Software
+121	ro_RO	SDM Operational Software
+121	ru_RU	SDM Operational Software
+121	sl_SI	SDM Operational Software
+121	sv_SE	SDM Operational Software
+121	th_TH	SDM Operational Software
+121	tr_TR	SDM Operational Software
+121	vi_VN	SDM Operational Software
+121	zh_CN	SDM操作软件
+121	zh_TW	SDM Operational Software
+122	bg_BG	SDM Calibration Module
+122	cs_CZ	SDM Calibration Module
+122	da_DK	SDM Calibration Module
+122	de_DE	SDM Kalibrierungsmodul
+122	el_GR	SDM Calibration Module
+122	en_GB	SDM Calibration Module
+122	es_ES	Módulo de calibración del SDM
+122	fi_FI	SDM Calibration Module
+122	fr_FR	SDM Module d'étalonnage
+122	hr_HR	SDM Calibration Module
+122	hu_HU	SDM Calibration Module
+122	it_IT	Modulo taratura SDM
+122	ja_JP	SDMキャリブレーションモジュール
+122	ko_KR	SDM Calibration Module
+122	nl_NL	SDM IJkingsmodule
+122	no_NO	SDM Calibration Module
+122	pl_PL	SDM Calibration Module
+122	pt_BR	SDM Calibration Module
+122	pt_PT	SDM Calibration Module
+122	ro_RO	SDM Calibration Module
+122	ru_RU	SDM Calibration Module
+122	sl_SI	SDM Calibration Module
+122	sv_SE	SDM Calibration Module
+122	th_TH	SDM Calibration Module
+122	tr_TR	SDM Calibration Module
+122	vi_VN	SDM Calibration Module
+122	zh_CN	SDM校准模块
+122	zh_TW	SDM Calibration Module
+125	bg_BG	TDM Operational Software
+125	cs_CZ	TDM Operational Software
+125	da_DK	TDM Operational Software
+125	de_DE	TDM Betriebs-Software
+125	el_GR	TDM Operational Software
+125	en_GB	TDM Operational Software
+125	es_ES	Software operativo del TDM
+125	fi_FI	TDM Operational Software
+125	fr_FR	TDM Logiciel opérationnel
+125	hr_HR	TDM Operational Software
+125	hu_HU	TDM Operational Software
+125	it_IT	Software operativo TDM
+125	ja_JP	TDMオペレーションソフトウェア
+125	ko_KR	TDM Operational Software
+125	nl_NL	TDM Operationele software
+125	no_NO	TDM Operational Software
+125	pl_PL	TDM Operational Software
+125	pt_BR	TDM Operational Software
+125	pt_PT	TDM Operational Software
+125	ro_RO	TDM Operational Software
+125	ru_RU	TDM Operational Software
+125	sl_SI	TDM Operational Software
+125	sv_SE	TDM Operational Software
+125	th_TH	TDM Operational Software
+125	tr_TR	TDM Operational Software
+125	vi_VN	TDM Operational Software
+125	zh_CN	TDM运作软件
+125	zh_TW	TDM Operational Software
+126	bg_BG	TDM Calibration Module
+126	cs_CZ	TDM Calibration Module
+126	da_DK	TDM Calibration Module
+126	de_DE	TDM Kalibrierungsmodul
+126	el_GR	TDM Calibration Module
+126	en_GB	TDM Calibration Module
+126	es_ES	Módulo de calibración del TDM
+126	fi_FI	TDM Calibration Module
+126	fr_FR	TDM Module d'étalonnage
+126	hr_HR	TDM Calibration Module
+126	hu_HU	TDM Calibration Module
+126	it_IT	Modulo taratura TDM
+126	ja_JP	TDMキャリブレーションモジュール
+126	ko_KR	TDM Calibration Module
+126	nl_NL	TDM IJkingsmodule
+126	no_NO	TDM Calibration Module
+126	pl_PL	TDM Calibration Module
+126	pt_BR	TDM Calibration Module
+126	pt_PT	TDM Calibration Module
+126	ro_RO	TDM Calibration Module
+126	ru_RU	TDM Calibration Module
+126	sl_SI	TDM Calibration Module
+126	sv_SE	TDM Calibration Module
+126	th_TH	TDM Calibration Module
+126	tr_TR	TDM Calibration Module
+126	vi_VN	TDM Calibration Module
+126	zh_CN	TDM校准模块
+126	zh_TW	TDM Calibration Module
+127	bg_BG	VTD Relearn Module
+127	cs_CZ	VTD Relearn Module
+127	da_DK	VTD Relearn Module
+127	de_DE	VTD Modul zum erneuten Einlernen
+127	el_GR	VTD Relearn Module
+127	en_GB	VTD Relearn Module
+127	es_ES	Módulo de reaprendizaje del VTD
+127	fi_FI	VTD Relearn Module
+127	fr_FR	VTD Module de révision
+127	hr_HR	VTD Relearn Module
+127	hu_HU	VTD Relearn Module
+127	it_IT	Modulo di riapprendimento VTD
+127	ja_JP	VTD再学習モジュール
+127	ko_KR	VTD Relearn Module
+127	nl_NL	VTD module opnieuw leren
+127	no_NO	VTD Relearn Module
+127	pl_PL	VTD Relearn Module
+127	pt_BR	VTD Relearn Module
+127	pt_PT	VTD Relearn Module
+127	ro_RO	VTD Relearn Module
+127	ru_RU	VTD Relearn Module
+127	sl_SI	VTD Relearn Module
+127	sv_SE	VTD Relearn Module
+127	th_TH	VTD Relearn Module
+127	tr_TR	VTD Relearn Module
+127	vi_VN	VTD Relearn Module
+127	zh_CN	VTD重新读取模块
+127	zh_TW	VTD Relearn Module
+129	bg_BG	VTD Операционен софтуер
+129	cs_CZ	Operační software VTD
+129	da_DK	VTD Software til anvendelse
+129	de_DE	VTD Betriebs-Software
+129	el_GR	Λογισμικό λειτουργίας VTD
+129	en_GB	VTD Operational Software
+129	es_ES	VTD Software operativo
+129	fi_FI	VTD Toiminnallinen ohjelmisto
+129	fr_FR	Logiciel opérationnel VTD
+129	hr_HR	VTD operativni softver
+129	hu_HU	VTD operációs szoftver
+129	it_IT	Software operativo VTD
+129	ja_JP	VTDオペレーションソフトウェア
+129	ko_KR	VTD 작동 소프트웨어
+129	nl_NL	VTD operationele software
+129	no_NO	VTD Driftsprogramvare
+129	pl_PL	Oprogramowanie operacyjne VTD
+129	pt_BR	VTD Software operacional
+129	pt_PT	Software Operacional VTD
+129	ro_RO	VTD Software operaţional
+129	ru_RU	VTD Рабочее программное обеспечение
+129	sl_SI	Operacijska programska oprema VTD
+129	sv_SE	VTD operativ programvara
+129	th_TH	ซอฟต์แวร์ปฏิบัติการ VTD
+129	tr_TR	VTD İşlem Yazılımı
+129	vi_VN	VTD Operational Software
+129	zh_CN	VTD操作软件
+129	zh_TW	VTD操作軟體
+130	bg_BG	VTD Калибриране ID
+130	cs_CZ	ID Kalibrace VTD
+130	da_DK	VTD Kalibrering ID
+130	de_DE	VTD-Kalibrierung ID
+130	el_GR	ID Βαθμονόμησης VTD
+130	en_GB	VTD Calibration ID
+130	es_ES	VTD Calibración ID
+130	fi_FI	VTD Kalibrointi ID
+130	fr_FR	ID Étalonnage VTD
+130	hr_HR	VTD kalibriranje ID
+130	hu_HU	VTD kalibrálás ID
+130	it_IT	Taratura VTD ID
+130	ja_JP	VTDキャリブレーションID
+130	ko_KR	VTD 보정 ID
+130	nl_NL	VTD-ijkings-ID
+130	no_NO	VTD Kalibrering ID
+130	pl_PL	VTD Kalibracja ID
+130	pt_BR	VTD Calibragem ID
+130	pt_PT	ID Calibragem VTD
+130	ro_RO	VTD ID Calibrare
+130	ru_RU	VTD Калибровка ID
+130	sl_SI	ID umerjanja VTD
+130	sv_SE	VTD-kalibrering ID
+130	th_TH	ID การปรับเทียบ VTD
+130	tr_TR	VTD Kalibrasyonu ID
+130	vi_VN	VTD Calibration ID
+130	zh_CN	VTD校准ID
+130	zh_TW	VTD校準ID
+131	bg_BG	RFA Operational Software
+131	cs_CZ	RFA Operational Software
+131	da_DK	RFA Operational Software
+131	de_DE	RFA Betriebs-Software
+131	el_GR	RFA Operational Software
+131	en_GB	RFA Operational Software
+131	es_ES	Software operativo del RFA
+131	fi_FI	RFA Operational Software
+131	fr_FR	RFA Logiciel opérationnel
+131	hr_HR	RFA Operational Software
+131	hu_HU	RFA Operational Software
+131	it_IT	Software operativo RFA
+131	ja_JP	RFAオペレーションソフトウェア
+131	ko_KR	RFA Operational Software
+131	nl_NL	RFA Operationele software
+131	no_NO	RFA Operational Software
+131	pl_PL	RFA Operational Software
+131	pt_BR	RFA Operational Software
+131	pt_PT	RFA Operational Software
+131	ro_RO	RFA Operational Software
+131	ru_RU	RFA Operational Software
+131	sl_SI	RFA Operational Software
+131	sv_SE	RFA Operational Software
+131	th_TH	RFA Operational Software
+131	tr_TR	RFA Operational Software
+131	vi_VN	RFA Operational Software
+131	zh_CN	RFA运作软件
+131	zh_TW	RFA Operational Software
+132	bg_BG	RFA Boot Software
+132	cs_CZ	RFA Boot Software
+132	da_DK	RFA Boot Software
+132	de_DE	RFA Bootsoftware
+132	el_GR	RFA Boot Software
+132	en_GB	RFA Boot Software
+132	es_ES	Software de arranque del RFA
+132	fi_FI	RFA Boot Software
+132	fr_FR	RFA Logiciel Amorce
+132	hr_HR	RFA Boot Software
+132	hu_HU	RFA Boot Software
+132	it_IT	Software avvio RFA
+132	ja_JP	RFAブートソフトウェア
+132	ko_KR	RFA Boot Software
+132	nl_NL	RFA Opstartsoftware
+132	no_NO	RFA Boot Software
+132	pl_PL	RFA Boot Software
+132	pt_BR	RFA Boot Software
+132	pt_PT	RFA Boot Software
+132	ro_RO	RFA Boot Software
+132	ru_RU	RFA Boot Software
+132	sl_SI	RFA Boot Software
+132	sv_SE	RFA Boot Software
+132	th_TH	RFA Boot Software
+132	tr_TR	RFA Boot Software
+132	vi_VN	RFA Boot Software
+132	zh_CN	RFA导入软件
+132	zh_TW	RFA Boot Software
+133	bg_BG	RFA Operational Software HG
+133	cs_CZ	RFA Operational Software HG
+133	da_DK	RFA Operational Software HG
+133	de_DE	RFA Betriebs-Software HG
+133	el_GR	RFA Operational Software HG
+133	en_GB	RFA Operational Software HG
+133	es_ES	Software operativo HG del RFA
+133	fi_FI	RFA Operational Software HG
+133	fr_FR	RFA Logiciel opérationnel HG
+133	hr_HR	RFA Operational Software HG
+133	hu_HU	RFA Operational Software HG
+133	it_IT	Software operativo HG RFA
+133	ja_JP	RFAオペレーションソフトウェアHG
+133	ko_KR	RFA Operational Software HG
+133	nl_NL	RFA Operationele software HG
+133	no_NO	RFA Operational Software HG
+133	pl_PL	RFA Operational Software HG
+133	pt_BR	RFA Operational Software HG
+133	pt_PT	RFA Operational Software HG
+133	ro_RO	RFA Operational Software HG
+133	ru_RU	RFA Operational Software HG
+133	sl_SI	RFA Operational Software HG
+133	sv_SE	RFA Operational Software HG
+133	th_TH	RFA Operational Software HG
+133	tr_TR	RFA Operational Software HG
+133	vi_VN	RFA Operational Software HG
+133	zh_CN	RFA运作软件HG
+133	zh_TW	RFA Operational Software HG
+134	bg_BG	RFA Calibration Module
+134	cs_CZ	RFA Calibration Module
+134	da_DK	RFA Calibration Module
+134	de_DE	RFA Kalibrierungsmodul
+134	el_GR	RFA Calibration Module
+134	en_GB	RFA Calibration Module
+134	es_ES	Módulo de calibración del RFA
+134	fi_FI	RFA Calibration Module
+134	fr_FR	RFA Module d'étalonnage
+134	hr_HR	RFA Calibration Module
+134	hu_HU	RFA Calibration Module
+134	it_IT	Modulo taratura RFA
+134	ja_JP	RFAキャリブレーションモジュール
+134	ko_KR	RFA Calibration Module
+134	nl_NL	RFA IJkingsmodule
+134	no_NO	RFA Calibration Module
+134	pl_PL	RFA Calibration Module
+134	pt_BR	RFA Calibration Module
+134	pt_PT	RFA Calibration Module
+134	ro_RO	RFA Calibration Module
+134	ru_RU	RFA Calibration Module
+134	sl_SI	RFA Calibration Module
+134	sv_SE	RFA Calibration Module
+134	th_TH	RFA Calibration Module
+134	tr_TR	RFA Calibration Module
+134	vi_VN	RFA Calibration Module
+134	zh_CN	RFA校准模块
+134	zh_TW	RFA Calibration Module
+140	bg_BG	XBCM Operational Software
+140	cs_CZ	XBCM Operational Software
+140	da_DK	XBCM Operational Software
+140	de_DE	XBCM Betriebs-Software
+140	el_GR	XBCM Operational Software
+140	en_GB	XBCM Operational Software
+140	es_ES	Software operativo del XBCM
+140	fi_FI	XBCM Operational Software
+140	fr_FR	XBCM Logiciel opérationnel
+140	hr_HR	XBCM Operational Software
+140	hu_HU	XBCM Operational Software
+140	it_IT	Software operativo XBCM
+140	ja_JP	XBCMオペレーションソフトウェア
+140	ko_KR	XBCM Operational Software
+140	nl_NL	XBCM Operationele software
+140	no_NO	XBCM Operational Software
+140	pl_PL	XBCM Operational Software
+140	pt_BR	XBCM Operational Software
+140	pt_PT	XBCM Operational Software
+140	ro_RO	XBCM Operational Software
+140	ru_RU	XBCM Operational Software
+140	sl_SI	XBCM Operational Software
+140	sv_SE	XBCM Operational Software
+140	th_TH	XBCM Operational Software
+140	tr_TR	XBCM Operational Software
+140	vi_VN	XBCM Operational Software
+140	zh_CN	XBCM运作软件
+140	zh_TW	XBCM Operational Software
+141	bg_BG	XBCM Calibration Module
+141	cs_CZ	XBCM Calibration Module
+141	da_DK	XBCM Calibration Module
+141	de_DE	XBCM Kalibrierungsmodul
+141	el_GR	XBCM Calibration Module
+141	en_GB	XBCM Calibration Module
+141	es_ES	Módulo de calibración del XBCM
+141	fi_FI	XBCM Calibration Module
+141	fr_FR	XBCM Module d'étalonnage
+141	hr_HR	XBCM Calibration Module
+141	hu_HU	XBCM Calibration Module
+141	it_IT	Modulo taratura XBCM
+141	ja_JP	XBCMキャリブレーションモジュール
+141	ko_KR	XBCM Calibration Module
+141	nl_NL	XBCM IJkingsmodule
+141	no_NO	XBCM Calibration Module
+141	pl_PL	XBCM Calibration Module
+141	pt_BR	XBCM Calibration Module
+141	pt_PT	XBCM Calibration Module
+141	ro_RO	XBCM Calibration Module
+141	ru_RU	XBCM Calibration Module
+141	sl_SI	XBCM Calibration Module
+141	sv_SE	XBCM Calibration Module
+141	th_TH	XBCM Calibration Module
+141	tr_TR	XBCM Calibration Module
+141	vi_VN	XBCM Calibration Module
+141	zh_CN	XBCM校准模块
+141	zh_TW	XBCM Calibration Module
+150	bg_BG	Diesel Injector Replacement
+150	cs_CZ	Diesel Injector Replacement
+150	da_DK	Diesel Injector Replacement
+150	de_DE	ECM Austauschen von Einspritzdüsen-IQA
+150	el_GR	Diesel Injector Replacement
+150	en_GB	Diesel Injector Replacement
+150	es_ES	ECM, sustitución del IQA del inyector
+150	fi_FI	Diesel Injector Replacement
+150	fr_FR	ECM Remplacement de l'injecteur IQA
+150	hr_HR	Diesel Injector Replacement
+150	hu_HU	Diesel Injector Replacement
+150	it_IT	Sostituzione iniettore IQA ECM
+150	ja_JP	ECMインジェクターIQA交換
+150	ko_KR	Diesel Injector Replacement
+150	nl_NL	ECM-verstuiver-IQA-vervanging
+150	no_NO	Diesel Injector Replacement
+150	pl_PL	Diesel Injector Replacement
+150	pt_BR	Diesel Injector Replacement
+150	pt_PT	Diesel Injector Replacement
+150	ro_RO	Diesel Injector Replacement
+150	ru_RU	Diesel Injector Replacement
+150	sl_SI	Diesel Injector Replacement
+150	sv_SE	Diesel Injector Replacement
+150	th_TH	Diesel Injector Replacement
+150	tr_TR	Diesel Injector Replacement
+150	vi_VN	Diesel Injector Replacement
+150	zh_CN	ECM喷油器IQA更换
+150	zh_TW	Diesel Injector Replacement
+151	bg_BG	Driver Information Center Programming
+151	cs_CZ	Driver Information Center Programming
+151	da_DK	Driver Information Center Programming
+151	de_DE	Programmierung Fahrerinformationszentrum
+151	el_GR	Driver Information Center Programming
+151	en_GB	Driver Information Center Programming
+151	es_ES	Programación del centro de información del conductor
+151	fi_FI	Driver Information Center Programming
+151	fr_FR	Programmation centre d'informations pour conducteur
+151	hr_HR	Driver Information Center Programming
+151	hu_HU	Driver Information Center Programming
+151	it_IT	Programmazione (Driver Information Center)
+151	ja_JP	ドライバーインフォメーションセンタープログラミング
+151	ko_KR	Driver Information Center Programming
+151	nl_NL	Programmering bestuurdersinformatiecentrum
+151	no_NO	Driver Information Center Programming
+151	pl_PL	Driver Information Center Programming
+151	pt_BR	Driver Information Center Programming
+151	pt_PT	Driver Information Center Programming
+151	ro_RO	Driver Information Center Programming
+151	ru_RU	Driver Information Center Programming
+151	sl_SI	Driver Information Center Programming
+151	sv_SE	Driver Information Center Programming
+151	th_TH	Driver Information Center Programming
+151	tr_TR	Driver Information Center Programming
+151	vi_VN	Driver Information Center Programming
+151	zh_CN	驾驶员信息中心编程
+151	zh_TW	Driver Information Center Programming
+152	bg_BG	IPC Replacement
+152	cs_CZ	IPC Replacement
+152	da_DK	IPC Replacement
+152	de_DE	IPC Ersetzen
+152	el_GR	IPC Replacement
+152	en_GB	IPC Replacement
+152	es_ES	Sustitución del IPC
+152	fi_FI	IPC Replacement
+152	fr_FR	Remplacement IPC
+152	hr_HR	IPC Replacement
+152	hu_HU	IPC Replacement
+152	it_IT	Sostituzione IPC
+152	ja_JP	IPC交換
+152	ko_KR	IPC Replacement
+152	nl_NL	IPC-vervanging
+152	no_NO	IPC Replacement
+152	pl_PL	IPC Replacement
+152	pt_BR	IPC Replacement
+152	pt_PT	IPC Replacement
+152	ro_RO	IPC Replacement
+152	ru_RU	IPC Replacement
+152	sl_SI	IPC Replacement
+152	sv_SE	IPC Replacement
+152	th_TH	IPC Replacement
+152	tr_TR	IPC Replacement
+152	vi_VN	IPC Replacement
+152	zh_CN	IPC更换
+152	zh_TW	IPC Replacement
+155	bg_BG	Diesel Variant Coding
+155	cs_CZ	Diesel Variant Coding
+155	da_DK	Diesel Variant Coding
+155	de_DE	Diesel Variante Codierung
+155	el_GR	Diesel Variant Coding
+155	en_GB	Diesel Variant Coding
+155	es_ES	Codificación de variantes diésel
+155	fi_FI	Diesel Variant Coding
+155	fr_FR	Code de variante diesel
+155	hr_HR	Diesel Variant Coding
+155	hu_HU	Diesel Variant Coding
+155	it_IT	Codifica variante diesel
+155	ja_JP	ディーゼルモデルコーディング
+155	ko_KR	Diesel Variant Coding
+155	nl_NL	Dieselvariantcodering
+155	no_NO	Diesel Variant Coding
+155	pl_PL	Diesel Variant Coding
+155	pt_BR	Diesel Variant Coding
+155	pt_PT	Diesel Variant Coding
+155	ro_RO	Diesel Variant Coding
+155	ru_RU	Diesel Variant Coding
+155	sl_SI	Diesel Variant Coding
+155	sv_SE	Diesel Variant Coding
+155	th_TH	Diesel Variant Coding
+155	tr_TR	Diesel Variant Coding
+155	vi_VN	Diesel Variant Coding
+155	zh_CN	柴油型号设定
+155	zh_TW	Diesel Variant Coding
+160	bg_BG	ECM Wheel Circumference
+160	cs_CZ	ECM Wheel Circumference
+160	da_DK	ECM Wheel Circumference
+160	de_DE	ECM Reifenabrollumfang
+160	el_GR	ECM Wheel Circumference
+160	en_GB	ECM Wheel Circumference
+160	es_ES	Circunferencia de las ruedas ECM
+160	fi_FI	ECM Wheel Circumference
+160	fr_FR	ECM - Circonférence de roue
+160	hr_HR	ECM Wheel Circumference
+160	hu_HU	ECM Wheel Circumference
+160	it_IT	Circonferenza ruota ECM
+160	ja_JP	ECMホイール円周
+160	ko_KR	ECM Wheel Circumference
+160	nl_NL	ECM-bandomtrek
+160	no_NO	ECM Wheel Circumference
+160	pl_PL	ECM Wheel Circumference
+160	pt_BR	ECM Wheel Circumference
+160	pt_PT	ECM Wheel Circumference
+160	ro_RO	ECM Wheel Circumference
+160	ru_RU	ECM Wheel Circumference
+160	sl_SI	ECM Wheel Circumference
+160	sv_SE	ECM Wheel Circumference
+160	th_TH	ECM Wheel Circumference
+160	tr_TR	ECM Wheel Circumference
+160	vi_VN	ECM Wheel Circumference
+160	zh_CN	ECM车轮圆周
+160	zh_TW	ECM Wheel Circumference
+201	bg_BG	BCM Operational Software
+201	cs_CZ	BCM Operational Software
+201	da_DK	BCM Operational Software
+201	de_DE	BCM Betriebs-Software
+201	el_GR	BCM Operational Software
+201	en_GB	BCM Operational Software
+201	es_ES	Software operativo del BCM
+201	fi_FI	BCM Operational Software
+201	fr_FR	BCM Logiciel opérationnel
+201	hr_HR	BCM Operational Software
+201	hu_HU	BCM Operational Software
+201	it_IT	Software operativo BCM
+201	ja_JP	BCMオペレーションソフトウェア
+201	ko_KR	BCM Operational Software
+201	nl_NL	BCM Operationele software
+201	no_NO	BCM Operational Software
+201	pl_PL	BCM Operational Software
+201	pt_BR	BCM Operational Software
+201	pt_PT	BCM Operational Software
+201	ro_RO	BCM Operational Software
+201	ru_RU	BCM Operational Software
+201	sl_SI	BCM Operational Software
+201	sv_SE	BCM Operational Software
+201	th_TH	BCM Operational Software
+201	tr_TR	BCM Operational Software
+201	vi_VN	BCM Operational Software
+201	zh_CN	BCM操作软件
+201	zh_TW	BCM Operational Software
+202	bg_BG	BCM System Control Module
+202	cs_CZ	BCM System Control Module
+202	da_DK	BCM System Control Module
+202	de_DE	BCM Systemsteuergerät
+202	el_GR	BCM System Control Module
+202	en_GB	BCM System Control Module
+202	es_ES	Módulo de control del sistema BCM
+202	fi_FI	BCM System Control Module
+202	fr_FR	BCM Module Système de Contrôle
+202	hr_HR	BCM System Control Module
+202	hu_HU	BCM System Control Module
+202	it_IT	Modulo controllo sistema BCM
+202	ja_JP	BCMシステムコントロールモジュール
+202	ko_KR	BCM System Control Module
+202	nl_NL	BCM Systeemregelmodule
+202	no_NO	BCM System Control Module
+202	pl_PL	BCM System Control Module
+202	pt_BR	BCM System Control Module
+202	pt_PT	BCM System Control Module
+202	ro_RO	BCM System Control Module
+202	ru_RU	BCM System Control Module
+202	sl_SI	BCM System Control Module
+202	sv_SE	BCM System Control Module
+202	th_TH	BCM System Control Module
+202	tr_TR	BCM System Control Module
+202	vi_VN	BCM System Control Module
+202	zh_CN	BCM系统控制模块
+202	zh_TW	BCM System Control Module
+203	bg_BG	BCM Charge Control Module
+203	cs_CZ	BCM Charge Control Module
+203	da_DK	BCM Charge Control Module
+203	de_DE	BCM Modul Ladekontrolle
+203	el_GR	BCM Charge Control Module
+203	en_GB	BCM Charge Control Module
+203	es_ES	Módulo de control de carga del BCM
+203	fi_FI	BCM Charge Control Module
+203	fr_FR	BCM Module Contrôle de Charge
+203	hr_HR	BCM Charge Control Module
+203	hu_HU	BCM Charge Control Module
+203	it_IT	Centralina carica BCM
+203	ja_JP	BCMチャージコントロールモジュール
+203	ko_KR	BCM Charge Control Module
+203	nl_NL	BCM Laadregelmodule
+203	no_NO	BCM Charge Control Module
+203	pl_PL	BCM Charge Control Module
+203	pt_BR	BCM Charge Control Module
+203	pt_PT	BCM Charge Control Module
+203	ro_RO	BCM Charge Control Module
+203	ru_RU	BCM Charge Control Module
+203	sl_SI	BCM Charge Control Module
+203	sv_SE	BCM Charge Control Module
+203	th_TH	BCM Charge Control Module
+203	tr_TR	BCM Charge Control Module
+203	vi_VN	BCM Charge Control Module
+203	zh_CN	BCM充电控制模块
+203	zh_TW	BCM Charge Control Module
+204	bg_BG	BCM Head Lamp Control Module
+204	cs_CZ	BCM Head Lamp Control Module
+204	da_DK	BCM Head Lamp Control Module
+204	de_DE	BCM Scheinwerfer-Steuergerät
+204	el_GR	BCM Head Lamp Control Module
+204	en_GB	BCM Head Lamp Control Module
+204	es_ES	Módulo de control de faros del BCM
+204	fi_FI	BCM Head Lamp Control Module
+204	fr_FR	BCM Module de Contrôle de Phares
+204	hr_HR	BCM Head Lamp Control Module
+204	hu_HU	BCM Head Lamp Control Module
+204	it_IT	Centralina proiettori BCM
+204	ja_JP	BCMヘッドライトコントロールモジュール
+204	ko_KR	BCM Head Lamp Control Module
+204	nl_NL	BCM Koplampregelmodule
+204	no_NO	BCM Head Lamp Control Module
+204	pl_PL	BCM Head Lamp Control Module
+204	pt_BR	BCM Head Lamp Control Module
+204	pt_PT	BCM Head Lamp Control Module
+204	ro_RO	BCM Head Lamp Control Module
+204	ru_RU	BCM Head Lamp Control Module
+204	sl_SI	BCM Head Lamp Control Module
+204	sv_SE	BCM Head Lamp Control Module
+204	th_TH	BCM Head Lamp Control Module
+204	tr_TR	BCM Head Lamp Control Module
+204	vi_VN	BCM Head Lamp Control Module
+204	zh_CN	BCM前大灯控制模块
+204	zh_TW	BCM Head Lamp Control Module
+205	bg_BG	BCM Wiper Control Module
+205	cs_CZ	BCM Wiper Control Module
+205	da_DK	BCM Wiper Control Module
+205	de_DE	BCM Scheibenwischer-Steuergerät
+205	el_GR	BCM Wiper Control Module
+205	en_GB	BCM Wiper Control Module
+205	es_ES	Módulo de control del limpiaparabrisas del BCM
+205	fi_FI	BCM Wiper Control Module
+205	fr_FR	BCM Module de Contrôle des Essuie-Glace
+205	hr_HR	BCM Wiper Control Module
+205	hu_HU	BCM Wiper Control Module
+205	it_IT	Centralina tergicristallo BCM
+205	ja_JP	BCMワイパーコントロールモジュール
+205	ko_KR	BCM Wiper Control Module
+205	nl_NL	BCM Ruitenwisserregelmodule
+205	no_NO	BCM Wiper Control Module
+205	pl_PL	BCM Wiper Control Module
+205	pt_BR	BCM Wiper Control Module
+205	pt_PT	BCM Wiper Control Module
+205	ro_RO	BCM Wiper Control Module
+205	ru_RU	BCM Wiper Control Module
+205	sl_SI	BCM Wiper Control Module
+205	sv_SE	BCM Wiper Control Module
+205	th_TH	BCM Wiper Control Module
+205	tr_TR	BCM Wiper Control Module
+205	vi_VN	BCM Wiper Control Module
+205	zh_CN	BCM刮水器控制模块
+205	zh_TW	BCM Wiper Control Module
+206	bg_BG	BCM Lock Control Module
+206	cs_CZ	BCM Lock Control Module
+206	da_DK	BCM Lock Control Module
+206	de_DE	BCM Steuergerät Verriegelung
+206	el_GR	BCM Lock Control Module
+206	en_GB	BCM Lock Control Module
+206	es_ES	Módulo de control de bloqueo del BCM
+206	fi_FI	BCM Lock Control Module
+206	fr_FR	BCM Module de Contrôle de Verrouillage
+206	hr_HR	BCM Lock Control Module
+206	hu_HU	BCM Lock Control Module
+206	it_IT	Centralina bloccasterzo BCM
+206	ja_JP	BCMロックコントロールモジュール
+206	ko_KR	BCM Lock Control Module
+206	nl_NL	BCM Vergrendelingsregelmodule
+206	no_NO	BCM Lock Control Module
+206	pl_PL	BCM Lock Control Module
+206	pt_BR	BCM Lock Control Module
+206	pt_PT	BCM Lock Control Module
+206	ro_RO	BCM Lock Control Module
+206	ru_RU	BCM Lock Control Module
+206	sl_SI	BCM Lock Control Module
+206	sv_SE	BCM Lock Control Module
+206	th_TH	BCM Lock Control Module
+206	tr_TR	BCM Lock Control Module
+206	vi_VN	BCM Lock Control Module
+206	zh_CN	BCM锁控制模块
+206	zh_TW	BCM Lock Control Module
+207	bg_BG	BCM Theft Control Module
+207	cs_CZ	BCM Theft Control Module
+207	da_DK	BCM Theft Control Module
+207	de_DE	BCM Steuergerät Diebstahlsicherung
+207	el_GR	BCM Theft Control Module
+207	en_GB	BCM Theft Control Module
+207	es_ES	Módulo de control del sistema antirrobo del BCM
+207	fi_FI	BCM Theft Control Module
+207	fr_FR	BCM Module de Contrôle anti-vol
+207	hr_HR	BCM Theft Control Module
+207	hu_HU	BCM Theft Control Module
+207	it_IT	Centralina antifurto BCM
+207	ja_JP	BCM盗難防止コントロールモジュール
+207	ko_KR	BCM Theft Control Module
+207	nl_NL	BCM Diefstalregelmodule
+207	no_NO	BCM Theft Control Module
+207	pl_PL	BCM Theft Control Module
+207	pt_BR	BCM Theft Control Module
+207	pt_PT	BCM Theft Control Module
+207	ro_RO	BCM Theft Control Module
+207	ru_RU	BCM Theft Control Module
+207	sl_SI	BCM Theft Control Module
+207	sv_SE	BCM Theft Control Module
+207	th_TH	BCM Theft Control Module
+207	tr_TR	BCM Theft Control Module
+207	vi_VN	BCM Theft Control Module
+207	zh_CN	BCM防盗控制模块
+207	zh_TW	BCM Theft Control Module
+208	bg_BG	BCM Air Conditioning Control Module
+208	cs_CZ	BCM Air Conditioning Control Module
+208	da_DK	BCM Air Conditioning Control Module
+208	de_DE	BCM Steuergerät Klimaanlage
+208	el_GR	BCM Air Conditioning Control Module
+208	en_GB	BCM Air Conditioning Control Module
+208	es_ES	Módulo de control del aire acondicionado del BCM
+208	fi_FI	BCM Air Conditioning Control Module
+208	fr_FR	BCM Module de Contrôle Climatisation
+208	hr_HR	BCM Air Conditioning Control Module
+208	hu_HU	BCM Air Conditioning Control Module
+208	it_IT	Centralina climatizzatore BCM
+208	ja_JP	BCMエアコンディションコントロールモジュール
+208	ko_KR	BCM Air Conditioning Control Module
+208	nl_NL	BCM Aircoregelmodule
+208	no_NO	BCM Air Conditioning Control Module
+208	pl_PL	BCM Air Conditioning Control Module
+208	pt_BR	BCM Air Conditioning Control Module
+208	pt_PT	BCM Air Conditioning Control Module
+208	ro_RO	BCM Air Conditioning Control Module
+208	ru_RU	BCM Air Conditioning Control Module
+208	sl_SI	BCM Air Conditioning Control Module
+208	sv_SE	BCM Air Conditioning Control Module
+208	th_TH	BCM Air Conditioning Control Module
+208	tr_TR	BCM Air Conditioning Control Module
+208	vi_VN	BCM Air Conditioning Control Module
+208	zh_CN	BCM空调控制模块
+208	zh_TW	BCM Air Conditioning Control Module
+209	bg_BG	BCM Powertrain Control Module
+209	cs_CZ	BCM Powertrain Control Module
+209	da_DK	BCM Powertrain Control Module
+209	de_DE	BCM Steuergerät Motor-/Getriebeeinheit
+209	el_GR	BCM Powertrain Control Module
+209	en_GB	BCM Powertrain Control Module
+209	es_ES	Módulo de control de la cadena cinemática del BCM
+209	fi_FI	BCM Powertrain Control Module
+209	fr_FR	BCM Module de Contrôle Transmission
+209	hr_HR	BCM Powertrain Control Module
+209	hu_HU	BCM Powertrain Control Module
+209	it_IT	Centralina catena cinematica BCM
+209	ja_JP	BCMパワートレインコントロールモジュール
+209	ko_KR	BCM Powertrain Control Module
+209	nl_NL	BCM Aandrijflijnregelmodule
+209	no_NO	BCM Powertrain Control Module
+209	pl_PL	BCM Powertrain Control Module
+209	pt_BR	BCM Powertrain Control Module
+209	pt_PT	BCM Powertrain Control Module
+209	ro_RO	BCM Powertrain Control Module
+209	ru_RU	BCM Powertrain Control Module
+209	sl_SI	BCM Powertrain Control Module
+209	sv_SE	BCM Powertrain Control Module
+209	th_TH	BCM Powertrain Control Module
+209	tr_TR	BCM Powertrain Control Module
+209	vi_VN	BCM Powertrain Control Module
+209	zh_CN	BCM传动系控制模块
+209	zh_TW	BCM Powertrain Control Module
+210	bg_BG	BCM Chassis Control Module
+210	cs_CZ	BCM Chassis Control Module
+210	da_DK	BCM Chassis Control Module
+210	de_DE	BCM Steuergerät Fahrwerk
+210	el_GR	BCM Chassis Control Module
+210	en_GB	BCM Chassis Control Module
+210	es_ES	Módulo de control del chasis del BCM
+210	fi_FI	BCM Chassis Control Module
+210	fr_FR	BCM Module Contrôle de Châssis
+210	hr_HR	BCM Chassis Control Module
+210	hu_HU	BCM Chassis Control Module
+210	it_IT	Centralina telaio BCM
+210	ja_JP	BCMシャシコントロールモジュール
+210	ko_KR	BCM Chassis Control Module
+210	nl_NL	BCM Chassisregelmodule
+210	no_NO	BCM Chassis Control Module
+210	pl_PL	BCM Chassis Control Module
+210	pt_BR	BCM Chassis Control Module
+210	pt_PT	BCM Chassis Control Module
+210	ro_RO	BCM Chassis Control Module
+210	ru_RU	BCM Chassis Control Module
+210	sl_SI	BCM Chassis Control Module
+210	sv_SE	BCM Chassis Control Module
+210	th_TH	BCM Chassis Control Module
+210	tr_TR	BCM Chassis Control Module
+210	vi_VN	BCM Chassis Control Module
+210	zh_CN	BCM底盘控制模块
+210	zh_TW	BCM Chassis Control Module
+211	bg_BG	BCM Drive Control Module
+211	cs_CZ	BCM Drive Control Module
+211	da_DK	BCM Drive Control Module
+211	de_DE	BCM Steuergerät Antrieb
+211	el_GR	BCM Drive Control Module
+211	en_GB	BCM Drive Control Module
+211	es_ES	Módulo de control de tracción del BCM
+211	fi_FI	BCM Drive Control Module
+211	fr_FR	BCM Module de Contrôle Entraînement
+211	hr_HR	BCM Drive Control Module
+211	hu_HU	BCM Drive Control Module
+211	it_IT	Centralina trazione BCM
+211	ja_JP	BCMドライブコントロールモジュール
+211	ko_KR	BCM Drive Control Module
+211	nl_NL	BCM Aandrijvingsregelmodule
+211	no_NO	BCM Drive Control Module
+211	pl_PL	BCM Drive Control Module
+211	pt_BR	BCM Drive Control Module
+211	pt_PT	BCM Drive Control Module
+211	ro_RO	BCM Drive Control Module
+211	ru_RU	BCM Drive Control Module
+211	sl_SI	BCM Drive Control Module
+211	sv_SE	BCM Drive Control Module
+211	th_TH	BCM Drive Control Module
+211	tr_TR	BCM Drive Control Module
+211	vi_VN	BCM Drive Control Module
+211	zh_CN	BCM驱动控制模块
+211	zh_TW	BCM Drive Control Module
+212	bg_BG	EBCM GM SW Part Number
+212	cs_CZ	EBCM GM SW Part Number
+212	da_DK	EBCM GM SW Part Number
+212	de_DE	EBCM GM SW Teilenummer
+212	el_GR	EBCM GM SW Part Number
+212	en_GB	EBCM GM SW Part Number
+212	es_ES	Número de pieza EBCM GM SW
+212	fi_FI	EBCM GM SW Part Number
+212	fr_FR	Numéro de pièce du GM SW de l'EBCM
+212	hr_HR	EBCM GM SW Part Number
+212	hu_HU	EBCM GM SW Part Number
+212	it_IT	N. di part. EBCM GM SW
+212	ja_JP	EBCM GM ソフトウェアパーツ番号
+212	ko_KR	EBCM GM SW Part Number
+212	nl_NL	EBCM GM SW-onderdeelnummer
+212	no_NO	EBCM GM SW Part Number
+212	pl_PL	EBCM GM SW Part Number
+212	pt_BR	EBCM GM SW Part Number
+212	pt_PT	EBCM GM SW Part Number
+212	ro_RO	EBCM GM SW Part Number
+212	ru_RU	EBCM GM SW Part Number
+212	sl_SI	EBCM GM SW Part Number
+212	sv_SE	EBCM GM SW Part Number
+212	th_TH	EBCM GM SW Part Number
+212	tr_TR	EBCM GM SW Part Number
+212	vi_VN	EBCM GM SW Part Number
+212	zh_CN	EBCM GM SW零件号码
+212	zh_TW	EBCM GM SW Part Number
+213	bg_BG	TCM Operational SW
+213	cs_CZ	TCM Operational SW
+213	da_DK	TCM Operational SW
+213	de_DE	Getriebesteuergerät (TCM) Betriebs-SW
+213	el_GR	TCM Operational SW
+213	en_GB	TCM Operational SW
+213	es_ES	operativo del TCM SW
+213	fi_FI	TCM Operational SW
+213	fr_FR	Fonctionnement TCM SW
+213	hr_HR	TCM Operational SW
+213	hu_HU	TCM Operational SW
+213	it_IT	SW TCM operativo
+213	ja_JP	TCM作動SW
+213	ko_KR	TCM Operational SW
+213	nl_NL	TCM operationeel SW
+213	no_NO	TCM Operational SW
+213	pl_PL	TCM Operational SW
+213	pt_BR	TCM Operational SW
+213	pt_PT	TCM Operational SW
+213	ro_RO	TCM Operational SW
+213	ru_RU	TCM Operational SW
+213	sl_SI	TCM Operational SW
+213	sv_SE	TCM Operational SW
+213	th_TH	TCM Operational SW
+213	tr_TR	TCM Operational SW
+213	vi_VN	TCM Operational SW
+213	zh_CN	TCM操作SW
+213	zh_TW	TCM Operational SW
+214	bg_BG	TCM Calibration SW
+214	cs_CZ	TCM Calibration SW
+214	da_DK	TCM Calibration SW
+214	de_DE	Getriebesteuergerät (TCM) Kalibrierungs-SW
+214	el_GR	TCM Calibration SW
+214	en_GB	TCM Calibration SW
+214	es_ES	de calibración del TCM SW
+214	fi_FI	TCM Calibration SW
+214	fr_FR	Etalonnage TCM SW
+214	hr_HR	TCM Calibration SW
+214	hu_HU	TCM Calibration SW
+214	it_IT	SW taratura TCM
+214	ja_JP	TCMキャリブレーションSW
+214	ko_KR	TCM Calibration SW
+214	nl_NL	TCM-ijking SW
+214	no_NO	TCM Calibration SW
+214	pl_PL	TCM Calibration SW
+214	pt_BR	TCM Calibration SW
+214	pt_PT	TCM Calibration SW
+214	ro_RO	TCM Calibration SW
+214	ru_RU	TCM Calibration SW
+214	sl_SI	TCM Calibration SW
+214	sv_SE	TCM Calibration SW
+214	th_TH	TCM Calibration SW
+214	tr_TR	TCM Calibration SW
+214	vi_VN	TCM Calibration SW
+214	zh_CN	TCM校准SW
+214	zh_TW	TCM Calibration SW
+215	bg_BG	UPA Operational Software
+215	cs_CZ	UPA Operational Software
+215	da_DK	UPA Operational Software
+215	de_DE	UPA Betriebs-Software
+215	el_GR	UPA Operational Software
+215	en_GB	UPA Operational Software
+215	es_ES	UPA Software operativo
+215	fi_FI	UPA Operational Software
+215	fr_FR	UPA Logiciel opérationnel
+215	hr_HR	UPA Operational Software
+215	hu_HU	UPA Operational Software
+215	it_IT	UPA Software operativo
+215	ja_JP	UPA オペレーションソフトウェア
+215	ko_KR	UPA Operational Software
+215	nl_NL	UPA Operationele software
+215	no_NO	UPA Operational Software
+215	pl_PL	UPA Operational Software
+215	pt_BR	UPA Operational Software
+215	pt_PT	UPA Operational Software
+215	ro_RO	UPA Operational Software
+215	ru_RU	UPA Operational Software
+215	sl_SI	UPA Operational Software
+215	sv_SE	UPA Operational Software
+215	th_TH	UPA Operational Software
+215	tr_TR	UPA Operational Software
+215	vi_VN	UPA Operational Software
+215	zh_CN	UPA操作软件
+215	zh_TW	UPA Operational Software
+216	bg_BG	UPA Calibration Module
+216	cs_CZ	UPA Calibration Module
+216	da_DK	UPA Calibration Module
+216	de_DE	UPA Kalibrierungsmodul
+216	el_GR	UPA Calibration Module
+216	en_GB	UPA Calibration Module
+216	es_ES	UPA Módulo de calibración
+216	fi_FI	UPA Calibration Module
+216	fr_FR	UPA Module d'étalonnage
+216	hr_HR	UPA Calibration Module
+216	hu_HU	UPA Calibration Module
+216	it_IT	UPA Modulo taratura
+216	ja_JP	UPA キャリブレーションモジュール
+216	ko_KR	UPA Calibration Module
+216	nl_NL	UPA IJkingsmodule
+216	no_NO	UPA Calibration Module
+216	pl_PL	UPA Calibration Module
+216	pt_BR	UPA Calibration Module
+216	pt_PT	UPA Calibration Module
+216	ro_RO	UPA Calibration Module
+216	ru_RU	UPA Calibration Module
+216	sl_SI	UPA Calibration Module
+216	sv_SE	UPA Calibration Module
+216	th_TH	UPA Calibration Module
+216	tr_TR	UPA Calibration Module
+216	vi_VN	UPA Calibration Module
+216	zh_CN	UPA校准模块
+216	zh_TW	UPA Calibration Module
+217	bg_BG	TPMS Configuration
+217	cs_CZ	TPMS Configuration
+217	da_DK	TPMS Configuration
+217	de_DE	TPMS Konfiguration
+217	el_GR	TPMS Configuration
+217	en_GB	TPMS Configuration
+217	es_ES	TPMS Configuración
+217	fi_FI	TPMS Configuration
+217	fr_FR	TPMS Configuration
+217	hr_HR	TPMS Configuration
+217	hu_HU	TPMS Configuration
+217	it_IT	TPMS Configurazione
+217	ja_JP	TPMSコンフィギュレーション
+217	ko_KR	TPMS Configuration
+217	nl_NL	TPMS Configuratie
+217	no_NO	TPMS Configuration
+217	pl_PL	TPMS Configuration
+217	pt_BR	TPMS Configuration
+217	pt_PT	TPMS Configuration
+217	ro_RO	TPMS Configuration
+217	ru_RU	TPMS Configuration
+217	sl_SI	TPMS Configuration
+217	sv_SE	TPMS Configuration
+217	th_TH	TPMS Configuration
+217	tr_TR	TPMS Configuration
+217	vi_VN	TPMS Configuration
+217	zh_CN	TPMS配置
+217	zh_TW	TPMS Configuration
+218	bg_BG	VCIM Calibration Module
+218	cs_CZ	VCIM Calibration Module
+218	da_DK	VCIM Calibration Module
+218	de_DE	VCIM Kalibrierungsmodul
+218	el_GR	VCIM Calibration Module
+218	en_GB	VCIM Calibration Module
+218	es_ES	VCIM Módulo de calibración
+218	fi_FI	VCIM Calibration Module
+218	fr_FR	VCIM Module d'étalonnage
+218	hr_HR	VCIM Calibration Module
+218	hu_HU	VCIM Calibration Module
+218	it_IT	VCIM Modulo taratura
+218	ja_JP	VCIMキャリブレーションモジュール
+218	ko_KR	VCIM Calibration Module
+218	nl_NL	VCIM IJkingsmodule
+218	no_NO	VCIM Calibration Module
+218	pl_PL	VCIM Calibration Module
+218	pt_BR	VCIM Calibration Module
+218	pt_PT	VCIM Calibration Module
+218	ro_RO	VCIM Calibration Module
+218	ru_RU	VCIM Calibration Module
+218	sl_SI	VCIM Calibration Module
+218	sv_SE	VCIM Calibration Module
+218	th_TH	VCIM Calibration Module
+218	tr_TR	VCIM Calibration Module
+218	vi_VN	VCIM Calibration Module
+218	zh_CN	VCIM校准模块
+218	zh_TW	VCIM Calibration Module
+219	bg_BG	VCIM Модул с UtilityFile
+219	cs_CZ	Modul UtilityFile VCIM
+219	da_DK	VCIM Hjælpefilmodul
+219	de_DE	VCIM UtilityFile-Modul
+219	el_GR	Μονάδα UtilityFile VCIM
+219	en_GB	VCIM UtilityFile Module
+219	es_ES	VCIM Módulo UtilityFile
+219	fi_FI	VCIM Apuohjelmatiedostomoduuli
+219	fr_FR	Module UtilityFile VCIM
+219	hr_HR	VCIM UtilityFile modul
+219	hu_HU	VCIM UtilityFile modul
+219	it_IT	Modulo UtilityFile VCIM
+219	ja_JP	VCIMユーティリティファイルモジュール
+219	ko_KR	VCIM 유틸리티 파일 모듈
+219	nl_NL	VCIM UtilityFile-module
+219	no_NO	VCIM verktøy fil modul
+219	pl_PL	VCIM Moduł UtilityFile
+219	pt_BR	VCIM Módulo de arquivo de utilitários
+219	pt_PT	Módulo do Ficheiro Utilitário VCIM
+219	ro_RO	VCIM Modul fişier utilitar
+219	ru_RU	VCIM Модуль служебного файла
+219	sl_SI	VCIM modul datoteke s pripomočki
+219	sv_SE	VCIM hjälpfilsmodul
+219	th_TH	มอดูล VCIM UtilityFile
+219	tr_TR	VCIM UtilityFile Modülü
+219	vi_VN	VCIM UtilityFile Module
+219	zh_CN	VCIMUtilityFile模式
+219	zh_TW	VCIM用途文檔模組
+220	bg_BG	Operational Software
+220	cs_CZ	Operational Software
+220	da_DK	Operational Software
+220	de_DE	Betriebs-Software
+220	el_GR	Operational Software
+220	en_GB	Operational Software
+220	es_ES	Software operativo
+220	fi_FI	Operational Software
+220	fr_FR	Logiciel opérationnel
+220	hr_HR	Operational Software
+220	hu_HU	Operational Software
+220	it_IT	Software operativo
+220	ja_JP	オペレーションソフトウェア
+220	ko_KR	Operational Software
+220	nl_NL	Operationele software
+220	no_NO	Operational Software
+220	pl_PL	Operational Software
+220	pt_BR	Operational Software
+220	pt_PT	Operational Software
+220	ro_RO	Operational Software
+220	ru_RU	Operational Software
+220	sl_SI	Operational Software
+220	sv_SE	Operational Software
+220	th_TH	Operational Software
+220	tr_TR	Operational Software
+220	vi_VN	Operational Software
+220	zh_CN	操作软件
+220	zh_TW	Operational Software
+221	bg_BG	Vehicle System Calibration
+221	cs_CZ	Vehicle System Calibration
+221	da_DK	Vehicle System Calibration
+221	de_DE	Kalibrierung Fahrzeugsystem
+221	el_GR	Vehicle System Calibration
+221	en_GB	Vehicle System Calibration
+221	es_ES	Calibración del sistema del vehículo
+221	fi_FI	Vehicle System Calibration
+221	fr_FR	Étalonnage du système du véhicule
+221	hr_HR	Vehicle System Calibration
+221	hu_HU	Vehicle System Calibration
+221	it_IT	Taratura sistema veicolo
+221	ja_JP	車両システムキャリブレーション
+221	ko_KR	Vehicle System Calibration
+221	nl_NL	IJking voertuigsysteem
+221	no_NO	Vehicle System Calibration
+221	pl_PL	Vehicle System Calibration
+221	pt_BR	Vehicle System Calibration
+221	pt_PT	Vehicle System Calibration
+221	ro_RO	Vehicle System Calibration
+221	ru_RU	Vehicle System Calibration
+221	sl_SI	Vehicle System Calibration
+221	sv_SE	Vehicle System Calibration
+221	th_TH	Vehicle System Calibration
+221	tr_TR	Vehicle System Calibration
+221	vi_VN	Vehicle System Calibration
+221	zh_CN	车辆系统校准
+221	zh_TW	Vehicle System Calibration
+222	bg_BG	Fuel System Calibration
+222	cs_CZ	Fuel System Calibration
+222	da_DK	Fuel System Calibration
+222	de_DE	Kalibrierung der Kraftstoffanlage
+222	el_GR	Fuel System Calibration
+222	en_GB	Fuel System Calibration
+222	es_ES	Calibración del sistema de combustible
+222	fi_FI	Fuel System Calibration
+222	fr_FR	Etalonnage de système de carburant
+222	hr_HR	Fuel System Calibration
+222	hu_HU	Fuel System Calibration
+222	it_IT	Taratura impianto alimentazione carburante
+222	ja_JP	フューエルシステムキャリブレーション
+222	ko_KR	Fuel System Calibration
+222	nl_NL	IJking brandstofsysteem
+222	no_NO	Fuel System Calibration
+222	pl_PL	Fuel System Calibration
+222	pt_BR	Fuel System Calibration
+222	pt_PT	Fuel System Calibration
+222	ro_RO	Fuel System Calibration
+222	ru_RU	Fuel System Calibration
+222	sl_SI	Fuel System Calibration
+222	sv_SE	Fuel System Calibration
+222	th_TH	Fuel System Calibration
+222	tr_TR	Fuel System Calibration
+222	vi_VN	Fuel System Calibration
+222	zh_CN	燃油系统校准
+222	zh_TW	Fuel System Calibration
+223	bg_BG	Vehicle Speed Calibration
+223	cs_CZ	Vehicle Speed Calibration
+223	da_DK	Vehicle Speed Calibration
+223	de_DE	Kalibrierung Fahrzeuggeschwindigkeit
+223	el_GR	Vehicle Speed Calibration
+223	en_GB	Vehicle Speed Calibration
+223	es_ES	Calibrado de la velocidad del vehículo
+223	fi_FI	Vehicle Speed Calibration
+223	fr_FR	Calibrage de la vitesse du véhicule
+223	hr_HR	Vehicle Speed Calibration
+223	hu_HU	Vehicle Speed Calibration
+223	it_IT	Regolazione della velocità del veicolo
+223	ja_JP	車速キャリブレーション
+223	ko_KR	Vehicle Speed Calibration
+223	nl_NL	Snelheidskalibratie
+223	no_NO	Vehicle Speed Calibration
+223	pl_PL	Vehicle Speed Calibration
+223	pt_BR	Vehicle Speed Calibration
+223	pt_PT	Vehicle Speed Calibration
+223	ro_RO	Vehicle Speed Calibration
+223	ru_RU	Vehicle Speed Calibration
+223	sl_SI	Vehicle Speed Calibration
+223	sv_SE	Vehicle Speed Calibration
+223	th_TH	Vehicle Speed Calibration
+223	tr_TR	Vehicle Speed Calibration
+223	vi_VN	Vehicle Speed Calibration
+223	zh_CN	车速校准
+223	zh_TW	Vehicle Speed Calibration
+224	bg_BG	Engine Diagnostic Calibration
+224	cs_CZ	Engine Diagnostic Calibration
+224	da_DK	Engine Diagnostic Calibration
+224	de_DE	Kalibrierung Motordiagnose
+224	el_GR	Engine Diagnostic Calibration
+224	en_GB	Engine Diagnostic Calibration
+224	es_ES	Calibración de diagnóstico del motor
+224	fi_FI	Engine Diagnostic Calibration
+224	fr_FR	Etalonnage de diagnostic du moteur
+224	hr_HR	Engine Diagnostic Calibration
+224	hu_HU	Engine Diagnostic Calibration
+224	it_IT	Taratura diagnostica motore
+224	ja_JP	エンジン診断キャリブレーション
+224	ko_KR	Engine Diagnostic Calibration
+224	nl_NL	IJking motordiagnose
+224	no_NO	Engine Diagnostic Calibration
+224	pl_PL	Engine Diagnostic Calibration
+224	pt_BR	Engine Diagnostic Calibration
+224	pt_PT	Engine Diagnostic Calibration
+224	ro_RO	Engine Diagnostic Calibration
+224	ru_RU	Engine Diagnostic Calibration
+224	sl_SI	Engine Diagnostic Calibration
+224	sv_SE	Engine Diagnostic Calibration
+224	th_TH	Engine Diagnostic Calibration
+224	tr_TR	Engine Diagnostic Calibration
+224	vi_VN	Engine Diagnostic Calibration
+224	zh_CN	发动机故障诊断校准
+224	zh_TW	Engine Diagnostic Calibration
+225	bg_BG	Engine Calibration
+225	cs_CZ	Engine Calibration
+225	da_DK	Engine Calibration
+225	de_DE	Motorkalibrierung
+225	el_GR	Engine Calibration
+225	en_GB	Engine Calibration
+225	es_ES	Calibración del motor
+225	fi_FI	Engine Calibration
+225	fr_FR	Etalonnage du moteur
+225	hr_HR	Engine Calibration
+225	hu_HU	Engine Calibration
+225	it_IT	Taratura motore
+225	ja_JP	エンジンキャリブレーション
+225	ko_KR	Engine Calibration
+225	nl_NL	IJking motor
+225	no_NO	Engine Calibration
+225	pl_PL	Engine Calibration
+225	pt_BR	Engine Calibration
+225	pt_PT	Engine Calibration
+225	ro_RO	Engine Calibration
+225	ru_RU	Engine Calibration
+225	sl_SI	Engine Calibration
+225	sv_SE	Engine Calibration
+225	th_TH	Engine Calibration
+225	tr_TR	Engine Calibration
+225	vi_VN	Engine Calibration
+225	zh_CN	发动机校准
+225	zh_TW	Engine Calibration
+226	bg_BG	MCP Software
+226	cs_CZ	MCP Software
+226	da_DK	MCP Software
+226	de_DE	MCP Software
+226	el_GR	MCP Software
+226	en_GB	MCP Software
+226	es_ES	MCP Software
+226	fi_FI	MCP Software
+226	fr_FR	MCP Logiciel
+226	hr_HR	MCP Software
+226	hu_HU	MCP Software
+226	it_IT	MCP Software
+226	ja_JP	MCPソフトウェア
+226	ko_KR	MCP Software
+226	nl_NL	MCP Software
+226	no_NO	MCP Software
+226	pl_PL	MCP Software
+226	pt_BR	MCP Software
+226	pt_PT	MCP Software
+226	ro_RO	MCP Software
+226	ru_RU	MCP Software
+226	sl_SI	MCP Software
+226	sv_SE	MCP Software
+226	th_TH	MCP Software
+226	tr_TR	MCP Software
+226	vi_VN	MCP Software
+226	zh_CN	MCP软件
+226	zh_TW	MCP Software
+227	bg_BG	MCP Calibration
+227	cs_CZ	MCP Calibration
+227	da_DK	MCP Calibration
+227	de_DE	MCP Kalibrierung
+227	el_GR	MCP Calibration
+227	en_GB	MCP Calibration
+227	es_ES	MCP Calibración
+227	fi_FI	MCP Calibration
+227	fr_FR	MCP Etalonnage
+227	hr_HR	MCP Calibration
+227	hu_HU	MCP Calibration
+227	it_IT	MCP Taratura
+227	ja_JP	MCPキャリブレーション
+227	ko_KR	MCP Calibration
+227	nl_NL	MCP IJking
+227	no_NO	MCP Calibration
+227	pl_PL	MCP Calibration
+227	pt_BR	MCP Calibration
+227	pt_PT	MCP Calibration
+227	ro_RO	MCP Calibration
+227	ru_RU	MCP Calibration
+227	sl_SI	MCP Calibration
+227	sv_SE	MCP Calibration
+227	th_TH	MCP Calibration
+227	tr_TR	MCP Calibration
+227	vi_VN	MCP Calibration
+227	zh_CN	MCP校准
+227	zh_TW	MCP Calibration
+230	bg_BG	Софтуерен номер
+230	cs_CZ	Číslo softwaru
+230	da_DK	Softwarenummer
+230	de_DE	Software-Nummer
+230	el_GR	Αριθμός Λογισμικού
+230	en_GB	Software Number
+230	es_ES	Número del software
+230	fi_FI	Ohjelmiston numero
+230	fr_FR	Numéro de logiciel
+230	hr_HR	Broj softvera
+230	hu_HU	Szoftverszám
+230	it_IT	Numero software
+230	ja_JP	ソフトウェア番号
+230	ko_KR	소프트웨어 번호
+230	nl_NL	Softwarenummer
+230	no_NO	Programvarenummer
+230	pl_PL	Numer oprogramowania
+230	pt_BR	Número do software
+230	pt_PT	Número de Software
+230	ro_RO	Număr software
+230	ru_RU	Номер программного обеспечения
+230	sl_SI	Številka programske opreme
+230	sv_SE	Programvarunummer
+230	th_TH	หมายเลขซอฟต์แวร์
+230	tr_TR	Yazılım Numarası
+230	vi_VN	Software Number
+230	zh_CN	软件号码
+230	zh_TW	軟體號碼
+231	bg_BG	Калибрационен номер
+231	cs_CZ	Kalibrační číslo
+231	da_DK	Kalibreringsnummer
+231	de_DE	Kalibrierungsnummer
+231	el_GR	Αριθμός Βαθμονόμησης
+231	en_GB	Calibration Number
+231	es_ES	Número de calibración
+231	fi_FI	Kalibrointinumero
+231	fr_FR	Numéro d'étalonnage
+231	hr_HR	Broj kalibriranja
+231	hu_HU	Kalibrációs szám
+231	it_IT	Numero di taratura
+231	ja_JP	キャリブレーション番号
+231	ko_KR	보정 번호
+231	nl_NL	IJkingsnummer
+231	no_NO	Kalibreringsnummer
+231	pl_PL	Numer kalibracji
+231	pt_BR	Número de calibragem
+231	pt_PT	Número de Calibragem
+231	ro_RO	Număr calibrare
+231	ru_RU	Номер калибровки
+231	sl_SI	Številka umerjanja
+231	sv_SE	Kalibreringsnummer
+231	th_TH	หมายเลขการปรับเทียบ
+231	tr_TR	Kalibrasyon Numarası
+231	vi_VN	Calibration Number
+231	zh_CN	校准号码
+231	zh_TW	校準號碼
+232	bg_BG	Номер за зареждане на SW
+232	cs_CZ	Bootovací číslo SW
+232	da_DK	Boot SW nummer
+232	de_DE	Boot-SW-Nummer
+232	el_GR	Αριθμός SW εκκίνησης
+232	en_GB	Boot SW Number
+232	es_ES	Número del SW de arranque
+232	fi_FI	Käynnistysnumero SW
+232	fr_FR	Numéro d'initialisation de SW
+232	hr_HR	Broj početnog SW
+232	hu_HU	Rendszerindítás SW szám
+232	it_IT	Numero bootstrap SW
+232	ja_JP	SW番号のブート
+232	ko_KR	부트 SW 번호
+232	nl_NL	Boot-SW-nummer
+232	no_NO	Oppstart SW nummer
+232	pl_PL	Numer uruchomienia SW
+232	pt_BR	Número do SW de inicialização
+232	pt_PT	Número de SW de Arranque
+232	ro_RO	Iniţiere număr SW
+232	ru_RU	Номер загрузчика SW
+232	sl_SI	Številka zagonske SW
+232	sv_SE	SW-nummer omstart
+232	th_TH	บูตหมายเลข SW
+232	tr_TR	Boot SW Numarası
+232	vi_VN	Boot SW Number
+232	zh_CN	Boot SW号码
+232	zh_TW	行李廂SW號碼
+233	bg_BG	IPC Операционен софтуер
+233	cs_CZ	Operační software IPC
+233	da_DK	IPC Software til anvendelse
+233	de_DE	IPC Betriebs-Software
+233	el_GR	Λογισμικό Λειτουργίας IPC
+233	en_GB	IPC Operational Software
+233	es_ES	Software operativo del IPC
+233	fi_FI	IPC Toiminnallinen ohjelmisto
+233	fr_FR	IPC Logiciel opérationnel
+233	hr_HR	IPC Operativni softver
+233	hu_HU	IPC operációs szoftver
+233	it_IT	Software operativo IPC
+233	ja_JP	IPCオペレーションソフトウェア
+233	ko_KR	IPC 운영 소프트웨어
+233	nl_NL	IPC Operationele software
+233	no_NO	IPC Driftsprogramvare
+233	pl_PL	Oprogramowanie operacyjne IPC
+233	pt_BR	IPC Software operacional
+233	pt_PT	IPC Software Operacional
+233	ro_RO	IPC Software operaţional
+233	ru_RU	IPC Рабочее программное обеспечение
+233	sl_SI	IPC Operacijska programska oprema
+233	sv_SE	IPC operativ programvara
+233	th_TH	ซอฟต์แวร์ปฏิบัติการ IPC
+233	tr_TR	IPC İşlem Yazılımı
+233	vi_VN	IPC Operational Software
+233	zh_CN	IPC操作软件
+233	zh_TW	IPC操作軟體
+235	bg_BG	BAM Операционен софтуер
+235	cs_CZ	Operační software BAM
+235	da_DK	BAM Software til anvendelse
+235	de_DE	BAM Betriebs-Software
+235	el_GR	Λογισμικό λειτουργίας BAM
+235	en_GB	BAM Operational Software
+235	es_ES	BAM Software operativo
+235	fi_FI	BAM Toiminnallinen ohjelmisto
+235	fr_FR	Logiciel opérationnel BAM
+235	hr_HR	BAM operativni softver
+235	hu_HU	BAM operációs szoftver
+235	it_IT	Software operativo BAM
+235	ja_JP	BAMオペレーションソフトウェア
+235	ko_KR	BAM 작동 소프트웨어
+235	nl_NL	BAM operationele software
+235	no_NO	BAM Driftsprogramvare
+235	pl_PL	Oprogramowanie operacyjne BAM
+235	pt_BR	BAM Software operacional
+235	pt_PT	Software Operacional BAM
+235	ro_RO	BAM Software operaţional
+235	ru_RU	BAM Рабочее программное обеспечение
+235	sl_SI	Operacijska programska oprema BAM
+235	sv_SE	BAM operativ programvara
+235	th_TH	ซอฟต์แวร์ปฏิบัติการ BAM
+235	tr_TR	BAM İşlem Yazılımı
+235	vi_VN	BAM Operational Software
+235	zh_CN	BAM操作软件
+235	zh_TW	BAM操作軟體
+236	bg_BG	BAM Калибриране
+236	cs_CZ	Kalibrace BAM
+236	da_DK	BAM Kalibrering
+236	de_DE	BAM-Kalibrierung
+236	el_GR	Βαθμονόμηση BAM
+236	en_GB	BAM Calibration
+236	es_ES	BAM Calibración
+236	fi_FI	BAM Kalibrointi
+236	fr_FR	Étalonnage BAM
+236	hr_HR	BAM kalibriranje
+236	hu_HU	BAM kalibrálás
+236	it_IT	Taratura BAM
+236	ja_JP	BAMキャリブレーション
+236	ko_KR	BAM 보정
+236	nl_NL	BAM-ijking
+236	no_NO	BAM Kalibrering
+236	pl_PL	Kalibracja BAM
+236	pt_BR	BAM Calibragem
+236	pt_PT	Calibragem BAM
+236	ro_RO	BAM Calibrare
+236	ru_RU	BAM Калибровка
+236	sl_SI	Umerjanje BAM
+236	sv_SE	BAM-kalibrering
+236	th_TH	การปรับเทียบ BAM
+236	tr_TR	BAM Kalibrasyonu
+236	vi_VN	BAM Calibration
+236	zh_CN	BAM校准
+236	zh_TW	BAM校準
+237	bg_BG	ECM Операционен софтуер
+237	cs_CZ	Operační software ECM
+237	da_DK	ECM Software til anvendelse
+237	de_DE	ECM Betriebs-Software
+237	el_GR	Λογισμικό λειτουργίας ECM
+237	en_GB	ECM Operational Software
+237	es_ES	ECM Software operativo
+237	fi_FI	ECM Toiminnallinen ohjelmisto
+237	fr_FR	Logiciel opérationnel ECM
+237	hr_HR	ECM operativni softver
+237	hu_HU	ECM operációs szoftver
+237	it_IT	Software operativo ECM
+237	ja_JP	ECMオペレーションソフトウェア
+237	ko_KR	ECM 작동 소프트웨어
+237	nl_NL	ECM operationele software
+237	no_NO	ECM Driftsprogramvare
+237	pl_PL	Oprogramowanie operacyjne ECM
+237	pt_BR	ECM Software operacional
+237	pt_PT	Software Operacional ECM
+237	ro_RO	ECM Software operaţional
+237	ru_RU	ECM Рабочее программное обеспечение
+237	sl_SI	Operacijska programska oprema ECM
+237	sv_SE	ECM operativ programvara
+237	th_TH	ซอฟต์แวร์ปฏิบัติการ ECM
+237	tr_TR	ECM İşlem Yazılımı
+237	vi_VN	ECM Operational Software
+237	zh_CN	ECM操作软件
+237	zh_TW	ECM操作軟體
+238	bg_BG	ECM Калибриране
+238	cs_CZ	Kalibrace ECM
+238	da_DK	ECM Kalibrering
+238	de_DE	ECM-Kalibrierung
+238	el_GR	Βαθμονόμηση ECM
+238	en_GB	ECM Calibration
+238	es_ES	ECM Calibración
+238	fi_FI	ECM Kalibrointi
+238	fr_FR	Étalonnage ECM
+238	hr_HR	ECM kalibriranje
+238	hu_HU	ECM kalibrálás
+238	it_IT	Taratura ECM
+238	ja_JP	ECMキャリブレーション
+238	ko_KR	ECM 보정
+238	nl_NL	ECM-ijking
+238	no_NO	ECM Kalibrering
+238	pl_PL	Kalibracja ECM
+238	pt_BR	ECM Calibragem
+238	pt_PT	Calibragem ECM
+238	ro_RO	ECM Calibrare
+238	ru_RU	ECM Калибровка
+238	sl_SI	Umerjanje ECM
+238	sv_SE	ECM-kalibrering
+238	th_TH	การปรับเทียบ ECM
+238	tr_TR	ECM Kalibrasyonu
+238	vi_VN	ECM Calibration
+238	zh_CN	ECM校准
+238	zh_TW	ECM校準
+240	bg_BG	PPS Отключване
+240	cs_CZ	Odemykání PPS
+240	da_DK	PPS Oplåsning
+240	de_DE	PPS Entriegelung
+240	el_GR	Ξεκλείδωμα PPS
+240	en_GB	PPS Unlocking
+240	es_ES	PPS Desbloqueo
+240	fi_FI	PPS-lukituksen avaus
+240	fr_FR	Déverrouillage PPS
+240	hr_HR	PPS otključavanje
+240	hu_HU	PPS kioldás
+240	it_IT	Sbloccaggio PPS
+240	ja_JP	PPSロック解除
+240	ko_KR	PPS 잠금해제
+240	nl_NL	PPS-ontgrendeling
+240	no_NO	PPS Opplåsing
+240	pl_PL	Odblokowywanie PPS
+240	pt_BR	PPS Destravamento
+240	pt_PT	Destrancagem PPS
+240	ro_RO	PPS Deblocare
+240	ru_RU	PPS Разблокирование
+240	sl_SI	Odklepanje PPS
+240	sv_SE	PPS-upplåsning
+240	th_TH	การปลดล็อก PPS
+240	tr_TR	PPS Kilit açma
+240	vi_VN	PPS Unlocking
+240	zh_CN	PPS开锁
+240	zh_TW	PPS開鎖
+241	bg_BG	ECM 2.2L Операционен софтуер
+241	cs_CZ	ECM 2.2L Operační software
+241	da_DK	ECM 2.2L Software til anvendelse
+241	de_DE	ECM 2.2L Betriebs-Software
+241	el_GR	Λογισμικό Λειτουργίας ECM 2.2L
+241	en_GB	ECM 2.2L Operational Software
+241	es_ES	Software operativo del ECM 2.2L
+241	fi_FI	ECM 2.2L Toiminnallinen ohjelmisto
+241	fr_FR	ECM 2.2L Logiciel opérationnel
+241	hr_HR	ECM 2.2L Operativni softver
+241	hu_HU	ECM 2.2L operációs szoftver
+241	it_IT	Software operativo ECM 2.2L
+241	ja_JP	ECM 2.2Lオペレーションソフトウェア
+241	ko_KR	ECM 2.2L 운영 소프트웨어
+241	nl_NL	ECM 2.2L Operationele software
+241	no_NO	ECM 2.2L Driftsprogramvare
+241	pl_PL	Oprogramowanie operacyjne ECM 2.2L
+241	pt_BR	ECM 2.2L Software operacional
+241	pt_PT	ECM 2.2L Software Operacional
+241	ro_RO	ECM 2.2L Software operaţional
+241	ru_RU	ECM 2.2L Рабочее программное обеспечение
+241	sl_SI	ECM 2.2L Operacijska programska oprema
+241	sv_SE	ECM 2.2L operativ programvara
+241	th_TH	ECM 2.2L ซอฟต์แวร์ปฏิบัติการ
+241	tr_TR	ECM 2.2L İşlem Yazılımı
+241	vi_VN	ECM 2.2L Operational Software
+241	zh_CN	ECM 2.2L操作软件
+241	zh_TW	ECM 2.2L操作軟體
+242	bg_BG	ECM 2.2L Модул на калибриране
+242	cs_CZ	ECM 2.2L Modul kalibrace
+242	da_DK	ECM 2.2L Kalibreringsmodul
+242	de_DE	ECM 2.2L Kalibrierungsmodul
+242	el_GR	Μονάδα Βαθμονόμησης ECM 2.2L
+242	en_GB	ECM 2.2L Calibration Module
+242	es_ES	Módulo de calibración del ECM 2.2L
+242	fi_FI	ECM 2.2L Kalibrointimoduuli
+242	fr_FR	ECM 2.2L Module d'étalonnage
+242	hr_HR	ECM 2.2L Modul za kalibriranje
+242	hu_HU	ECM 2.2L kalibrálási modul
+242	it_IT	Modulo taratura ECM 2.2L
+242	ja_JP	ECM 2.2Lキャリブレーションモジュール
+242	ko_KR	ECM 2.2L 보정 모듈
+242	nl_NL	ECM 2.2L IJkingsmodule
+242	no_NO	ECM 2.2L Kalibreringsmodul
+242	pl_PL	Moduł kalibracji ECM 2.2L
+242	pt_BR	ECM 2.2L Módulo de calibragem
+242	pt_PT	ECM 2.2L Módulo de Calibragem
+242	ro_RO	ECM 2.2L Modul calibrare
+242	ru_RU	ECM 2.2L Модуль калибровки
+242	sl_SI	ECM 2.2L Kalibracijski modul
+242	sv_SE	ECM 2.2L kalibreringsmodul
+242	th_TH	ECM 2.2L มอดูลสำหรับปรับเทียบ
+242	tr_TR	ECM 2.2L Kalibrasyon Modülü
+242	vi_VN	ECM 2.2L Calibration Module
+242	zh_CN	ECM 2.2L校准模块
+242	zh_TW	ECM 2.2L校正模組
+243	bg_BG	FSCM Операционен софтуер
+243	cs_CZ	Operační software FSCM
+243	da_DK	FSCM Software til anvendelse
+243	de_DE	FSCM Betriebs-Software
+243	el_GR	Λογισμικό λειτουργίας FSCM
+243	en_GB	FSCM Operational Software
+243	es_ES	FSCM Software operativo
+243	fi_FI	FSCM Toiminnallinen ohjelmisto
+243	fr_FR	Logiciel opérationnel FSCM
+243	hr_HR	FSCM operativni softver
+243	hu_HU	FSCM operációs szoftver
+243	it_IT	Software operativo FSCM
+243	ja_JP	FSCMオペレーションソフトウェア
+243	ko_KR	FSCM 작동 소프트웨어
+243	nl_NL	FSCM operationele software
+243	no_NO	FSCM Driftsprogramvare
+243	pl_PL	Oprogramowanie operacyjne FSCM
+243	pt_BR	FSCM Software operacional
+243	pt_PT	Software Operacional FSCM
+243	ro_RO	FSCM Software operaţional
+243	ru_RU	FSCM Рабочее программное обеспечение
+243	sl_SI	Operacijska programska oprema FSCM
+243	sv_SE	FSCM operativ programvara
+243	th_TH	ซอฟต์แวร์ปฏิบัติการ FSCM
+243	tr_TR	FSCM İşlem Yazılımı
+243	vi_VN	FSCM Operational Software
+243	zh_CN	FSCM操作软件
+243	zh_TW	FSCM操作軟體
+244	bg_BG	FSCM Калибриране на горивото
+244	cs_CZ	Kalibrace paliva FSCM
+244	da_DK	FSCM Brændstofkalibrering
+244	de_DE	FSCM-Kraftstoffkalibrierung
+244	el_GR	Διαβάθμιση καυσίμου FSCM
+244	en_GB	FSCM Fuel Calibration
+244	es_ES	FSCM Calibración del combustible
+244	fi_FI	FSCM Polttoainekalibrointi
+244	fr_FR	Étalonnage du carburant FSCM
+244	hr_HR	FSCM kalibriranje goriva
+244	hu_HU	FSCM tüzelőanyag kalibrálás
+244	it_IT	Taratura carburante FSCM
+244	ja_JP	FSCMフューエルキャリブレーション
+244	ko_KR	FSCM 연료 보정
+244	nl_NL	FSCM-ijking brandstof
+244	no_NO	FSCM Drivstoff kalibrering
+244	pl_PL	Kalibracja wtrysku paliwa FSCM
+244	pt_BR	FSCM Calibragem do combustível
+244	pt_PT	Calibragem do Combustível FSCM
+244	ro_RO	FSCM Calibrare combustibil
+244	ru_RU	FSCM Калибровка топливной системы
+244	sl_SI	Umerjanje goriva FSCM
+244	sv_SE	FSCM-bränslekalibrering
+244	th_TH	การปรับเทียบน้ำมันเชื้อเพลิง FSCM
+244	tr_TR	FSCM Yakıt Kalibrasyonu
+244	vi_VN	FSCM Fuel Calibration
+244	zh_CN	FSCM燃油校准
+244	zh_TW	FSCM燃油調試
+245	bg_BG	FSCM Калибриране на ремарке
+245	cs_CZ	Kalibrace přívěsu FSCM
+245	da_DK	FSCM Anhængerkalibrering
+245	de_DE	FSCM-Anhängerkalibrierung
+245	el_GR	Βαθμονόμηση ρυμουλκούμενου FSCM
+245	en_GB	FSCM Trailer Calibration
+245	es_ES	FSCM Calibración del remolque
+245	fi_FI	FSCM Perävaunun kalibrointi
+245	fr_FR	Étalonnage de remorque FSCM
+245	hr_HR	FSCM kalibriranje prikolice
+245	hu_HU	FSCM pótkocsi kalibrálás
+245	it_IT	Taratura rimorchio FSCM
+245	ja_JP	FSCMトレーラーキャリブレーション
+245	ko_KR	FSCM 트레일러 보정
+245	nl_NL	FSCM-ijking aanhanger
+245	no_NO	FSCM Tilhenger kalibrering
+245	pl_PL	Kalibracja przyczepy FSCM
+245	pt_BR	FSCM Calibragem do reboque
+245	pt_PT	Calibragem do Reboque FSCM
+245	ro_RO	FSCM Calibrare remorcă
+245	ru_RU	FSCM Калибровка прицепа
+245	sl_SI	Umerjanje prikolice FSCM
+245	sv_SE	FSCM-släpvagnskalibrering
+245	th_TH	การปรับเทียบรถพ่วงท้าย FSCM
+245	tr_TR	FSCM Römork Kalibrasyonu
+245	vi_VN	FSCM Trailer Calibration
+245	zh_CN	FSCM拖车校准
+245	zh_TW	FSCM拖車校準
+246	bg_BG	FSCM Калибриране на системата
+246	cs_CZ	Kalibrace systému FSCM
+246	da_DK	FSCM Systemkalibrering
+246	de_DE	FSCM-Systemkalibrierung
+246	el_GR	Διαβάθμιση συστήματος FSCM
+246	en_GB	FSCM System Calibration
+246	es_ES	FSCM Calibración del sistema
+246	fi_FI	FSCM Järjestelmän kalibrointi
+246	fr_FR	Étalonnage du système FSCM
+246	hr_HR	FSCM kalibriranje sustava
+246	hu_HU	FSCM rendszer-kalibrálás
+246	it_IT	Taratura sistema FSCM
+246	ja_JP	FSCMシステムキャリブレーション
+246	ko_KR	FSCM 시스템 보정
+246	nl_NL	FSCM-ijking systeem
+246	no_NO	FSCM Systemkalibrering
+246	pl_PL	Kalibracja układu FSCM
+246	pt_BR	FSCM Calibragem do sistema
+246	pt_PT	Calibragem do Sistema FSCM
+246	ro_RO	FSCM Calibrare sistem
+246	ru_RU	FSCM Калибровка системы
+246	sl_SI	Umerjanje sistema FSCM
+246	sv_SE	FSCM-systemkalibrering
+246	th_TH	การปรับเทียบระบบ FSCM
+246	tr_TR	FSCM Sistem Kalibrasyonu
+246	vi_VN	FSCM System Calibration
+246	zh_CN	FSCM系统校准
+246	zh_TW	FSCM系統調試
+247	bg_BG	EPB Операционен софтуер
+247	cs_CZ	Operační software EPB
+247	da_DK	EPB Software til anvendelse
+247	de_DE	EPB Betriebs-Software
+247	el_GR	Λογισμικό λειτουργίας EPB
+247	en_GB	EPB Operational Software
+247	es_ES	EPB Software operativo
+247	fi_FI	EPB Toiminnallinen ohjelmisto
+247	fr_FR	Logiciel opérationnel EPB
+247	hr_HR	EPB operativni softver
+247	hu_HU	EPB operációs szoftver
+247	it_IT	Software operativo EPB
+247	ja_JP	EPBオペレーションソフトウェア
+247	ko_KR	EPB 작동 소프트웨어
+247	nl_NL	EPB operationele software
+247	no_NO	EPB Driftsprogramvare
+247	pl_PL	Oprogramowanie operacyjne EPB
+247	pt_BR	EPB Software operacional
+247	pt_PT	Software Operacional EPB
+247	ro_RO	EPB Software operaţional
+247	ru_RU	EPB Рабочее программное обеспечение
+247	sl_SI	Operacijska programska oprema EPB
+247	sv_SE	EPB operativ programvara
+247	th_TH	ซอฟต์แวร์ปฏิบัติการ EPB
+247	tr_TR	EPB İşlem Yazılımı
+247	vi_VN	EPB Operational Software
+247	zh_CN	EPB操作软件
+247	zh_TW	EPB操作軟體
+248	bg_BG	EPB Модул на калибриране
+248	cs_CZ	Modul kalibrace EPB
+248	da_DK	EPB Kalibreringsmodul
+248	de_DE	EPB Kalibrierungsmodul
+248	el_GR	Μονάδα Βαθμονόμησης EPB
+248	en_GB	EPB Calibration Module
+248	es_ES	EPB Módulo de calibración
+248	fi_FI	EPB Kalibrointimoduuli
+248	fr_FR	Module d'étalonnage EPB
+248	hr_HR	EPB modul za kalibriranje
+248	hu_HU	EPB kalibrálási modul
+248	it_IT	Modulo taratura EPB
+248	ja_JP	EPBキャリブレーションモジュール
+248	ko_KR	EPB 보정 모듈
+248	nl_NL	EPB-ijkingsmodule
+248	no_NO	EPB Kalibreringsmodul
+248	pl_PL	Moduł kalibracji EPB
+248	pt_BR	EPB Módulo de calibragem
+248	pt_PT	Módulo de Calibragem EPB
+248	ro_RO	EPB Modul calibrare
+248	ru_RU	EPB Модуль калибровки
+248	sl_SI	Modul za umerjanje EPB
+248	sv_SE	EPB kalibreringsmodul
+248	th_TH	มอดูลการปรับเทียบ EPB
+248	tr_TR	EPB Kalibrasyon Modülü
+248	vi_VN	EPB Calibration Module
+248	zh_CN	EPB校准模块
+248	zh_TW	EPB校正模組
+249	bg_BG	Операционен софтуер
+249	cs_CZ	Operační software
+249	da_DK	Software til anvendelse
+249	de_DE	Betriebs-Software
+249	el_GR	Λογισμικό λειτουργίας
+249	en_GB	Operational Software
+249	es_ES	Software operativo
+249	fi_FI	Toiminnallinen ohjelmisto
+249	fr_FR	Logiciel opérationnel
+249	hr_HR	Operativni softver
+249	hu_HU	Operációs szoftver
+249	it_IT	Software operativo
+249	ja_JP	オペレーションソフトウェア
+249	ko_KR	운영 소프트웨어
+249	nl_NL	Operationele software
+249	no_NO	Driftsprogramvare
+249	pl_PL	Oprogramowanie operacyjne
+249	pt_BR	Software operacional
+249	pt_PT	Software Operacional
+249	ro_RO	Software operaţional
+249	ru_RU	Рабочее программное обеспечение
+249	sl_SI	Operacijska programska oprema
+249	sv_SE	Operativ programvara
+249	th_TH	ซอฟต์แวร์ปฏิบัติการ
+249	tr_TR	İşlem Yazılımı
+249	vi_VN	Operational Software
+249	zh_CN	操作软件
+249	zh_TW	操作軟體
+250	bg_BG	Калибриране на система на автомобила
+250	cs_CZ	Kalibrace systému vozidla
+250	da_DK	Bilsystemkalibrering
+250	de_DE	Kalibrierung Fahrzeugsystem
+250	el_GR	Βαθμονόμηση συστήματος οχήματος
+250	en_GB	Vehicle System Calibration
+250	es_ES	Calibración del sistema del vehículo
+250	fi_FI	Ajoneuvojärjestelmän kalibrointi
+250	fr_FR	Étalonnage du système du véhicule
+250	hr_HR	Kalibriranje sustava vozila
+250	hu_HU	Jármű rendszer kalibrálása
+250	it_IT	Taratura sistema veicolo
+250	ja_JP	車両システムキャリブレーション
+250	ko_KR	차량 시스템 보정
+250	nl_NL	IJking voertuigsysteem
+250	no_NO	Bilsystem kalibrering
+250	pl_PL	Kalibracja systemu pojazdu
+250	pt_BR	Calibragem do sistema do veículo
+250	pt_PT	Calibragem do sistema do veículo
+250	ro_RO	Calibrare instalaţie vehicul
+250	ru_RU	Калибровка системы автомобиля
+250	sl_SI	Umerjanje sistema vozila
+250	sv_SE	Kalibrering av bilens system
+250	th_TH	การปรับเทียบระบบรถยนต์
+250	tr_TR	Araç Sistem Kalibrasyonu
+250	vi_VN	Vehicle System Calibration
+250	zh_CN	车辆系统校准
+250	zh_TW	車輛系統校準
+251	bg_BG	Калибриране на горивна система
+251	cs_CZ	Kalibrace palivové soustavy
+251	da_DK	Kalibrering af brændstofsystem
+251	de_DE	Kalibrierung der Kraftstoffanlage
+251	el_GR	Βαθμονόμηση συστήματος καυσίμου
+251	en_GB	Fuel System Calibration
+251	es_ES	Calibración del sistema de combustible
+251	fi_FI	Polttoainejärjestelmän kalibrointi
+251	fr_FR	Étalonnage de système de carburant
+251	hr_HR	Kalibriranje sustava za gorivo
+251	hu_HU	Üzemanyagrendszer kalibrálása
+251	it_IT	Taratura impianto alimentazione carburante
+251	ja_JP	フューエルシステムキャリブレーション
+251	ko_KR	연료 시스템 보정
+251	nl_NL	IJking brandstofsysteem
+251	no_NO	Drivstoffsystem kalibrering
+251	pl_PL	Kalibracja układu paliwowego
+251	pt_BR	Calibragem do sistema de combustível
+251	pt_PT	Calibragem do sistema de combustível
+251	ro_RO	Calibrare instalaţie de combustibil
+251	ru_RU	Калибровка топливной системы
+251	sl_SI	Kalibracija sistema za gorivo
+251	sv_SE	Kalibrering av bränslesystem
+251	th_TH	การปรับเทียบระบบน้ำมันเชื้อเพลิง
+251	tr_TR	Yakıt Sistemi Kalibrasyonu
+251	vi_VN	Fuel System Calibration
+251	zh_CN	燃油系统校准
+251	zh_TW	燃油系統校準
+252	bg_BG	Калибриране на скоростта на автомобила
+252	cs_CZ	Kalibrování rychlosti vozidla
+252	da_DK	Kalibrering af vognhastighed
+252	de_DE	Kalibrierung Fahrzeuggeschwindigkeit
+252	el_GR	Βαθμονόμηση Ταχύτητας Οχήματος
+252	en_GB	Vehicle Speed Calibration
+252	es_ES	Calibrado de la velocidad del vehículo
+252	fi_FI	Auton nopeuskalibrointi
+252	fr_FR	Étalonnage de la vitesse du véhicule
+252	hr_HR	Kalibriranje brzine vozila
+252	hu_HU	Gépjármű sebességének kalibrálása
+252	it_IT	Regolazione della velocità del veicolo
+252	ja_JP	車速キャリブレーション
+252	ko_KR	차량 속도 캘리브레이션
+252	nl_NL	Snelheidskalibratie
+252	no_NO	Kalibrering av kjørehastighet
+252	pl_PL	Kalibracja prędkości pojazdu
+252	pt_BR	Calibragem da velocidade do veículo
+252	pt_PT	Calibragem da Velocidade do Veículo
+252	ro_RO	Calibrare viteză vehicul
+252	ru_RU	Калибровка скорости автомобиля
+252	sl_SI	Kalibriranje hitrosti vozila
+252	sv_SE	Hastighetsmätarkalibrering
+252	th_TH	การปรับเทียบความเร็วรถยนต์
+252	tr_TR	Araç Hızı Kalibrasyonu
+252	vi_VN	Vehicle Speed Calibration
+252	zh_CN	车速校准
+252	zh_TW	車速校正
+253	bg_BG	Диагностика на двигателя
+253	cs_CZ	Diagnostika motoru
+253	da_DK	Motordiagnose
+253	de_DE	Motordiagnose
+253	el_GR	Διαγνωστικά κινητήρα
+253	en_GB	Engine Diagnostic
+253	es_ES	Diagnóstico del motor
+253	fi_FI	Moottorin diagnoosi
+253	fr_FR	Diagnostic du moteur
+253	hr_HR	Dijagnostika motora
+253	hu_HU	Motor diagnosztika
+253	it_IT	Diagnostica motore
+253	ja_JP	エンジン診断
+253	ko_KR	엔진 진단
+253	nl_NL	Motordiagnose
+253	no_NO	Motordiagnose
+253	pl_PL	Diagnostyka silnika
+253	pt_BR	Diagnóstico do motor
+253	pt_PT	Diagnóstico do motor
+253	ro_RO	Diagnostic motor
+253	ru_RU	Диагностика двигателя
+253	sl_SI	Diagnostika motorja
+253	sv_SE	Motordiagnostik
+253	th_TH	การวินิจฉัยเครื่องยนต์
+253	tr_TR	Motor Diyagnostiği
+253	vi_VN	Engine Diagnostic
+253	zh_CN	发动机故障诊断
+253	zh_TW	引擎故障診斷
+254	bg_BG	Калибриране на двигателя
+254	cs_CZ	Kalibrace motoru
+254	da_DK	Motorkalibrering
+254	de_DE	Motorkalibrierung
+254	el_GR	Διαβάθμιση κινητήρα
+254	en_GB	Engine Calibration
+254	es_ES	Calibración del motor
+254	fi_FI	Moottorin kalibrointi
+254	fr_FR	Étalonnage du moteur
+254	hr_HR	Kalibriranje motora
+254	hu_HU	A motor kalibrálása
+254	it_IT	Taratura motore
+254	ja_JP	エンジンキャリブレーション
+254	ko_KR	엔진 보정
+254	nl_NL	IJking motor
+254	no_NO	Kalibrering av motor
+254	pl_PL	Kalibracja silnika
+254	pt_BR	Calibragem do motor
+254	pt_PT	Calibragem do Motor
+254	ro_RO	Calibrare motor
+254	ru_RU	Калибровка двигателя
+254	sl_SI	Kalibracija motorja
+254	sv_SE	Motorkalibrering
+254	th_TH	การปรับความเที่ยงเครื่องยนต์
+254	tr_TR	Motor Kalibrasyonu
+254	vi_VN	Engine Calibration
+254	zh_CN	发动机校准
+254	zh_TW	引擎調試
+255	bg_BG	Операционен софтуер 2-ро MPU
+255	cs_CZ	Operační software 2. MPU
+255	da_DK	Software til anvendelse 2. MPU
+255	de_DE	Betriebs-Software 2. MPU
+255	el_GR	Λογισμικό λειτουργίας 2ου MPU
+255	en_GB	Operational Software 2nd MPU
+255	es_ES	Software operativo de 2ª MPU
+255	fi_FI	Toiminnallinen ohjelmisto 2. MPU
+255	fr_FR	Logiciel opérationnel 2e MPU
+255	hr_HR	Operativni softver 2. MPU
+255	hu_HU	Operációs szoftver, 2. MPU
+255	it_IT	Software operativo 2^ MPU
+255	ja_JP	オペレーションソフトウェア2ndMPU
+255	ko_KR	작동 소프트웨어 2차 MPU
+255	nl_NL	Operationele software 2e MPU
+255	no_NO	Driftsprogramvare 2. MPU
+255	pl_PL	Oprogramowanie operacyjne 2. MPU
+255	pt_BR	Software operacional 2ª MPU
+255	pt_PT	Software Operacional da 2.ª MPU
+255	ro_RO	Software operaţional al doilea MPU
+255	ru_RU	Рабочее программное обеспечение 2-го MPU
+255	sl_SI	Operacijska programska oprema 2. MPU
+255	sv_SE	Operativ programvara andra MPU
+255	th_TH	ซอฟต์แวร์ปฏิบัติการ MPU ที่ 2
+255	tr_TR	İşlem Yazılımı 2. MPU
+255	vi_VN	Operational Software 2nd MPU
+255	zh_CN	操作软件第2MPU
+255	zh_TW	操作軟體第2MPU
+256	bg_BG	Калибриране на двигател 2-ро MPU
+256	cs_CZ	Kalibrace motoru 2. MPU
+256	da_DK	Motorkalibrering 2. MPU
+256	de_DE	Motorkalibrierung 2. MPU
+256	el_GR	Διαβάθμιση κινητήρα 2ου MPU
+256	en_GB	Engine Calibration 2nd MPU
+256	es_ES	Calibración del motor 2ª MPU
+256	fi_FI	Moottorin kalibroinnin 2. MPU
+256	fr_FR	Étalonnage du moteur 2e MPU
+256	hr_HR	Kalibriranje motora 2. MPU
+256	hu_HU	Motorkalibrálás, 2. MPU
+256	it_IT	Taratura motore 2^ MPU
+256	ja_JP	エンジンキャリブレーション2ndMPU
+256	ko_KR	엔진 보정 2차 MPU
+256	nl_NL	Motorijking 2e MPU
+256	no_NO	Kalibrering av motor 2. MPU
+256	pl_PL	Kalibracja silnika 2. MPU
+256	pt_BR	Calibragem do motor 2ª MPU
+256	pt_PT	Calibragem do Motor da 2.ª MPU
+256	ro_RO	Calibrare motor al doilea MPU
+256	ru_RU	Калибровка двигателя 2-го MPU
+256	sl_SI	Umerjanje motorja 2. MPU
+256	sv_SE	Motorkalibrering andra MPU
+256	th_TH	การปรับเทียบเครื่องยนต์ MPU ที่ 2
+256	tr_TR	Motor Kalibrasyonu 2. MPU
+256	vi_VN	Engine Calibration 2nd MPU
+256	zh_CN	发动机校准第2MPU
+256	zh_TW	引擎校準第2MPU
+257	bg_BG	Операционен софтуер
+257	cs_CZ	Operační software
+257	da_DK	Software til anvendelse
+257	de_DE	Betriebs-Software
+257	el_GR	Λογισμικό λειτουργίας
+257	en_GB	Operational Software
+257	es_ES	Software operativo
+257	fi_FI	Toiminnallinen ohjelmisto
+257	fr_FR	Logiciel opérationnel
+257	hr_HR	Operativni softver
+257	hu_HU	Operációs szoftver
+257	it_IT	Software operativo
+257	ja_JP	オペレーションソフトウェア
+257	ko_KR	운영 소프트웨어
+257	nl_NL	Operationele software
+257	no_NO	Driftsprogramvare
+257	pl_PL	Oprogramowanie operacyjne
+257	pt_BR	Software operacional
+257	pt_PT	Software Operacional
+257	ro_RO	Software operaţional
+257	ru_RU	Рабочее программное обеспечение
+257	sl_SI	Operacijska programska oprema
+257	sv_SE	Operativ programvara
+257	th_TH	ซอฟต์แวร์ปฏิบัติการ
+257	tr_TR	İşlem Yazılımı
+257	vi_VN	Operational Software
+257	zh_CN	操作软件
+257	zh_TW	操作軟體
+258	bg_BG	Калибриране на система на автомобила
+258	cs_CZ	Kalibrace systému vozidla
+258	da_DK	Bilsystemkalibrering
+258	de_DE	Kalibrierung Fahrzeugsystem
+258	el_GR	Βαθμονόμηση συστήματος οχήματος
+258	en_GB	Vehicle System Calibration
+258	es_ES	Calibración del sistema del vehículo
+258	fi_FI	Ajoneuvojärjestelmän kalibrointi
+258	fr_FR	Étalonnage du système du véhicule
+258	hr_HR	Kalibriranje sustava vozila
+258	hu_HU	Jármű rendszer kalibrálása
+258	it_IT	Taratura sistema veicolo
+258	ja_JP	車両システムキャリブレーション
+258	ko_KR	차량 시스템 보정
+258	nl_NL	IJking voertuigsysteem
+258	no_NO	Bilsystem kalibrering
+258	pl_PL	Kalibracja systemu pojazdu
+258	pt_BR	Calibragem do sistema do veículo
+258	pt_PT	Calibragem do sistema do veículo
+258	ro_RO	Calibrare instalaţie vehicul
+258	ru_RU	Калибровка системы автомобиля
+258	sl_SI	Umerjanje sistema vozila
+258	sv_SE	Kalibrering av bilens system
+258	th_TH	การปรับเทียบระบบรถยนต์
+258	tr_TR	Araç Sistem Kalibrasyonu
+258	vi_VN	Vehicle System Calibration
+258	zh_CN	车辆系统校准
+258	zh_TW	車輛系統校準
+259	bg_BG	Калибриране на горивна система
+259	cs_CZ	Kalibrace palivové soustavy
+259	da_DK	Kalibrering af brændstofsystem
+259	de_DE	Kalibrierung der Kraftstoffanlage
+259	el_GR	Βαθμονόμηση συστήματος καυσίμου
+259	en_GB	Fuel System Calibration
+259	es_ES	Calibración del sistema de combustible
+259	fi_FI	Polttoainejärjestelmän kalibrointi
+259	fr_FR	Étalonnage de système de carburant
+259	hr_HR	Kalibriranje sustava za gorivo
+259	hu_HU	Üzemanyagrendszer kalibrálása
+259	it_IT	Taratura impianto alimentazione carburante
+259	ja_JP	フューエルシステムキャリブレーション
+259	ko_KR	연료 시스템 보정
+259	nl_NL	IJking brandstofsysteem
+259	no_NO	Drivstoffsystem kalibrering
+259	pl_PL	Kalibracja układu paliwowego
+259	pt_BR	Calibragem do sistema de combustível
+259	pt_PT	Calibragem do sistema de combustível
+259	ro_RO	Calibrare instalaţie de combustibil
+259	ru_RU	Калибровка топливной системы
+259	sl_SI	Kalibracija sistema za gorivo
+259	sv_SE	Kalibrering av bränslesystem
+259	th_TH	การปรับเทียบระบบน้ำมันเชื้อเพลิง
+259	tr_TR	Yakıt Sistemi Kalibrasyonu
+259	vi_VN	Fuel System Calibration
+259	zh_CN	燃油系统校准
+259	zh_TW	燃油系統校準
+260	bg_BG	Калибриране на скоростта на автомобила
+260	cs_CZ	Kalibrování rychlosti vozidla
+260	da_DK	Kalibrering af vognhastighed
+260	de_DE	Kalibrierung Fahrzeuggeschwindigkeit
+260	el_GR	Βαθμονόμηση Ταχύτητας Οχήματος
+260	en_GB	Vehicle Speed Calibration
+260	es_ES	Calibrado de la velocidad del vehículo
+260	fi_FI	Auton nopeuskalibrointi
+260	fr_FR	Étalonnage de la vitesse du véhicule
+260	hr_HR	Kalibriranje brzine vozila
+260	hu_HU	Gépjármű sebességének kalibrálása
+260	it_IT	Regolazione della velocità del veicolo
+260	ja_JP	車速キャリブレーション
+260	ko_KR	차량 속도 캘리브레이션
+260	nl_NL	Snelheidskalibratie
+260	no_NO	Kalibrering av kjørehastighet
+260	pl_PL	Kalibracja prędkości pojazdu
+260	pt_BR	Calibragem da velocidade do veículo
+260	pt_PT	Calibragem da Velocidade do Veículo
+260	ro_RO	Calibrare viteză vehicul
+260	ru_RU	Калибровка скорости автомобиля
+260	sl_SI	Kalibriranje hitrosti vozila
+260	sv_SE	Hastighetsmätarkalibrering
+260	th_TH	การปรับเทียบความเร็วรถยนต์
+260	tr_TR	Araç Hızı Kalibrasyonu
+260	vi_VN	Vehicle Speed Calibration
+260	zh_CN	车速校准
+260	zh_TW	車速校正
+261	bg_BG	Диагностика на двигателя
+261	cs_CZ	Diagnostika motoru
+261	da_DK	Motordiagnose
+261	de_DE	Motordiagnose
+261	el_GR	Διαγνωστικά κινητήρα
+261	en_GB	Engine Diagnostic
+261	es_ES	Diagnóstico del motor
+261	fi_FI	Moottorin diagnoosi
+261	fr_FR	Diagnostic du moteur
+261	hr_HR	Dijagnostika motora
+261	hu_HU	Motor diagnosztika
+261	it_IT	Diagnostica motore
+261	ja_JP	エンジン診断
+261	ko_KR	엔진 진단
+261	nl_NL	Motordiagnose
+261	no_NO	Motordiagnose
+261	pl_PL	Diagnostyka silnika
+261	pt_BR	Diagnóstico do motor
+261	pt_PT	Diagnóstico do motor
+261	ro_RO	Diagnostic motor
+261	ru_RU	Диагностика двигателя
+261	sl_SI	Diagnostika motorja
+261	sv_SE	Motordiagnostik
+261	th_TH	การวินิจฉัยเครื่องยนต์
+261	tr_TR	Motor Diyagnostiği
+261	vi_VN	Engine Diagnostic
+261	zh_CN	发动机故障诊断
+261	zh_TW	引擎故障診斷
+262	bg_BG	Калибриране на двигателя
+262	cs_CZ	Kalibrace motoru
+262	da_DK	Motorkalibrering
+262	de_DE	Motorkalibrierung
+262	el_GR	Διαβάθμιση κινητήρα
+262	en_GB	Engine Calibration
+262	es_ES	Calibración del motor
+262	fi_FI	Moottorin kalibrointi
+262	fr_FR	Étalonnage du moteur
+262	hr_HR	Kalibriranje motora
+262	hu_HU	A motor kalibrálása
+262	it_IT	Taratura motore
+262	ja_JP	エンジンキャリブレーション
+262	ko_KR	엔진 보정
+262	nl_NL	IJking motor
+262	no_NO	Kalibrering av motor
+262	pl_PL	Kalibracja silnika
+262	pt_BR	Calibragem do motor
+262	pt_PT	Calibragem do Motor
+262	ro_RO	Calibrare motor
+262	ru_RU	Калибровка двигателя
+262	sl_SI	Kalibracija motorja
+262	sv_SE	Motorkalibrering
+262	th_TH	การปรับความเที่ยงเครื่องยนต์
+262	tr_TR	Motor Kalibrasyonu
+262	vi_VN	Engine Calibration
+262	zh_CN	发动机校准
+262	zh_TW	引擎調試
+263	bg_BG	Операционен софтуер 2-ро MPU
+263	cs_CZ	Operační software 2. MPU
+263	da_DK	Software til anvendelse 2. MPU
+263	de_DE	Betriebs-Software 2. MPU
+263	el_GR	Λογισμικό λειτουργίας 2ου MPU
+263	en_GB	Operational Software 2nd MPU
+263	es_ES	Software operativo de 2ª MPU
+263	fi_FI	Toiminnallinen ohjelmisto 2. MPU
+263	fr_FR	Logiciel opérationnel 2e MPU
+263	hr_HR	Operativni softver 2. MPU
+263	hu_HU	Operációs szoftver, 2. MPU
+263	it_IT	Software operativo 2^ MPU
+263	ja_JP	オペレーションソフトウェア2ndMPU
+263	ko_KR	작동 소프트웨어 2차 MPU
+263	nl_NL	Operationele software 2e MPU
+263	no_NO	Driftsprogramvare 2. MPU
+263	pl_PL	Oprogramowanie operacyjne 2. MPU
+263	pt_BR	Software operacional 2ª MPU
+263	pt_PT	Software Operacional da 2.ª MPU
+263	ro_RO	Software operaţional al doilea MPU
+263	ru_RU	Рабочее программное обеспечение 2-го MPU
+263	sl_SI	Operacijska programska oprema 2. MPU
+263	sv_SE	Operativ programvara andra MPU
+263	th_TH	ซอฟต์แวร์ปฏิบัติการ MPU ที่ 2
+263	tr_TR	İşlem Yazılımı 2. MPU
+263	vi_VN	Operational Software 2nd MPU
+263	zh_CN	操作软件第2MPU
+263	zh_TW	操作軟體第2MPU
+264	bg_BG	Калибриране на двигател 2-ро MPU
+264	cs_CZ	Kalibrace motoru 2. MPU
+264	da_DK	Motorkalibrering 2. MPU
+264	de_DE	Motorkalibrierung 2. MPU
+264	el_GR	Διαβάθμιση κινητήρα 2ου MPU
+264	en_GB	Engine Calibration 2nd MPU
+264	es_ES	Calibración del motor 2ª MPU
+264	fi_FI	Moottorin kalibroinnin 2. MPU
+264	fr_FR	Étalonnage du moteur 2e MPU
+264	hr_HR	Kalibriranje motora 2. MPU
+264	hu_HU	Motorkalibrálás, 2. MPU
+264	it_IT	Taratura motore 2^ MPU
+264	ja_JP	エンジンキャリブレーション2ndMPU
+264	ko_KR	엔진 보정 2차 MPU
+264	nl_NL	Motorijking 2e MPU
+264	no_NO	Kalibrering av motor 2. MPU
+264	pl_PL	Kalibracja silnika 2. MPU
+264	pt_BR	Calibragem do motor 2ª MPU
+264	pt_PT	Calibragem do Motor da 2.ª MPU
+264	ro_RO	Calibrare motor al doilea MPU
+264	ru_RU	Калибровка двигателя 2-го MPU
+264	sl_SI	Umerjanje motorja 2. MPU
+264	sv_SE	Motorkalibrering andra MPU
+264	th_TH	การปรับเทียบเครื่องยนต์ MPU ที่ 2
+264	tr_TR	Motor Kalibrasyonu 2. MPU
+264	vi_VN	Engine Calibration 2nd MPU
+264	zh_CN	发动机校准第2MPU
+264	zh_TW	引擎校準第2MPU
+267	bg_BG	Операционен софтуер
+267	cs_CZ	Operační software
+267	da_DK	Software til anvendelse
+267	de_DE	Betriebs-Software
+267	el_GR	Λογισμικό λειτουργίας
+267	en_GB	Operational Software
+267	es_ES	Software operativo
+267	fi_FI	Toiminnallinen ohjelmisto
+267	fr_FR	Logiciel opérationnel
+267	hr_HR	Operativni softver
+267	hu_HU	Operációs szoftver
+267	it_IT	Software operativo
+267	ja_JP	オペレーションソフトウェア
+267	ko_KR	운영 소프트웨어
+267	nl_NL	Operationele software
+267	no_NO	Driftsprogramvare
+267	pl_PL	Oprogramowanie operacyjne
+267	pt_BR	Software operacional
+267	pt_PT	Software Operacional
+267	ro_RO	Software operaţional
+267	ru_RU	Рабочее программное обеспечение
+267	sl_SI	Operacijska programska oprema
+267	sv_SE	Operativ programvara
+267	th_TH	ซอฟต์แวร์ปฏิบัติการ
+267	tr_TR	İşlem Yazılımı
+267	vi_VN	Operational Software
+267	zh_CN	操作软件
+267	zh_TW	操作軟體
+268	bg_BG	Калибриране на трансмисия
+268	cs_CZ	Kalibrování převodovky
+268	da_DK	Gearkassekalibrering
+268	de_DE	Kalibrierung Getriebe
+268	el_GR	Βαθμονόμηση Κιβωτίου Ταχυτήτων
+268	en_GB	Transmission Calibration
+268	es_ES	Calibrado de la caja de cambios
+268	fi_FI	Vaihteiston kalibrointi
+268	fr_FR	Calibrage de la transmission
+268	hr_HR	Kalibriranje mjenjača
+268	hu_HU	Sebességváltómű kalibrálása
+268	it_IT	Regolazione del cambio
+268	ja_JP	トランスミッション キャリブレーション
+268	ko_KR	트랜스미션 캘리브래이션
+268	nl_NL	Transmissiekalibratie
+268	no_NO	Girkassekalibrering
+268	pl_PL	Kalibracja skrzyni biegów
+268	pt_BR	Calibragem da transmissão
+268	pt_PT	Calibragem da Caixa de Velocidades
+268	ro_RO	Calibrare transmisie
+268	ru_RU	Калибровка трансмиссии
+268	sl_SI	Kalibracija menjalnika
+268	sv_SE	Växelkalibrering
+268	th_TH	การปรับเทียบระบบส่งกำลัง
+268	tr_TR	Şanzıman Kalibrasyonu
+268	vi_VN	Transmission Calibration
+268	zh_CN	变速箱校准
+268	zh_TW	變速箱校正
+269	bg_BG	Диаг. калибрация
+269	cs_CZ	Diag. kalibrace
+269	da_DK	Diag. kalibrering
+269	de_DE	Diagnose-Kalibrierung
+269	el_GR	Διαγνωστική βαθμονόμηση
+269	en_GB	Diag. Calibration
+269	es_ES	Calibración de diagnosis
+269	fi_FI	Diag. kalibrointi
+269	fr_FR	Étalonnage de diagnostic
+269	hr_HR	Kalibriranje dijagrama
+269	hu_HU	Diag. kalibrálás
+269	it_IT	Diag. taratura
+269	ja_JP	診断キャリブレーション
+269	ko_KR	보정 진단
+269	nl_NL	Diagnose-ijking
+269	no_NO	Diagnosekalibrering
+269	pl_PL	Kalibracja diag.
+269	pt_BR	Calibragem de diagnóstico
+269	pt_PT	Diag. Calibragem
+269	ro_RO	Calibrare diagnosticare
+269	ru_RU	Калибровка диагностики
+269	sl_SI	Diagn. kalibracija
+269	sv_SE	Diagnostisk kalibrering
+269	th_TH	การปรับเทียบการวินิจฉัย
+269	tr_TR	Diyag. Kalibrasyon
+269	vi_VN	Diag. Calibration
+269	zh_CN	诊断校准
+269	zh_TW	診斷校準
+270	bg_BG	Калибриране на системата
+270	cs_CZ	Kalibrace systému
+270	da_DK	Systemkalibrering
+270	de_DE	Systemkalibrierung
+270	el_GR	Διαβάθμιση συστήματος
+270	en_GB	System Calibration
+270	es_ES	Calibración del sistema
+270	fi_FI	Järjestelmän kalibrointi
+270	fr_FR	Étalonnage du système
+270	hr_HR	Kalibriranje sustava
+270	hu_HU	Rendszer-kalibrálás
+270	it_IT	Taratura sistema
+270	ja_JP	システムキャリブレーション
+270	ko_KR	시스템 보정
+270	nl_NL	IJking systeem
+270	no_NO	Systemkalibrering
+270	pl_PL	Kalibracja układu/systemu
+270	pt_BR	Calibragem do sistema
+270	pt_PT	Calibragem do Sistema
+270	ro_RO	Calibrare sistem
+270	ru_RU	Калибровка системы
+270	sl_SI	Umerjanje sistema
+270	sv_SE	Systemkalibrering
+270	th_TH	การปรับความเที่ยงระบบ
+270	tr_TR	Sistem Kalibrasyonu
+270	vi_VN	System Calibration
+270	zh_CN	系统校准
+270	zh_TW	系統調試
+281	bg_BG	Калибриране на системата
+281	cs_CZ	Kalibrace systému
+281	da_DK	Systemkalibrering
+281	de_DE	Systemkalibrierung
+281	el_GR	Διαβάθμιση συστήματος
+281	en_GB	System Calibration
+281	es_ES	Calibración del sistema
+281	fi_FI	Järjestelmän kalibrointi
+281	fr_FR	Étalonnage du système
+281	hr_HR	Kalibriranje sustava
+281	hu_HU	Rendszer-kalibrálás
+281	it_IT	Taratura sistema
+281	ja_JP	システムキャリブレーション
+281	ko_KR	시스템 보정
+281	nl_NL	IJking systeem
+281	no_NO	Systemkalibrering
+281	pl_PL	Kalibracja układu/systemu
+281	pt_BR	Calibragem do sistema
+281	pt_PT	Calibragem do Sistema
+281	ro_RO	Calibrare sistem
+281	ru_RU	Калибровка системы
+281	sl_SI	Umerjanje sistema
+281	sv_SE	Systemkalibrering
+281	th_TH	การปรับความเที่ยงระบบ
+281	tr_TR	Sistem Kalibrasyonu
+281	vi_VN	System Calibration
+281	zh_CN	系统校准
+281	zh_TW	系統調試
+282	bg_BG	Аудио калибриране
+282	cs_CZ	Kalibrace audio
+282	da_DK	Audiokalibrering
+282	de_DE	Audio-Kalibrierung
+282	el_GR	Βαθμονόμηση ήχου
+282	en_GB	Audio Calibration
+282	es_ES	Calibración de audio
+282	fi_FI	Audion kalibrointi
+282	fr_FR	Etalonnage audio
+282	hr_HR	Kalibriranje audio sustava
+282	hu_HU	Automatikus kalibráció
+282	it_IT	Taratura audio
+282	ja_JP	オーディオのキャリブレーション
+282	ko_KR	오디오 보정
+282	nl_NL	Audio ijken
+282	no_NO	Lydkalibrering
+282	pl_PL	Kalibracja audio
+282	pt_BR	Calibragem de áudio
+282	pt_PT	Calibragem Áudio
+282	ro_RO	Calibrare audio
+282	ru_RU	Калибровка аудиосистемы
+282	sl_SI	Umerjanje avdia
+282	sv_SE	Ljudkalibrering
+282	th_TH	การปรับเทียบระบบเสียง
+282	tr_TR	Ses Kalibrasyonu
+282	vi_VN	Audio Calibration
+282	zh_CN	音响校准
+282	zh_TW	音響校準
+283	bg_BG	Cont. Калибриране
+283	cs_CZ	Cont. Kalibrace
+283	da_DK	Cont. Kalibrering
+283	de_DE	Cont.-Kalibrierung
+283	el_GR	Cont. Βαθμονόμηση
+283	en_GB	Cont. Calibration
+283	es_ES	Cont. Calibración
+283	fi_FI	Cont. Kalibrointi
+283	fr_FR	Cont. Etalonnage
+283	hr_HR	Cont. kalibriranje
+283	hu_HU	Cont. kalibrálás
+283	it_IT	Taratura Cont.
+283	ja_JP	Cont.キャリブレーション
+283	ko_KR	Cont. 보정
+283	nl_NL	Cont.-ijking
+283	no_NO	Cont. Kalibrering
+283	pl_PL	Kalibracja Cont.
+283	pt_BR	Cont. Calibragem
+283	pt_PT	Calibragem Cont.
+283	ro_RO	Cont. Calibrare
+283	ru_RU	Калибровка Cont.
+283	sl_SI	Cont. umerjanje
+283	sv_SE	Cont.-kalibrering
+283	th_TH	การปรับเทียบ Cont.
+283	tr_TR	Cont. Kalibrasyon
+283	vi_VN	Cont. Calibration
+283	zh_CN	Cont.校准
+283	zh_TW	Cont.校準
+284	bg_BG	Радио калибриране
+284	cs_CZ	Kalibrace rádia
+284	da_DK	Radiokalibrering
+284	de_DE	Radio-Kalibrierung
+284	el_GR	Βαθμονόμηση ραδιοφώνου
+284	en_GB	Radio Calibration
+284	es_ES	Calibración de la radio
+284	fi_FI	Radion kalibrointi
+284	fr_FR	Etalonnage de radio
+284	hr_HR	Kalibriranje radija
+284	hu_HU	Rádió kalibrációja
+284	it_IT	Taratura radio
+284	ja_JP	ラジオのキャリブレーション
+284	ko_KR	라디오 보정
+284	nl_NL	Radio ijken
+284	no_NO	Radiokalibrering
+284	pl_PL	Kalibracja radioodbiornika
+284	pt_BR	Calibragem de rádio
+284	pt_PT	Calibragem do Rádio
+284	ro_RO	Calibrare radio
+284	ru_RU	Калибровка радиосистемы
+284	sl_SI	Umerjanje radia
+284	sv_SE	Radiokalibrering
+284	th_TH	การปรับเทียบวิทยุ
+284	tr_TR	Radyo Kalibrasyonu
+284	vi_VN	Radio Calibration
+284	zh_CN	无线电校准
+284	zh_TW	收音機校準
+285	bg_BG	Радио операционен софтуер
+285	cs_CZ	Operační software rádia
+285	da_DK	Radiosoftware til anvendelse
+285	de_DE	Radio-Betriebs-Software
+285	el_GR	Λογισμικό λειτουργίας ραδιοφώνου
+285	en_GB	Radio Operational Software
+285	es_ES	Software operativo de la radio
+285	fi_FI	Radion toiminnallinen ohjelmisto
+285	fr_FR	Logiciel opérationnel pour radio
+285	hr_HR	Operacijski softver radija
+285	hu_HU	Rádió üzemi szoftvere
+285	it_IT	Software operativo radio
+285	ja_JP	ラジオオペレーションソフトウェア
+285	ko_KR	라디오 작동 소프트웨어
+285	nl_NL	Operationele software radio
+285	no_NO	Radio driftsprogramvare
+285	pl_PL	Oprogramowanie operacyjne radioodbiornika
+285	pt_BR	Software operacional do rádio
+285	pt_PT	Software Operacional do Rádio
+285	ro_RO	Software operaţional radio
+285	ru_RU	Рабочее программное обеспечение радиосистемы
+285	sl_SI	Operacijska programska oprema za radio
+285	sv_SE	Operativ programvara för radio
+285	th_TH	ซอฟต์แวร์ปฏิบัติการของวิทยุ
+285	tr_TR	Radyo İşlem Yazılımı
+285	vi_VN	Radio Operational Software
+285	zh_CN	无线电操作软件
+285	zh_TW	收音機操作軟體
+286	bg_BG	Калибриране на тунер
+286	cs_CZ	Kalibrace tuneru
+286	da_DK	Kalibrering af tuner
+286	de_DE	Kalibrierung des Tuners
+286	el_GR	Βαθμονόμηση δέκτη
+286	en_GB	Tuner Calibration
+286	es_ES	Calibración del sintonizador
+286	fi_FI	Virittimen kalibrointi
+286	fr_FR	Etalonnage de tuner
+286	hr_HR	Kalibriranje tjunera
+286	hu_HU	Hangoló kalibrálása
+286	it_IT	Taratura del sintonizzatore
+286	ja_JP	チューナーのキャリブレーション
+286	ko_KR	튜너 보정
+286	nl_NL	IJking tuner
+286	no_NO	Radio kalibrering
+286	pl_PL	Kalibracja tunera
+286	pt_BR	Calibragem do sintonizador
+286	pt_PT	Calibragem do sintonizador
+286	ro_RO	Calibrare tuner
+286	ru_RU	Калибровка тюнера
+286	sl_SI	Kalibracija naprave za uglaševanje
+286	sv_SE	Kalibrering av tuner
+286	th_TH	การปรับเทียบจูนเนอร์
+286	tr_TR	Tuner Kalibrasyonu
+286	vi_VN	Tuner Calibration
+286	zh_CN	旋钮校准
+286	zh_TW	調諧器校準
+287	bg_BG	ECM 2.0L Операционен софтуер
+287	cs_CZ	ECM 2.0L Operační software
+287	da_DK	ECM 2.0L Software til anvendelse
+287	de_DE	ECM 2.0L Betriebs-Software
+287	el_GR	ECM 2.0L Λογισμικό λειτουργίας
+287	en_GB	ECM 2.0L Operational Software
+287	es_ES	ECM 2.0L Software operativo
+287	fi_FI	ECM 2.0L Toiminnallinen ohjelmisto
+287	fr_FR	ECM 2.0L Logiciel opérationnel
+287	hr_HR	ECM 2.0L Operativni softver
+287	hu_HU	ECM 2.0L Operációs szoftver
+287	it_IT	ECM 2.0L Software operativo
+287	ja_JP	ECM 2.0L オペレーションソフトウェア
+287	ko_KR	ECM 2.0L 운영 소프트웨어
+287	nl_NL	ECM 2.0L Operationele software
+287	no_NO	ECM 2.0L Driftsprogramvare
+287	pl_PL	ECM 2.0L Oprogramowanie operacyjne
+287	pt_BR	ECM 2.0L Software operacional
+287	pt_PT	ECM 2.0L Software Operacional
+287	ro_RO	ECM 2.0L Software operaţional
+287	ru_RU	ECM 2.0L Рабочее программное обеспечение
+287	sl_SI	ECM 2.0L Operacijska programska oprema
+287	sv_SE	ECM 2.0L Operativ programvara
+287	th_TH	ECM 2.0L ซอฟต์แวร์ปฏิบัติการ
+287	tr_TR	ECM 2.0L İşlem Yazılımı
+287	vi_VN	ECM 2.0L Operational Software
+287	zh_CN	ECM 2.0L 操作软件
+287	zh_TW	ECM 2.0L 操作軟體
+288	bg_BG	ECM 2.0L Модул на калибриране
+288	cs_CZ	ECM 2.0L Modul kalibrace
+288	da_DK	ECM 2.0L Kalibreringsmodul
+288	de_DE	ECM 2.0L Kalibrierungsmodul
+288	el_GR	ECM 2.0L Μονάδα βαθμονόμησης
+288	en_GB	ECM 2.0L Calibration Module
+288	es_ES	ECM 2.0L Módulo de calibración
+288	fi_FI	ECM 2.0L Kalibrointimoduuli
+288	fr_FR	ECM 2.0L Module d'étalonnage
+288	hr_HR	ECM 2.0L Modul kalibriranja
+288	hu_HU	ECM 2.0L Kalibrálási modul
+288	it_IT	ECM 2.0L Modulo taratura
+288	ja_JP	ECM 2.0L キャリブレーションモジュール
+288	ko_KR	ECM 2.0L 보정 모듈
+288	nl_NL	ECM 2.0L IJkingsmodule
+288	no_NO	ECM 2.0L Kalibreringsmodul
+288	pl_PL	ECM 2.0L Moduł kalibracji
+288	pt_BR	ECM 2.0L Módulo de calibragem
+288	pt_PT	ECM 2.0L Módulo de Calibragem
+288	ro_RO	ECM 2.0L Modul calibrare
+288	ru_RU	ECM 2.0L Модуль калибровки
+288	sl_SI	ECM 2.0L Kalibracijski modul
+288	sv_SE	ECM 2.0L Kalibreringsmodul
+288	th_TH	ECM 2.0L โมดูลสำหรับปรับเทียบ
+288	tr_TR	ECM 2.0L Kalibrasyon Modülü
+288	vi_VN	ECM 2.0L Calibration Module
+288	zh_CN	ECM 2.0L 校准模块
+288	zh_TW	ECM 2.0L 校正模組
+295	bg_BG	Софтуерен модул
+295	cs_CZ	Softwarový modul
+295	da_DK	Softwaremodul
+295	de_DE	Softwaremodul
+295	el_GR	Μονάδα Λογισμικού
+295	en_GB	Software Module
+295	es_ES	Módulo de software
+295	fi_FI	Ohjelmistomoduuli
+295	fr_FR	Module logiciel
+295	hr_HR	Softverski modul
+295	hu_HU	Szoftver modul
+295	it_IT	Modulo software
+295	ja_JP	ソフトウェアモジュール
+295	ko_KR	소프트웨어 모듈
+295	nl_NL	Softwaremodule
+295	no_NO	Programvaremodul
+295	pl_PL	Moduł oprogramowania
+295	pt_BR	Software módulo
+295	pt_PT	Módulo de Software
+295	ro_RO	Modul software
+295	ru_RU	Модуль программного обеспечения
+295	sl_SI	Modul programske opreme
+295	sv_SE	Programvarumodul
+295	th_TH	มอดูลซอฟต์แวร์
+295	tr_TR	Yazılım Modülü
+295	vi_VN	Software Module
+295	zh_CN	软件模块
+295	zh_TW	軟體模組
+296	bg_BG	Модул на калибриране
+296	cs_CZ	Modul kalibrace
+296	da_DK	Kalibreringsmodul
+296	de_DE	Kalibrierungsmodul
+296	el_GR	Μονάδα βαθμονόμησης
+296	en_GB	Calibration Module
+296	es_ES	Módulo de calibración
+296	fi_FI	Kalibrointimoduuli
+296	fr_FR	Module d'étalonnage
+296	hr_HR	Modul kalibriranja
+296	hu_HU	Kalibrálási modul
+296	it_IT	Modulo taratura
+296	ja_JP	キャリブレーションモジュール
+296	ko_KR	보정 모듈
+296	nl_NL	IJkingsmodule
+296	no_NO	Kalibreringsmodul
+296	pl_PL	Moduł kalibracji
+296	pt_BR	Módulo de calibragem
+296	pt_PT	Módulo de Calibragem
+296	ro_RO	Modul calibrare
+296	ru_RU	Модуль калибровки
+296	sl_SI	Kalibracijski modul
+296	sv_SE	Kalibreringsmodul
+296	th_TH	โมดูลสำหรับปรับเทียบ
+296	tr_TR	Kalibrasyon Modülü
+296	vi_VN	Calibration Module
+296	zh_CN	校准模块
+296	zh_TW	校正模組
+297	bg_BG	Софтуерен модул
+297	cs_CZ	Softwarový modul
+297	da_DK	Softwaremodul
+297	de_DE	Softwaremodul
+297	el_GR	Μονάδα Λογισμικού
+297	en_GB	Software Module
+297	es_ES	Módulo de software
+297	fi_FI	Ohjelmistomoduuli
+297	fr_FR	Module logiciel
+297	hr_HR	Softverski modul
+297	hu_HU	Szoftver modul
+297	it_IT	Modulo software
+297	ja_JP	ソフトウェアモジュール
+297	ko_KR	소프트웨어 모듈
+297	nl_NL	Softwaremodule
+297	no_NO	Programvaremodul
+297	pl_PL	Moduł oprogramowania
+297	pt_BR	Software módulo
+297	pt_PT	Módulo de Software
+297	ro_RO	Modul software
+297	ru_RU	Модуль программного обеспечения
+297	sl_SI	Modul programske opreme
+297	sv_SE	Programvarumodul
+297	th_TH	มอดูลซอฟต์แวร์
+297	tr_TR	Yazılım Modülü
+297	vi_VN	Software Module
+297	zh_CN	软件模块
+297	zh_TW	軟體模組
+298	bg_BG	Модул на калибриране
+298	cs_CZ	Modul kalibrace
+298	da_DK	Kalibreringsmodul
+298	de_DE	Kalibrierungsmodul
+298	el_GR	Μονάδα βαθμονόμησης
+298	en_GB	Calibration Module
+298	es_ES	Módulo de calibración
+298	fi_FI	Kalibrointimoduuli
+298	fr_FR	Module d'étalonnage
+298	hr_HR	Modul kalibriranja
+298	hu_HU	Kalibrálási modul
+298	it_IT	Modulo taratura
+298	ja_JP	キャリブレーションモジュール
+298	ko_KR	보정 모듈
+298	nl_NL	IJkingsmodule
+298	no_NO	Kalibreringsmodul
+298	pl_PL	Moduł kalibracji
+298	pt_BR	Módulo de calibragem
+298	pt_PT	Módulo de Calibragem
+298	ro_RO	Modul calibrare
+298	ru_RU	Модуль калибровки
+298	sl_SI	Kalibracijski modul
+298	sv_SE	Kalibreringsmodul
+298	th_TH	โมดูลสำหรับปรับเทียบ
+298	tr_TR	Kalibrasyon Modülü
+298	vi_VN	Calibration Module
+298	zh_CN	校准模块
+298	zh_TW	校正模組
+802	bg_BG	Софтуер част номер
+802	cs_CZ	Číslo dílu softwaru
+802	da_DK	Software-artikelnummer
+802	de_DE	Software-Teilenummer
+802	el_GR	Αριθμός ανταλλακτικού λογισμικού
+802	en_GB	Software Part Number
+802	es_ES	Número de pieza del software
+802	fi_FI	Ohjelmiston osanumero
+802	fr_FR	Numéro de pièce du logiciel
+802	hr_HR	Broj dijela softvera
+802	hu_HU	Szoftver cikkszám
+802	it_IT	Codice software
+802	ja_JP	ソフトウェアパーツナンバー
+802	ko_KR	소프트웨어 부품 번호
+802	nl_NL	Softwareonderdeelnummer
+802	no_NO	Programvare delnummer
+802	pl_PL	Numer katalogowy oprogramowania
+802	pt_BR	Número de peça do software
+802	pt_PT	Número de Peça de Software
+802	ro_RO	Cod piesă software
+802	ru_RU	Номер программного обеспечения
+802	sl_SI	Številka dela programske opreme
+802	sv_SE	Programvaras artikelnummer
+802	th_TH	หมายเลขชิ้นส่วนซอฟต์แวร์
+802	tr_TR	Yazılım Parça Numarası
+802	vi_VN	Software Part Number
+802	zh_CN	软件零件号
+802	zh_TW	軟體零件編號
+803	bg_BG	Калибрация част номер
+803	cs_CZ	Číslo dílu kalibrace
+803	da_DK	Kalibreringsdelnummer
+803	de_DE	Kalibrierungs-Teilenummer
+803	el_GR	Αριθμός ανταλλακτικού βαθμονόμησης
+803	en_GB	Calibration Part Number
+803	es_ES	Número de pieza de la calibración
+803	fi_FI	Kalibroinnin osanumero
+803	fr_FR	Numéro de pièce de l'étalonnage
+803	hr_HR	Broj dijela kalibriranja
+803	hu_HU	Kalibráció cikkszám
+803	it_IT	Codice taratura
+803	ja_JP	キャリブレーションパーツナンバー
+803	ko_KR	보정 부품 번호
+803	nl_NL	IJkingsonderdeelnummer
+803	no_NO	Kalibrering delenummer
+803	pl_PL	Numer katalogowy kalibracji
+803	pt_BR	Número de peça da calibragem
+803	pt_PT	Número de Peça da Calibragem
+803	ro_RO	Cod piesă calibrare
+803	ru_RU	Номер детали калибровки
+803	sl_SI	Številka dela kalibracije
+803	sv_SE	Kalibrering artikelnummer
+803	th_TH	หมายเลขชิ้นส่วนการปรับเทียบ
+803	tr_TR	Kalibrasyon Parça Numarası
+803	vi_VN	Calibration Part Number
+803	zh_CN	校准零件号
+803	zh_TW	校正零件編號
+804	bg_BG	Инструмент част номер
+804	cs_CZ	Číslo dílu utility
+804	da_DK	Servicedelnummer
+804	de_DE	Utility-Teilenummer
+804	el_GR	Αριθμός ανταλλακτικού ειδικής χρήσης
+804	en_GB	Utility Part Number
+804	es_ES	Número de pieza estándar
+804	fi_FI	Apuohjelman osanumero
+804	fr_FR	Numéro de pièce de l'utilitaire
+804	hr_HR	Broj dijela sredstva
+804	hu_HU	Segédprogram cikkszám
+804	it_IT	Codice utility
+804	ja_JP	ユーティリティパーツナンバー
+804	ko_KR	유틸리티 부품 번호
+804	nl_NL	Gebruiksonderdeelnummer
+804	no_NO	Verktøy delenummer
+804	pl_PL	Numer katalogowy narzędzia
+804	pt_BR	Número de peça do utilitário
+804	pt_PT	Número de Peça da Utilidade
+804	ro_RO	Cod piesă utilitar
+804	ru_RU	Номер детали утилиты
+804	sl_SI	Številka dela pomožnega programa
+804	sv_SE	Hjälpprogram artikelnummer
+804	th_TH	หมายเลขชิ้นส่วนระบบยูทิลิตี้
+804	tr_TR	Faydalı Parça Numarası
+804	vi_VN	Utility Part Number
+804	zh_CN	通用零件号
+804	zh_TW	工具零件編號
+2531	bg_BG	Конфигурация и настройка
+2531	cs_CZ	Konfigurace a nastavení
+2531	da_DK	Konfiguration & opsætning
+2531	de_DE	Konfiguration & Setup
+2531	el_GR	Παραμετροποίηση & ρύθμιση
+2531	en_GB	Configuration & Setup
+2531	es_ES	Configuración e instalación
+2531	fi_FI	Konfigurointi ja asetukset
+2531	fr_FR	Configuration et réglage
+2531	hr_HR	Konfiguracija i postavka
+2531	hu_HU	Konfiguráció és telepítés
+2531	it_IT	Configurazione e programmazione
+2531	ja_JP	コンフィギュレーション及び設定
+2531	ko_KR	구성 및 설정
+2531	nl_NL	Configuratie & instellingen
+2531	no_NO	Konfigurasjon & Oppsett
+2531	pl_PL	Konfiguracja i ustawienia
+2531	pt_BR	Configuração e instalação
+2531	pt_PT	Configuração e Definição
+2531	ro_RO	Configurare şi setare
+2531	ru_RU	Конфигурация и настройка
+2531	sl_SI	Konfiguracija in nastavitev
+2531	sv_SE	Konfiguration och inställning
+2531	th_TH	การกำหนดค่าและการติดตั้ง
+2531	tr_TR	Konfigürasyon & Kurulum
+2531	vi_VN	Configuration & Setup
+2531	zh_CN	配置与设定
+2531	zh_TW	配備與設定
+2532	bg_BG	Презаучаване и свързване
+2532	cs_CZ	Opětovné učení a připojení
+2532	da_DK	Genindlæring og sammenkædning
+2532	de_DE	Neu lernen und verknüpfen
+2532	el_GR	Επαναπομνημόνευση και σύνδεση
+2532	en_GB	Relearn and Link
+2532	es_ES	Reprogramación y enlace
+2532	fi_FI	Uudelleenoppiminen ja linkki
+2532	fr_FR	Ré-apprentissage et Lien
+2532	hr_HR	Ponovno usvajanje i poveznica
+2532	hu_HU	Újbóli betanulás és összekötés
+2532	it_IT	Riapprendimento e collegamento
+2532	ja_JP	再学習及びリンク
+2532	ko_KR	재학습 및 링크
+2532	nl_NL	Opnieuw leren en koppelen
+2532	no_NO	Ny innlæring og linking
+2532	pl_PL	Wucz ponownie i połącz
+2532	pt_BR	Reaquisição e ligação
+2532	pt_PT	Reprogramação e Ligação
+2532	ro_RO	Rememorare şi legătură
+2532	ru_RU	Обучить заново и привязать
+2532	sl_SI	Ponovno učenje in povezava
+2532	sv_SE	Omprogrammering och länkning
+2532	th_TH	เรียนรู้อีกครั้งและเชื่อมโยง
+2532	tr_TR	Tekrar alıştırma ve Bağlantı
+2532	vi_VN	Relearn and Link
+2532	zh_CN	再读取及链接
+2532	zh_TW	重讀並鏈接

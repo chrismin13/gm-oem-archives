@@ -1,0 +1,2701 @@
+CATEGORYCODE	LANGUAGEID	DESCRIPTION
+ENG	bg_BG	Двигател
+ENG	cs_CZ	Motor
+ENG	da_DK	motor
+ENG	de_DE	Motor
+ENG	el_GR	Κινητήρας
+ENG	en_GB	Engine
+ENG	es_ES	Motor
+ENG	fi_FI	Moottori
+ENG	fr_FR	Moteur
+ENG	hr_HR	Motor
+ENG	hu_HU	Motor
+ENG	it_IT	motore
+ENG	ja_JP	エンジン
+ENG	ko_KR	엔진
+ENG	nl_NL	Motor
+ENG	no_NO	Motor
+ENG	pl_PL	Silnik
+ENG	pt_BR	Motor
+ENG	pt_PT	Motor
+ENG	ro_RO	Motor
+ENG	ru_RU	Двигатель
+ENG	sl_SI	motor
+ENG	sv_SE	Motor
+ENG	th_TH	เครื่องยนต์
+ENG	tr_TR	Motor
+ENG	zh_CN	发动机
+ENG	zh_TW	引擎
+H01	bg_BG	Тип скоростна кутия
+H01	cs_CZ	Řazení
+H01	da_DK	Skiftning
+H01	de_DE	Schaltung
+H01	el_GR	Συνδεσμολογία
+H01	en_GB	Type of Transmission
+H01	es_ES	Conexión
+H01	fi_FI	Vaihteensiirto
+H01	fr_FR	Changement vitesses
+H01	hr_HR	Vrsta mjenjača
+H01	hu_HU	Sebességváltó típusa
+H01	it_IT	Innesto
+H01	ja_JP	トランスミッションのタイプ
+H01	ko_KR	변속기 종류
+H01	nl_NL	Schakeling
+H01	no_NO	Gearing
+H01	pl_PL	Wewnętrzny mechanizm zmiany biegów
+H01	pt_BR	Tipo de transmissão
+H01	pt_PT	Sector da caixa
+H01	ro_RO	Tip de transmisie
+H01	ru_RU	Тип трансмиссии
+H01	sl_SI	Vrsta menjalnika
+H01	sv_SE	Växlingsstag
+H01	th_TH	ชนิดของระบบส่งกำลัง
+H01	tr_TR	Vites değiştirme
+H01	zh_CN	变速器类型
+H01	zh_TW	變速箱類型
+H02	bg_BG	Приложение
+H02	cs_CZ	Aplikace
+H02	da_DK	Program
+H02	de_DE	Anwendung
+H02	el_GR	Εφαρμογή
+H02	en_GB	Application
+H02	es_ES	Aplicación
+H02	fi_FI	Sovellus
+H02	fr_FR	Application
+H02	hr_HR	Primjena
+H02	hu_HU	Alkalmazás
+H02	it_IT	Applicazione
+H02	ja_JP	アプリケーション
+H02	ko_KR	적용
+H02	nl_NL	Toepassing
+H02	no_NO	Applikasjon
+H02	pl_PL	Aplikacja
+H02	pt_BR	Aplicação
+H02	pt_PT	Aplicação
+H02	ro_RO	Aplicaţie
+H02	ru_RU	Программа
+H02	sl_SI	Uporaba
+H02	sv_SE	Användning
+H02	th_TH	การใช้งาน
+H02	tr_TR	Uygulama
+H02	zh_CN	应用
+H02	zh_TW	應用
+H03	bg_BG	Тип гориво
+H03	cs_CZ	Druh paliva
+H03	da_DK	Brændstofart
+H03	de_DE	Kraftstoffart
+H03	el_GR	Είδος καυσίμου
+H03	en_GB	Type of Fuel
+H03	es_ES	Clase de combusrible
+H03	fi_FI	Polttoainelaatu
+H03	fr_FR	Type de carburant
+H03	hr_HR	Vrsta goriva
+H03	hu_HU	Üzemanyag fajtája
+H03	it_IT	Tipo di carburante
+H03	ja_JP	フューエルのタイプ
+H03	ko_KR	연료 종류
+H03	nl_NL	Soort brandstof
+H03	no_NO	Drivstofftype
+H03	pl_PL	Rodzaj paliwa
+H03	pt_BR	Tipo de combustível
+H03	pt_PT	Tipo de combustível
+H03	ro_RO	Tip de combustibil
+H03	ru_RU	Тип топлива
+H03	sl_SI	Vrsta goriva
+H03	sv_SE	Bränsletyp
+H03	th_TH	ชนิดของน้ำมันเชื้อเพลิง
+H03	tr_TR	Yakıt cinsi
+H03	zh_CN	燃油类型
+H03	zh_TW	燃油類型
+H04	bg_BG	Мощност на двигателя
+H04	cs_CZ	Výkon motoru
+H04	da_DK	Motoreffekt
+H04	de_DE	Motorleistung
+H04	el_GR	Εξαγωγή κινητήρα
+H04	en_GB	Engine Output
+H04	es_ES	Potencia del motor
+H04	fi_FI	Moottoriteho
+H04	fr_FR	Puissance du moteur
+H04	hr_HR	Izlazna snaga motora
+H04	hu_HU	Motorteljesítmény
+H04	it_IT	Potenza del motore
+H04	ja_JP	エンジン性�
+H04	ko_KR	엔진 성능
+H04	nl_NL	Motorvermogen
+H04	no_NO	Motoreffekt
+H04	pl_PL	Moc silnika
+H04	pt_BR	Potência do motor
+H04	pt_PT	Potência do motor
+H04	ro_RO	Putere motor
+H04	ru_RU	Мощность двигателя
+H04	sl_SI	Moč motorja
+H04	sv_SE	Motoreffekt
+H04	th_TH	สมรรถนะของเครื่องยนต์
+H04	tr_TR	Motor kapasitesi
+H04	zh_CN	发动机性能
+H04	zh_TW	引擎執行效能
+H05	bg_BG	Задвижване на колелата
+H05	cs_CZ	Pohon kol
+H05	da_DK	Hjultræk
+H05	de_DE	Radantrieb
+H05	el_GR	Κίνηση Τροχών
+H05	en_GB	Wheel Drive
+H05	es_ES	Tracción
+H05	fi_FI	Pyöräveto
+H05	fr_FR	Motricité
+H05	hr_HR	Pogon kotača
+H05	hu_HU	Hajtott kerék
+H05	it_IT	Trazione
+H05	ja_JP	ホイール ドライブ
+H05	ko_KR	휠 구동
+H05	nl_NL	Wielaandrijving
+H05	no_NO	Hjuldrift
+H05	pl_PL	Napęd
+H05	pt_BR	Transmissão por roda
+H05	pt_PT	Sistema de tracção
+H05	ro_RO	Tracţiune
+H05	ru_RU	Привод колес
+H05	sl_SI	Kolesni pogon
+H05	sv_SE	Hjuldrivning
+H05	th_TH	ตัวขับล้อ
+H05	tr_TR	Tekerlek Sürüşü
+H05	zh_CN	车轮驱动
+H05	zh_TW	車輪驅動
+H06	bg_BG	Съединител на преобразувател на въртящ момент
+H06	cs_CZ	Použít spojku měniče točivého momentu
+H06	da_DK	Momentomformer Kobling Anvend
+H06	de_DE	Anwendung Drehmomentwandler Kupplung
+H06	el_GR	Προσαρμογή συμπλέκτη μετατροπέα ροπής
+H06	en_GB	Torque Converter Clutch Apply
+H06	es_ES	Aplicación del embrague convertidor de par
+H06	fi_FI	Momentinmuuntimen kytkimen ohjaus
+H06	fr_FR	Engager l`embrayage du convertisseur de couple
+H06	hr_HR	Djelovanje spojke pretvarača okretnog momenta
+H06	hu_HU	Nyomatékváltó tengelykapcsoló alkalmazása
+H06	it_IT	Applicazione frizione convertitore di coppia
+H06	ja_JP	トルク コンバーター クラッチ適用
+H06	ko_KR	토크 컨버터 클러치 적용
+H06	nl_NL	Aangrijping koppelomvormerkoppeling
+H06	no_NO	Momentomformer clutchbetjening
+H06	pl_PL	Zastosowanie sprzęgła przemiennika momentu obrotowego
+H06	pt_BR	Aplicação de embreagem de conversor de torque
+H06	pt_PT	Aplicar Embraiagem Conversor de Binário
+H06	ro_RO	Aplicare ambreiaj convertizor de cuplu
+H06	ru_RU	Подвод муфты гидротрансформатора
+H06	sl_SI	Namestitev navornega pretvornika sklopke
+H06	sv_SE	Vridmomentomvandlarkoppling tillämpning
+H06	th_TH	การใช้งานทอร์กคอนเวอร์เตอร์คลัทช์
+H06	tr_TR	Tork Konvertörü Debreyaj Uygulaması
+H06	zh_CN	变矩器离合器应用（Holden）
+H06	zh_TW	扭矩轉換器離合器應用（踩住）
+H07	bg_BG	Държава на регистрация
+H07	cs_CZ	Země registrace
+H07	da_DK	Indregisteringsland
+H07	de_DE	Zulassungsland
+H07	el_GR	Κράτος αδείας
+H07	en_GB	Country of Registration
+H07	es_ES	País de matriculación
+H07	fi_FI	Rekisteröintimaa
+H07	fr_FR	Pays d`immatriculation
+H07	hr_HR	Zemlja registracije
+H07	hu_HU	Forgalmi engedélyt kibocsájtó ország
+H07	it_IT	Paese d`immatricolazione
+H07	ja_JP	登録国
+H07	ko_KR	등록 국가
+H07	nl_NL	Land van goedkeuring
+H07	no_NO	Registeringsland
+H07	pl_PL	Kraj dopuszczający do ruchu
+H07	pt_BR	Country of Registration
+H07	pt_PT	País de matrícula
+H07	ro_RO	Ţara de înmatriculare
+H07	ru_RU	Country of Registration
+H07	sl_SI	Država registracije
+H07	sv_SE	Registeringsland
+H07	th_TH	ประเทศที่จดทะเบียน
+H07	tr_TR	Ruhsatı veren ülke
+H07	zh_CN	注册国家
+H07	zh_TW	註冊國家
+H08	bg_BG	Тип на катализатора
+H08	cs_CZ	Typ katalyzátoru
+H08	da_DK	Katalysatortype
+H08	de_DE	Katalysatortyp
+H08	el_GR	Τύπος καταλυτικού μετατροπέα
+H08	en_GB	Type of Catalytic Converter
+H08	es_ES	Tipo de catalizador
+H08	fi_FI	Katalysaattorin tyyppi
+H08	fr_FR	Type de convertisseur catalytique
+H08	hr_HR	Tip katalitičkog pretvarača
+H08	hu_HU	A katalizátor típusa
+H08	it_IT	Tipo di convertitore catalitico
+H08	ja_JP	触媒コンバーターのタイプ
+H08	ko_KR	촉매변확기 형식
+H08	nl_NL	Type katalysator
+H08	no_NO	Type av katalysator
+H08	pl_PL	Typ katalizatora
+H08	pt_BR	Tipo de catalisador
+H08	pt_PT	Tipo de Conversor Catalítico
+H08	ro_RO	Tip de convertor catalitic
+H08	ru_RU	Тип каталитического нейтрализатора отработавших газов
+H08	sl_SI	Vrsta katalitičnega pretvornika
+H08	sv_SE	Typ av katalysator
+H08	th_TH	ชนิดของแค็ตตาไลติกคอนเวอร์เตอร์
+H08	tr_TR	Katalitik Konvertör Tipi
+H08	zh_CN	催化式排气净化器类型
+H08	zh_TW	催化凈化轉換器的類型
+H09	bg_BG	Превключване на предавки
+H09	cs_CZ	Řazení převodových stupňů
+H09	da_DK	Gearskifte
+H09	de_DE	Gangwechsel
+H09	el_GR	Αλλαγή ταχύτητας
+H09	en_GB	Gear Change
+H09	es_ES	Cambio de marcha
+H09	fi_FI	Vaihtaminen
+H09	fr_FR	Changement de vitesse
+H09	hr_HR	Promjena stupnja prijenosa
+H09	hu_HU	Sebességfokozat váltás
+H09	it_IT	Cambio
+H09	ja_JP	ギヤチェンジ
+H09	ko_KR	기어 변속
+H09	nl_NL	Schakelen
+H09	no_NO	Girskift
+H09	pl_PL	Zmiana biegów
+H09	pt_BR	Mudança de marcha
+H09	pt_PT	Mudança de velocidades
+H09	ro_RO	Schimbare trepte de viteză
+H09	ru_RU	Переключение передач
+H09	sl_SI	Menjava prestav
+H09	sv_SE	Växelbyte
+H09	th_TH	การเปลี่ยนเกียร์
+H09	tr_TR	Vites Değiştirme
+H09	zh_CN	变速
+H09	zh_TW	變速
+H10	bg_BG	Номер на част от сглобка на трансаксъл
+H10	cs_CZ	Číslo dílu sestavy transaxle
+H10	da_DK	Transakselenhed - Reservedelsnummer
+H10	de_DE	Ersatzteilnr. Baugruppe Frontantriebsgetriebe
+H10	el_GR	Κωδικός ανταλλακτικού συγκροτήματος μετάδοσης μεταβαλλόμενης σχέσης
+H10	en_GB	Transaxle Assembly Part Number
+H10	es_ES	Número de pieza de la caja de cambios
+H10	fi_FI	Poikkiakseliyksikön osanumero
+H10	fr_FR	Numéro de réf. d'ensemble de transmission
+H10	hr_HR	Broj dijela sklopa mjenjača-diferencijala
+H10	hu_HU	Integrált sebességváltó szerelvény alkatrészszám
+H10	it_IT	N. di part. gruppo trasmissione transaxle
+H10	ja_JP	トランスアクスルアッセンブリー パーツナンバー
+H10	ko_KR	트랜스액슬 어셈블리 부품 번호
+H10	nl_NL	Onderdeelnummer transaxle-eenheid
+H10	no_NO	Girkasseenhet delenummer
+H10	pl_PL	Numer części zespołu przekładni
+H10	pt_BR	Número de peça do conjunto do transeixo
+H10	pt_PT	Número de peça do conjunto do eixo transversal
+H10	ro_RO	Număr piesă ansamblu transaxle (motor faţă, cutie şi diferenţial spate)
+H10	ru_RU	Номер детали узла коробки передач с главной передачей в сборе
+H10	sl_SI	Številka dela sklopa vmesne osi
+H10	sv_SE	Växellåda delnummer
+H10	th_TH	หมายเลขชิ้นส่วนของชุดเพลาร่วม
+H10	tr_TR	Transaks Komplesi Parça Numarası
+H10	zh_CN	驱动桥总成零件号
+H10	zh_TW	傳動軸總成零件號碼
+H13	bg_BG	Информация за спирачната система
+H13	cs_CZ	Informace brzdového systému
+H13	da_DK	Bremsesystem information
+H13	de_DE	Informationen zur Bremsanlage
+H13	el_GR	Πληροφορίες συστήματος πέδησης
+H13	en_GB	Brake System Information
+H13	es_ES	Información del sistema de frenos
+H13	fi_FI	Jarrujärjestelmän tiedot
+H13	fr_FR	Information sur le Système de Freinage
+H13	hr_HR	Informacije o sustavu za kočenje
+H13	hu_HU	Fékrendszer információ
+H13	it_IT	Informazioni sull`Impianto Frenante
+H13	ja_JP	ブレーキシステムインフォメーション
+H13	ko_KR	브레이크 시스템 정보
+H13	nl_NL	Informatie remsysteem
+H13	no_NO	Bremsesysteminformasjon
+H13	pl_PL	Informacje o układzie hamulcowym
+H13	pt_BR	Informações sobre o sistema de freio
+H13	pt_PT	Informação do Sistema de Travagem
+H13	ro_RO	Informaţii sistem de frânare
+H13	ru_RU	Сведения о тормозной системе
+H13	sl_SI	Podatki o zavornem sistemu
+H13	sv_SE	Information om bromssystem
+H13	th_TH	ข้อมูลระบบเบรก
+H13	tr_TR	Fren Sistemi Bilgileri
+H13	zh_CN	刹车系统资讯
+H13	zh_TW	煞車系統資訊
+H19	bg_BG	Размер на гумите
+H19	cs_CZ	Velikost pneumatiky
+H19	da_DK	Dækstørrelse
+H19	de_DE	Reifengröße
+H19	el_GR	Μέγεθος ελαστικού
+H19	en_GB	Tyre Size
+H19	es_ES	Tamaño de neumáticos
+H19	fi_FI	Rengaskoko
+H19	fr_FR	Taille des Pneumatiques
+H19	hr_HR	Veličina gume
+H19	hu_HU	Gumiabroncs méret
+H19	it_IT	Dimensione Pneumatici
+H19	ja_JP	タイヤサイズ
+H19	ko_KR	타이어 규격
+H19	nl_NL	Bandenmaat
+H19	no_NO	Dekkstørrelse
+H19	pl_PL	Rozmiar opon
+H19	pt_BR	Tamanho dos pneus
+H19	pt_PT	Tamanho do Pneu
+H19	ro_RO	Dimensiuni pneuri
+H19	ru_RU	Размерность шин
+H19	sl_SI	Velikost pnevmatik
+H19	sv_SE	Däckdimension
+H19	th_TH	ขนาดยาง
+H19	tr_TR	Lastik Büyüklüğü
+H19	zh_CN	轮胎尺寸
+H19	zh_TW	輪胎尺寸
+H20	bg_BG	Тип HVAC
+H20	cs_CZ	Typ HVAC
+H20	da_DK	Type HVAC
+H20	de_DE	Version der HVAC
+H20	el_GR	Τύπος του HVAC
+H20	en_GB	Type of HVAC
+H20	es_ES	Tipo de HVAC
+H20	fi_FI	HVAC:n tyyppi
+H20	fr_FR	Type de HVAC
+H20	hr_HR	Tip HVAC
+H20	hu_HU	A HVAC típusa
+H20	it_IT	Tipo di HVAC
+H20	ja_JP	HVACのタイプ
+H20	ko_KR	HVAC 형식
+H20	nl_NL	Type HVAC
+H20	no_NO	Type HVAC
+H20	pl_PL	Typ HVAC
+H20	pt_BR	Tipo de HVAC
+H20	pt_PT	Tipo de HVAC
+H20	ro_RO	Tip de HVAC
+H20	ru_RU	Тип HVAC
+H20	sl_SI	Velikost HVAC
+H20	sv_SE	Typ av HVAC
+H20	th_TH	ชนิด HVAC
+H20	tr_TR	HVAC Tipi
+H20	zh_CN	类型为HVAC
+H20	zh_TW	類型為HVAC
+H21	bg_BG	Тип DID
+H21	cs_CZ	Typ DID
+H21	da_DK	Type DID
+H21	de_DE	Version der DID
+H21	el_GR	Τύπος του DID
+H21	en_GB	Type of DID
+H21	es_ES	Tipo de DID
+H21	fi_FI	DID:n tyyppi
+H21	fr_FR	Type de DID
+H21	hr_HR	Tip DID
+H21	hu_HU	A DID típusa
+H21	it_IT	Tipo di DID
+H21	ja_JP	DIDのタイプ
+H21	ko_KR	DID 유형
+H21	nl_NL	Type DID
+H21	no_NO	Type DID
+H21	pl_PL	Typ DID
+H21	pt_BR	Tipo de DID
+H21	pt_PT	Tipo de DID
+H21	ro_RO	Tip de DID
+H21	ru_RU	Тип DID
+H21	sl_SI	Velikost DID
+H21	sv_SE	Typ av DID
+H21	th_TH	ชนิดของ DID
+H21	tr_TR	DID Tipi
+H21	zh_CN	DID型号
+H21	zh_TW	DID類型
+H22	bg_BG	Име на модела
+H22	cs_CZ	Název modelu
+H22	da_DK	Modelnavn
+H22	de_DE	Modellbezeichnung
+H22	el_GR	Όνομα μοντέλου
+H22	en_GB	Model Name
+H22	es_ES	Nombre del modelo
+H22	fi_FI	Mallinimi
+H22	fr_FR	Nom du Modèle
+H22	hr_HR	Naziv modela
+H22	hu_HU	Modell neve
+H22	it_IT	Nome Modello
+H22	ja_JP	モデル名
+H22	ko_KR	모델명
+H22	nl_NL	Modelnaam
+H22	no_NO	Modellnavn
+H22	pl_PL	Nazwa modelu
+H22	pt_BR	Nome do modelo
+H22	pt_PT	Nome do Modelo
+H22	ro_RO	Denumire model
+H22	ru_RU	Название модели
+H22	sl_SI	Ime modela
+H22	sv_SE	Modellnamn
+H22	th_TH	ชื่อรุ่น
+H22	tr_TR	Model Adı
+H22	zh_CN	型号名称
+H22	zh_TW	型號名稱
+H23	bg_BG	Тип на асистента за паркиране
+H23	cs_CZ	Typ parkovacího asistenta
+H23	da_DK	Type parkeringshjælp
+H23	de_DE	Version der Einparkhilfe
+H23	el_GR	Τύπος συστήματος θέσης στάθμευσης
+H23	en_GB	Type of Park Assist
+H23	es_ES	Tipo de asistente de estacionamiento
+H23	fi_FI	Peruutustutkan tyyppi
+H23	fr_FR	Type d`Assistance au Parking
+H23	hr_HR	Tip pomoći pri parkiranju
+H23	hu_HU	Parkolási segítség típusa
+H23	it_IT	Tipo di Ausilio al Parcheggio
+H23	ja_JP	パークアシストのタイプ
+H23	ko_KR	주차 보조장치 형식
+H23	nl_NL	Type parkeerhulp
+H23	no_NO	Type parkeringsradar
+H23	pl_PL	Typ układu pomocy przy parkowaniu
+H23	pt_BR	Tipo de auxílio ao estacionamento
+H23	pt_PT	Tipo de Assistência ao Estacionamento
+H23	ro_RO	Tip sistem de parcare asistată
+H23	ru_RU	Тип системы облегчения парковки
+H23	sl_SI	Vrsta pomočnika za parkiranje
+H23	sv_SE	Typ av parkeringsassistent
+H23	th_TH	ชนิดตัวช่วยจอด
+H23	tr_TR	Park Yardım tipi
+H23	zh_CN	驻车辅助类型
+H23	zh_TW	駐車輔助類型
+H24	bg_BG	Калибриране на осветлението
+H24	cs_CZ	Kalibrace osvětlení
+H24	da_DK	Lyskalibrering
+H24	de_DE	Beleuchtungskalibrierung
+H24	el_GR	Βαθμονόμηση φωτισμού
+H24	en_GB	Lighting Calibration
+H24	es_ES	Calibración de las luces
+H24	fi_FI	Valojen kalibrointi
+H24	fr_FR	Etalonnage de l`éclairage
+H24	hr_HR	Kalibriranje rasvjete
+H24	hu_HU	Világítás kalibráció
+H24	it_IT	Taratura luci
+H24	ja_JP	照明キャリブレーション
+H24	ko_KR	조명 보정
+H24	nl_NL	Verlichtingsijking
+H24	no_NO	Kalibrering lys
+H24	pl_PL	Kalibracja oświetlenia
+H24	pt_BR	Calibragem da iluminação
+H24	pt_PT	Calibragem da Iluminação
+H24	ro_RO	Calibrare sistem de iluminare
+H24	ru_RU	Калибровка приборов освещения
+H24	sl_SI	Kalibriranje osvetljave
+H24	sv_SE	Ljuskalibrering
+H24	th_TH	การปรับความเที่ยงไฟส่องสว่าง
+H24	tr_TR	Aydınlatma Kalibrasyonu
+H24	zh_CN	灯光校准
+H24	zh_TW	燈光校準
+H25	bg_BG	Калибриране на системата срещу кражба
+H25	cs_CZ	Kalibrace výstrahy proti krádeži
+H25	da_DK	Tyverikalibrering
+H25	de_DE	Diebstahlkalibrierung
+H25	el_GR	Βαθμονόμηση αντικλεπτικού συστήματος
+H25	en_GB	Theft Calibration
+H25	es_ES	Calibración antirrobo
+H25	fi_FI	Varkaudeneston kalibrointi
+H25	fr_FR	Etalonnage du système anti-vol
+H25	hr_HR	Kalibriranje protiv krađe
+H25	hu_HU	Lopásvédelem kalibráció
+H25	it_IT	Taratura antifurto
+H25	ja_JP	盗難防止キャリブレーション
+H25	ko_KR	도난 방지 장치 보정
+H25	nl_NL	Diefstalijking
+H25	no_NO	Kalibrering tyverisikring
+H25	pl_PL	Kalibracja autoalarmu
+H25	pt_BR	Calibragem do antifurto
+H25	pt_PT	Calibragem Anti-roubo
+H25	ro_RO	Calibrare sistem anti-furt
+H25	ru_RU	Калибровка противоугонной системы
+H25	sl_SI	Kalibriranje protivlomnega sistema
+H25	sv_SE	Stöldkalibrering
+H25	th_TH	การปรับความเที่ยงระบบกันขโมย
+H25	tr_TR	Hırsızlık Kalibrasyonu
+H25	zh_CN	防盗校准
+H25	zh_TW	防盜校準
+H26	bg_BG	Предупреждение за скоростта
+H26	cs_CZ	Varování k překročení rychlosti
+H26	da_DK	Hastighedsadvarsel
+H26	de_DE	Geschwindigkeitswarnung
+H26	el_GR	Προειδοποίηση ταχύτητας
+H26	en_GB	Speed Warning
+H26	es_ES	Aviso de velocidad
+H26	fi_FI	Nopeusvaroitus
+H26	fr_FR	Contrôle de vitesse
+H26	hr_HR	Upozorenje za brzinu
+H26	hu_HU	Sebesség figyelmeztetés
+H26	it_IT	Indicazione velocità
+H26	ja_JP	速度警告
+H26	ko_KR	속도 경고
+H26	nl_NL	Snelheidswaarschuwing
+H26	no_NO	Hastighetsvarsling
+H26	pl_PL	Ostrzeżenie o prędkości
+H26	pt_BR	Aviso de velocidade
+H26	pt_PT	Aviso da Velocidade
+H26	ro_RO	Avertisment de viteză
+H26	ru_RU	Сигнализация скорости
+H26	sl_SI	Hitrostno opozorilo
+H26	sv_SE	Hastighetsvarning
+H26	th_TH	การเตือนความเร็ว
+H26	tr_TR	Hız Uyarısı
+H26	zh_CN	速度警告
+H26	zh_TW	速度警告
+H28	bg_BG	Тип на модула на телематика (телекомуникации и информатика)
+H28	cs_CZ	Typ Telematics modulu
+H28	da_DK	Type Telematics modul
+H28	de_DE	Modul-Typ Telematics
+H28	el_GR	Τύπος μονάδας Telematics
+H28	en_GB	Type Of Telematics Module
+H28	es_ES	Tipo de módulo Telematics
+H28	fi_FI	Moduulin Telematics tyyppi
+H28	fr_FR	Type de Telematics Module
+H28	hr_HR	Tip Telematics modula
+H28	hu_HU	A Telematics modul típusa
+H28	it_IT	Tipo di Telematics centralina
+H28	ja_JP	Telematicsモジュールのタイプ
+H28	ko_KR	모듈의Telematics형식
+H28	nl_NL	Type Telematicsmodule
+H28	no_NO	ModultypeTelematics
+H28	pl_PL	Typ Telematics modułu
+H28	pt_BR	Tipo de módulo Telematics
+H28	pt_PT	Tipo de Telematics Módulo
+H28	ro_RO	Tip de modul telematic
+H28	ru_RU	Тип модуля Telematics
+H28	sl_SI	Vrsta Telematics modula
+H28	sv_SE	Typ av Telematics enhet
+H28	th_TH	ชนิดโมดูล Telematics
+H28	tr_TR	Telematics Modülün Tipi
+H28	zh_CN	Telematics模块类型
+H28	zh_TW	Telematics模組的類型
+H29	bg_BG	Система за следене налягането в гумите
+H29	cs_CZ	Monitorování tlaku v pneumatikách
+H29	da_DK	Dæktryksovervågning
+H29	de_DE	Reifendrucküberwachung
+H29	el_GR	Παρακολούθηση πίεσης ελαστικών
+H29	en_GB	Tyre Pressure Monitoring
+H29	es_ES	Control de presión de los neumáticos
+H29	fi_FI	Rengaspaineiden valvonta
+H29	fr_FR	Contrôle de la pression des pneumatiques
+H29	hr_HR	Nadzor tlaka u gumama
+H29	hu_HU	Gumiabroncsnyomás-ellenőrzés
+H29	it_IT	Controllo della pressione dei pneumatici
+H29	ja_JP	タイヤ圧力監視
+H29	ko_KR	타이어 공기압 모니터링
+H29	nl_NL	Bandenspanningscontrole
+H29	no_NO	Dekktrykkovervåking
+H29	pl_PL	Monitoring ciśnienia opon
+H29	pt_BR	Monitoração da pressão dos pneus
+H29	pt_PT	Monitorização da Pressão dos Pneus
+H29	ro_RO	Monitorizare presiune anvelopă
+H29	ru_RU	Система контроля давления в шинах
+H29	sl_SI	Nadziranje pritiska pnevmatik
+H29	sv_SE	Däcktrycksövervakning
+H29	th_TH	การตรวจวัดความดันลมยาง
+H29	tr_TR	Lastik Basıncı Takip/Kontrolu
+H29	zh_CN	轮胎压力监测
+H29	zh_TW	輪胎壓力監控
+H30	bg_BG	Скоростна кутия ID-Code
+H30	cs_CZ	Převodovka ID-Code
+H30	da_DK	Gearkasse ID-Code
+H30	de_DE	Getriebe ID-Code
+H30	el_GR	Κιβώτιο ταχυτήτων ID-Code
+H30	en_GB	Transmission ID-Code
+H30	es_ES	Caja de cambios ID-Code
+H30	fi_FI	Vaihteisto ID-Code
+H30	fr_FR	Transmission ID-Code
+H30	hr_HR	Mjenjač ID-Code
+H30	hu_HU	ID-Code sebességváltó
+H30	it_IT	Trasmissione ID-Code
+H30	ja_JP	トランスミッションID-Code
+H30	ko_KR	변속기ID-Code
+H30	nl_NL	Transmissie ID-Code
+H30	no_NO	Girkasse ID-Code
+H30	pl_PL	Skrzynia biegów ID-Code
+H30	pt_BR	Transmissão ID-Code
+H30	pt_PT	Caixa de Velocidades ID-Code
+H30	ro_RO	Transmisie ID-Code
+H30	ru_RU	Коробка передач ID-Code
+H30	sl_SI	Menjalnik ID-Code
+H30	sv_SE	Växellåda ID-Code
+H30	th_TH	ระบบส่งกำลังID-Code
+H30	tr_TR	Şanzıman ID-Code
+H30	zh_CN	变速箱ID-Code
+H30	zh_TW	變速箱ID-Code
+H31	bg_BG	Предавателно число
+H31	cs_CZ	Převodový poměr
+H31	da_DK	Gearudveksling
+H31	de_DE	Übersetzungsverhältnis
+H31	el_GR	Σχέση μετάδοσης
+H31	en_GB	Gear Ratio
+H31	es_ES	Relación de desmultiplicación
+H31	fi_FI	Välityssuhde
+H31	fr_FR	Rapport des vitesses
+H31	hr_HR	Omjer stupnja prijenosa
+H31	hu_HU	Áttételarány
+H31	it_IT	Rapporto marcia
+H31	ja_JP	ギヤ比
+H31	ko_KR	기어비
+H31	nl_NL	Overbrengingsverhouding
+H31	no_NO	Utvekslingsforhold
+H31	pl_PL	Przełożenie kinematyczne przekładni
+H31	pt_BR	Relação de transmissão
+H31	pt_PT	Relação de Transmissão
+H31	ro_RO	Raport de transmisie
+H31	ru_RU	Передаточное отношение
+H31	sl_SI	Razmerje prestav
+H31	sv_SE	Utväxling
+H31	th_TH	อัตราทดเกียร์
+H31	tr_TR	Vites Oranı
+H31	zh_CN	齿轮减速比
+H31	zh_TW	齒輪減速比
+H32	bg_BG	Калибрация за зареждане
+H32	cs_CZ	Kalibrace nabíjení.
+H32	da_DK	Ladekalibrering
+H32	de_DE	Ladekalibrierung
+H32	el_GR	Βαθμονόμηση φόρτισης
+H32	en_GB	Charging Calibration
+H32	es_ES	Calibración de carga
+H32	fi_FI	Latausvirran ohjaus
+H32	fr_FR	Étalonnage de chargement
+H32	hr_HR	Kalibriranje punjenja
+H32	hu_HU	Töltéskalibrálás
+H32	it_IT	Modifica della taratura
+H32	ja_JP	充電キャリブレーション
+H32	ko_KR	충전 보정
+H32	nl_NL	Laadijking
+H32	no_NO	Ladekalibrering
+H32	pl_PL	Kalibracja ładowania
+H32	pt_BR	Calibragem com custo
+H32	pt_PT	Calibragem de Carregamento
+H32	ro_RO	Încărcare calibrare
+H32	ru_RU	Калибровка зарядки
+H32	sl_SI	Kalibracija za polnjenje
+H32	sv_SE	Laddningskalibrering
+H32	th_TH	การปรับเทียบการชาร์จ
+H32	tr_TR	Şarj Kalibrasyonu
+H32	zh_CN	充填校准
+H32	zh_TW	充電校準
+H33	bg_BG	Специална функция
+H33	cs_CZ	Speciální funkce
+H33	da_DK	Specialfunktion
+H33	de_DE	Sonderfunktion
+H33	el_GR	Ειδική λειτουργία
+H33	en_GB	Special Function
+H33	es_ES	Función especial
+H33	fi_FI	Erikoistoiminto
+H33	fr_FR	Fonction spéciale
+H33	hr_HR	Specijalna funkcija
+H33	hu_HU	Különleges funkció
+H33	it_IT	Funzione speciale
+H33	ja_JP	特別な機能
+H33	ko_KR	특수 기능
+H33	nl_NL	Speciale functie
+H33	no_NO	Spesialfunksjon
+H33	pl_PL	Funkcja specjalna
+H33	pt_BR	Função especial
+H33	pt_PT	Função Especial
+H33	ro_RO	Funcţie specială
+H33	ru_RU	Специальная функция
+H33	sl_SI	Posebna funkcija
+H33	sv_SE	Specialfunktion
+H33	th_TH	การทำงานพิเศษ
+H33	tr_TR	Özel İşlev
+H33	zh_CN	特殊功能
+H33	zh_TW	特別功能
+H34	bg_BG	Тип круиз контрол
+H34	cs_CZ	Typ regulátoru rychlosti
+H34	da_DK	Fartpilottype
+H34	de_DE	Typ der Geschwindigkeitsregelung
+H34	el_GR	Τύπος ρυθμιστή ταχύτητας κίνησης οχήματος
+H34	en_GB	Type of Cruise Control
+H34	es_ES	Tipo de control de velocidad
+H34	fi_FI	Vakionopeussäätimen tyyppi
+H34	fr_FR	Type de régulateur de vitesse
+H34	hr_HR	Tip regulatora stalne brzine
+H34	hu_HU	Sebességszabályozó típusa
+H34	it_IT	Tipo di regolatore di velocità
+H34	ja_JP	クルーズコントロールの種類
+H34	ko_KR	정속 주행장치 유형
+H34	nl_NL	Type cruise control
+H34	no_NO	Type hastighetskontroll
+H34	pl_PL	Typ regulatora prędkości pojazdu
+H34	pt_BR	Tipo de Cruise Control
+H34	pt_PT	Tipo de regulador da velocidade
+H34	ro_RO	Tip de pilot automat
+H34	ru_RU	Тип круиз-контроля
+H34	sl_SI	Vrsta tempomata
+H34	sv_SE	Typ av farthållare
+H34	th_TH	ประเภทของตัวตั้งความเร็วคงที่
+H34	tr_TR	Hız Düzenleyicisi Tipi
+H34	zh_CN	巡航控制类型
+H34	zh_TW	定速控制類型
+H36	bg_BG	Тип ниво
+H36	cs_CZ	Typ úrovně
+H36	da_DK	Trin type
+H36	de_DE	Niveau Typ
+H36	el_GR	Τύπος επιπέδου
+H36	en_GB	Level Type
+H36	es_ES	Tipo de nivel
+H36	fi_FI	Tasotyyppi
+H36	fr_FR	Type de niveau
+H36	hr_HR	Tip razine
+H36	hu_HU	Szint típus
+H36	it_IT	Tipo livello
+H36	ja_JP	レベルタイプ
+H36	ko_KR	레벨 형식
+H36	nl_NL	Niveautype
+H36	no_NO	Nivåtype
+H36	pl_PL	Typ poziomu
+H36	pt_BR	Tipo de nível
+H36	pt_PT	Tipo de Nível
+H36	ro_RO	Tip nivel
+H36	ru_RU	Тип уровня
+H36	sl_SI	Tip nivoja
+H36	sv_SE	Nivåtyp
+H36	th_TH	ประเภทของระดับ
+H36	tr_TR	Seviye Tipi
+H36	zh_CN	级别型号
+H36	zh_TW	等級類型
+H37	bg_BG	Тип инструмент
+H37	cs_CZ	Typ přístroje
+H37	da_DK	Instrumenttype
+H37	de_DE	Bauart des Instruments
+H37	el_GR	Τύπος οργάνου
+H37	en_GB	Type of Instrument
+H37	es_ES	Tipo de instrumento
+H37	fi_FI	Mittarityyppi
+H37	fr_FR	Type d'instrument
+H37	hr_HR	Vrsta instrumenta
+H37	hu_HU	Műszer típusa
+H37	it_IT	Tipo di strumento
+H37	ja_JP	インストルメントのタイプ
+H37	ko_KR	장치 유형
+H37	nl_NL	Type instrument
+H37	no_NO	Instrumenttype
+H37	pl_PL	Typ przyrządu
+H37	pt_BR	Tipo de instrumento
+H37	pt_PT	Tipo de Instrumento
+H37	ro_RO	Tip de instrument
+H37	ru_RU	Тип приборов
+H37	sl_SI	Vrsta instrumenta
+H37	sv_SE	Typ av instrument
+H37	th_TH	ชนิดของเครื่องมือ
+H37	tr_TR	Gereç Tipi
+H37	zh_CN	仪表类型
+H37	zh_TW	儀錶類型
+H39	bg_BG	Тип TCC
+H39	cs_CZ	Typ TCC
+H39	da_DK	Type TCC
+H39	de_DE	Version der TCC
+H39	el_GR	Τύπος του TCC
+H39	en_GB	Type of TCC
+H39	es_ES	Tipo de TCC
+H39	fi_FI	TCC:n tyyppi
+H39	fr_FR	Type de TCC
+H39	hr_HR	Tip TCC
+H39	hu_HU	A TCC típusa
+H39	it_IT	Tipo di TCC
+H39	ja_JP	TCCのタイプ
+H39	ko_KR	TCC 유형
+H39	nl_NL	Type TCC
+H39	no_NO	Type TCC
+H39	pl_PL	Typ TCC
+H39	pt_BR	Tipo de TCC
+H39	pt_PT	Tipo de TCC
+H39	ro_RO	Tip de TCC
+H39	ru_RU	Тип TCC
+H39	sl_SI	Velikost TCC
+H39	sv_SE	Typ av TCC
+H39	th_TH	ชนิดของ TCC
+H39	tr_TR	TCC Tipi
+H39	zh_CN	TCC型号
+H39	zh_TW	TCC類型
+H40	bg_BG	Пластината за редовна производствена опция (RPO) на лявата разпънка показва ли BRL?
+H40	cs_CZ	Zobrazí se štítek běžné výrobní výbavy (RPO) na věži vzpěry vlevo BRL?
+H40	da_DK	Viser pladen med produktionskoden (RPO) på venstre fjederbenstårn BRL?
+H40	de_DE	Weist die Plakette für Sonderausstattungen ab Werk (RPO) am linken Federbeindom BRL auf?
+H40	el_GR	Υπάρχει πάνω στην πινακίδα Τακτικού εξοπλισμού παραγωγής (RPO) στο αριστερό γόνατο ανάρτησης BRL;
+H40	en_GB	Does the Regular Production Option (RPO) plate on the Left Hand Strut Tower display BRL?
+H40	es_ES	¿Aparece BRL en la placa de opción de fabricación estándar (RPO) fijada en la torreta del amortiguador izquierdo?
+H40	fi_FI	Onko normaali tuotekoodikilpi (RPO) vasemman joustintukitornin näytössä BRL?
+H40	fr_FR	La plaque d'option de production normale ((RPO)) sur la tour de suspension gauche affiche-t-elle BRL ?
+H40	hr_HR	Da li pločica Redovna proizvodna opcija (RPO) na lijevoj kupoli opružne noge pokazuje BRL?
+H40	hu_HU	A normál termelési opció (RPO) tábla megjelenik a bal oldali tornyon BRL?
+H40	it_IT	La piastra Regular Production Option (RPO) sul piantone sinistro visualizza BRL?
+H40	ja_JP	左側ストラットタワー上のレギュラープロダクションオプション(RPO)プレートがBRLを表示しますか？
+H40	ko_KR	좌측 스트럿 타워의 일반 생산 옵션 (RPO) 플레이트에 BRL에 표시되어 있는가?
+H40	nl_NL	Staat op het label van de standaarduitrusting (RPO) op de linker veerpootkoppel BRL vermeld?
+H40	no_NO	Viser platen for regulært produksjonsalternativ (RPO) på det venstre stagtårnet BRL?
+H40	pl_PL	Czy tabliczka standardowej opcji produkcyjnej (RPO) na lewej kolumnie amortyzatora zawiera BRL?
+H40	pt_BR	A placa (RPO) de opção de produção normal na torre da escora do lado esquerdo mostra BRL?
+H40	pt_PT	A placa de Opção de Produção Regular (RPO) no visor da Torre da Travessa do Lado Esquerdo exibe BRL?
+H40	ro_RO	Pe plăcuţa cu caracteristici de producţie (RPO) situată pe suportul de amortizor din stânga scrie BRL?
+H40	ru_RU	Указано ли на табличке серийных производственных опций (RPO) на чашке левой амортизационной стойки BRL?
+H40	sl_SI	Je na ploščici standardne proizvodne možnosti (RPO) na levem vpetju vzmetne noge na karoseriji napis BRL?
+H40	sv_SE	Visar skylten om fabrikstillval (RPO) på vänster sida om fjäderbenstornet BRL?
+H40	th_TH	มีตัวเลือกการผลิตปกติ (RPO) ติดอยู่บนส่วนแสดงผลของเสาแท่งยึดด้านซ้าย BRL หรือไม่?
+H40	tr_TR	Sol Dayanak Kulesindeki Normal Üretim Opsiyonu (RPO) plakası BRLyi görüntülüyor mu?
+H40	zh_CN	左悬架上是否显示正常生产选择(RPO)铭牌BRL？
+H40	zh_TW	在左側鐘式懸架上的定期生產選項 (RPO) 板上是否顯示 BRL ？
+H41	bg_BG	Вид устройство
+H41	cs_CZ	Typ zařízení
+H41	da_DK	Enhedstype
+H41	de_DE	Gerätetyp
+H41	el_GR	Τύπος συσκευής
+H41	en_GB	Type of Device
+H41	es_ES	Tipo de dispositivo
+H41	fi_FI	Laitetyyppi
+H41	fr_FR	Type de dispositif
+H41	hr_HR	Tip uređaja
+H41	hu_HU	Eszköz típusa
+H41	it_IT	Tipo di dispositivo
+H41	ja_JP	デバイスのタイプ
+H41	ko_KR	장치 형식
+H41	nl_NL	Type apparaat
+H41	no_NO	Enhetstype
+H41	pl_PL	Typ urządzenia
+H41	pt_BR	Tipo de Dispositivo
+H41	pt_PT	Tipo de Dispositivo
+H41	ro_RO	Tipul dispozitivului
+H41	ru_RU	Тип устройства
+H41	sl_SI	Vrsta naprave
+H41	sv_SE	Typ av enhet
+H41	th_TH	ชนิดของอุปกรณ์
+H41	tr_TR	Cihaz Tipi
+H41	zh_CN	装置类型
+H41	zh_TW	裝置類型
+H42	bg_BG	Вид дисплей
+H42	cs_CZ	Typ displeje
+H42	da_DK	Displaytype
+H42	de_DE	Displaytyp
+H42	el_GR	Τύπος οθόνης
+H42	en_GB	Type of Display
+H42	es_ES	Type of Display
+H42	fi_FI	Näytön tyyppi
+H42	fr_FR	Type d'affichage
+H42	hr_HR	Vrsta zaslona
+H42	hu_HU	Kijelzés típusa
+H42	it_IT	Tipo di visualizzatore
+H42	ja_JP	ディスプレイのタイプ
+H42	ko_KR	디스플레이 유형
+H42	nl_NL	Type display
+H42	no_NO	Displaytype
+H42	pl_PL	Typ wyświetlacza
+H42	pt_BR	Tipo de display
+H42	pt_PT	Tipo de Visor
+H42	ro_RO	Tip de afişaj
+H42	ru_RU	Тип дисплея
+H42	sl_SI	Vrsta prikaza
+H42	sv_SE	Typ av visning
+H42	th_TH	ประเภทของการแสดงผล
+H42	tr_TR	Ekran Tipi
+H42	zh_CN	显示器类型
+H42	zh_TW	顯示器類型
+O01	bg_BG	Тип скоростна кутия
+O01	cs_CZ	Řazení
+O01	da_DK	Skiftning
+O01	de_DE	Schaltung
+O01	el_GR	Συνδεσμολογία
+O01	en_GB	Type of Transmission
+O01	es_ES	Conexión
+O01	fi_FI	Vaihteensiirto
+O01	fr_FR	Changement vitesses
+O01	hr_HR	Vrsta prijenosa
+O01	hu_HU	Sebességváltó típusa
+O01	it_IT	Innesto
+O01	ja_JP	トランスミッションのタイプ
+O01	ko_KR	변속기 종류
+O01	nl_NL	Schakeling
+O01	no_NO	Gearing
+O01	pl_PL	Wewnętrzny mechanizm zmiany biegów
+O01	pt_BR	Tipo de transmissão
+O01	pt_PT	Sector da caixa
+O01	ro_RO	Tip de transmisie
+O01	ru_RU	Тип трансмиссии
+O01	sl_SI	Vrsta menjalnika
+O01	sv_SE	Växlingsstag
+O01	th_TH	ชนิดของระบบส่งกำลัง
+O01	tr_TR	Vites değiştirme
+O01	zh_CN	变速器类型
+O01	zh_TW	變速箱類型
+O02	bg_BG	Дистанционно управление на скоростна кутия
+O02	cs_CZ	Druh přímo řazené převodovky
+O02	da_DK	Type, manuel gearkasse
+O02	de_DE	Schaltgetriebe-Typ
+O02	el_GR	Τρόπος του μηχανικού κιβώτιου ταχυτήτων
+O02	en_GB	Transmission Shift Linkage
+O02	es_ES	Tipo de cambio manual
+O02	fi_FI	Käsivaihteistomalli
+O02	fr_FR	Type de boîte de vitesses mécanique
+O02	hr_HR	Daljinski upravljač mjenjača
+O02	hu_HU	A kézi kapcsolású sebességváltó kivitele
+O02	it_IT	Tipo di cambio
+O02	ja_JP	トランスミッション シフト リンケージ
+O02	ko_KR	변속기 기어 시프트 링케이지
+O02	nl_NL	Soort schakeltransmissie
+O02	no_NO	Type manuell gearkasse
+O02	pl_PL	Rodzaj mechanicznej skrzynki biegów
+O02	pt_BR	Articulação de mudança da transmissão
+O02	pt_PT	Tipo da caixa de velocidades manual
+O02	ro_RO	Cuplare cutie de viteze prin telecomandă
+O02	ru_RU	Рычажный механизм переключения трансмиссии
+O02	sl_SI	Daljinsko prestavljanje menjalnika
+O02	sv_SE	Typ av manuell växellåda
+O02	th_TH	กลไกการเข้าเกียร์
+O02	tr_TR	Mekanik şanzımanın cinsi
+O02	zh_CN	变速箱换档连杆
+O02	zh_TW	變速箱換檔連桿
+O03	bg_BG	Тип на задвижване на колелата
+O03	cs_CZ	Typ pohonu kol
+O03	da_DK	Type hjultræk
+O03	de_DE	Bauart des Radantriebs
+O03	el_GR	Τύπος Κίνησης Τροχών
+O03	en_GB	Type of Wheel Drive
+O03	es_ES	Tipo de tracción
+O03	fi_FI	Pyörävetotyyppi
+O03	fr_FR	Type de motricité
+O03	hr_HR	Vrsta pogona kotača
+O03	hu_HU	Kerékhajtás módja
+O03	it_IT	Tipo di trazione
+O03	ja_JP	ホイールドライブのタイプ
+O03	ko_KR	휠 구동 형식
+O03	nl_NL	Type wielaandrijving
+O03	no_NO	Hjuldriftstype
+O03	pl_PL	Typ napędu
+O03	pt_BR	Tipo de transmissão por roda
+O03	pt_PT	Tipo de tracção
+O03	ro_RO	Tip de tracţiune
+O03	ru_RU	Тип привода колес
+O03	sl_SI	Vrsta pogona
+O03	sv_SE	Hjuldrivningssätt
+O03	th_TH	ชนิดของระบบขับเคลื่อนล้อ
+O03	tr_TR	Tekerlek Tahrik Tipi
+O03	zh_CN	车轮驱动类型
+O03	zh_TW	車輪傳動類型
+O04	bg_BG	Държава на регистрация
+O04	cs_CZ	Země registrace
+O04	da_DK	Indregisteringsland
+O04	de_DE	Zulassungsland
+O04	el_GR	Κράτος αδείας
+O04	en_GB	Country of Registration
+O04	es_ES	País de matriculación
+O04	fi_FI	Rekisteröintimaa
+O04	fr_FR	Pays d`immatriculation
+O04	hr_HR	Zemlja registracije
+O04	hu_HU	Forgalmi engedélyt kibocsájtó ország
+O04	it_IT	Paese d`immatricolazione
+O04	ja_JP	登録国
+O04	ko_KR	등록 국가
+O04	nl_NL	Land van goedkeuring
+O04	no_NO	Registeringsland
+O04	pl_PL	Kraj dopuszczający do ruchu
+O04	pt_BR	País de Registro
+O04	pt_PT	País de matrícula
+O04	ro_RO	Ţara de înmatriculare
+O04	ru_RU	Страна регистрации
+O04	sl_SI	Država registracije
+O04	sv_SE	Registeringsland
+O04	th_TH	ประเทศที่จดทะเบียน
+O04	tr_TR	Ruhsatı veren ülke
+O04	zh_CN	注册国家
+O04	zh_TW	註冊國家
+O05	bg_BG	Регистрационен номер на автомобила - мощност на двигателя
+O05	cs_CZ	Identifikační štítek vozidla - výkon motoru
+O05	da_DK	Nummerplade - Ydelse
+O05	de_DE	Fahrzeug-Identifikationsplakette - Motorleistung
+O05	el_GR	Πινακίδα Αναγνώρισης Οχήματος - Ισχύς Κινητήρα
+O05	en_GB	Vehicle Identification Plate - Engine Power
+O05	es_ES	Placa de identificación del vehículo - Potencia del motor
+O05	fi_FI	Auton VIN-kilpi - moottorin teho
+O05	fr_FR	Plaque d`identification du véhicule - Puissance moteur
+O05	hr_HR	Identifikacijska pločica vozila - snaga motora
+O05	hu_HU	Járműazonosító tábla - motorteljesítmény
+O05	it_IT	Targhetta di identificazione del veicolo - Potenza del motore
+O05	ja_JP	車両識別プレート - エンジンパワー
+O05	ko_KR	차량 식별판 - 엔진 출력
+O05	nl_NL	Typeplaatje van auto - motorvermogen
+O05	no_NO	Fabrikasjonsplate - motoreffekt
+O05	pl_PL	Tabliczka znamionowa pojazdu - moc silnika
+O05	pt_BR	Placa de identificação do veículo - potência do motor
+O05	pt_PT	Chapa de matrícula - Potência do motor
+O05	ro_RO	Placă de identificare autovehicul - Putere motor
+O05	ru_RU	Табличка с паспортными данными автомобиля - Мощность двигателя
+O05	sl_SI	Identifikacijska ploščica vozila - moč motorja
+O05	sv_SE	Fordonsidentifieringsplåt - Motoreffekt
+O05	th_TH	แผ่นป้ายทะเบียนประจำรถยนต์ - กำลังเครื่องยนต์
+O05	tr_TR	Araç Tanım Plakası - Motor Gücü
+O05	zh_CN	车辆识别牌-发动机功率
+O05	zh_TW	車輛識別板 - 引擎動力
+O06	bg_BG	Връзки на интеркулера
+O06	cs_CZ	Zapojení mezichladiče
+O06	da_DK	Ladeluftkøler forbindelser
+O06	de_DE	Ladeluftkühleranschlüsse
+O06	el_GR	Συνδέσεις ψυγείου αέρα υπερπλήρωσης
+O06	en_GB	Intercooler Connections
+O06	es_ES	Conexiones del intercooler
+O06	fi_FI	Välijäähdyttimen liitännät
+O06	fr_FR	Connexions du radiateur d`air de suralimentation
+O06	hr_HR	Spojevi hladnjaka usisnog zraka
+O06	hu_HU	Közbenső hűtő csatlakozások
+O06	it_IT	Collegamenti all`intercooler
+O06	ja_JP	インタークーラーの接続部
+O06	ko_KR	인터쿨러 연결
+O06	nl_NL	Tussenkoeleraansluitingen
+O06	no_NO	Mellomkjølertilkoplinger
+O06	pl_PL	Złącza chłodnicy powietrza doładowującego
+O06	pt_BR	Conexões do resfriador intermediário
+O06	pt_PT	Ligações do intercooler
+O06	ro_RO	Conexiuni intercooler
+O06	ru_RU	Соединения промежуточного охладителя
+O06	sl_SI	Priključki hladilnika polnilnega zraka
+O06	sv_SE	Anslutningar laddluftkylare
+O06	th_TH	การต่อเชื่อมอินเตอร์คูลเลอร์
+O06	tr_TR	Ara soğutucu bağlantıları
+O06	zh_CN	中冷器接头
+O06	zh_TW	內冷卻器連接
+O07	bg_BG	Уейстгейт
+O07	cs_CZ	Wastegate
+O07	da_DK	Spildport
+O07	de_DE	Ladedruckregelventil
+O07	el_GR	Wastegate
+O07	en_GB	Wastegate
+O07	es_ES	Válvula de descarga
+O07	fi_FI	Wastegate-venttiili
+O07	fr_FR	Soupape de décharge
+O07	hr_HR	Ventil za ispuštanje suvišnog tlaka
+O07	hu_HU	Feltöltési nyomásszabályozó
+O07	it_IT	Wastegate
+O07	ja_JP	ウェーストゲート
+O07	ko_KR	웨이스트게이트
+O07	nl_NL	Wastegate
+O07	no_NO	Avlastningsport
+O07	pl_PL	Przepustnica do spalin
+O07	pt_BR	Válvula de escape
+O07	pt_PT	Válvula de descarga
+O07	ro_RO	Supapă de refulare
+O07	ru_RU	Регулятор давления наддува
+O07	sl_SI	Obtočni kanal s krmiljenim tokom
+O07	sv_SE	Wastegate
+O07	th_TH	ช่องระบายไอเสีย
+O07	tr_TR	Atık kapısı
+O07	zh_CN	废气门
+O07	zh_TW	廢氣門
+O08	bg_BG	CNG Клапан за изключване при ниско налягане
+O08	cs_CZ	Nízkotlaký uzavírací ventil CNG
+O08	da_DK	CNG Lavtryksspærreventil
+O08	de_DE	CNG Niederdruck-Abschaltventil
+O08	el_GR	Βαλβίδα Διακοπής Χαμηλής Πίεσης CNG
+O08	en_GB	CNG Low Pressure Shutoff Valve
+O08	es_ES	Válvula de corte de baja presión de CNG
+O08	fi_FI	CNG Matalapainesulkuventtiili
+O08	fr_FR	CNG Vanne d`obturation basse pression
+O08	hr_HR	CNG Isključni ventil za niski tlak
+O08	hu_HU	CNG Alacsony nyomású elzáró szelep
+O08	it_IT	Valvola di intercettazione bassa pressione CNG
+O08	ja_JP	CNG低圧シャットオフバルブ
+O08	ko_KR	CNG 저압 차단 밸브
+O08	nl_NL	CNG Lagedruk-afsluitklep
+O08	no_NO	CNG Lavtrykks-kuttventil
+O08	pl_PL	Zawór odcinający niskiego ciśnienia CNG
+O08	pt_BR	CNG Válvula de corte de baixa pressão
+O08	pt_PT	CNG Válvula de Corte de Pressão Baixa
+O08	ro_RO	CNG Supapă de închidere pentru presiune scăzută
+O08	ru_RU	CNG Отсечной клапан низкого давления
+O08	sl_SI	CNG Nizkotlačni zaporni ventil
+O08	sv_SE	CNG lågtrycksavstängningsventil
+O08	th_TH	CNG วาล์วตัดความดันต่ำ
+O08	tr_TR	CNG Alçak Basınç Kesme Valfi
+O08	zh_CN	CNG低压关闭阀
+O08	zh_TW	CNG低壓關閉閥
+O09	bg_BG	Електрическо отопление
+O09	cs_CZ	Elektrické topení
+O09	da_DK	El-varmer
+O09	de_DE	Elektrische Heizung
+O09	el_GR	Ηλεκτρικό καλοριφέρ
+O09	en_GB	Electrical Heater
+O09	es_ES	Calefactor eléctrico
+O09	fi_FI	Sähkökäyttöinen lämmitin
+O09	fr_FR	Système de chauffage électrique
+O09	hr_HR	Električni grijač
+O09	hu_HU	Elektromos fűtés
+O09	it_IT	Riscaldatore elettrico
+O09	ja_JP	電気ヒーター
+O09	ko_KR	전기 히터
+O09	nl_NL	Elektrische verwarming
+O09	no_NO	Elektrisk varmeapparat
+O09	pl_PL	Nagrzewnica elektryczna
+O09	pt_BR	Aquecedor elétrico
+O09	pt_PT	Aquecedor Eléctrico
+O09	ro_RO	Încălzitor electric
+O09	ru_RU	Электрический нагреватель
+O09	sl_SI	Električni grelnik
+O09	sv_SE	Elektrisk värmare
+O09	th_TH	เครื่องทำความร้อนเสริม
+O09	tr_TR	Elektrikli Isıtıcı
+O09	zh_CN	电加热器
+O09	zh_TW	電加熱器
+O10	bg_BG	Тип гориво
+O10	cs_CZ	Druh paliva
+O10	da_DK	Brændstofart
+O10	de_DE	Kraftstoffart
+O10	el_GR	Είδος καυσίμου
+O10	en_GB	Type of Fuel
+O10	es_ES	Clase de combusrible
+O10	fi_FI	Polttoainelaatu
+O10	fr_FR	Type de carburant
+O10	hr_HR	Vrsta goriva
+O10	hu_HU	Üzemanyag fajtája
+O10	it_IT	Tipo di carburante
+O10	ja_JP	フューエルのタイプ
+O10	ko_KR	연료 종류
+O10	nl_NL	Soort brandstof
+O10	no_NO	Drivstofftype
+O10	pl_PL	Rodzaj paliwa
+O10	pt_BR	Tipo de combustível
+O10	pt_PT	Tipo de combustível
+O10	ro_RO	Tip de combustibil
+O10	ru_RU	Тип топлива
+O10	sl_SI	Vrsta goriva
+O10	sv_SE	Bränsletyp
+O10	th_TH	ชนิดของน้ำมันเชื้อเพลิง
+O10	tr_TR	Yakıt cinsi
+O10	zh_CN	燃油类型
+O10	zh_TW	燃油類型
+O11	bg_BG	Тип на ауспуха
+O11	cs_CZ	Typ výfuku
+O11	da_DK	Udstødningstype
+O11	de_DE	Auspufftyp
+O11	el_GR	τύπος εξάτμισης
+O11	en_GB	Type of Exhaust
+O11	es_ES	Tipo de tubo de escape
+O11	fi_FI	Pakoputkityyppi
+O11	fr_FR	Type d`échappement
+O11	hr_HR	Vrsta ispuha
+O11	hu_HU	Kipufogó típusa
+O11	it_IT	Tipo di scarico
+O11	ja_JP	エキゾーストのタイプ
+O11	ko_KR	배기장치 종류
+O11	nl_NL	Type uitlaat
+O11	no_NO	Type eksos
+O11	pl_PL	Typ układu wylotowego
+O11	pt_BR	Tipo de escape
+O11	pt_PT	Tipo de escape
+O11	ro_RO	Tip de evacuare
+O11	ru_RU	Тип выхлопной трубы
+O11	sl_SI	Vrsta izpuha
+O11	sv_SE	Typ av avgassystem
+O11	th_TH	ชนิดของท่อไอเสีย
+O11	tr_TR	Egzoz tipi
+O11	zh_CN	排气类型
+O11	zh_TW	排氣管類型
+O12	bg_BG	ABS/TCS Функционалност
+O12	cs_CZ	ABS/TCS Funkčnost
+O12	da_DK	ABS/TCS Funktion
+O12	de_DE	ABS/TCS Funktionalität
+O12	el_GR	Λειτουργικότητα ABS/TCS
+O12	en_GB	ABS/TCS Functionality
+O12	es_ES	Funcionalidad ABS/TCS
+O12	fi_FI	ABS/TCS Toiminto
+O12	fr_FR	ABS/TCS Fonctionnalité
+O12	hr_HR	ABS/TCS Funkcionalnost
+O12	hu_HU	ABS/TCS Funkció
+O12	it_IT	ABS/TCS Funzionalità
+O12	ja_JP	ABS/TCS機能性
+O12	ko_KR	ABS/TCS기능
+O12	nl_NL	ABS/TCS Functionaliteit
+O12	no_NO	ABS/TCS Funksjonalitet
+O12	pl_PL	ABS/TCS Działanie
+O12	pt_BR	ABS/TCS Funcionalidade
+O12	pt_PT	ABS/TCS Funcionalidade
+O12	ro_RO	ABS/TCS Funcţionalitate
+O12	ru_RU	ABS/TCS Работоспособность
+O12	sl_SI	ABS/TCS Funkcionalnost
+O12	sv_SE	ABS/TCS Funktionalitet
+O12	th_TH	ABS/TCS การทำงาน
+O12	tr_TR	ABS/TCS İşlevsellik
+O12	zh_CN	ABS/TCS功能性
+O12	zh_TW	ABS/TCS功能性
+O13	bg_BG	Тип на материала на клапана
+O13	cs_CZ	Materiál ventilu
+O13	da_DK	Ventilmaterialetype
+O13	de_DE	Ventilmaterialtyp
+O13	el_GR	Τύπος υλικού βαλβίδας
+O13	en_GB	Type of Valve Material
+O13	es_ES	Tipo de material de válvula
+O13	fi_FI	Venttiilimateriaalin tyyppi
+O13	fr_FR	Matériau utilisé pour les soupapes
+O13	hr_HR	Vrsta materijala ventila
+O13	hu_HU	Szelepanyag-típus
+O13	it_IT	Tipo di materiale della valvola
+O13	ja_JP	バルブ材のタイプ
+O13	ko_KR	밸브 재질 종류
+O13	nl_NL	Soort materiaal van de klep
+O13	no_NO	Type ventilmateriale
+O13	pl_PL	Typ materiału zaworu
+O13	pt_BR	Tipo de material da válvula
+O13	pt_PT	Tipo do material da válvula
+O13	ro_RO	Tip de material supape
+O13	ru_RU	Тип клапанного материала
+O13	sl_SI	Vrsta materiala ventilov
+O13	sv_SE	Typ av ventilmaterial
+O13	th_TH	ชนิดของวัสดุวาล์ว
+O13	tr_TR	Valf malzemesi
+O13	zh_CN	阀材料类型
+O13	zh_TW	閥材料類型
+O14	bg_BG	ECU Позиция
+O14	cs_CZ	Pozice řídicí jednotky
+O14	da_DK	Styredelens position
+O14	de_DE	Position des Steuergerätes
+O14	el_GR	Θέση του εγκεφάλου
+O14	en_GB	ECU Position
+O14	es_ES	Posición del aparato de mando
+O14	fi_FI	Ohjainlaitteen sijainti
+O14	fr_FR	Position de l`appareil de commande
+O14	hr_HR	ECU položaj
+O14	hu_HU	Vezérlőkészülék pozíciója
+O14	it_IT	Posizione della centralina
+O14	ja_JP	ECU ポジション
+O14	ko_KR	ECU 위치
+O14	nl_NL	Positie stuurapparaat
+O14	no_NO	Styreenhetens posisjon
+O14	pl_PL	Pozycja modułu sterującego
+O14	pt_BR	Posição da ECU
+O14	pt_PT	Posição do aparelho de comando
+O14	ro_RO	Poziţie ECU
+O14	ru_RU	Положение ECU
+O14	sl_SI	Lega ECU (elektronske nadzorne enote)
+O14	sv_SE	Styrenhetens placering
+O14	th_TH	ตำแหน่ง ECU
+O14	tr_TR	Kumanda cihazlarının pozisyonu
+O14	zh_CN	ECU 发动机控制单元位置
+O14	zh_TW	ECU位置
+O17	bg_BG	Размер на гумите
+O17	cs_CZ	Rozměr pneumatik
+O17	da_DK	Dækstørrelse
+O17	de_DE	Reifengröße
+O17	el_GR	Διαστάσεις Ελαστικών
+O17	en_GB	Tire Size
+O17	es_ES	Tamaño de neumático
+O17	fi_FI	Rengaskoko
+O17	fr_FR	Dimension des pneumatiques
+O17	hr_HR	Veličina gume
+O17	hu_HU	Gumiméret
+O17	it_IT	Dimensione pneumatici
+O17	ja_JP	タイヤ サイズ
+O17	ko_KR	타이어 규격
+O17	nl_NL	Bandenmaat
+O17	no_NO	Dekkdimensjon
+O17	pl_PL	Rozmiar opon
+O17	pt_BR	Tamanho do pneu
+O17	pt_PT	Medida do pneu
+O17	ro_RO	Dimensiuni pneu
+O17	ru_RU	Размер шин
+O17	sl_SI	Velikost pnevmatik
+O17	sv_SE	Däcksdimension
+O17	th_TH	ขนาดของยาง
+O17	tr_TR	Lastik Boyutu
+O17	zh_CN	轮胎尺寸
+O17	zh_TW	輪胎尺寸
+O18	bg_BG	Система на асистента за паркиране
+O18	cs_CZ	Systém ParkAssist
+O18	da_DK	Park Assist-system
+O18	de_DE	Park Assist-System
+O18	el_GR	Σύστημα βοήθειας παρκαρίσματος
+O18	en_GB	Park Assist System
+O18	es_ES	Asistente de estacionamiento
+O18	fi_FI	Peruutustutkajärjestelmä
+O18	fr_FR	Système d`assistance au stationnement
+O18	hr_HR	Sustav asistenta za parkiranja
+O18	hu_HU	Parkolási segítség rendszer
+O18	it_IT	Assistenza al parcheggio
+O18	ja_JP	パークアシストシステム
+O18	ko_KR	주차 어시스트 시스템
+O18	nl_NL	Parkeerhulpsysteem
+O18	no_NO	Parkeringsassistent
+O18	pl_PL	System Pomocy przy parkowaniu
+O18	pt_BR	Sistema de auxílio ao estacionamento
+O18	pt_PT	Sistema Auxiliar de Estacionamento
+O18	ro_RO	Sistem de parcare asistată
+O18	ru_RU	Система облегчения парковки
+O18	sl_SI	Sistem za pomoč pri parkiranju
+O18	sv_SE	Parkeringshjälp
+O18	th_TH	ระบบช่วยการจอด
+O18	tr_TR	Park Yardım Sistemi
+O18	zh_CN	停车辅助系统
+O18	zh_TW	停車輔助系統
+O19	bg_BG	С ключалка на заден капак
+O19	cs_CZ	Pojistka odkládací desky přítomná
+O19	da_DK	Dæksellås til stede
+O19	de_DE	Kofferraumdeckelschloss vorhanden
+O19	el_GR	Υπάρχει ασφάλιση στο κάλυμμα του πορτ-μπαγκάζ
+O19	en_GB	Decklid lock present
+O19	es_ES	Bloqueo de la tapa del maletero presente
+O19	fi_FI	Tavaratilan kannen lukko läsnä
+O19	fr_FR	Verrou de couvercle de coffre présent
+O19	hr_HR	Postoji brava poklopca otvora
+O19	hu_HU	Motorháztető zár be van építve
+O19	it_IT	Serratura sportello bagagliaio presente
+O19	ja_JP	トランクリッドロック機能付
+O19	ko_KR	데크리드 록 존재
+O19	nl_NL	Slot kofferdeksel aanwezig
+O19	no_NO	Deksellås finnes
+O19	pl_PL	Blokada klapy Decklid aktywna
+O19	pt_BR	Trava da tampa do compartimento de bagagem presente
+O19	pt_PT	Tampa da plataforma presente
+O19	ro_RO	Închizător capac punte prezent
+O19	ru_RU	Наличие замка крышки складного верха
+O19	sl_SI	Nameščena ključavnica pokrova
+O19	sv_SE	Bakluckelås finns
+O19	th_TH	มีตัวล็อกฝาครอบฝากระโปรง
+O19	tr_TR	Bagaj kapağı kilidi var
+O19	zh_CN	行李箱盖锁存在
+O19	zh_TW	行李廂蓋鎖存在
+O20	bg_BG	Връзка с ремаркето
+O20	cs_CZ	Připojení přívěsu
+O20	da_DK	Anhængerkobling
+O20	de_DE	Anhängeranschluss
+O20	el_GR	Σύνδεση ρυμουλκούμενου
+O20	en_GB	Trailer Connection
+O20	es_ES	Conexión de remolque
+O20	fi_FI	Perävaunun liitäntä
+O20	fr_FR	Attache pour remorque
+O20	hr_HR	Priključak za prikolicu
+O20	hu_HU	Pótkocsi csatlakozó
+O20	it_IT	Attacco rimorchio
+O20	ja_JP	トレーラー接続
+O20	ko_KR	트레일러 연결
+O20	nl_NL	Aanhangeraansluiting
+O20	no_NO	Tilhengerfeste
+O20	pl_PL	Przyłącze przyczepy
+O20	pt_BR	Conexão do reboque
+O20	pt_PT	Ligação do Reboque
+O20	ro_RO	Racord remorcă
+O20	ru_RU	Подключение прицепа
+O20	sl_SI	Priključek prikolice
+O20	sv_SE	Släpkoppling
+O20	th_TH	การต่อเชื่อมรถพ่วง
+O20	tr_TR	Römork Bağlantısı
+O20	zh_CN	拖车连接
+O20	zh_TW	拖車連接
+O21	bg_BG	Тип на клапана за регулиране на въздуха на празен ход IACV
+O21	cs_CZ	Typ regulačního ventilu vzduchu volnoběhu IACV
+O21	da_DK	Tomgangsluft-reguleringsventilens type IACV
+O21	de_DE	Art des Leerlaufluft-Regelventils IACV
+O21	el_GR	Είδος της βαλβίδας ρύθμισης του αέρα ρελαντί IACV
+O21	en_GB	Type of Idle Air Control Valve IACV
+O21	es_ES	Tipo válvula reguladora aire de ralentí IACV
+O21	fi_FI	Joutokäynnin ilmansäätöventtiilin IACV tyyppi
+O21	fr_FR	Type de clapet de régulation d`air de ralenti IACV
+O21	hr_HR	Vrsta zračnog upravljačkog ventila na praznom hodu IACV
+O21	hu_HU	Az alapjárati levegő szabályozó szelep fajtája IACV
+O21	it_IT	Tipo di valvola regolatrice per l`aria al minimo IACV
+O21	ja_JP	ｱｲﾄﾞﾙ ｴｱ ｺﾝﾄﾛｰﾙ ﾊﾞﾙﾌﾞ IACV のﾀｲﾌﾟ
+O21	ko_KR	공전 에어 조절 밸브 IACV 의 형식
+O21	nl_NL	Type nullastluchtregelklep IAVC
+O21	no_NO	Type reguleringsventil for tomgangsluft IACV
+O21	pl_PL	Rodzaj zaworu regulacji powietrza na biegu jałowym IACV
+O21	pt_BR	Tipo de válvula de comando da velocidade de marcha lenta IACV
+O21	pt_PT	Modo da válvula de regulação do ar do ralenti IACV
+O21	ro_RO	Tip de valvă de reglare sistem automat de admisie a aerului IACV
+O21	ru_RU	Тип воздушного клапана холостого хода IACV
+O21	sl_SI	Vrsta krmilnega ventila za zrak v prostem teku (IACV)
+O21	sv_SE	Typ av tomgångsluftreglerventil IACV
+O21	th_TH	ชนิดของวาล์วควบคุมอากาศเดินเบา IACV
+O21	tr_TR	Rölanti havası düzenleme valfinin IACV türü
+O21	zh_CN	怠速空气控制阀 IACV 类型
+O21	zh_TW	怠速空氣控制閥 IACV 型式
+O23	bg_BG	Оборудване ABS
+O23	cs_CZ	Vybavení ABS
+O23	da_DK	ABS-udstyr
+O23	de_DE	ABS-Ausrüstung
+O23	el_GR	Εξοπλισμός ABS
+O23	en_GB	ABS Equipment
+O23	es_ES	Equipamiento del ABS
+O23	fi_FI	ABS-laitteisto
+O23	fr_FR	Equipement ABS
+O23	hr_HR	ABS oprema
+O23	hu_HU	ABS készülék
+O23	it_IT	Attrezzatura ABS
+O23	ja_JP	ABS装置
+O23	ko_KR	ABS 장비
+O23	nl_NL	ABS-apparatuur
+O23	no_NO	ABS-utstyr
+O23	pl_PL	Wyposażenie ABS
+O23	pt_BR	Equipamento do ABS
+O23	pt_PT	Equipamento ABS
+O23	ro_RO	Dotare ABS
+O23	ru_RU	Оборудование системы автоматической блокировки тормозов ABS
+O23	sl_SI	ABS-oprema
+O23	sv_SE	ABS-utrustning
+O23	th_TH	อุปกรณ์ของเบรก ABS
+O23	tr_TR	ABS Ekipmanı
+O23	zh_CN	ABS设备
+O23	zh_TW	ABS配備
+O24	bg_BG	Система EGR
+O24	cs_CZ	Systém EGR
+O24	da_DK	EGR System
+O24	de_DE	EGR-System
+O24	el_GR	EGR Σύστημα
+O24	en_GB	EGR System
+O24	es_ES	Sistema EGR
+O24	fi_FI	EGR järjestelmä
+O24	fr_FR	Système EGR
+O24	hr_HR	EGR sustav
+O24	hu_HU	EGR rendszer
+O24	it_IT	Impianto EGR
+O24	ja_JP	EGRシステム
+O24	ko_KR	EGR 시스템
+O24	nl_NL	EGR-systeem
+O24	no_NO	EGR System
+O24	pl_PL	System EGR
+O24	pt_BR	Sistema EGR
+O24	pt_PT	EGR Sistema
+O24	ro_RO	Sistem EGR
+O24	ru_RU	Система EGR
+O24	sl_SI	Sistem EGR (elektronsko kroženje plinov)
+O24	sv_SE	EGR System
+O24	th_TH	EGR ระบบ
+O24	tr_TR	EGR Sistemi
+O24	zh_CN	EGR系统
+O24	zh_TW	EGR系統
+O25	bg_BG	Тип SW/CAL
+O25	cs_CZ	Typ kalibrace softwaru
+O25	da_DK	Type software/kalibrering
+O25	de_DE	Version SW/CAL
+O25	el_GR	Τύπος βαθμονόμησης λογισμικού
+O25	en_GB	Type of SW/CAL
+O25	es_ES	Tipo de software/calibración
+O25	fi_FI	SW:n/CAL:n tyyppi
+O25	fr_FR	Type d'étalonnage de logiciel
+O25	hr_HR	Tip softvera za kalibriranje
+O25	hu_HU	Szoftver/kalibráció típusa
+O25	it_IT	Tipo di SW/TAR
+O25	ja_JP	SW/CALのタイプ
+O25	ko_KR	소프트웨어/캘리브레이션 형태
+O25	nl_NL	Type software/ijking
+O25	no_NO	Programvaretype/kalibrering
+O25	pl_PL	Typ oprogramowania/kalibracji
+O25	pt_BR	Tipo de SW/CAL
+O25	pt_PT	Tipo de Software/CALIBRAGEM
+O25	ro_RO	Tip de SW/CAL
+O25	ru_RU	Тип ПО/калибровки
+O25	sl_SI	Vrsta SW/KAL
+O25	sv_SE	Typ av PROGRAMVARA/KALIBRERING
+O25	th_TH	ชนิดของ SW/CAL
+O25	tr_TR	SW/CAL tipi
+O25	zh_CN	SW/CAL类型
+O25	zh_TW	軟體/校準類型
+O27	bg_BG	Капак на багажника
+O27	cs_CZ	Víko zavazadlového prostoru
+O27	da_DK	Bagagerumsklap
+O27	de_DE	Kofferraumdeckel
+O27	el_GR	Καπό πορτμπαγκάζ
+O27	en_GB	Trunk Lid
+O27	es_ES	Cierre principal
+O27	fi_FI	Tavaratilan kansi
+O27	fr_FR	Couvercle du coffre
+O27	hr_HR	Poklopac prtljažnika
+O27	hu_HU	Csomagtartó fedél
+O27	it_IT	Sportello del bagagliaio
+O27	ja_JP	トランクリッド
+O27	ko_KR	트렁크 뚜껑
+O27	nl_NL	Kofferdeksel
+O27	no_NO	Koffertlokk
+O27	pl_PL	Klapa bagażnika
+O27	pt_BR	Tampa do porta-malas
+O27	pt_PT	Tampa do porta-bagagens
+O27	ro_RO	Capotă portbagaj
+O27	ru_RU	Крышка багажника
+O27	sl_SI	Pokrov prtljažnika
+O27	sv_SE	Baklucka
+O27	th_TH	ฝาปิดห้องสัมภาระ
+O27	tr_TR	Bagaj kapağı
+O27	zh_CN	行李箱盖
+O27	zh_TW	行李箱蓋
+O28	bg_BG	Вариант на автомобила
+O28	cs_CZ	Model vozidla
+O28	da_DK	Bilvariant
+O28	de_DE	Fahrzeugvariante
+O28	el_GR	Παραλλαγή οχήματος
+O28	en_GB	Vehicle Variant
+O28	es_ES	Modelo de vehículo
+O28	fi_FI	Autoversio
+O28	fr_FR	Variante du véhicule
+O28	hr_HR	Inačica vozila
+O28	hu_HU	Gépjármű változat
+O28	it_IT	Variante Veicolo
+O28	ja_JP	車両のバリアント
+O28	ko_KR	차량 종류
+O28	nl_NL	Voertuigvariant
+O28	no_NO	Bilvariant
+O28	pl_PL	Wariant pojazdu
+O28	pt_BR	Variante de veículo
+O28	pt_PT	Versão do Veículo
+O28	ro_RO	Variantă autovehicul
+O28	ru_RU	Вариант автомобиля
+O28	sl_SI	Različica vozila
+O28	sv_SE	Bilvariant
+O28	th_TH	ประเภทรถยนต์
+O28	tr_TR	Araç Değişkeni
+O28	zh_CN	车辆变型
+O28	zh_TW	車型
+O29	bg_BG	Тип на цилиндровата глава
+O29	cs_CZ	Typ hlavy válců
+O29	da_DK	Type topstykke
+O29	de_DE	Zylinderkopftyp
+O29	el_GR	Τύπος κυλινδροκεφαλής
+O29	en_GB	Type of Cylinder Head
+O29	es_ES	Tipo de culata
+O29	fi_FI	Sylinterinkannen tyyppi
+O29	fr_FR	Type de culasse
+O29	hr_HR	Vrsta glave motora
+O29	hu_HU	Hengerfej típusa
+O29	it_IT	Tipo di testata
+O29	ja_JP	シリンダーヘッド タイプ
+O29	ko_KR	실린더 헤드 타입
+O29	nl_NL	Type cilinderkop
+O29	no_NO	Type topplokk.
+O29	pl_PL	Typ głowicy cylindrów
+O29	pt_BR	Tipo de cabeçote de cilindros
+O29	pt_PT	Tipo de cabeça de motor
+O29	ro_RO	Tip de chiulasă
+O29	ru_RU	Тип головки цилиндров
+O29	sl_SI	Vrsta glave valjev
+O29	sv_SE	Typ av topplock
+O29	th_TH	ชนิดฝาสูบ
+O29	tr_TR	Silindir kafasının tipi
+O29	zh_CN	气缸盖类型
+O29	zh_TW	氣缸頭類型
+O30	bg_BG	Система за предотвратяване на кражби
+O30	cs_CZ	Systém ochrany proti krádeži
+O30	da_DK	Tyverialarm
+O30	de_DE	Diebstahlschutzanlage
+O30	el_GR	Σύστημα αποτροπής κλοπής
+O30	en_GB	Theft Deterrent System
+O30	es_ES	Sistema antirrobo
+O30	fi_FI	Varkaudenestojärjestelmä
+O30	fr_FR	Système antivol de dissuasion
+O30	hr_HR	Protuprovalni sustav
+O30	hu_HU	Lopásgátló rendszer
+O30	it_IT	Antifurto
+O30	ja_JP	盗難防止システム
+O30	ko_KR	도난방지 시스템
+O30	nl_NL	Diefstalalarm
+O30	no_NO	Tyverialarm
+O30	pl_PL	Autoalarm
+O30	pt_BR	Sistema anti-furto
+O30	pt_PT	Sistema de Alarme Anti-roubo
+O30	ro_RO	Sistem antifurt
+O30	ru_RU	Противоугонная система
+O30	sl_SI	Protivlomni opozorilni sistem
+O30	sv_SE	Stöldskyddssystem
+O30	th_TH	ระบบกันขโมย
+O30	tr_TR	Hırsız Caydırıcı Sistemi
+O30	zh_CN	防盗威慑系统
+O30	zh_TW	防盜系統
+O31	bg_BG	Фабричен номер на скоростната кутия
+O31	cs_CZ	Převodovka, díl č.
+O31	da_DK	Gearkasse del nr.
+O31	de_DE	Getriebe Teilenummer
+O31	el_GR	Κωδικός ανταλλακτικού κιβωτίου ταχυτήτων
+O31	en_GB	Transmission Part No
+O31	es_ES	N.º de pieza de la caja de cambios
+O31	fi_FI	Vaihteisto, osa-nro
+O31	fr_FR	Réf. Transmission
+O31	hr_HR	Broj dijela prijenosa
+O31	hu_HU	Sebességváltómű alkatrész száma
+O31	it_IT	Codice cambio
+O31	ja_JP	トランスミッション パーツ番号
+O31	ko_KR	변속기 부품번호
+O31	nl_NL	Transmissie onderdeelnr.
+O31	no_NO	Gir-delnr.
+O31	pl_PL	Nr części przekładni
+O31	pt_BR	Transmissão - No. de peça
+O31	pt_PT	Caixa de velocidades Peça N.º
+O31	ro_RO	Piesă cutie de viteze Nr.
+O31	ru_RU	Номер детали трансмиссии
+O31	sl_SI	Št. dela menjalnika
+O31	sv_SE	Växel delnr
+O31	th_TH	หมายเลขสินค้าของระบบส่งกำลัง
+O31	tr_TR	Şanzıman Parça No.
+O31	zh_CN	变速器部件号码
+O31	zh_TW	變速箱部件號碼
+O32	bg_BG	Тип на картера
+O32	cs_CZ	Typ olejové vany
+O32	da_DK	Bundkartype
+O32	de_DE	Ölwannentyp
+O32	el_GR	Τύπος του κάρτερ λαδιού
+O32	en_GB	Type of Oil Pan
+O32	es_ES	Tipo de cárter de aceite
+O32	fi_FI	Öljypohjan tyyppi
+O32	fr_FR	Type de carter d`huile
+O32	hr_HR	Vrsta korita motora
+O32	hu_HU	Az olajteknő típusa
+O32	it_IT	Tipo di coppa dell`olio
+O32	ja_JP	オイルパンのタイプ
+O32	ko_KR	오일팬 형식
+O32	nl_NL	Type oliecarter
+O32	no_NO	Bunnpannetype
+O32	pl_PL	Typ miski olejowej
+O32	pt_BR	Tipo de Cárter do Óleo
+O32	pt_PT	Tipo de Cárter
+O32	ro_RO	Tip de baie de ulei
+O32	ru_RU	Тип масляного поддона
+O32	sl_SI	Vrsta oljne kadi
+O32	sv_SE	Oljetrågstyp
+O32	th_TH	ชนิดอ่างน้ำมัน
+O32	tr_TR	Yağ Karteri Tipi
+O32	zh_CN	接油盘类型
+O32	zh_TW	接油盤類型
+O33	bg_BG	Вариант на автомобила
+O33	cs_CZ	Model vozidla
+O33	da_DK	Bilvariant
+O33	de_DE	Fahrzeugvariante
+O33	el_GR	Παραλλαγή οχήματος
+O33	en_GB	Vehicle Variant
+O33	es_ES	Modelo de vehículo
+O33	fi_FI	Autoversio
+O33	fr_FR	Variante du véhicule
+O33	hr_HR	Inačica vozila
+O33	hu_HU	Gépjármű változat
+O33	it_IT	Variante Veicolo
+O33	ja_JP	車両のバリアント
+O33	ko_KR	차량 종류
+O33	nl_NL	Voertuigvariant
+O33	no_NO	Bilvariant
+O33	pl_PL	Wariant pojazdu
+O33	pt_BR	Variante de veículo
+O33	pt_PT	Versão do Veículo
+O33	ro_RO	Variantă autovehicul
+O33	ru_RU	Вариант автомобиля
+O33	sl_SI	Različica vozila
+O33	sv_SE	Bilvariant
+O33	th_TH	ประเภทรถยนต์
+O33	tr_TR	Araç Değişkeni
+O33	zh_CN	车辆变型
+O33	zh_TW	車型
+O34	bg_BG	Маслен сепаратор
+O34	cs_CZ	Odlučovač oleje
+O34	da_DK	Olieudskiller
+O34	de_DE	Ölabscheider
+O34	el_GR	Διαχωριστής λαδιού
+O34	en_GB	Oil-Separator
+O34	es_ES	Separador de aceite
+O34	fi_FI	Öljynerotin
+O34	fr_FR	Séparateur d`huile
+O34	hr_HR	Vrsta filtera za gorivo
+O34	hu_HU	Olajelválasztó
+O34	it_IT	Separatore Olio
+O34	ja_JP	オイルセパレーター
+O34	ko_KR	오일분리기
+O34	nl_NL	Oliescheider
+O34	no_NO	Oljeutskiller
+O34	pl_PL	Oddzielacz oleju
+O34	pt_BR	Separador de óleo
+O34	pt_PT	Separador do Óleo
+O34	ro_RO	Separator de ulei
+O34	ru_RU	Маслоотделитель
+O34	sl_SI	Vrsta filtra za gorivo
+O34	sv_SE	Oljeavskiljare
+O34	th_TH	ตัวแยกน้ำมัน
+O34	tr_TR	Yağ-Ayırıcı
+O34	zh_CN	机油分离器
+O34	zh_TW	機油分離器
+O35	bg_BG	Тип на сензора за налягане
+O35	cs_CZ	Typ tlakového snímače.
+O35	da_DK	Type trykføler.
+O35	de_DE	Bauart des Drucksensors.
+O35	el_GR	Τύπος αισθητήρα πίεσης.
+O35	en_GB	Type of Pressure Sensor
+O35	es_ES	Tipo de sensor de presión.
+O35	fi_FI	Paineanturin tyyppi.
+O35	fr_FR	Type de capteur de pression.
+O35	hr_HR	Vrsta osjetnika tlaka
+O35	hu_HU	A nyomásérzékelő típusa
+O35	it_IT	Tipo di sensore di pressione.
+O35	ja_JP	圧力センサーのタイプ
+O35	ko_KR	압력 센서 유형.
+O35	nl_NL	Type druksensor.
+O35	no_NO	Type av trykkføler.
+O35	pl_PL	Typ czujnika ciśnienia.
+O35	pt_BR	Tipo de sensor de pressão.
+O35	pt_PT	Tipo de Sensor da Pressão.
+O35	ro_RO	Tip de senzor de presiune
+O35	ru_RU	Тип датчика давления.
+O35	sl_SI	Vrsta tlačnega tipala
+O35	sv_SE	Typ av tryckgivare.
+O35	th_TH	ชนิดเซ็นเซอร์ความดัน
+O35	tr_TR	Basınç Sensörü Tipi.
+O35	zh_CN	压力传感器类型。
+O35	zh_TW	壓力感應器類型。
+O36	bg_BG	Филтър за улавяне на частици на дизелов двигател
+O36	cs_CZ	Filtr sazí vznětového motoru
+O36	da_DK	Dieselpartikelfilter
+O36	de_DE	Dieselpartikelfilter
+O36	el_GR	Φίλτρο Σωματιδίων Πετρελαίου
+O36	en_GB	Diesel Particle Filter
+O36	es_ES	Filtro de partículas diésel
+O36	fi_FI	Dieselhiukkassuodatin
+O36	fr_FR	Filtre à particules diesel
+O36	hr_HR	Dizel čestični filtar
+O36	hu_HU	Dízel részecskeszűrő
+O36	it_IT	Filtro antiparticolato
+O36	ja_JP	ディーゼル粒子フィルター
+O36	ko_KR	디젤 미립자 필터
+O36	nl_NL	Dieseldeeltjesfilter
+O36	no_NO	Dieselpartikkelfilter
+O36	pl_PL	Filtr cząstek paliwa Diesel
+O36	pt_BR	Filtro diesel de material particulado
+O36	pt_PT	Filtro de partículas diesel
+O36	ro_RO	Filtru de particule pentru motorină
+O36	ru_RU	Дизельный пылевой фильтр
+O36	sl_SI	filter za delce pri dizelskem motorju
+O36	sv_SE	Dieselpartikelfilter
+O36	th_TH	ไส้กรองอนุภาคดีเซล
+O36	tr_TR	Dizel Partikül Filtresi
+O36	zh_CN	柴油粉尘滤清器
+O36	zh_TW	柴油粉塵濾清器
+O37	bg_BG	Тип на системата на вентилатора
+O37	cs_CZ	Typ systému ventilátoru
+O37	da_DK	Type blæsersystem
+O37	de_DE	Typ des Lüftersystems
+O37	el_GR	Τύπος συστήματος ανεμιστήρα
+O37	en_GB	Type of Fan System
+O37	es_ES	Tipo de sistema de ventilador
+O37	fi_FI	Puhallinjärjestelmän tyyppi
+O37	fr_FR	Type de système de ventilateur
+O37	hr_HR	Vrsta sustava ventilatora
+O37	hu_HU	Ventilátorrendszer típusa
+O37	it_IT	Tipo di ventole
+O37	ja_JP	ファンシステムのタイプ
+O37	ko_KR	팬 장치 유형
+O37	nl_NL	Type ventilatorsysteem
+O37	no_NO	Type viftesystem
+O37	pl_PL	Typ systemu wentylatora
+O37	pt_BR	Tipo de sistema de ventilação
+O37	pt_PT	Tipo de Sistema da Ventoinha
+O37	ro_RO	Tip de sistem de ventilaţie
+O37	ru_RU	Тип системы вентилятора
+O37	sl_SI	Vrsta ventilatorskega sistema
+O37	sv_SE	Typ av fläktsystem
+O37	th_TH	ประเภทของระบบพัดลม
+O37	tr_TR	Fan Sistemi Tipi
+O37	zh_CN	风扇系统类型
+O37	zh_TW	風扇系統類型
+O38	bg_BG	Климатик
+O38	cs_CZ	Klimatizace
+O38	da_DK	Klimaanlæg
+O38	de_DE	Klimaanlage
+O38	el_GR	Κλιματισμός
+O38	en_GB	Air Conditioning
+O38	es_ES	Aire acondicionado
+O38	fi_FI	Ilmastointilaite
+O38	fr_FR	Climatisation
+O38	hr_HR	Klima-uređaj
+O38	hu_HU	Légkondicionálás
+O38	it_IT	Aria condizionata
+O38	ja_JP	エアコンディション
+O38	ko_KR	에어컨
+O38	nl_NL	Airconditioning
+O38	no_NO	Klimaanlegg
+O38	pl_PL	Klimatyzacja
+O38	pt_BR	Ar condicionado
+O38	pt_PT	Ar Condicionado
+O38	ro_RO	Aer condiţionat
+O38	ru_RU	Кондиционер
+O38	sl_SI	klimatizacija
+O38	sv_SE	Luftkonditionering
+O38	th_TH	ระบบปรับอากาศ
+O38	tr_TR	Klima
+O38	zh_CN	空调
+O38	zh_TW	空調
+O40	bg_BG	Турбокомпресор
+O40	cs_CZ	Turbokompresor
+O40	da_DK	Turbokompressor
+O40	de_DE	Turbolader
+O40	el_GR	Στροβιλοσυμπιεστής
+O40	en_GB	Turbocompressor
+O40	es_ES	Turbocompresor
+O40	fi_FI	Turbokompressori
+O40	fr_FR	Turbocompresseur
+O40	hr_HR	Turbokompresor
+O40	hu_HU	Turbokompresszor
+O40	it_IT	Turbocompressore
+O40	ja_JP	ターボコンプレッサー
+O40	ko_KR	터보 컴프레서
+O40	nl_NL	Turbocompressor
+O40	no_NO	Turbokompressor
+O40	pl_PL	Turbosprężarka
+O40	pt_BR	Turbocompressor
+O40	pt_PT	Turbocompressor
+O40	ro_RO	Turbocompresor
+O40	ru_RU	Турбокомпрессор
+O40	sl_SI	Turbokompresor
+O40	sv_SE	Turbokompressor
+O40	th_TH	คอมเพรสเซอร์เทอร์โบ
+O40	tr_TR	Türbokompresör
+O40	zh_CN	涡轮压缩机
+O40	zh_TW	渦輪壓縮機
+O41	bg_BG	Набор данни
+O41	cs_CZ	Soubor dat
+O41	da_DK	Datamængde
+O41	de_DE	Datensatz
+O41	el_GR	Σετ δεδομένων
+O41	en_GB	Data Set
+O41	es_ES	Conjunto de datos
+O41	fi_FI	Tietosarja
+O41	fr_FR	Jeu de données
+O41	hr_HR	Skup podataka
+O41	hu_HU	Adatkészlet
+O41	it_IT	Set di dati
+O41	ja_JP	データセット
+O41	ko_KR	데이터 세트
+O41	nl_NL	Dataset
+O41	no_NO	Datasett
+O41	pl_PL	Zbiór danych
+O41	pt_BR	Conjunto de dados
+O41	pt_PT	Conjunto de dados
+O41	ro_RO	Set de date
+O41	ru_RU	Набор данных
+O41	sl_SI	Podatkovni niz
+O41	sv_SE	Datamängd
+O41	th_TH	ชุดข้อมูล
+O41	tr_TR	Veri Kütüğü
+O41	zh_CN	数据集
+O41	zh_TW	數據設定
+O42	bg_BG	Теглич
+O42	cs_CZ	Tažné zařízení
+O42	da_DK	Anhængertræk
+O42	de_DE	Anhängerzugvorrichtung
+O42	el_GR	Κοτσαδόρος
+O42	en_GB	Trailer Hitch
+O42	es_ES	Gancho de remolque
+O42	fi_FI	Perävaunun vetokoukku
+O42	fr_FR	Dispositif d`attelage de remorque
+O42	hr_HR	Kuka za prikolicu
+O42	hu_HU	Utánfutó fejjel
+O42	it_IT	Gancio di traino
+O42	ja_JP	トレーラー連結器
+O42	ko_KR	트레일러 히치
+O42	nl_NL	Trekhaak
+O42	no_NO	Tilhengerfeste
+O42	pl_PL	Hak holowniczy
+O42	pt_BR	Engate do reboque
+O42	pt_PT	Engate para reboque
+O42	ro_RO	Dispozitiv tractare remorcă
+O42	ru_RU	Сцепное устройство
+O42	sl_SI	Vlečna naprava
+O42	sv_SE	Släpvagnskoppling
+O42	th_TH	ต่อรถพ่วงท้าย
+O42	tr_TR	Römork Kavraması
+O42	zh_CN	拖车挂接装置
+O42	zh_TW	拖車掛接裝置
+O43	bg_BG	Ограничение на скоростта
+O43	cs_CZ	Omezení rychlosti
+O43	da_DK	Hastighedsbegrænsning
+O43	de_DE	Geschwindigkeitsbegrenzung
+O43	el_GR	Όριο Ταχύτητας
+O43	en_GB	Speed Limit
+O43	es_ES	Límite de velocidad
+O43	fi_FI	Nopeudenrajoitin
+O43	fr_FR	Limite de vitesse
+O43	hr_HR	Dopuštena brzina
+O43	hu_HU	Sebességkorlátozás
+O43	it_IT	Limite di velocità
+O43	ja_JP	速度制限
+O43	ko_KR	속도 제한
+O43	nl_NL	Snelheidbegrenzing
+O43	no_NO	Hastighetsgrense
+O43	pl_PL	Ograniczenie prędkości
+O43	pt_BR	Limite de velocidade
+O43	pt_PT	Limite de velocidade
+O43	ro_RO	Limita de viteză
+O43	ru_RU	Ограничение скорости
+O43	sl_SI	Omejitev hitrosti
+O43	sv_SE	Hastighetsbegränsning
+O43	th_TH	ขีดจำกัดความเร็ว
+O43	tr_TR	Hız Sınırı
+O43	zh_CN	速限
+O43	zh_TW	速限
+O44	bg_BG	Блок ръчна скоростна кутия - диференциал, планка с идентификационен номер
+O44	cs_CZ	Štítek s identifikačním číslem mechanické převodovky
+O44	da_DK	Manuel gearkasse identifikationsnummerplade
+O44	de_DE	Schaltgetriebe-Nummernplakette
+O44	el_GR	Πινακίδα Αριθμού Αναγνώρισης Μονάδας Μηχανικού Κιβωτίου Ταχυτήτων/Διαφορικού
+O44	en_GB	Manual Transaxle Identification Number Plate
+O44	es_ES	Placa del número de identificación del cambio manual
+O44	fi_FI	Käsivaihteiston tunnistenumerokilpi
+O44	fr_FR	Numéro de plaque d`identification de la boîte-pont manuelle
+O44	hr_HR	Pločica s identifikacijskim brojem ručnog mjenjača-diferencijala
+O44	hu_HU	Kézi transaxle azonosító szám tábla
+O44	it_IT	Targhetta con numero d`identificazione trasmissione transaxle manuale
+O44	ja_JP	マニュアルトランスアクスル識別番号プレート
+O44	ko_KR	수동 트랜스액슬 식별번호판
+O44	nl_NL	Identificatienummerplaat handgeschakelde transmissie
+O44	no_NO	Skilt med identifikasjonsnummer, manuell girkasse
+O44	pl_PL	Tabliczka z numerem identyfikacyjnym mechanicznej skrzyni biegów
+O44	pt_BR	Placa com número de identificação do transeixo manual
+O44	pt_PT	Chapa do Número de Identificação da Caixa de Velocidades Manual
+O44	ro_RO	Plăcuţă de identificare a transmisiei manuale de tip punte
+O44	ru_RU	Планка идентификационного номера механической коробки передач с главной передачей в сборе
+O44	sl_SI	Identifikacijska tablica ročne prečne osi
+O44	sv_SE	Identifieringsskylt manuell växellåda
+O44	th_TH	แผ่นป้ายทะเบียนรถยนต์ของเพลาขวางด้วยตัวเอง
+O44	tr_TR	Mekanik Transaks Tanım Numarası Plakası
+O44	zh_CN	手动变速驱动桥识别号码牌
+O44	zh_TW	手動變速驅動橋識別號碼牌
+O45	bg_BG	Ограничение на скоростта
+O45	cs_CZ	Rychlostní omezení
+O45	da_DK	Hastighedsbegrænsning
+O45	de_DE	Geschwindigkeitsbegrenzung
+O45	el_GR	Περιορισμός Ταχύτητας
+O45	en_GB	Speed Limitation
+O45	es_ES	Limitación de velocidad
+O45	fi_FI	Nopeuden rajoitus
+O45	fr_FR	Limitation de la vitesse
+O45	hr_HR	Ograničenje brzine
+O45	hu_HU	Sebességkorlátozás
+O45	it_IT	Limite di velocità
+O45	ja_JP	速度制限
+O45	ko_KR	속도 제한
+O45	nl_NL	Snelheidsbeperking
+O45	no_NO	Hastighetsbegrensning
+O45	pl_PL	Ograniczenie prędkości
+O45	pt_BR	Limitação de velocidade
+O45	pt_PT	Limitação da velocidade
+O45	ro_RO	Limitare viteză
+O45	ru_RU	Ограничение скорости
+O45	sl_SI	Omejitev hitrosti
+O45	sv_SE	Hastighetsbegränsning
+O45	th_TH	การจำกัดความเร็ว
+O45	tr_TR	Hız Sınırlaması
+O45	zh_CN	限速
+O45	zh_TW	速度限制
+O46	bg_BG	Система за регулиране налягането на гумите
+O46	cs_CZ	Systém řízení tlaku v pneumatikách
+O46	da_DK	Dæktrykkontrolsystem
+O46	de_DE	Reifendrucküberwachungs- und Regelanlage
+O46	el_GR	Σύστημα διαχείρισης πίεσης ελαστικών
+O46	en_GB	Tire Pressure Management System
+O46	es_ES	Sistema de control de la presión de los neumáticos
+O46	fi_FI	Rengaspaineiden hallintajärjestelmä
+O46	fr_FR	Système de gestion de la pression des pneumatiques
+O46	hr_HR	Sustav za upravljanjem tlakom u gumama
+O46	hu_HU	Gumiabroncs nyomás menedzsment rendszer
+O46	it_IT	Sistema di gestione della pressione dei pneumatici
+O46	ja_JP	タイヤ圧力管理システム
+O46	ko_KR	타이어 공기압 관리 시스템
+O46	nl_NL	Bandenspanningscontrolesysteem
+O46	no_NO	Kontrollsystem for dekktrykk
+O46	pl_PL	Układ sterowania ciśnieniem
+O46	pt_BR	Sistema de gerenciamento da pressão dos pneus
+O46	pt_PT	Sistema de Gestão da Pressão dos Pneus
+O46	ro_RO	Sistem de control al presiunii în pneuri
+O46	ru_RU	Система управления давлением в шине
+O46	sl_SI	Sistem za nadzorovanje tlaka pnevmatik
+O46	sv_SE	Ringtryckkontrollsystem
+O46	th_TH	ระบบการจัดการความดัน
+O46	tr_TR	Lastik Basıncı Yönetim Sistemi
+O46	zh_CN	轮胎压力管理系统
+O46	zh_TW	輪胎壓力管理系統
+O47	bg_BG	Контрол на заключването
+O47	cs_CZ	Řízení zámků
+O47	da_DK	Låsekontrol
+O47	de_DE	Verriegelungssteuerung
+O47	el_GR	Έλεγχος κλειδώματος
+O47	en_GB	Lock Control
+O47	es_ES	Control de la cerradura
+O47	fi_FI	Lukituksen ohjaus
+O47	fr_FR	Contrôle de fermeture
+O47	hr_HR	Upravljanje zaključavanjem
+O47	hu_HU	Zár vezérlés
+O47	it_IT	Comando blocco
+O47	ja_JP	ロックコントロール
+O47	ko_KR	록 컨트롤
+O47	nl_NL	Vergrendelingsregeling
+O47	no_NO	Låskontroll
+O47	pl_PL	Sterowanie blokadą
+O47	pt_BR	Controle de bloqueio
+O47	pt_PT	Controlo do Fecho
+O47	ro_RO	Control al sistemului de închidere
+O47	ru_RU	Управление замками
+O47	sl_SI	Nadzor ključavnic
+O47	sv_SE	Låskontroll
+O47	th_TH	การควบคุมการล็อก
+O47	tr_TR	Kilit Kontrol
+O47	zh_CN	锁控制
+O47	zh_TW	鎖控制
+O49	bg_BG	Регулиране на преден фар
+O49	cs_CZ	Regulace světlometů
+O49	da_DK	Forlygtekontrol
+O49	de_DE	Scheinwerfersteuerung
+O49	el_GR	Έλεγχος προβολέων
+O49	en_GB	Head Lamp Control
+O49	es_ES	Control de faros
+O49	fi_FI	Ajovalojen ohjaus
+O49	fr_FR	Contrôle des phares
+O49	hr_HR	Reguliranje visine prednjih svjetala
+O49	hu_HU	Fényszóró vezérlés
+O49	it_IT	Comando proiettori
+O49	ja_JP	ヘッドライトコントロール
+O49	ko_KR	헤드램프 제어
+O49	nl_NL	Koplampregeling
+O49	no_NO	Hovedlysregulering
+O49	pl_PL	Układ sterowania reflektorów
+O49	pt_BR	Controle do farol dianteiro
+O49	pt_PT	Controlo dos Faróis
+O49	ro_RO	Control far
+O49	ru_RU	Управление фарами
+O49	sl_SI	Nadzor sprednje luči
+O49	sv_SE	Strålkastarreglering
+O49	th_TH	การควบคุมไฟหน้า
+O49	tr_TR	Ön Far Kontrolu
+O49	zh_CN	前大灯控制
+O49	zh_TW	車頭燈控制
+O50	bg_BG	Подгряваща свещ
+O50	cs_CZ	Žhavicí svíčka
+O50	da_DK	Gløderør
+O50	de_DE	Glühkerze
+O50	el_GR	Προθερμαντήρας
+O50	en_GB	Glow Plug
+O50	es_ES	Bujía de incandescencia
+O50	fi_FI	Hehkutulppa
+O50	fr_FR	Bougie
+O50	hr_HR	Žarnica
+O50	hu_HU	Izzítógyertya
+O50	it_IT	Candele
+O50	ja_JP	グロープラグ
+O50	ko_KR	글로우 플러그
+O50	nl_NL	Gloeibougie
+O50	no_NO	Glødeplugg
+O50	pl_PL	Świeca żarowa
+O50	pt_BR	Vela de preaquecimento
+O50	pt_PT	Vela de Incandescência
+O50	ro_RO	Bujie incandescentă
+O50	ru_RU	Свеча накаливания
+O50	sl_SI	Žarilna svečka
+O50	sv_SE	Glödstift
+O50	th_TH	หัวเผา
+O50	tr_TR	Akkor Buji
+O50	zh_CN	电热塞
+O50	zh_TW	火星塞
+O52	bg_BG	F- / L- Терминал на генератор
+O52	cs_CZ	F- / L- Svorka generátoru
+O52	da_DK	F- / L- Klemme for generator
+O52	de_DE	F- / L- Klemme des Generators
+O52	el_GR	F- / L- Ακροδέκτης του εναλλάκτη
+O52	en_GB	F- / L- Terminal of Generator
+O52	es_ES	F- / L- Terminal del alternador
+O52	fi_FI	Laturin F- / L-napa
+O52	fr_FR	F- / L- Plot de génératrice
+O52	hr_HR	F- / L- priključak alternatora
+O52	hu_HU	F- / L- generátor kapocs
+O52	it_IT	F- / L- Terminale del generatore
+O52	ja_JP	F- / L- ジェネレーターのターミナル
+O52	ko_KR	F- / L-제너레이터 단자
+O52	nl_NL	F- / L-aansluiting van dynamo
+O52	no_NO	F- / L- Dynamoklemme
+O52	pl_PL	F- / L Końcówka alternatora
+O52	pt_BR	F- / L- Terminal do gerador
+O52	pt_PT	F- / L- Terminal do gerador
+O52	ro_RO	F- / L- Terminal de generator
+O52	ru_RU	F- / L- клемма генератора
+O52	sl_SI	F- / L- Sponka generatorja
+O52	sv_SE	F- / LGeneratorns -klämma
+O52	th_TH	F- / L ขั้วของเจเนอเรเตอร์
+O52	tr_TR	F- / L- Jeneratörün terminali
+O52	zh_CN	F- / L-发电机接线端
+O52	zh_TW	F- / L-發電機線接頭
+O53	bg_BG	UHP Език
+O53	cs_CZ	UHP Jazyk
+O53	da_DK	UHP Sprog
+O53	de_DE	UHP Sprache
+O53	el_GR	UHP Γλώσσα
+O53	en_GB	UHP Language
+O53	es_ES	UHP Idioma
+O53	fi_FI	UHP:n kieli
+O53	fr_FR	UHP Langue
+O53	hr_HR	UHP jezik
+O53	hu_HU	UHP nyelv
+O53	it_IT	Lingua UHP
+O53	ja_JP	UHP言語
+O53	ko_KR	UHP 언어
+O53	nl_NL	UHP-taal
+O53	no_NO	UHP Språk
+O53	pl_PL	UHP Język
+O53	pt_BR	UHP Idioma
+O53	pt_PT	UHP Idioma
+O53	ro_RO	UHP Limbă
+O53	ru_RU	Язык UHP
+O53	sl_SI	UHP Jezik
+O53	sv_SE	UHP Språk
+O53	th_TH	UHP ภาษา
+O53	tr_TR	UHP Lisan
+O53	zh_CN	UHP语言
+O53	zh_TW	UHP語言
+O54	bg_BG	Регулиращ клапан за налягането
+O54	cs_CZ	Ventil regulátoru tlaku
+O54	da_DK	Trykreguleringsventil
+O54	de_DE	Druckregelventil
+O54	el_GR	Βαλβίδα Ρύθμισης Πίεσης
+O54	en_GB	Pressure Regulator Valve
+O54	es_ES	Válvula reguladora de presión
+O54	fi_FI	Paineensäätöventtiili
+O54	fr_FR	Valve du régulateur de pression
+O54	hr_HR	Ventil za reguliranje tlaka
+O54	hu_HU	Nyomásszabályozó szelep
+O54	it_IT	Valvola di regolazione della pressione
+O54	ja_JP	プレッシャーレギュレーターバルブ
+O54	ko_KR	압력 조정기 밸브
+O54	nl_NL	Drukregelklep
+O54	no_NO	Trykkreguleringsventil
+O54	pl_PL	Zawór regulacji ciśnienia
+O54	pt_BR	Válvula reguladora de pressão
+O54	pt_PT	Válvula Reguladora da Pressão
+O54	ro_RO	Supapă de reducţie
+O54	ru_RU	Клапан-регулятор давления
+O54	sl_SI	Tlačni regulacijski ventil
+O54	sv_SE	Tryckreglerventil
+O54	th_TH	วาล์วควบคุมความดัน
+O54	tr_TR	Basınç Regülatör Valfi
+O54	zh_CN	压力调节器阀
+O54	zh_TW	壓力調整器閥
+O60	bg_BG	Контрол на чистачки
+O60	cs_CZ	Ovládání stěračů
+O60	da_DK	Viskerstyring
+O60	de_DE	Scheibenwischersteuerung
+O60	el_GR	Έλεγχος υαλοκαθαριστήρα
+O60	en_GB	Wiper Control
+O60	es_ES	Control del limpiaparabrisas
+O60	fi_FI	Pyyhkimien ohjaus
+O60	fr_FR	Commande des essuie-glaces
+O60	hr_HR	Upravljanje brisačima
+O60	hu_HU	Ablaktörlő vezérlése
+O60	it_IT	Comando tergicristallo
+O60	ja_JP	ワイパーコントロール
+O60	ko_KR	와이퍼 컨트롤
+O60	nl_NL	Ruitenwisserregeling
+O60	no_NO	Viskerkontroll
+O60	pl_PL	Sterowanie wycieraczkami
+O60	pt_BR	Controle do limpador do pára-brisa
+O60	pt_PT	Controlo do Limpa-vidros
+O60	ro_RO	Control ştergătoare
+O60	ru_RU	Управление стеклоочистителями
+O60	sl_SI	Nadzor brisalca
+O60	sv_SE	Torkarstyrning
+O60	th_TH	การควบคุมที่ปัดน้ำฝน
+O60	tr_TR	Silecek Kumandası
+O60	zh_CN	刮水器控制
+O60	zh_TW	雨刷控制器
+O61	bg_BG	Управление на автомобила
+O61	cs_CZ	Řízení vozidla/řízení
+O61	da_DK	Bil kørsel / styring
+O61	de_DE	Fahrzeugantrieb / Lenkung
+O61	el_GR	Σύστημα μετάδοσης κίνησης / διεύθυνσης οχήματος
+O61	en_GB	Vehicle Drive / Steering
+O61	es_ES	Conducción del vehículo / Dirección
+O61	fi_FI	Auton ajo / ohjaus
+O61	fr_FR	Conduite du véhicule/Direction
+O61	hr_HR	Vožnja / upravljanje vozilom
+O61	hu_HU	A gépjármű hajtóműve / kormánya
+O61	it_IT	Guida/sterzo veicolo
+O61	ja_JP	車両運転 / ステアリング
+O61	ko_KR	차량 구동장치/스티어링
+O61	nl_NL	Voertuigaandrijving / besturing
+O61	no_NO	Kjøring/styring
+O61	pl_PL	Napęd / układ kierowniczy pojazdu
+O61	pt_BR	Transmissão/direção do veículo
+O61	pt_PT	Transmissão/Direcção do Veículo
+O61	ro_RO	Direcţie autovehicul
+O61	ru_RU	Привод / рулевое управление автомобиля
+O61	sl_SI	Pogon/krmilje vozila
+O61	sv_SE	Fordon körning/styrning
+O61	th_TH	ตัวขับรถ / การบังคับเลี้ยว
+O61	tr_TR	Araç sürüşü / Direksiyon
+O61	zh_CN	车辆驾驶/转向
+O61	zh_TW	車輛駕駛/轉向
+O62	bg_BG	Тип сензор за ъгъла на завиване
+O62	cs_CZ	Typ snímače úhlu natočení volantu
+O62	da_DK	Ratvinkelfølertype
+O62	de_DE	Bauart des Lenkwinkelsensors
+O62	el_GR	Τύπος αισθητήρα γωνίας τιμονιού
+O62	en_GB	Type of Steering Angle Sensor
+O62	es_ES	Tipo de sensor del ángulo de la dirección
+O62	fi_FI	Ohjauskulman anturin tyyppi
+O62	fr_FR	Type de capteur d'angle de direction
+O62	hr_HR	Tip osjetnika kuta upravljača
+O62	hu_HU	Kormánykitérés érzékelő típusa
+O62	it_IT	Tipo di sensore angolo sterzata
+O62	ja_JP	ステアリングアングルセンサーのタイプ
+O62	ko_KR	스티어링 앵글 센서 유형
+O62	nl_NL	Type stuurhoeksensor
+O62	no_NO	Type rattvinkelføler
+O62	pl_PL	Typ czujnika kąta skrętu kierownicy
+O62	pt_BR	Tipo de sensor de ângulo de direção
+O62	pt_PT	Tipo de Sensor de Ângulo da Direcção
+O62	ro_RO	Tipul de senzor pentru unghiul de bracaj
+O62	ru_RU	Тип датчика углового положения рулевого колеса
+O62	sl_SI	Vrsta zaznavala kota krmiljenja
+O62	sv_SE	Typ av styrvinkelsensor
+O62	th_TH	ประเภทของเซ็นเซอร์มุมเลี้ยว
+O62	tr_TR	Direksiyon Açı Sensörü Tipi
+O62	zh_CN	转向角传感器类型
+O62	zh_TW	轉向角度感知器類型
+O63	bg_BG	Охладител за масло
+O63	cs_CZ	Chladič oleje
+O63	da_DK	Oliekøler
+O63	de_DE	Ölkühler
+O63	el_GR	Ψυγείο λαδιού
+O63	en_GB	Oil Cooler
+O63	es_ES	Refrigerador de aceite
+O63	fi_FI	Öljynjäähdytin
+O63	fr_FR	Refroidisseur d'huile
+O63	hr_HR	Hladnjak ulja
+O63	hu_HU	Olajhűtő
+O63	it_IT	Radiatore dell'olio
+O63	ja_JP	オイルクーラー
+O63	ko_KR	오일 쿨러
+O63	nl_NL	Oliekoeler
+O63	no_NO	Oljekjøler
+O63	pl_PL	Chłodnica oleju
+O63	pt_BR	Refrigerador de óleo
+O63	pt_PT	Radiador do Óleo
+O63	ro_RO	Radiator ulei
+O63	ru_RU	Масляный радиатор
+O63	sl_SI	Oljni hladilnik
+O63	sv_SE	Oljekylare
+O63	th_TH	หม้อหล่อเย็นน้ำมันหล่อลื่น
+O63	tr_TR	Yağ Soğutucu
+O63	zh_CN	油冷却器
+O63	zh_TW	機油冷卻器
+O70	bg_BG	Използване на автомобила
+O70	cs_CZ	Použití vozidla
+O70	da_DK	Bilens brug
+O70	de_DE	Fahrzeugnutzung
+O70	el_GR	Χρήση οχήματος
+O70	en_GB	Vehicle Usage
+O70	es_ES	Uso del vehículo
+O70	fi_FI	Auton käyttö
+O70	fr_FR	Utilisation du véhicule
+O70	hr_HR	Uporaba vozila
+O70	hu_HU	Gépjármű használata
+O70	it_IT	Uso del veicolo
+O70	ja_JP	車両の用途
+O70	ko_KR	차량 사용
+O70	nl_NL	Voertuiggebruik
+O70	no_NO	Bilbruk
+O70	pl_PL	Wykorzystanie pojazdu
+O70	pt_BR	Uso do veículo
+O70	pt_PT	Utilização do Veículo
+O70	ro_RO	Utilizare vehicul
+O70	ru_RU	Использование автомобиля
+O70	sl_SI	Uporaba vozila
+O70	sv_SE	Bilanvändning
+O70	th_TH	การใช้รถยนต์
+O70	tr_TR	Araç Kullanımı
+O70	zh_CN	车辆的使用
+O70	zh_TW	車輛用法
+O76	bg_BG	Ниво на емисиите
+O76	cs_CZ	Hodnoty výfukových plynů
+O76	da_DK	Udstødningsniveau
+O76	de_DE	Emissionswerte
+O76	el_GR	Επίπεδο εκπομπών
+O76	en_GB	Emission Level
+O76	es_ES	Nivel de emisiones
+O76	fi_FI	Pakokaasupäästötaso
+O76	fr_FR	Niveau d'émissions
+O76	hr_HR	Razina emisije
+O76	hu_HU	Zaj- és gázkibocsátási norma
+O76	it_IT	Livello di emissioni
+O76	ja_JP	排気レベル
+O76	ko_KR	배기가스 레벨
+O76	nl_NL	Emissieniveau
+O76	no_NO	Utslippsnivå
+O76	pl_PL	Poziom emisji
+O76	pt_BR	Nível de emissão
+O76	pt_PT	Nível de Emissões
+O76	ro_RO	Nivel de emisii
+O76	ru_RU	Уровень эмиссии отработавших газов
+O76	sl_SI	Nivo izpustov
+O76	sv_SE	Utsläppsnivå
+O76	th_TH	ระดับสารพิษ
+O76	tr_TR	Emisyon Seviyesi
+O76	zh_CN	废气排放水平
+O76	zh_TW	排氣水平
+O77	bg_BG	Предупреждение за скоростта
+O77	cs_CZ	Varování k překročení rychlosti
+O77	da_DK	Hastighedsadvarsel
+O77	de_DE	Geschwindigkeitswarnung
+O77	el_GR	Προειδοποίηση ταχύτητας
+O77	en_GB	Speed Warning
+O77	es_ES	Aviso de velocidad
+O77	fi_FI	Nopeusvaroitus
+O77	fr_FR	Contrôle de vitesse
+O77	hr_HR	Upozorenje za brzinu
+O77	hu_HU	Sebesség figyelmeztetés
+O77	it_IT	Indicazione velocità
+O77	ja_JP	速度警告
+O77	ko_KR	속도 경고
+O77	nl_NL	Snelheidswaarschuwing
+O77	no_NO	Hastighetsvarsling
+O77	pl_PL	Ostrzeżenie o prędkości
+O77	pt_BR	Aviso de velocidade
+O77	pt_PT	Aviso da Velocidade
+O77	ro_RO	Avertisment de viteză
+O77	ru_RU	Сигнализация скорости
+O77	sl_SI	Hitrostno opozorilo
+O77	sv_SE	Hastighetsvarning
+O77	th_TH	การเตือนความเร็ว
+O77	tr_TR	Hız Uyarısı
+O77	zh_CN	速度警告
+O77	zh_TW	速度警告
+O78	bg_BG	Тип ECU
+O78	cs_CZ	Typ ECU
+O78	da_DK	Type ECU
+O78	de_DE	Version der ECU
+O78	el_GR	Τύπος του ECU
+O78	en_GB	Type of ECU
+O78	es_ES	Tipo de ECU
+O78	fi_FI	ECU:n tyyppi
+O78	fr_FR	Type de ECU
+O78	hr_HR	Tip ECU
+O78	hu_HU	Az ECU típusa
+O78	it_IT	Tipo di ECU
+O78	ja_JP	ECUのタイプ
+O78	ko_KR	ECU 형식
+O78	nl_NL	Type ECU
+O78	no_NO	Type ECU
+O78	pl_PL	Typ ECU
+O78	pt_BR	Tipo de ECU
+O78	pt_PT	Tipo de ECU
+O78	ro_RO	Tip de ECU
+O78	ru_RU	Тип ECU
+O78	sl_SI	Velikost ECU
+O78	sv_SE	Typ av ECU
+O78	th_TH	ชนิด ECU
+O78	tr_TR	ECU Tipi
+O78	zh_CN	ECU类型
+O78	zh_TW	類型為ECU
+O79	bg_BG	Проводник за горен превключвател за налягане на маслото
+O79	cs_CZ	Vodič horního spínače tlaku oleje
+O79	da_DK	Ledning til den øverste olietrykkontakt
+O79	de_DE	Kabel für oberen Öldruckschalter
+O79	el_GR	Καλώδιο για τον επάνω διακόπτη πίεσης λαδιού
+O79	en_GB	Wire for upper oil pressure switch
+O79	es_ES	Cable para el interruptor de presión de aceite superior
+O79	fi_FI	Ylemmän öljynpainekytkimen johdin
+O79	fr_FR	Fil destiné au manocontact d'huile supérieur
+O79	hr_HR	Vodič za gornji tlačni prekidač za ulje
+O79	hu_HU	Vezeték a felső olajnyomás kapcsolóhoz
+O79	it_IT	Filo per pressostato superiore olio
+O79	ja_JP	上部油圧スイッチ用ワイヤー
+O79	ko_KR	상부 유압 스위치용 와이어
+O79	nl_NL	Draad voor bovenste oliedrukschakelaar
+O79	no_NO	Ledning for øvre oljetrykkbryter
+O79	pl_PL	Przewód do przełącznika górnego ciśnienia oleju
+O79	pt_BR	Fio para o interruptor superior de pressão do óleo
+O79	pt_PT	Fio para interruptor de pressão do óleo superior
+O79	ro_RO	Cablu pentru presostatul de ulei superior
+O79	ru_RU	Провод для верхнего реле давления масла
+O79	sl_SI	Žica za zgornje stikalo za tlak olja
+O79	sv_SE	Ledning för övre oljetryckskontakt
+O79	th_TH	สายเคเบิลสำหรับสวิตช์ความดันน้ำมันด้านบน
+O79	tr_TR	Üst yağ basuncı şalteri için kablo
+O79	zh_CN	上机油压力开关的电线
+O79	zh_TW	上機油壓力亂鰝瑣刓u
+O80	bg_BG	Капацитет на конвертор на въртящ момент
+O80	cs_CZ	Kapacita měniče točivého momentu
+O80	da_DK	Momentomformerkapacitet
+O80	de_DE	Fassungsvermögen Drehmomentwandler
+O80	el_GR	Χωρητικότητα μετατροπέα ροπής
+O80	en_GB	Torque Converter Capacity
+O80	es_ES	Capacidad del convertidor de par
+O80	fi_FI	Momentinmuuntimen kapasiteetti
+O80	fr_FR	Capacité de convertisseur de couple
+O80	hr_HR	Kapacitet pretvarača okretnog momenta
+O80	hu_HU	Forgatónyomaték átalakító teljesítménye
+O80	it_IT	Capacità del convertitore di coppia
+O80	ja_JP	トルクコンバーターの容量
+O80	ko_KR	토크 컨버터 용량
+O80	nl_NL	Koppelomvormercapaciteit
+O80	no_NO	Momentomformerkapasitet
+O80	pl_PL	Zdolność przemiennika momentu obrotowego
+O80	pt_BR	Capacidade do conversor de torque
+O80	pt_PT	Capacidade do conversor de binário
+O80	ro_RO	Capacitate convertizor de cuplu
+O80	ru_RU	Величина крутящего момента гидротрансформатора
+O80	sl_SI	Kapaciteta pretvornika navora
+O80	sv_SE	Momentomvandlarkapacitet
+O80	th_TH	ความสามารถของทอร์คคอนเวอร์เตอร์
+O80	tr_TR	Tork Konvertör Kapasitesi
+O80	zh_CN	液力变矩器工作能力
+O80	zh_TW	扭力轉換器容量
+O81	bg_BG	ID табелка на скоростна кутия - 2-ри ред - последни два знака
+O81	cs_CZ	ID plíšek převodovky - řádek 2 - poslední dva znaky
+O81	da_DK	Transmission ID plade - linje 2 - to sidste karakterer
+O81	de_DE	Getriebekennplakette - Zeile 2 - letzte beiden Stellen
+O81	el_GR	Πλάκα αναγνώρισης κιβωτίου ταχυτήτων - γραμμή 2 - δύο τελευταίοι χαρακτήρες
+O81	en_GB	Transmission ID Plate - line 2 - last two characters
+O81	es_ES	Placa de identificación de la caja de cambios - 2ª línea - dos últimos caracteres
+O81	fi_FI	Vaihteiston tunnuslevy - rivi 2 - kaksi viimeistä kirjainmerkkiä
+O81	fr_FR	Plaque d'identification de transmission - ligne 2 - les deux derniers caractères
+O81	hr_HR	Identifikacijska pločica mjenjača - redak 2 - dva posljednja znaka
+O81	hu_HU	Sebességváltó azonosító tábla - 2. sor - utolsó két karakter
+O81	it_IT	Piastra ID cambio - riga 2 - ultimi due caratteri
+O81	ja_JP	トランスミッションIDプレート - ライン2 - 下2桁の文字
+O81	ko_KR	변속기 ID 플레이트 - 라인 2 - 마지막 두 문자
+O81	nl_NL	Transmissie-identificatielabel - regel 2 - laatste twee tekens
+O81	no_NO	Gir-ID-plate - linje 2 - minst to tegn
+O81	pl_PL	Tabliczka znamionowa skrzyni biegów - linia 2 - ostatnie dwa znaki
+O81	pt_BR	Placa de identificação da transmissão - linha 2 - dois últimos caracteres
+O81	pt_PT	Placa de ID da caixa de velocidades - linha 2 - últimos dois caracteres
+O81	ro_RO	Placă ID transmisie rândul 2 - ultimele 2 caractere
+O81	ru_RU	Табличка с идентификационным кодом коробки передач - строка 2 - последние два знака
+O81	sl_SI	ID tablica menjalnika - 2. vrstica - zadnja dva znaka
+O81	sv_SE	Växellådans ID-skylt - rad 2 - sista två tecknen
+O81	th_TH	แผ่นระบุหมายเลขประจำชุดเกียร์ - แถว 2 - ตัวอักษรสองตัวสุดท้าย
+O81	tr_TR	Şanzıman ID Plakası - satır 2 - son iki karakter
+O81	zh_CN	变速箱ID铭牌 - 第2行 - 最后两个字符
+O81	zh_TW	變速箱ID牌 - 第2行 - 最後兩個字符
+O82	bg_BG	ID етикет на трансмисия - ред 2 - първи 3 знака
+O82	cs_CZ	ID označení převodovky - řádek 2 - první 3 znaky
+O82	da_DK	Transmissions-ID-label - Linje 2 - første 3 tegn
+O82	de_DE	Plakette Getriebekennung - Zeile 2 - erste 3 Zeichen
+O82	el_GR	Ετικέτα αναγνώρισης κιβωτίου ταχυτήτων - γραμμή 2- πρώτοι 3 χαρακτήρες
+O82	en_GB	Transmission ID Label - line 2 - first 3 characters
+O82	es_ES	Etiqueta de identificación de la caja de cambios - 2ª línea - primeros 3 caracteres
+O82	fi_FI	Vaihteiston tunnustarra - rivi 2 - kolme ensimmäistä kirjainta
+O82	fr_FR	Étiquette d'ID de boîte de vitesses - ligne 2 - 3 premiers caractères
+O82	hr_HR	Identifikacijska oznaka mjenjača - redak 2 - prva 3 znaka
+O82	hu_HU	Sebességváltó azonosító címke - 2. sor - első 3 karakter
+O82	it_IT	Etichetta ID cambio - Riga 2 - Primi 3 caratteri
+O82	ja_JP	トランスミッションIDラベル - ライン2 - 冒頭3文字
+O82	ko_KR	변속기 ID 라벨 - 라인 2 - 최초 3자
+O82	nl_NL	Transmissie-ID-label - regel 2 - eerste 3 tekens
+O82	no_NO	Girkasse ID etikett - linje 2 - første 3 tegn
+O82	pl_PL	Etykieta identyfikacyjna skrzyni biegów - wiersz 2 - pierwsze 3 znaki
+O82	pt_BR	Etiqueta de ID da transmissão - linha 2 - três primeiros caracteres
+O82	pt_PT	Etiqueta de ID da caixa de velocidades - linha 2 - 3 primeiros caracteres
+O82	ro_RO	Etichetă ID transmisie - linia 2 - primele 3 caractere
+O82	ru_RU	Наклейка с идентификационным кодом коробки передач - строка 2 - первые 3 знака
+O82	sl_SI	ID-nalepka menjalnika - 2. vrstica - prvi 3. znaki
+O82	sv_SE	Växellåda märkplåt - rad 2 - de 3 första tecknen
+O82	th_TH	ป้ายระบุรหัสของชุดเกียร์ - บรรทัดที่ 2 - ตัวอักษร 3 ตัวแรก
+O82	tr_TR	Şanzıman ID Etiketi - satır 2 - ilk 3 karakter
+O82	zh_CN	变速箱ID标签 - 第2行 - 前3个字符
+O82	zh_TW	變速箱識別號標籤 - 第2行 - 頭3個字母
+O83	bg_BG	Катализатор номер на част
+O83	cs_CZ	Číslo dílu katalyzátoru
+O83	da_DK	Katalysator - Delnummer
+O83	de_DE	Ersatzteilnummer Katalysator
+O83	el_GR	Κωδικός εξαρτήματος καταλυτικού μετατροπέα
+O83	en_GB	Catalytic Converter Partnumber
+O83	es_ES	Número de pieza del catalizador
+O83	fi_FI	Katalysaattorin osanumero
+O83	fr_FR	Numéro de réf. de pot catalytique
+O83	hr_HR	Broj dijela katalizatora
+O83	hu_HU	Katalizátor alkatrészszám
+O83	it_IT	Numero di particolare convertitore catalitico
+O83	ja_JP	触媒コンバーターのパーツナンバー
+O83	ko_KR	촉매 변환기 부품번호
+O83	nl_NL	Onderdeelnummer katalysator
+O83	no_NO	Katalysator delenummer
+O83	pl_PL	Numer części katalizatora
+O83	pt_BR	Número de peça do catalisador
+O83	pt_PT	Número de peça do conversor catalítico
+O83	ro_RO	Reper catalizator
+O83	ru_RU	Номер детали каталитического нейтрализатора
+O83	sl_SI	Številka dela katalizatorja
+O83	sv_SE	Delnummer katalysator
+O83	th_TH	หมายเลขชิ้นส่วนแคตตาไลติกคอนเวอร์เตอร์
+O83	tr_TR	Katalitik Konvertör Parça Numarası
+O83	zh_CN	催化净化转换器零件号
+O83	zh_TW	觸媒催化轉換器零件號碼
+O84	bg_BG	Щампа на трансмисия ID
+O84	cs_CZ	Převodovka označena ID
+O84	da_DK	Gearkasse præget ID
+O84	de_DE	Getriebe eingestanzte ID
+O84	el_GR	Σφραγισμένος ID κιβωτίου ταχυτήτων
+O84	en_GB	Transmission stamped ID
+O84	es_ES	ID estampada de la caja de cambios
+O84	fi_FI	Vaihteisto leimattu ID
+O84	fr_FR	Transmission gravée ID
+O84	hr_HR	Utisnuta ID mjenjača
+O84	hu_HU	Sebességváltó bélyegző ID
+O84	it_IT	ID cambio stampigliato
+O84	ja_JP	トランスミッションの刻印 ID
+O84	ko_KR	변속기 표시 ID
+O84	nl_NL	ID in transmissie geslagen
+O84	no_NO	Overføring stemplet ID
+O84	pl_PL	Oznakowanie wybite na skrzyni biegów ID
+O84	pt_BR	ID estampada na transmissão
+O84	pt_PT	Caixa de velocidades impressa ID
+O84	ro_RO	Transmisie marcată ID
+O84	ru_RU	Штамп на коробке передач ID
+O84	sl_SI	Oznaka prenosa ID
+O84	sv_SE	Växellåda stansat ID
+O84	th_TH	ระบบเกียร์จะมีรหัส ID ประทับไว้
+O84	tr_TR	Şanzıman mühürlü ID
+O84	zh_CN	变速箱镌刻ID
+O84	zh_TW	變速箱蓋章 ID
+O85	bg_BG	Сензор за вода в горивото
+O85	cs_CZ	Voda ve snímači paliva
+O85	da_DK	Vand i brændselsføler
+O85	de_DE	Sensor Wasser in Kraftstoff
+O85	el_GR	Αισθητήρας νερού στο καύσιμο
+O85	en_GB	Water in Fuel Sensor
+O85	es_ES	Sensor de agua en el combustible
+O85	fi_FI	Vettä polttoaineentunnistimessa
+O85	fr_FR	Capteur de présence d'eau dans carburant
+O85	hr_HR	Voda u osjetniku goriva
+O85	hu_HU	Víz az üzemanyag-érzékelőben
+O85	it_IT	Acqua nel sensore carburante
+O85	ja_JP	フューエルセンサー内の水
+O85	ko_KR	연료 센서 내 물
+O85	nl_NL	Sensor 'water in brandstof'
+O85	no_NO	Vann i drivstofføler
+O85	pl_PL	Woda w czujniku paliwa
+O85	pt_BR	Água no sensor de combustível
+O85	pt_PT	Água no Sensor de Combustível
+O85	ro_RO	Apă în senzorul de combustibil
+O85	ru_RU	Датчик воды в топливе
+O85	sl_SI	Voda v tipalu goriva
+O85	sv_SE	Vatten i bränslegivare
+O85	th_TH	เซ็นเซอร์ตรวจจับน้ำในน้ำมันเชื้อเพลิง
+O85	tr_TR	Yakıt Sensöründe Su
+O85	zh_CN	燃油水分传感器
+O85	zh_TW	燃油含水感知器
+O86	bg_BG	Старт и стоп
+O86	cs_CZ	Startování a zastavování
+O86	da_DK	Start og stop
+O86	de_DE	Start und Stopp
+O86	el_GR	Start and Stop
+O86	en_GB	Start and Stop
+O86	es_ES	Start and Stop
+O86	fi_FI	Käynnistys ja pysäytys
+O86	fr_FR	Démarrage et Arrêt
+O86	hr_HR	Pokretanje i Zaustavljanje
+O86	hu_HU	Indulás és leállás
+O86	it_IT	Avviamento ed arresto
+O86	ja_JP	始動および停止
+O86	ko_KR	시동 및 정지
+O86	nl_NL	Start en Stop
+O86	no_NO	Start og stopp
+O86	pl_PL	Uruchamianie i zatrzymywanie
+O86	pt_BR	Partida e Parada
+O86	pt_PT	Arranque e Paragem
+O86	ro_RO	Pornire şi oprire
+O86	ru_RU	Пуск и останов
+O86	sl_SI	Zagon in zaustavitev
+O86	sv_SE	Start- och stoppfunktion
+O86	th_TH	สตาร์ทและหยุด
+O86	tr_TR	Start ve Stop
+O86	zh_CN	起动与停止
+O86	zh_TW	啟動與停機
+O87	bg_BG	Дроселна клапа
+O87	cs_CZ	Škrticí klapka
+O87	da_DK	Gasspjældsventil
+O87	de_DE	Drosselklappe
+O87	el_GR	Πεταλούδα
+O87	en_GB	Throttle Valve
+O87	es_ES	Throttle Valve
+O87	fi_FI	Kaasuläppä
+O87	fr_FR	Papillon des gaz
+O87	hr_HR	Prigušna zaklopka
+O87	hu_HU	Fojtószelep
+O87	it_IT	Valvola farfalla
+O87	ja_JP	スロットルバルブ
+O87	ko_KR	스로틀 밸브
+O87	nl_NL	Gasklep
+O87	no_NO	Strupeventil
+O87	pl_PL	Zawór przepustnicy
+O87	pt_BR	Válvula do afogador
+O87	pt_PT	Válvula de Estrangulamento
+O87	ro_RO	Supapă acceleraţie
+O87	ru_RU	Дроссельная заслонка
+O87	sl_SI	Ventil dušilne lopute
+O87	sv_SE	Spjällventil
+O87	th_TH	วาล์วปีกผีเสื้อ
+O87	tr_TR	Gaz Kelebeği Valfi
+O87	zh_CN	节气门
+O87	zh_TW	節氣門閥門
+V01	bg_BG	Тип скоростна кутия
+V01	cs_CZ	Řazení
+V01	da_DK	Skiftning
+V01	de_DE	Schaltung
+V01	el_GR	Συνδεσμολογία
+V01	en_GB	Type of Transmission
+V01	es_ES	Conexión
+V01	fi_FI	Vaihteensiirto
+V01	fr_FR	Changement vitesses
+V01	hr_HR	Vrsta prijenosa
+V01	hu_HU	Sebességváltó típusa
+V01	it_IT	Innesto
+V01	ja_JP	トランスミッションのタイプ
+V01	ko_KR	변속기 종류
+V01	nl_NL	Schakeling
+V01	no_NO	Gearing
+V01	pl_PL	Wewnętrzny mechanizm zmiany biegów
+V01	pt_BR	Tipo de transmissão
+V01	pt_PT	Sector da caixa
+V01	ro_RO	Tip de transmisie
+V01	ru_RU	Тип трансмиссии
+V01	sl_SI	Vrsta menjalnika
+V01	sv_SE	Växlingsstag
+V01	th_TH	ชนิดของระบบส่งกำลัง
+V01	tr_TR	Vites değiştirme
+V01	zh_CN	变速器类型
+V01	zh_TW	變速箱類型
+V02	bg_BG	Експлоатационни характеристики
+V02	cs_CZ	Výkon
+V02	da_DK	Ydelse
+V02	de_DE	Leistung
+V02	el_GR	Απόδοση
+V02	en_GB	Performance
+V02	es_ES	Rendimiento
+V02	fi_FI	Suorituskyky
+V02	fr_FR	Performances
+V02	hr_HR	Rad
+V02	hu_HU	Teljesítmény
+V02	it_IT	Prestazioni
+V02	ja_JP	パフォーマンス
+V02	ko_KR	성능
+V02	nl_NL	Prestaties
+V02	no_NO	Ytelse
+V02	pl_PL	Wydajność
+V02	pt_BR	Desempenho
+V02	pt_PT	Desempenho
+V02	ro_RO	Performanţă în funcţionare
+V02	ru_RU	Рабочие характеристики
+V02	sl_SI	Zmogljivost
+V02	sv_SE	Prestanda
+V02	th_TH	ประสิทธิภาพ
+V02	tr_TR	Performans
+V02	zh_CN	性能
+V02	zh_TW	性能
+V04	bg_BG	Стикер за скоростна кутия ID
+V04	cs_CZ	Nálepka převodovky ID
+V04	da_DK	Gearkassemærkat ID
+V04	de_DE	Getriebeaufkleber ID
+V04	el_GR	Αυτοκόλλητο κιβωτίου ταχυτήτων ID
+V04	en_GB	Transmission Sticker ID
+V04	es_ES	Pegatina de la caja de cambios ID
+V04	fi_FI	Vaihteistotarra ID
+V04	fr_FR	Autocollant de transmission ID
+V04	hr_HR	Naljepnica na mjenjaču ID
+V04	hu_HU	Sebességváltó matrica ID
+V04	it_IT	Etichetta adesiva cambio ID
+V04	ja_JP	トランスミッションステッカーID
+V04	ko_KR	변속기 스티커 ID
+V04	nl_NL	Transmissiesticker ID
+V04	no_NO	Sender merkelapp ID
+V04	pl_PL	Naklejka ID na skrzyni biegów
+V04	pt_BR	Adesivo da transmissão ID
+V04	pt_PT	Autocolante da Caixa de velocidades ID
+V04	ro_RO	ID Etichetă autocolantă pentru transmisie
+V04	ru_RU	ID наклейка на коробке передач
+V04	sl_SI	Nalepka menjalnika ID
+V04	sv_SE	Växellådsetikett ID
+V04	th_TH	แผ่นป้ายติดกระปุกเกียร์ ID
+V04	tr_TR	Şanzıman Etiketi ID
+V04	zh_CN	变速箱贴纸ID
+V04	zh_TW	變速箱粘膠紙ID

@@ -1,0 +1,1401 @@
+FUNCTIONID	LANGUAGEID	DESCRIPTION	CONTROLLERID	SHORTDESCR
+16	bg_BG	Програмиране	11	ECM - Prog
+16	cs_CZ	Programování	11	ECM - Prog
+16	da_DK	Programmering	11	ECM - Prog
+16	de_DE	Programmierung	11	ECM - Prog
+16	el_GR	Προγραμματισμός	11	ECM - Prog
+16	en_GB	Programming	11	ECM - Prog
+16	es_ES	Programación	11	ECM - Prog
+16	fi_FI	Ohjelmointi	11	ECM - Prog
+16	fr_FR	Programmation	11	ECM - Prog
+16	hr_HR	Programiranje	11	ECM - Prog
+16	hu_HU	Programozás	11	ECM - Prog
+16	it_IT	Programmazione	11	ECM - Prog
+16	ja_JP	プログラミング	11	ECM - Prog
+16	ko_KR	프로그래밍	11	ECM - Prog
+16	nl_NL	Programmeren	11	ECM - Prog
+16	no_NO	Programmering	11	ECM - Prog
+16	pl_PL	Programowanie	11	ECM - Prog
+16	pt_BR	Programação	11	ECM - Prog
+16	pt_PT	Programação	11	ECM - Prog
+16	ro_RO	Programare	11	ECM - Prog
+16	ru_RU	программирование	11	ECM - Prog
+16	sl_SI	Programiranje	11	ECM - Prog
+16	sv_SE	Programmering	11	ECM - Prog
+16	th_TH	การตั้งโปรแกรม	11	ECM - Prog
+16	tr_TR	Programlama	11	ECM - Prog
+16	vi_VN	Programming	11	ECM - Prog
+16	zh_CN	编程	11	ECM - Prog
+16	zh_TW	程式設定	11	ECM - Prog
+24	bg_BG	Програмиране	30	TCM - Prog
+24	cs_CZ	Programování	30	TCM - Prog
+24	da_DK	Programmering	30	TCM - Prog
+24	de_DE	Programmierung	30	TCM - Prog
+24	el_GR	Προγραμματισμός	30	TCM - Prog
+24	en_GB	Programming	30	TCM - Prog
+24	es_ES	Programación	30	TCM - Prog
+24	fi_FI	Ohjelmointi	30	TCM - Prog
+24	fr_FR	Programmation	30	TCM - Prog
+24	hr_HR	Programiranje	30	TCM - Prog
+24	hu_HU	Programozás	30	TCM - Prog
+24	it_IT	Programmazione	30	TCM - Prog
+24	ja_JP	プログラミング	30	TCM - Prog
+24	ko_KR	프로그래밍	30	TCM - Prog
+24	nl_NL	Programmeren	30	TCM - Prog
+24	no_NO	Programmering	30	TCM - Prog
+24	pl_PL	Programowanie	30	TCM - Prog
+24	pt_BR	Programação	30	TCM - Prog
+24	pt_PT	Programação	30	TCM - Prog
+24	ro_RO	Programare	30	TCM - Prog
+24	ru_RU	программирование	30	TCM - Prog
+24	sl_SI	Programiranje	30	TCM - Prog
+24	sv_SE	Programmering	30	TCM - Prog
+24	th_TH	การตั้งโปรแกรม	30	TCM - Prog
+24	tr_TR	Programlama	30	TCM - Prog
+24	vi_VN	Programming	30	TCM - Prog
+24	zh_CN	编程	30	TCM - Prog
+24	zh_TW	程式設定	30	TCM - Prog
+247	bg_BG	Програмиране	22	PCM - Prog
+247	cs_CZ	Programování	22	PCM - Prog
+247	da_DK	Programmering	22	PCM - Prog
+247	de_DE	Programmierung	22	PCM - Prog
+247	el_GR	Προγραμματισμός	22	PCM - Prog
+247	en_GB	Programming	22	PCM - Prog
+247	es_ES	Programación	22	PCM - Prog
+247	fi_FI	Ohjelmointi	22	PCM - Prog
+247	fr_FR	Programmation	22	PCM - Prog
+247	hr_HR	Programiranje	22	PCM - Prog
+247	hu_HU	Programozás	22	PCM - Prog
+247	it_IT	Programmazione	22	PCM - Prog
+247	ja_JP	プログラミング	22	PCM - Prog
+247	ko_KR	프로그래밍	22	PCM - Prog
+247	nl_NL	Programmeren	22	PCM - Prog
+247	no_NO	Programmering	22	PCM - Prog
+247	pl_PL	Programowanie	22	PCM - Prog
+247	pt_BR	Programação	22	PCM - Prog
+247	pt_PT	Programação	22	PCM - Prog
+247	ro_RO	Programare	22	PCM - Prog
+247	ru_RU	программирование	22	PCM - Prog
+247	sl_SI	Programiranje	22	PCM - Prog
+247	sv_SE	Programmering	22	PCM - Prog
+247	th_TH	การตั้งโปรแกรม	22	PCM - Prog
+247	tr_TR	Programlama	22	PCM - Prog
+247	vi_VN	Programming	22	PCM - Prog
+247	zh_CN	编程	22	PCM - Prog
+247	zh_TW	程式設定	22	PCM - Prog
+7310864	bg_BG	Програмиране	4	CIM - Prog
+7310864	cs_CZ	Programování	4	CIM - Prog
+7310864	da_DK	Programmering	4	CIM - Prog
+7310864	de_DE	Programmierung	4	CIM - Prog
+7310864	el_GR	Προγραμματισμός	4	CIM - Prog
+7310864	en_GB	Programming	4	CIM - Prog
+7310864	es_ES	Programación	4	CIM - Prog
+7310864	fi_FI	Ohjelmointi	4	CIM - Prog
+7310864	fr_FR	Programmation	4	CIM - Prog
+7310864	hr_HR	Programiranje	4	CIM - Prog
+7310864	hu_HU	Programozás	4	CIM - Prog
+7310864	it_IT	Programmazione	4	CIM - Prog
+7310864	ja_JP	プログラミング	4	CIM - Prog
+7310864	ko_KR	프로그래밍	4	CIM - Prog
+7310864	nl_NL	Programmeren	4	CIM - Prog
+7310864	no_NO	Programmering	4	CIM - Prog
+7310864	pl_PL	Programowanie	4	CIM - Prog
+7310864	pt_BR	Programação	4	CIM - Prog
+7310864	pt_PT	Programação	4	CIM - Prog
+7310864	ro_RO	Programare	4	CIM - Prog
+7310864	ru_RU	программирование	4	CIM - Prog
+7310864	sl_SI	Programiranje	4	CIM - Prog
+7310864	sv_SE	Programmering	4	CIM - Prog
+7310864	th_TH	การตั้งโปรแกรม	4	CIM - Prog
+7310864	tr_TR	Programlama	4	CIM - Prog
+7310864	vi_VN	Programming	4	CIM - Prog
+7310864	zh_CN	编程	4	CIM - Prog
+7310864	zh_TW	程式設定	4	CIM - Prog
+7310865	bg_BG	Програмиране	18	IPC - Prog
+7310865	cs_CZ	Programování	18	IPC - Prog
+7310865	da_DK	Programmering	18	IPC - Prog
+7310865	de_DE	Programmierung	18	IPC - Prog
+7310865	el_GR	Προγραμματισμός	18	IPC - Prog
+7310865	en_GB	Programming	18	IPC - Prog
+7310865	es_ES	Programación	18	IPC - Prog
+7310865	fi_FI	Ohjelmointi	18	IPC - Prog
+7310865	fr_FR	Programmation	18	IPC - Prog
+7310865	hr_HR	Programiranje	18	IPC - Prog
+7310865	hu_HU	Programozás	18	IPC - Prog
+7310865	it_IT	Programmazione	18	IPC - Prog
+7310865	ja_JP	プログラミング	18	IPC - Prog
+7310865	ko_KR	프로그래밍	18	IPC - Prog
+7310865	nl_NL	Programmeren	18	IPC - Prog
+7310865	no_NO	Programmering	18	IPC - Prog
+7310865	pl_PL	Programowanie	18	IPC - Prog
+7310865	pt_BR	Programação	18	IPC - Prog
+7310865	pt_PT	Programação	18	IPC - Prog
+7310865	ro_RO	Programare	18	IPC - Prog
+7310865	ru_RU	программирование	18	IPC - Prog
+7310865	sl_SI	Programiranje	18	IPC - Prog
+7310865	sv_SE	Programmering	18	IPC - Prog
+7310865	th_TH	การตั้งโปรแกรม	18	IPC - Prog
+7310865	tr_TR	Programlama	18	IPC - Prog
+7310865	vi_VN	Programming	18	IPC - Prog
+7310865	zh_CN	编程	18	IPC - Prog
+7310865	zh_TW	程式設定	18	IPC - Prog
+7310866	bg_BG	Програмиране	3	CID/GID - Prog
+7310866	cs_CZ	Programování	3	CID/GID - Prog
+7310866	da_DK	Programmering	3	CID/GID - Prog
+7310866	de_DE	Programmierung	3	CID/GID - Prog
+7310866	el_GR	Προγραμματισμός	3	CID/GID - Prog
+7310866	en_GB	Programming	3	CID/GID - Prog
+7310866	es_ES	Programación	3	CID/GID - Prog
+7310866	fi_FI	Ohjelmointi	3	CID/GID - Prog
+7310866	fr_FR	Programmation	3	CID/GID - Prog
+7310866	hr_HR	Programiranje	3	CID/GID - Prog
+7310866	hu_HU	Programozás	3	CID/GID - Prog
+7310866	it_IT	Programmazione	3	CID/GID - Prog
+7310866	ja_JP	プログラミング	3	CID/GID - Prog
+7310866	ko_KR	프로그래밍	3	CID/GID - Prog
+7310866	nl_NL	Programmeren	3	CID/GID - Prog
+7310866	no_NO	Programmering	3	CID/GID - Prog
+7310866	pl_PL	Programowanie	3	CID/GID - Prog
+7310866	pt_BR	Programação	3	CID/GID - Prog
+7310866	pt_PT	Programação	3	CID/GID - Prog
+7310866	ro_RO	Programare	3	CID/GID - Prog
+7310866	ru_RU	программирование	3	CID/GID - Prog
+7310866	sl_SI	Programiranje	3	CID/GID - Prog
+7310866	sv_SE	Programmering	3	CID/GID - Prog
+7310866	th_TH	การตั้งโปรแกรม	3	CID/GID - Prog
+7310866	tr_TR	Programlama	3	CID/GID - Prog
+7310866	vi_VN	Programming	3	CID/GID - Prog
+7310866	zh_CN	编程	3	CID/GID - Prog
+7310866	zh_TW	程式設定	3	CID/GID - Prog
+7310867	bg_BG	Програмиране	28	TM - Prog
+7310867	cs_CZ	Programování	28	TM - Prog
+7310867	da_DK	Programmering	28	TM - Prog
+7310867	de_DE	Programmierung	28	TM - Prog
+7310867	el_GR	Προγραμματισμός	28	TM - Prog
+7310867	en_GB	Programming	28	TM - Prog
+7310867	es_ES	Programación	28	TM - Prog
+7310867	fi_FI	Ohjelmointi	28	TM - Prog
+7310867	fr_FR	Programmation	28	TM - Prog
+7310867	hr_HR	Programiranje	28	TM - Prog
+7310867	hu_HU	Programozás	28	TM - Prog
+7310867	it_IT	Programmazione	28	TM - Prog
+7310867	ja_JP	プログラミング	28	TM - Prog
+7310867	ko_KR	프로그래밍	28	TM - Prog
+7310867	nl_NL	Programmeren	28	TM - Prog
+7310867	no_NO	Programmering	28	TM - Prog
+7310867	pl_PL	Programowanie	28	TM - Prog
+7310867	pt_BR	Programação	28	TM - Prog
+7310867	pt_PT	Programação	28	TM - Prog
+7310867	ro_RO	Programare	28	TM - Prog
+7310867	ru_RU	программирование	28	TM - Prog
+7310867	sl_SI	Programiranje	28	TM - Prog
+7310867	sv_SE	Programmering	28	TM - Prog
+7310867	th_TH	การตั้งโปรแกรม	28	TM - Prog
+7310867	tr_TR	Programlama	28	TM - Prog
+7310867	vi_VN	Programming	28	TM - Prog
+7310867	zh_CN	编程	28	TM - Prog
+7310867	zh_TW	程式設定	28	TM - Prog
+7342486	bg_BG	Програмиране	16	IMMO - Prog
+7342486	cs_CZ	Programování	16	IMMO - Prog
+7342486	da_DK	Programmering	16	IMMO - Prog
+7342486	de_DE	Programmierung	16	IMMO - Prog
+7342486	el_GR	Προγραμματισμός	16	IMMO - Prog
+7342486	en_GB	Programming	16	IMMO - Prog
+7342486	es_ES	Programación	16	IMMO - Prog
+7342486	fi_FI	Ohjelmointi	16	IMMO - Prog
+7342486	fr_FR	Programmation	16	IMMO - Prog
+7342486	hr_HR	Programiranje	16	IMMO - Prog
+7342486	hu_HU	Programozás	16	IMMO - Prog
+7342486	it_IT	Programmazione	16	IMMO - Prog
+7342486	ja_JP	プログラミング	16	IMMO - Prog
+7342486	ko_KR	프로그래밍	16	IMMO - Prog
+7342486	nl_NL	Programmeren	16	IMMO - Prog
+7342486	no_NO	Programmering	16	IMMO - Prog
+7342486	pl_PL	Programowanie	16	IMMO - Prog
+7342486	pt_BR	Programação	16	IMMO - Prog
+7342486	pt_PT	Programação	16	IMMO - Prog
+7342486	ro_RO	Programare	16	IMMO - Prog
+7342486	ru_RU	программирование	16	IMMO - Prog
+7342486	sl_SI	Programiranje	16	IMMO - Prog
+7342486	sv_SE	Programmering	16	IMMO - Prog
+7342486	th_TH	การตั้งโปรแกรม	16	IMMO - Prog
+7342486	tr_TR	Programlama	16	IMMO - Prog
+7342486	vi_VN	Programming	16	IMMO - Prog
+7342486	zh_CN	编程	16	IMMO - Prog
+7342486	zh_TW	程式設定	16	IMMO - Prog
+7342487	bg_BG	Програмиране	15	HVAC - Prog
+7342487	cs_CZ	Programování	15	HVAC - Prog
+7342487	da_DK	Programmering	15	HVAC - Prog
+7342487	de_DE	Programmierung	15	HVAC - Prog
+7342487	el_GR	Προγραμματισμός	15	HVAC - Prog
+7342487	en_GB	Programming	15	HVAC - Prog
+7342487	es_ES	Programación	15	HVAC - Prog
+7342487	fi_FI	Ohjelmointi	15	HVAC - Prog
+7342487	fr_FR	Programmation	15	HVAC - Prog
+7342487	hr_HR	Programiranje	15	HVAC - Prog
+7342487	hu_HU	Programozás	15	HVAC - Prog
+7342487	it_IT	Programmazione	15	HVAC - Prog
+7342487	ja_JP	プログラミング	15	HVAC - Prog
+7342487	ko_KR	프로그래밍	15	HVAC - Prog
+7342487	nl_NL	Programmeren	15	HVAC - Prog
+7342487	no_NO	Programmering	15	HVAC - Prog
+7342487	pl_PL	Programowanie	15	HVAC - Prog
+7342487	pt_BR	Programação	15	HVAC - Prog
+7342487	pt_PT	Programação	15	HVAC - Prog
+7342487	ro_RO	Programare	15	HVAC - Prog
+7342487	ru_RU	программирование	15	HVAC - Prog
+7342487	sl_SI	Programiranje	15	HVAC - Prog
+7342487	sv_SE	Programmering	15	HVAC - Prog
+7342487	th_TH	การตั้งโปรแกรม	15	HVAC - Prog
+7342487	tr_TR	Programlama	15	HVAC - Prog
+7342487	vi_VN	Programming	15	HVAC - Prog
+7342487	zh_CN	编程	15	HVAC - Prog
+7342487	zh_TW	程式設定	15	HVAC - Prog
+7342488	bg_BG	Програмиране	25	RFA - Prog
+7342488	cs_CZ	Programování	25	RFA - Prog
+7342488	da_DK	Programmering	25	RFA - Prog
+7342488	de_DE	Programmierung	25	RFA - Prog
+7342488	el_GR	Προγραμματισμός	25	RFA - Prog
+7342488	en_GB	Programming	25	RFA - Prog
+7342488	es_ES	Programación	25	RFA - Prog
+7342488	fi_FI	Ohjelmointi	25	RFA - Prog
+7342488	fr_FR	Programmation	25	RFA - Prog
+7342488	hr_HR	Programiranje	25	RFA - Prog
+7342488	hu_HU	Programozás	25	RFA - Prog
+7342488	it_IT	Programmazione	25	RFA - Prog
+7342488	ja_JP	プログラミング	25	RFA - Prog
+7342488	ko_KR	프로그래밍	25	RFA - Prog
+7342488	nl_NL	Programmeren	25	RFA - Prog
+7342488	no_NO	Programmering	25	RFA - Prog
+7342488	pl_PL	Programowanie	25	RFA - Prog
+7342488	pt_BR	Programação	25	RFA - Prog
+7342488	pt_PT	Programação	25	RFA - Prog
+7342488	ro_RO	Programare	25	RFA - Prog
+7342488	ru_RU	программирование	25	RFA - Prog
+7342488	sl_SI	Programiranje	25	RFA - Prog
+7342488	sv_SE	Programmering	25	RFA - Prog
+7342488	th_TH	การตั้งโปรแกรม	25	RFA - Prog
+7342488	tr_TR	Programlama	25	RFA - Prog
+7342488	vi_VN	Programming	25	RFA - Prog
+7342488	zh_CN	编程	25	RFA - Prog
+7342488	zh_TW	程式設定	25	RFA - Prog
+7342489	bg_BG	Програмиране	6	EBCM - Prog
+7342489	cs_CZ	Programování	6	EBCM - Prog
+7342489	da_DK	Programmering	6	EBCM - Prog
+7342489	de_DE	Programmierung	6	EBCM - Prog
+7342489	el_GR	Προγραμματισμός	6	EBCM - Prog
+7342489	en_GB	Programming	6	EBCM - Prog
+7342489	es_ES	Programación	6	EBCM - Prog
+7342489	fi_FI	Ohjelmointi	6	EBCM - Prog
+7342489	fr_FR	Programmation	6	EBCM - Prog
+7342489	hr_HR	Programiranje	6	EBCM - Prog
+7342489	hu_HU	Programozás	6	EBCM - Prog
+7342489	it_IT	Programmazione	6	EBCM - Prog
+7342489	ja_JP	プログラミング	6	EBCM - Prog
+7342489	ko_KR	프로그래밍	6	EBCM - Prog
+7342489	nl_NL	Programmeren	6	EBCM - Prog
+7342489	no_NO	Programmering	6	EBCM - Prog
+7342489	pl_PL	Programowanie	6	EBCM - Prog
+7342489	pt_BR	Programação	6	EBCM - Prog
+7342489	pt_PT	Programação	6	EBCM - Prog
+7342489	ro_RO	Programare	6	EBCM - Prog
+7342489	ru_RU	программирование	6	EBCM - Prog
+7342489	sl_SI	Programiranje	6	EBCM - Prog
+7342489	sv_SE	Programmering	6	EBCM - Prog
+7342489	th_TH	การตั้งโปรแกรม	6	EBCM - Prog
+7342489	tr_TR	Programlama	6	EBCM - Prog
+7342489	vi_VN	Programming	6	EBCM - Prog
+7342489	zh_CN	编程	6	EBCM - Prog
+7342489	zh_TW	程式設定	6	EBCM - Prog
+7342490	bg_BG	Програмиране на	1	IRC - Prog
+7342490	cs_CZ	Programování	1	IRC - Prog
+7342490	da_DK	Programmering	1	IRC - Prog
+7342490	de_DE	-Programmierung	1	IRC - Prog
+7342490	el_GR	Προγραμματισμός	1	IRC - Prog
+7342490	en_GB	Programming	1	IRC - Prog
+7342490	es_ES	Programación	1	IRC - Prog
+7342490	fi_FI	:n ohjelmointi	1	IRC - Prog
+7342490	fr_FR	Programmation	1	IRC - Prog
+7342490	hr_HR	programiranje	1	IRC - Prog
+7342490	hu_HU	programozás	1	IRC - Prog
+7342490	it_IT	Programmazione	1	IRC - Prog
+7342490	ja_JP	プログラミング	1	IRC - Prog
+7342490	ko_KR	프로그래밍	1	IRC - Prog
+7342490	nl_NL	-programmering	1	IRC - Prog
+7342490	no_NO	programmering	1	IRC - Prog
+7342490	pl_PL	Programowanie	1	IRC - Prog
+7342490	pt_BR	Programação	1	IRC - Prog
+7342490	pt_PT	Programação do	1	IRC - Prog
+7342490	ro_RO	Programare	1	IRC - Prog
+7342490	ru_RU	Программирование	1	IRC - Prog
+7342490	sl_SI	Programiranje	1	IRC - Prog
+7342490	sv_SE	Programmering	1	IRC - Prog
+7342490	th_TH	การตั้งโปรแกรม	1	IRC - Prog
+7342490	tr_TR	Programlaması	1	IRC - Prog
+7342490	vi_VN	Programming	1	IRC - Prog
+7342490	zh_CN	编程	1	IRC - Prog
+7342490	zh_TW	程式設定	1	IRC - Prog
+7342491	bg_BG	Програмиране	24	RSE - Prog
+7342491	cs_CZ	Programování	24	RSE - Prog
+7342491	da_DK	Programmering	24	RSE - Prog
+7342491	de_DE	Programmierung	24	RSE - Prog
+7342491	el_GR	Προγραμματισμός	24	RSE - Prog
+7342491	en_GB	Programming	24	RSE - Prog
+7342491	es_ES	Programación	24	RSE - Prog
+7342491	fi_FI	Ohjelmointi	24	RSE - Prog
+7342491	fr_FR	Programmation	24	RSE - Prog
+7342491	hr_HR	Programiranje	24	RSE - Prog
+7342491	hu_HU	Programozás	24	RSE - Prog
+7342491	it_IT	Programmazione	24	RSE - Prog
+7342491	ja_JP	プログラミング	24	RSE - Prog
+7342491	ko_KR	프로그래밍	24	RSE - Prog
+7342491	nl_NL	Programmeren	24	RSE - Prog
+7342491	no_NO	Programmering	24	RSE - Prog
+7342491	pl_PL	Programowanie	24	RSE - Prog
+7342491	pt_BR	Programação	24	RSE - Prog
+7342491	pt_PT	Programação	24	RSE - Prog
+7342491	ro_RO	Programare	24	RSE - Prog
+7342491	ru_RU	программирование	24	RSE - Prog
+7342491	sl_SI	Programiranje	24	RSE - Prog
+7342491	sv_SE	Programmering	24	RSE - Prog
+7342491	th_TH	การตั้งโปรแกรม	24	RSE - Prog
+7342491	tr_TR	Programlama	24	RSE - Prog
+7342491	vi_VN	Programming	24	RSE - Prog
+7342491	zh_CN	编程	24	RSE - Prog
+7342491	zh_TW	程式設定	24	RSE - Prog
+7342492	bg_BG	Програмиране	5	DID - Prog
+7342492	cs_CZ	Programování	5	DID - Prog
+7342492	da_DK	Programmering	5	DID - Prog
+7342492	de_DE	Programmierung	5	DID - Prog
+7342492	el_GR	Προγραμματισμός	5	DID - Prog
+7342492	en_GB	Programming	5	DID - Prog
+7342492	es_ES	Programación	5	DID - Prog
+7342492	fi_FI	Ohjelmointi	5	DID - Prog
+7342492	fr_FR	Programmation	5	DID - Prog
+7342492	hr_HR	Programiranje	5	DID - Prog
+7342492	hu_HU	Programozás	5	DID - Prog
+7342492	it_IT	Programmazione	5	DID - Prog
+7342492	ja_JP	プログラミング	5	DID - Prog
+7342492	ko_KR	프로그래밍	5	DID - Prog
+7342492	nl_NL	Programmeren	5	DID - Prog
+7342492	no_NO	Programmering	5	DID - Prog
+7342492	pl_PL	Programowanie	5	DID - Prog
+7342492	pt_BR	Programação	5	DID - Prog
+7342492	pt_PT	Programação	5	DID - Prog
+7342492	ro_RO	Programare	5	DID - Prog
+7342492	ru_RU	программирование	5	DID - Prog
+7342492	sl_SI	Programiranje	5	DID - Prog
+7342492	sv_SE	Programmering	5	DID - Prog
+7342492	th_TH	การตั้งโปรแกรม	5	DID - Prog
+7342492	tr_TR	Programlama	5	DID - Prog
+7342492	vi_VN	Programming	5	DID - Prog
+7342492	zh_CN	编程	5	DID - Prog
+7342492	zh_TW	程式設定	5	DID - Prog
+7342493	bg_BG	Програмиране	21	PAM - Prog
+7342493	cs_CZ	Programování	21	PAM - Prog
+7342493	da_DK	Programmering	21	PAM - Prog
+7342493	de_DE	Programmierung	21	PAM - Prog
+7342493	el_GR	Προγραμματισμός	21	PAM - Prog
+7342493	en_GB	Programming	21	PAM - Prog
+7342493	es_ES	Programación	21	PAM - Prog
+7342493	fi_FI	Ohjelmointi	21	PAM - Prog
+7342493	fr_FR	Programmation	21	PAM - Prog
+7342493	hr_HR	Programiranje	21	PAM - Prog
+7342493	hu_HU	Programozás	21	PAM - Prog
+7342493	it_IT	Programmazione	21	PAM - Prog
+7342493	ja_JP	プログラミング	21	PAM - Prog
+7342493	ko_KR	프로그래밍	21	PAM - Prog
+7342493	nl_NL	Programmeren	21	PAM - Prog
+7342493	no_NO	Programmering	21	PAM - Prog
+7342493	pl_PL	Programowanie	21	PAM - Prog
+7342493	pt_BR	Programação	21	PAM - Prog
+7342493	pt_PT	Programação	21	PAM - Prog
+7342493	ro_RO	Programare	21	PAM - Prog
+7342493	ru_RU	программирование	21	PAM - Prog
+7342493	sl_SI	Programiranje	21	PAM - Prog
+7342493	sv_SE	Programmering	21	PAM - Prog
+7342493	th_TH	การตั้งโปรแกรม	21	PAM - Prog
+7342493	tr_TR	Programlama	21	PAM - Prog
+7342493	vi_VN	Programming	21	PAM - Prog
+7342493	zh_CN	编程	21	PAM - Prog
+7342493	zh_TW	程式設定	21	PAM - Prog
+7342505	bg_BG	Програмиране	2	BCM - Prog
+7342505	cs_CZ	Programování	2	BCM - Prog
+7342505	da_DK	Programmering	2	BCM - Prog
+7342505	de_DE	Programmierung	2	BCM - Prog
+7342505	el_GR	Προγραμματισμός	2	BCM - Prog
+7342505	en_GB	Programming	2	BCM - Prog
+7342505	es_ES	Programación	2	BCM - Prog
+7342505	fi_FI	Ohjelmointi	2	BCM - Prog
+7342505	fr_FR	Programmation	2	BCM - Prog
+7342505	hr_HR	Programiranje	2	BCM - Prog
+7342505	hu_HU	Programozás	2	BCM - Prog
+7342505	it_IT	Programmazione	2	BCM - Prog
+7342505	ja_JP	プログラミング	2	BCM - Prog
+7342505	ko_KR	프로그래밍	2	BCM - Prog
+7342505	nl_NL	Programmeren	2	BCM - Prog
+7342505	no_NO	Programmering	2	BCM - Prog
+7342505	pl_PL	Programowanie	2	BCM - Prog
+7342505	pt_BR	Programação	2	BCM - Prog
+7342505	pt_PT	Programação	2	BCM - Prog
+7342505	ro_RO	Programare	2	BCM - Prog
+7342505	ru_RU	программирование	2	BCM - Prog
+7342505	sl_SI	Programiranje	2	BCM - Prog
+7342505	sv_SE	Programmering	2	BCM - Prog
+7342505	th_TH	การตั้งโปรแกรม	2	BCM - Prog
+7342505	tr_TR	Programlama	2	BCM - Prog
+7342505	vi_VN	Programming	2	BCM - Prog
+7342505	zh_CN	编程	2	BCM - Prog
+7342505	zh_TW	程式設定	2	BCM - Prog
+7387963	bg_BG	Програмиране	9	ESP - Prog
+7387963	cs_CZ	Programování	9	ESP - Prog
+7387963	da_DK	Programmering	9	ESP - Prog
+7387963	de_DE	Programmierung	9	ESP - Prog
+7387963	el_GR	Προγραμματισμός	9	ESP - Prog
+7387963	en_GB	Programming	9	ESP - Prog
+7387963	es_ES	Programación	9	ESP - Prog
+7387963	fi_FI	Ohjelmointi	9	ESP - Prog
+7387963	fr_FR	Programmation	9	ESP - Prog
+7387963	hr_HR	Programiranje	9	ESP - Prog
+7387963	hu_HU	Programozás	9	ESP - Prog
+7387963	it_IT	Programmazione	9	ESP - Prog
+7387963	ja_JP	プログラミング	9	ESP - Prog
+7387963	ko_KR	프로그래밍	9	ESP - Prog
+7387963	nl_NL	Programmeren	9	ESP - Prog
+7387963	no_NO	Programmering	9	ESP - Prog
+7387963	pl_PL	Programowanie	9	ESP - Prog
+7387963	pt_BR	Programação	9	ESP - Prog
+7387963	pt_PT	Programação	9	ESP - Prog
+7387963	ro_RO	Programare	9	ESP - Prog
+7387963	ru_RU	программирование	9	ESP - Prog
+7387963	sl_SI	Programiranje	9	ESP - Prog
+7387963	sv_SE	Programmering	9	ESP - Prog
+7387963	th_TH	การตั้งโปรแกรม	9	ESP - Prog
+7387963	tr_TR	Programlama	9	ESP - Prog
+7387963	vi_VN	Programming	9	ESP - Prog
+7387963	zh_CN	编程	9	ESP - Prog
+7387963	zh_TW	程式設定	9	ESP - Prog
+7419973	bg_BG	Програмиране	7	EBCM-VC - Prog
+7419973	cs_CZ	Programování	7	EBCM-VC - Prog
+7419973	da_DK	Programmering	7	EBCM-VC - Prog
+7419973	de_DE	Programmierung	7	EBCM-VC - Prog
+7419973	el_GR	Προγραμματισμός	7	EBCM-VC - Prog
+7419973	en_GB	Programming	7	EBCM-VC - Prog
+7419973	es_ES	Programación	7	EBCM-VC - Prog
+7419973	fi_FI	Ohjelmointi	7	EBCM-VC - Prog
+7419973	fr_FR	Programmation	7	EBCM-VC - Prog
+7419973	hr_HR	Programiranje	7	EBCM-VC - Prog
+7419973	hu_HU	Programozás	7	EBCM-VC - Prog
+7419973	it_IT	Programmazione	7	EBCM-VC - Prog
+7419973	ja_JP	プログラミング	7	EBCM-VC - Prog
+7419973	ko_KR	프로그래밍	7	EBCM-VC - Prog
+7419973	nl_NL	Programmeren	7	EBCM-VC - Prog
+7419973	no_NO	Programmering	7	EBCM-VC - Prog
+7419973	pl_PL	Programowanie	7	EBCM-VC - Prog
+7419973	pt_BR	Programação	7	EBCM-VC - Prog
+7419973	pt_PT	Programação	7	EBCM-VC - Prog
+7419973	ro_RO	Programare	7	EBCM-VC - Prog
+7419973	ru_RU	программирование	7	EBCM-VC - Prog
+7419973	sl_SI	Programiranje	7	EBCM-VC - Prog
+7419973	sv_SE	Programmering	7	EBCM-VC - Prog
+7419973	th_TH	การตั้งโปรแกรม	7	EBCM-VC - Prog
+7419973	tr_TR	Programlama	7	EBCM-VC - Prog
+7419973	vi_VN	Programming	7	EBCM-VC - Prog
+7419973	zh_CN	编程	7	EBCM-VC - Prog
+7419973	zh_TW	程式設定	7	EBCM-VC - Prog
+7420032	bg_BG	Програмиране	23	RDM - Prog
+7420032	cs_CZ	Programování	23	RDM - Prog
+7420032	da_DK	Programmering	23	RDM - Prog
+7420032	de_DE	Programmierung	23	RDM - Prog
+7420032	el_GR	Προγραμματισμός	23	RDM - Prog
+7420032	en_GB	Programming	23	RDM - Prog
+7420032	es_ES	Programación	23	RDM - Prog
+7420032	fi_FI	Ohjelmointi	23	RDM - Prog
+7420032	fr_FR	Programmation	23	RDM - Prog
+7420032	hr_HR	Programiranje	23	RDM - Prog
+7420032	hu_HU	Programozás	23	RDM - Prog
+7420032	it_IT	Programmazione	23	RDM - Prog
+7420032	ja_JP	プログラミング	23	RDM - Prog
+7420032	ko_KR	프로그래밍	23	RDM - Prog
+7420032	nl_NL	Programmeren	23	RDM - Prog
+7420032	no_NO	Programmering	23	RDM - Prog
+7420032	pl_PL	Programowanie	23	RDM - Prog
+7420032	pt_BR	Programação	23	RDM - Prog
+7420032	pt_PT	Programação	23	RDM - Prog
+7420032	ro_RO	Programare	23	RDM - Prog
+7420032	ru_RU	программирование	23	RDM - Prog
+7420032	sl_SI	Programiranje	23	RDM - Prog
+7420032	sv_SE	Programmering	23	RDM - Prog
+7420032	th_TH	การตั้งโปรแกรม	23	RDM - Prog
+7420032	tr_TR	Programlama	23	RDM - Prog
+7420032	vi_VN	Programming	23	RDM - Prog
+7420032	zh_CN	编程	23	RDM - Prog
+7420032	zh_TW	程式設定	23	RDM - Prog
+7631272	bg_BG	Програмиране	12	XBCM - Prog
+7631272	cs_CZ	Programování	12	XBCM - Prog
+7631272	da_DK	Programmering	12	XBCM - Prog
+7631272	de_DE	Programmierung	12	XBCM - Prog
+7631272	el_GR	Προγραμματισμός	12	XBCM - Prog
+7631272	en_GB	Programming	12	XBCM - Prog
+7631272	es_ES	Programación	12	XBCM - Prog
+7631272	fi_FI	Ohjelmointi	12	XBCM - Prog
+7631272	fr_FR	Programmation	12	XBCM - Prog
+7631272	hr_HR	Programiranje	12	XBCM - Prog
+7631272	hu_HU	Programozás	12	XBCM - Prog
+7631272	it_IT	Programmazione	12	XBCM - Prog
+7631272	ja_JP	プログラミング	12	XBCM - Prog
+7631272	ko_KR	프로그래밍	12	XBCM - Prog
+7631272	nl_NL	Programmeren	12	XBCM - Prog
+7631272	no_NO	Programmering	12	XBCM - Prog
+7631272	pl_PL	Programowanie	12	XBCM - Prog
+7631272	pt_BR	Programação	12	XBCM - Prog
+7631272	pt_PT	Programação	12	XBCM - Prog
+7631272	ro_RO	Programare	12	XBCM - Prog
+7631272	ru_RU	программирование	12	XBCM - Prog
+7631272	sl_SI	Programiranje	12	XBCM - Prog
+7631272	sv_SE	Programmering	12	XBCM - Prog
+7631272	th_TH	การตั้งโปรแกรม	12	XBCM - Prog
+7631272	tr_TR	Programlama	12	XBCM - Prog
+7631272	vi_VN	Programming	12	XBCM - Prog
+7631272	zh_CN	编程	12	XBCM - Prog
+7631272	zh_TW	程式設定	12	XBCM - Prog
+7631318	bg_BG	Програмиране	26	SDM - Prog
+7631318	cs_CZ	Programování	26	SDM - Prog
+7631318	da_DK	Programmering	26	SDM - Prog
+7631318	de_DE	Programmierung	26	SDM - Prog
+7631318	el_GR	Προγραμματισμός	26	SDM - Prog
+7631318	en_GB	Programming	26	SDM - Prog
+7631318	es_ES	Programación	26	SDM - Prog
+7631318	fi_FI	Ohjelmointi	26	SDM - Prog
+7631318	fr_FR	Programmation	26	SDM - Prog
+7631318	hr_HR	Programiranje	26	SDM - Prog
+7631318	hu_HU	Programozás	26	SDM - Prog
+7631318	it_IT	Programmazione	26	SDM - Prog
+7631318	ja_JP	プログラミング	26	SDM - Prog
+7631318	ko_KR	프로그래밍	26	SDM - Prog
+7631318	nl_NL	Programmeren	26	SDM - Prog
+7631318	no_NO	Programmering	26	SDM - Prog
+7631318	pl_PL	Programowanie	26	SDM - Prog
+7631318	pt_BR	Programação	26	SDM - Prog
+7631318	pt_PT	Programação	26	SDM - Prog
+7631318	ro_RO	Programare	26	SDM - Prog
+7631318	ru_RU	программирование	26	SDM - Prog
+7631318	sl_SI	Programiranje	26	SDM - Prog
+7631318	sv_SE	Programmering	26	SDM - Prog
+7631318	th_TH	การตั้งโปรแกรม	26	SDM - Prog
+7631318	tr_TR	Programlama	26	SDM - Prog
+7631318	vi_VN	Programming	26	SDM - Prog
+7631318	zh_CN	编程	26	SDM - Prog
+7631318	zh_TW	程式設定	26	SDM - Prog
+7736413	bg_BG	Програмиране	19	UHP - Prog
+7736413	cs_CZ	Programování	19	UHP - Prog
+7736413	da_DK	Programmering	19	UHP - Prog
+7736413	de_DE	Programmierung	19	UHP - Prog
+7736413	el_GR	Προγραμματισμός	19	UHP - Prog
+7736413	en_GB	Programming	19	UHP - Prog
+7736413	es_ES	Programación	19	UHP - Prog
+7736413	fi_FI	Ohjelmointi	19	UHP - Prog
+7736413	fr_FR	Programmation	19	UHP - Prog
+7736413	hr_HR	Programiranje	19	UHP - Prog
+7736413	hu_HU	Programozás	19	UHP - Prog
+7736413	it_IT	Programmazione	19	UHP - Prog
+7736413	ja_JP	プログラミング	19	UHP - Prog
+7736413	ko_KR	프로그래밍	19	UHP - Prog
+7736413	nl_NL	Programmeren	19	UHP - Prog
+7736413	no_NO	Programmering	19	UHP - Prog
+7736413	pl_PL	Programowanie	19	UHP - Prog
+7736413	pt_BR	Programação	19	UHP - Prog
+7736413	pt_PT	Programação	19	UHP - Prog
+7736413	ro_RO	Programare	19	UHP - Prog
+7736413	ru_RU	программирование	19	UHP - Prog
+7736413	sl_SI	Programiranje	19	UHP - Prog
+7736413	sv_SE	Programmering	19	UHP - Prog
+7736413	th_TH	การตั้งโปรแกรม	19	UHP - Prog
+7736413	tr_TR	Programlama	19	UHP - Prog
+7736413	vi_VN	Programming	19	UHP - Prog
+7736413	zh_CN	编程	19	UHP - Prog
+7736413	zh_TW	程式設定	19	UHP - Prog
+8097666	bg_BG	Програмиране	20	NIM - Prog
+8097666	cs_CZ	Programování	20	NIM - Prog
+8097666	da_DK	Programmering	20	NIM - Prog
+8097666	de_DE	Programmierung	20	NIM - Prog
+8097666	el_GR	Προγραμματισμός	20	NIM - Prog
+8097666	en_GB	Programming	20	NIM - Prog
+8097666	es_ES	Programación	20	NIM - Prog
+8097666	fi_FI	Ohjelmointi	20	NIM - Prog
+8097666	fr_FR	Programmation	20	NIM - Prog
+8097666	hr_HR	Programiranje	20	NIM - Prog
+8097666	hu_HU	Programozás	20	NIM - Prog
+8097666	it_IT	Programmazione	20	NIM - Prog
+8097666	ja_JP	プログラミング	20	NIM - Prog
+8097666	ko_KR	프로그래밍	20	NIM - Prog
+8097666	nl_NL	Programmeren	20	NIM - Prog
+8097666	no_NO	Programmering	20	NIM - Prog
+8097666	pl_PL	Programowanie	20	NIM - Prog
+8097666	pt_BR	Programação	20	NIM - Prog
+8097666	pt_PT	Programação	20	NIM - Prog
+8097666	ro_RO	Programare	20	NIM - Prog
+8097666	ru_RU	программирование	20	NIM - Prog
+8097666	sl_SI	Programiranje	20	NIM - Prog
+8097666	sv_SE	Programmering	20	NIM - Prog
+8097666	th_TH	การตั้งโปรแกรม	20	NIM - Prog
+8097666	tr_TR	Programlama	20	NIM - Prog
+8097666	vi_VN	Programming	20	NIM - Prog
+8097666	zh_CN	编程	20	NIM - Prog
+8097666	zh_TW	程式設定	20	NIM - Prog
+8116988	bg_BG	Програмиране	8	ECC - Prog
+8116988	cs_CZ	Programování	8	ECC - Prog
+8116988	da_DK	Programmering	8	ECC - Prog
+8116988	de_DE	Programmierung	8	ECC - Prog
+8116988	el_GR	Προγραμματισμός	8	ECC - Prog
+8116988	en_GB	Programming	8	ECC - Prog
+8116988	es_ES	Programación	8	ECC - Prog
+8116988	fi_FI	Ohjelmointi	8	ECC - Prog
+8116988	fr_FR	Programmation	8	ECC - Prog
+8116988	hr_HR	Programiranje	8	ECC - Prog
+8116988	hu_HU	Programozás	8	ECC - Prog
+8116988	it_IT	Programmazione	8	ECC - Prog
+8116988	ja_JP	プログラミング	8	ECC - Prog
+8116988	ko_KR	프로그래밍	8	ECC - Prog
+8116988	nl_NL	Programmeren	8	ECC - Prog
+8116988	no_NO	Programmering	8	ECC - Prog
+8116988	pl_PL	Programowanie	8	ECC - Prog
+8116988	pt_BR	Programação	8	ECC - Prog
+8116988	pt_PT	Programação	8	ECC - Prog
+8116988	ro_RO	Programare	8	ECC - Prog
+8116988	ru_RU	программирование	8	ECC - Prog
+8116988	sl_SI	Programiranje	8	ECC - Prog
+8116988	sv_SE	Programmering	8	ECC - Prog
+8116988	th_TH	การตั้งโปรแกรม	8	ECC - Prog
+8116988	tr_TR	Programlama	8	ECC - Prog
+8116988	vi_VN	Programming	8	ECC - Prog
+8116988	zh_CN	编程	8	ECC - Prog
+8116988	zh_TW	程式設定	8	ECC - Prog
+8117272	bg_BG	Програмиране	10	ESC - Prog
+8117272	cs_CZ	Programování	10	ESC - Prog
+8117272	da_DK	Programmering	10	ESC - Prog
+8117272	de_DE	Programmierung	10	ESC - Prog
+8117272	el_GR	Προγραμματισμός	10	ESC - Prog
+8117272	en_GB	Programming	10	ESC - Prog
+8117272	es_ES	Programación	10	ESC - Prog
+8117272	fi_FI	Ohjelmointi	10	ESC - Prog
+8117272	fr_FR	Programmation	10	ESC - Prog
+8117272	hr_HR	Programiranje	10	ESC - Prog
+8117272	hu_HU	Programozás	10	ESC - Prog
+8117272	it_IT	Programmazione	10	ESC - Prog
+8117272	ja_JP	プログラミング	10	ESC - Prog
+8117272	ko_KR	프로그래밍	10	ESC - Prog
+8117272	nl_NL	Programmeren	10	ESC - Prog
+8117272	no_NO	Programmering	10	ESC - Prog
+8117272	pl_PL	Programowanie	10	ESC - Prog
+8117272	pt_BR	Programação	10	ESC - Prog
+8117272	pt_PT	Programação	10	ESC - Prog
+8117272	ro_RO	Programare	10	ESC - Prog
+8117272	ru_RU	программирование	10	ESC - Prog
+8117272	sl_SI	Programiranje	10	ESC - Prog
+8117272	sv_SE	Programmering	10	ESC - Prog
+8117272	th_TH	การตั้งโปรแกรม	10	ESC - Prog
+8117272	tr_TR	Programlama	10	ESC - Prog
+8117272	vi_VN	Programming	10	ESC - Prog
+8117272	zh_CN	编程	10	ESC - Prog
+8117272	zh_TW	程式設定	10	ESC - Prog
+8338700	bg_BG	Програмиране	29	TDM - Prog
+8338700	cs_CZ	Programování	29	TDM - Prog
+8338700	da_DK	Programmering	29	TDM - Prog
+8338700	de_DE	Programmierung	29	TDM - Prog
+8338700	el_GR	Προγραμματισμός	29	TDM - Prog
+8338700	en_GB	Programming	29	TDM - Prog
+8338700	es_ES	Programación	29	TDM - Prog
+8338700	fi_FI	Ohjelmointi	29	TDM - Prog
+8338700	fr_FR	Programmation	29	TDM - Prog
+8338700	hr_HR	Programiranje	29	TDM - Prog
+8338700	hu_HU	Programozás	29	TDM - Prog
+8338700	it_IT	Programmazione	29	TDM - Prog
+8338700	ja_JP	プログラミング	29	TDM - Prog
+8338700	ko_KR	프로그래밍	29	TDM - Prog
+8338700	nl_NL	Programmeren	29	TDM - Prog
+8338700	no_NO	Programmering	29	TDM - Prog
+8338700	pl_PL	Programowanie	29	TDM - Prog
+8338700	pt_BR	Programação	29	TDM - Prog
+8338700	pt_PT	Programação	29	TDM - Prog
+8338700	ro_RO	Programare	29	TDM - Prog
+8338700	ru_RU	программирование	29	TDM - Prog
+8338700	sl_SI	Programiranje	29	TDM - Prog
+8338700	sv_SE	Programmering	29	TDM - Prog
+8338700	th_TH	การตั้งโปรแกรม	29	TDM - Prog
+8338700	tr_TR	Programlama	29	TDM - Prog
+8338700	vi_VN	Programming	29	TDM - Prog
+8338700	zh_CN	编程	29	TDM - Prog
+8338700	zh_TW	程式設定	29	TDM - Prog
+8338701	bg_BG	Програмиране	31	UPA - Prog
+8338701	cs_CZ	Programování	31	UPA - Prog
+8338701	da_DK	Programmering	31	UPA - Prog
+8338701	de_DE	Programmierung	31	UPA - Prog
+8338701	el_GR	Προγραμματισμός	31	UPA - Prog
+8338701	en_GB	Programming	31	UPA - Prog
+8338701	es_ES	Programación	31	UPA - Prog
+8338701	fi_FI	Ohjelmointi	31	UPA - Prog
+8338701	fr_FR	Programmation	31	UPA - Prog
+8338701	hr_HR	Programiranje	31	UPA - Prog
+8338701	hu_HU	Programozás	31	UPA - Prog
+8338701	it_IT	Programmazione	31	UPA - Prog
+8338701	ja_JP	プログラミング	31	UPA - Prog
+8338701	ko_KR	프로그래밍	31	UPA - Prog
+8338701	nl_NL	Programmeren	31	UPA - Prog
+8338701	no_NO	Programmering	31	UPA - Prog
+8338701	pl_PL	Programowanie	31	UPA - Prog
+8338701	pt_BR	Programação	31	UPA - Prog
+8338701	pt_PT	Programação	31	UPA - Prog
+8338701	ro_RO	Programare	31	UPA - Prog
+8338701	ru_RU	программирование	31	UPA - Prog
+8338701	sl_SI	Programiranje	31	UPA - Prog
+8338701	sv_SE	Programmering	31	UPA - Prog
+8338701	th_TH	การตั้งโปรแกรม	31	UPA - Prog
+8338701	tr_TR	Programlama	31	UPA - Prog
+8338701	vi_VN	Programming	31	UPA - Prog
+8338701	zh_CN	编程	31	UPA - Prog
+8338701	zh_TW	程式設定	31	UPA - Prog
+8436032	bg_BG	Конфигуриране и настройка	27	SF - Config
+8436032	cs_CZ	Konfigurace a setup	27	SF - Config
+8436032	da_DK	Konfiguration & opsætning	27	SF - Config
+8436032	de_DE	Konfiguration & Setup	27	SF - Config
+8436032	el_GR	Διαμόρφωση & Ρύθμιση	27	SF - Config
+8436032	en_GB	Configuration & Setup	27	SF - Config
+8436032	es_ES	Configuración e instalación	27	SF - Config
+8436032	fi_FI	Konfigurointi & Asetukset	27	SF - Config
+8436032	fr_FR	Configuration et paramétrage	27	SF - Config
+8436032	hr_HR	Konfiguracija i postavka	27	SF - Config
+8436032	hu_HU	Konfiguráció és beállítás	27	SF - Config
+8436032	it_IT	Configurazione e impostazione	27	SF - Config
+8436032	ja_JP	コンフィギュレーション及びセットアップ	27	SF - Config
+8436032	ko_KR	구성 및 설정	27	SF - Config
+8436032	nl_NL	Configuratie en instelling	27	SF - Config
+8436032	no_NO	Konfigurasjon og innstilling	27	SF - Config
+8436032	pl_PL	Konfiguracja i ustawienie	27	SF - Config
+8436032	pt_BR	Configuração e ajuste	27	SF - Config
+8436032	pt_PT	Configuração e instalação	27	SF - Config
+8436032	ro_RO	Configurare şi instalare	27	SF - Config
+8436032	ru_RU	конфигурация и установка	27	SF - Config
+8436032	sl_SI	Konfiguracija in nastavitev	27	SF - Config
+8436032	sv_SE	Konfiguration och inställning	27	SF - Config
+8436032	th_TH	การกำหนดค่าและการติดตั้ง	27	SF - Config
+8436032	tr_TR	Konfigürasyon & Kurulum	27	SF - Config
+8436032	vi_VN	Configuration & Setup	27	SF - Config
+8436032	zh_CN	配置与设定	27	SF - Config
+8436032	zh_TW	配置與設定	27	SF - Config
+8520029	bg_BG	Програмиране	14	HTC - Prog
+8520029	cs_CZ	Programování	14	HTC - Prog
+8520029	da_DK	Programmering	14	HTC - Prog
+8520029	de_DE	Programmierung	14	HTC - Prog
+8520029	el_GR	Προγραμματισμός	14	HTC - Prog
+8520029	en_GB	Programming	14	HTC - Prog
+8520029	es_ES	Programación	14	HTC - Prog
+8520029	fi_FI	Ohjelmointi	14	HTC - Prog
+8520029	fr_FR	Programmation	14	HTC - Prog
+8520029	hr_HR	Programiranje	14	HTC - Prog
+8520029	hu_HU	Programozás	14	HTC - Prog
+8520029	it_IT	Programmazione	14	HTC - Prog
+8520029	ja_JP	プログラミング	14	HTC - Prog
+8520029	ko_KR	프로그래밍	14	HTC - Prog
+8520029	nl_NL	Programmeren	14	HTC - Prog
+8520029	no_NO	Programmering	14	HTC - Prog
+8520029	pl_PL	Programowanie	14	HTC - Prog
+8520029	pt_BR	Programação	14	HTC - Prog
+8520029	pt_PT	Programação	14	HTC - Prog
+8520029	ro_RO	Programare	14	HTC - Prog
+8520029	ru_RU	программирование	14	HTC - Prog
+8520029	sl_SI	Programiranje	14	HTC - Prog
+8520029	sv_SE	Programmering	14	HTC - Prog
+8520029	th_TH	การตั้งโปรแกรม	14	HTC - Prog
+8520029	tr_TR	Programlama	14	HTC - Prog
+8520029	vi_VN	Programming	14	HTC - Prog
+8520029	zh_CN	编程	14	HTC - Prog
+8520029	zh_TW	程式設定	14	HTC - Prog
+8848259	bg_BG	Програмиране	13	FSCM - Prog
+8848259	cs_CZ	Programování	13	FSCM - Prog
+8848259	da_DK	Programmering	13	FSCM - Prog
+8848259	de_DE	Programmierung	13	FSCM - Prog
+8848259	el_GR	Προγραμματισμός	13	FSCM - Prog
+8848259	en_GB	Programming	13	FSCM - Prog
+8848259	es_ES	Programación	13	FSCM - Prog
+8848259	fi_FI	Ohjelmointi	13	FSCM - Prog
+8848259	fr_FR	Programmation	13	FSCM - Prog
+8848259	hr_HR	Programiranje	13	FSCM - Prog
+8848259	hu_HU	Programozás	13	FSCM - Prog
+8848259	it_IT	Programmazione	13	FSCM - Prog
+8848259	ja_JP	プログラミング	13	FSCM - Prog
+8848259	ko_KR	프로그래밍	13	FSCM - Prog
+8848259	nl_NL	Programmeren	13	FSCM - Prog
+8848259	no_NO	Programmering	13	FSCM - Prog
+8848259	pl_PL	Programowanie	13	FSCM - Prog
+8848259	pt_BR	Programação	13	FSCM - Prog
+8848259	pt_PT	Programação	13	FSCM - Prog
+8848259	ro_RO	Programare	13	FSCM - Prog
+8848259	ru_RU	программирование	13	FSCM - Prog
+8848259	sl_SI	Programiranje	13	FSCM - Prog
+8848259	sv_SE	Programmering	13	FSCM - Prog
+8848259	th_TH	การตั้งโปรแกรม	13	FSCM - Prog
+8848259	tr_TR	Programlama	13	FSCM - Prog
+8848259	vi_VN	Programming	13	FSCM - Prog
+8848259	zh_CN	编程	13	FSCM - Prog
+8848259	zh_TW	程式設定	13	FSCM - Prog
+8911953	bg_BG	Конфигуриране и настройка	32	VCAP - Config
+8911953	cs_CZ	Konfigurace a setup	32	VCAP - Config
+8911953	da_DK	Konfiguration & opsætning	32	VCAP - Config
+8911953	de_DE	Konfiguration & Setup	32	VCAP - Config
+8911953	el_GR	Διαμόρφωση & Ρύθμιση	32	VCAP - Config
+8911953	en_GB	Configuration & Setup	32	VCAP - Config
+8911953	es_ES	Configuración e instalación	32	VCAP - Config
+8911953	fi_FI	Konfigurointi & Asetukset	32	VCAP - Config
+8911953	fr_FR	Configuration et paramétrage	32	VCAP - Config
+8911953	hr_HR	Konfiguracija i postavka	32	VCAP - Config
+8911953	hu_HU	Konfiguráció és beállítás	32	VCAP - Config
+8911953	it_IT	Configurazione e impostazione	32	VCAP - Config
+8911953	ja_JP	コンフィギュレーション及びセットアップ	32	VCAP - Config
+8911953	ko_KR	구성 및 설정	32	VCAP - Config
+8911953	nl_NL	Configuratie en instelling	32	VCAP - Config
+8911953	no_NO	Konfigurasjon og innstilling	32	VCAP - Config
+8911953	pl_PL	Konfiguracja i ustawienie	32	VCAP - Config
+8911953	pt_BR	Configuração e ajuste	32	VCAP - Config
+8911953	pt_PT	Configuração e instalação	32	VCAP - Config
+8911953	ro_RO	Configurare şi instalare	32	VCAP - Config
+8911953	ru_RU	конфигурация и установка	32	VCAP - Config
+8911953	sl_SI	Konfiguracija in nastavitev	32	VCAP - Config
+8911953	sv_SE	Konfiguration och inställning	32	VCAP - Config
+8911953	th_TH	การกำหนดค่าและการติดตั้ง	32	VCAP - Config
+8911953	tr_TR	Konfigürasyon & Kurulum	32	VCAP - Config
+8911953	vi_VN	Configuration & Setup	32	VCAP - Config
+8911953	zh_CN	配置与设定	32	VCAP - Config
+8911953	zh_TW	配置與設定	32	VCAP - Config
+9147154	bg_BG	Конфигуриране и настройка	11	ECM - Config
+9147154	cs_CZ	Konfigurace a setup	11	ECM - Config
+9147154	da_DK	Konfiguration & opsætning	11	ECM - Config
+9147154	de_DE	Konfiguration & Setup	11	ECM - Config
+9147154	el_GR	Διαμόρφωση & Ρύθμιση	11	ECM - Config
+9147154	en_GB	Configuration & Setup	11	ECM - Config
+9147154	es_ES	Configuración e instalación	11	ECM - Config
+9147154	fi_FI	Konfigurointi & Asetukset	11	ECM - Config
+9147154	fr_FR	Configuration et paramétrage	11	ECM - Config
+9147154	hr_HR	Konfiguracija i postavka	11	ECM - Config
+9147154	hu_HU	Konfiguráció és beállítás	11	ECM - Config
+9147154	it_IT	Configurazione e impostazione	11	ECM - Config
+9147154	ja_JP	コンフィギュレーション及びセットアップ	11	ECM - Config
+9147154	ko_KR	구성 및 설정	11	ECM - Config
+9147154	nl_NL	Configuratie en instelling	11	ECM - Config
+9147154	no_NO	Konfigurasjon og innstilling	11	ECM - Config
+9147154	pl_PL	Konfiguracja i ustawienie	11	ECM - Config
+9147154	pt_BR	Configuração e ajuste	11	ECM - Config
+9147154	pt_PT	Configuração e instalação	11	ECM - Config
+9147154	ro_RO	Configurare şi instalare	11	ECM - Config
+9147154	ru_RU	конфигурация и установка	11	ECM - Config
+9147154	sl_SI	Konfiguracija in nastavitev	11	ECM - Config
+9147154	sv_SE	Konfiguration och inställning	11	ECM - Config
+9147154	th_TH	การกำหนดค่าและการติดตั้ง	11	ECM - Config
+9147154	tr_TR	Konfigürasyon & Kurulum	11	ECM - Config
+9147154	vi_VN	Configuration & Setup	11	ECM - Config
+9147154	zh_CN	配置与设定	11	ECM - Config
+9147154	zh_TW	配置與設定	11	ECM - Config
+9147155	bg_BG	Подгответе управляващия модул за препрограмиране или демонтаж	11	ECM - Prepare
+9147155	cs_CZ	příprava řídicího modulu na opětovné programování nebo demontáž	11	ECM - Prepare
+9147155	da_DK	Forbered styremodul for omprogrammering eller afmontering	11	ECM - Prepare
+9147155	de_DE	Steuergerät für Reprogrammierung oder Demontage vorbereiten	11	ECM - Prepare
+9147155	el_GR	Προετοιμασία μονάδας ελέγχου για επαναπρογραμματισμό ή αφαίρεση	11	ECM - Prepare
+9147155	en_GB	Prepare Control Module for Reprogramming or Removal	11	ECM - Prepare
+9147155	es_ES	Preparar el módulo de control para su reprogramación o desmontaje	11	ECM - Prepare
+9147155	fi_FI	Valmistele ohjausmoduuli uudelleenohjelmointia tai irrotusta varten	11	ECM - Prepare
+9147155	fr_FR	préparer le module de commande en vue de sa reprogrammation ou dépose	11	ECM - Prepare
+9147155	hr_HR	priprema upravljačkog modula za reprogramiranje ili vađenje	11	ECM - Prepare
+9147155	hu_HU	Vezérlőegység előkészítése az újraprogramozásra vagy eltávolításra	11	ECM - Prepare
+9147155	it_IT	Preparare la centralina per la riprogrammazione o lo smontaggio	11	ECM - Prepare
+9147155	ja_JP	再プログラミングまたは取り外しのためにコントロールモジュールを準備	11	ECM - Prepare
+9147155	ko_KR	재프로그래밍 및 탈거용 제어 모듈 준비	11	ECM - Prepare
+9147155	nl_NL	regelmodule voorbereiden voor opnieuw programmeren of verwijdering	11	ECM - Prepare
+9147155	no_NO	Klargjør styreenhet for ny programmering eller demontering	11	ECM - Prepare
+9147155	pl_PL	przygotowanie Modułu sterującego do przeprogramowania lub demontażu	11	ECM - Prepare
+9147155	pt_BR	Preparação do módulo de controle para reprogramação ou remoção	11	ECM - Prepare
+9147155	pt_PT	Preparar o módulo de controlo para nova programação ou desmontagem	11	ECM - Prepare
+9147155	ro_RO	pregătiţi modulul de comandă pentru reprogramare sau demontare	11	ECM - Prepare
+9147155	ru_RU	Подготовить модуль управления к перепрограммированию или демонтажу	11	ECM - Prepare
+9147155	sl_SI	priprava krmilnega modula na ponovno programiranje ali demontažo	11	ECM - Prepare
+9147155	sv_SE	förbered styrenheten för omprogrammering eller demontering	11	ECM - Prepare
+9147155	th_TH	เตรียมโมดูลควบคุมสำหรับการตั้งโปรแกรมใหม่หรือการถอดออก	11	ECM - Prepare
+9147155	tr_TR	Tekrar Programlama veya Sökme işlemi için Kontrol Modülünün hazırlanması	11	ECM - Prepare
+9147155	vi_VN	Prepare Control Module for Reprogramming or Removal	11	ECM - Prepare
+9147155	zh_CN	为重新设定或拆卸控制组件做准备	11	ECM - Prepare
+9147155	zh_TW	準備好控制模組以便重新程式設定或拆卸	11	ECM - Prepare
+9147156	bg_BG	Конфигуриране и настройка	30	TCM - Config
+9147156	cs_CZ	Konfigurace a setup	30	TCM - Config
+9147156	da_DK	Konfiguration & opsætning	30	TCM - Config
+9147156	de_DE	Konfiguration & Setup	30	TCM - Config
+9147156	el_GR	Διαμόρφωση & Ρύθμιση	30	TCM - Config
+9147156	en_GB	Configuration & Setup	30	TCM - Config
+9147156	es_ES	Configuración e instalación	30	TCM - Config
+9147156	fi_FI	Konfigurointi & Asetukset	30	TCM - Config
+9147156	fr_FR	Configuration et paramétrage	30	TCM - Config
+9147156	hr_HR	Konfiguracija i postavka	30	TCM - Config
+9147156	hu_HU	Konfiguráció és beállítás	30	TCM - Config
+9147156	it_IT	Configurazione e impostazione	30	TCM - Config
+9147156	ja_JP	コンフィギュレーション及びセットアップ	30	TCM - Config
+9147156	ko_KR	구성 및 설정	30	TCM - Config
+9147156	nl_NL	Configuratie en instelling	30	TCM - Config
+9147156	no_NO	Konfigurasjon og innstilling	30	TCM - Config
+9147156	pl_PL	Konfiguracja i ustawienie	30	TCM - Config
+9147156	pt_BR	Configuração e ajuste	30	TCM - Config
+9147156	pt_PT	Configuração e instalação	30	TCM - Config
+9147156	ro_RO	Configurare şi instalare	30	TCM - Config
+9147156	ru_RU	конфигурация и установка	30	TCM - Config
+9147156	sl_SI	Konfiguracija in nastavitev	30	TCM - Config
+9147156	sv_SE	Konfiguration och inställning	30	TCM - Config
+9147156	th_TH	การกำหนดค่าและการติดตั้ง	30	TCM - Config
+9147156	tr_TR	Konfigürasyon & Kurulum	30	TCM - Config
+9147156	vi_VN	Configuration & Setup	30	TCM - Config
+9147156	zh_CN	配置与设定	30	TCM - Config
+9147156	zh_TW	配置與設定	30	TCM - Config
+9147157	bg_BG	Конфигурация и настройка (Моля, завъртете ключа в позиция 'Аксесоари')	2	BCM - Config
+9147157	cs_CZ	konfigurace a nastavení (přepněte prosím zapalování do polohy pro napájení příslušenství)	2	BCM - Config
+9147157	da_DK	Konfiguration & opsætning (sæt tændingen i positionen Acessory)	2	BCM - Config
+9147157	de_DE	Konfiguration & Setup (Zündung bitte auf Position ACC (Nebenverbraucher) stellen)	2	BCM - Config
+9147157	el_GR	Παραμετροποίηση & ρύθμιση (Γυρίστε το διακόπτη ανάφλεξης στη θέση Acc)	2	BCM - Config
+9147157	en_GB	Configuration & Setup (Please turn Ignition to Position Accessory)	2	BCM - Config
+9147157	es_ES	Configuración e instalación (gire la llave del encendido a la posición de accesorios)	2	BCM - Config
+9147157	fi_FI	Konfiguraatio & Asetukset (Käännä virta-avain lisälaiteasentoon)	2	BCM - Config
+9147157	fr_FR	Configuration et paramétrage (mettez le contact pour positionner les accessoires)	2	BCM - Config
+9147157	hr_HR	konfiguracija i instalacija (okrenite paljenje u položaj pomoćnog napajanja (Accessory))	2	BCM - Config
+9147157	hu_HU	konfigurálás és beállítás (kapcsolja a gyújtást 'kiegészítők' (Accessory) állásba)	2	BCM - Config
+9147157	it_IT	Configurazione e impostazione (portare l'accensione su Accessori)	2	BCM - Config
+9147157	ja_JP	コンフィギュレーションとセットアップ(イグニッションをアクセサリ位置に回してください)	2	BCM - Config
+9147157	ko_KR	구성 및 설정(Position Accessory로 점화 스위치 회전 요망)	2	BCM - Config
+9147157	nl_NL	configuratie en instelling (zet het contact in de stand Accessoire)	2	BCM - Config
+9147157	no_NO	Konfigurering og oppsett (vri tenningen til posisjonen Accessory)	2	BCM - Config
+9147157	pl_PL	konfiguracja i ustawienie (proszę ustawić zapłon w pozycji ACC)	2	BCM - Config
+9147157	pt_BR	Configuração e instalação (gire a ignição até a posição Accessory (Acessório))	2	BCM - Config
+9147157	pt_PT	Configuração & Setup (Coloque a ignição na Posição Acessório)	2	BCM - Config
+9147157	ro_RO	onfigurare şi setare (Rotiţi aprinderea la poziţia Accesoriu)	2	BCM - Config
+9147157	ru_RU	Конфигурация и установка (Пожалуйста, поверните ключ зажигания в положение вспомогательного оборудования 'Accessory')	2	BCM - Config
+9147157	sl_SI	konfiguracija in nastavitev (vžig preklopite na položaj za napajanje dodatkov)	2	BCM - Config
+9147157	sv_SE	Konfiguration och inställning (Var god vrid tändningslåset till radioläge)	2	BCM - Config
+9147157	th_TH	การกำหนดค่าและการตั้งค่า (โปรดบิดกุญแจสตาร์ทไปยังตำแหน่งอุปกรณ์เสริม)	2	BCM - Config
+9147157	tr_TR	Konfigürasyon & Kurulum (Lütfen Kontağı Aksesuar Pozisyonuna çevirin)	2	BCM - Config
+9147157	vi_VN	Configuration & Setup (Please turn Ignition to Position Accessory)	2	BCM - Config
+9147157	zh_CN	配置与设定（请将点火装置转到附属设备位置）	2	BCM - Config
+9147157	zh_TW	配置與設定（請將點火開關轉到附件位置）	2	BCM - Config
+9147159	bg_BG	Конфигуриране и настройка	6	EBCM - Config
+9147159	cs_CZ	Konfigurace a setup	6	EBCM - Config
+9147159	da_DK	Konfiguration & opsætning	6	EBCM - Config
+9147159	de_DE	Konfiguration & Setup	6	EBCM - Config
+9147159	el_GR	Διαμόρφωση & Ρύθμιση	6	EBCM - Config
+9147159	en_GB	Configuration & Setup	6	EBCM - Config
+9147159	es_ES	Configuración e instalación	6	EBCM - Config
+9147159	fi_FI	Konfigurointi & Asetukset	6	EBCM - Config
+9147159	fr_FR	Configuration et paramétrage	6	EBCM - Config
+9147159	hr_HR	Konfiguracija i postavka	6	EBCM - Config
+9147159	hu_HU	Konfiguráció és beállítás	6	EBCM - Config
+9147159	it_IT	Configurazione e impostazione	6	EBCM - Config
+9147159	ja_JP	コンフィギュレーション及びセットアップ	6	EBCM - Config
+9147159	ko_KR	구성 및 설정	6	EBCM - Config
+9147159	nl_NL	Configuratie en instelling	6	EBCM - Config
+9147159	no_NO	Konfigurasjon og innstilling	6	EBCM - Config
+9147159	pl_PL	Konfiguracja i ustawienie	6	EBCM - Config
+9147159	pt_BR	Configuração e ajuste	6	EBCM - Config
+9147159	pt_PT	Configuração e instalação	6	EBCM - Config
+9147159	ro_RO	Configurare şi instalare	6	EBCM - Config
+9147159	ru_RU	конфигурация и установка	6	EBCM - Config
+9147159	sl_SI	Konfiguracija in nastavitev	6	EBCM - Config
+9147159	sv_SE	Konfiguration och inställning	6	EBCM - Config
+9147159	th_TH	การกำหนดค่าและการติดตั้ง	6	EBCM - Config
+9147159	tr_TR	Konfigürasyon & Kurulum	6	EBCM - Config
+9147159	vi_VN	Configuration & Setup	6	EBCM - Config
+9147159	zh_CN	配置与设定	6	EBCM - Config
+9147159	zh_TW	配置與設定	6	EBCM - Config
+9154698	bg_BG	Програмиране (Моля, завъртете ключа в позиция 'Аксесоари')	2	BCM - Prog
+9154698	cs_CZ	programování (přepněte prosím zapalování do polohy pro napájení příslušenství)	2	BCM - Prog
+9154698	da_DK	Programmering (sæt tændingen i positionen Acessory)	2	BCM - Prog
+9154698	de_DE	Programmierung (Zündung bitte auf Position ACC (Nebenverbraucher) stellen)	2	BCM - Prog
+9154698	el_GR	Προγραμματισμός (Γυρίστε το διακόπτη ανάφλεξης στη θέση Acc)	2	BCM - Prog
+9154698	en_GB	Programming (Please turn Ignition to Position Accessory)	2	BCM - Prog
+9154698	es_ES	Programación (gire la llave del encendido a la posición de accesorios)	2	BCM - Prog
+9154698	fi_FI	Ohjelmointi (Käännä virtaavain lisälaiteasentoon)	2	BCM - Prog
+9154698	fr_FR	Programmation (mettez le contact pour positionner les accessoires)	2	BCM - Prog
+9154698	hr_HR	programiranje (okrenite paljenje u položaj pomoćnog napajanja (Accessory))	2	BCM - Prog
+9154698	hu_HU	programozás (kapcsolja a gyújtást 'kiegészítők' (Accessory) állásba)	2	BCM - Prog
+9154698	it_IT	Programmazione (portare l'accensione su Accessori)	2	BCM - Prog
+9154698	ja_JP	プログラミング(イグニッションをアクセサリ位置に回してください)	2	BCM - Prog
+9154698	ko_KR	프로그래밍(Position Accessory로 점화 스위치 회전 요망)	2	BCM - Prog
+9154698	nl_NL	programmering (zet het contact in de stand Accessoire)	2	BCM - Prog
+9154698	no_NO	Programmering (vri tenningen til posisjonen Accessory)	2	BCM - Prog
+9154698	pl_PL	programowanie (proszę ustawić zapłon w pozycji ACC)	2	BCM - Prog
+9154698	pt_BR	Programação (gire a ignição até a posição Accessory (Acessório))	2	BCM - Prog
+9154698	pt_PT	Programação (Coloque a ignição na Posição Acessório)	2	BCM - Prog
+9154698	ro_RO	Programare (Rotiţi aprinderea la poziţia Accesoriu)	2	BCM - Prog
+9154698	ru_RU	Программирование (Пожалуйста, поверните ключ зажигания в положение вспомогательного оборудования 'Accessory')	2	BCM - Prog
+9154698	sl_SI	programiranje (vžig preklopite na položaj za napajanje dodatkov)	2	BCM - Prog
+9154698	sv_SE	Programmering (Var god vrid tändningslåset till radioläge)	2	BCM - Prog
+9154698	th_TH	การตั้งโปรแกรม (โปรดบิดกุญแจสตาร์ทไปยังตำแหน่งอุปกรณ์เสริม)	2	BCM - Prog
+9154698	tr_TR	Programlama (Lütfen Kontağı Aksesuar Pozisyonuna çevirin)	2	BCM - Prog
+9154698	vi_VN	Programming (Please turn Ignition to Position Accessory)	2	BCM - Prog
+9154698	zh_CN	编程（请将点火装置转到附属设备位置）	2	BCM - Prog
+9154698	zh_TW	編程（請將點火開關轉到附件位置）	2	BCM - Prog
+9216664	bg_BG	Конфигурация и настройка (Моля, превключете запалването в позиция за аксесоари)	17	IMMO - Config
+9216664	cs_CZ	Konfigurace a nastavení (přepněte prosím zapalování do pozice Příslušenství)	17	IMMO - Config
+9216664	da_DK	Konfiguration & opsætning (Sæt tændingen i (ACC) tilbehørsstilling)	17	IMMO - Config
+9216664	de_DE	Konfiguration und Setup (Zündung bitte in Position Zubehör drehen)	17	IMMO - Config
+9216664	el_GR	Διαμόρφωση & εγκατάσταση (Γυρίστε την ανάφλεξη στη θέση Accessory)	17	IMMO - Config
+9216664	en_GB	Configuration & Setup (Please turn Ignition to Position Accessory)	17	IMMO - Config
+9216664	es_ES	Configuración e instalación (gire la llave del encendido a la posición de accesorios)	17	IMMO - Config
+9216664	fi_FI	Konfiguraatio & Asetukset (Kierrä virta-avain lisälaitteiden kohdalle)	17	IMMO - Config
+9216664	fr_FR	Configuration et paramétrage (mettez le contact pour positionner les accessoires)	17	IMMO - Config
+9216664	hr_HR	Konfiguracija i instalacija (okrenite prekidač paljenja u položaj Accessory (pomoćno napajanje))	17	IMMO - Config
+9216664	hu_HU	Konfiguráció és beállítás (kérjük, a gyújtást fordítsa Tartozék állásba)	17	IMMO - Config
+9216664	it_IT	Configurazione e impostazione (ruotare l'accensione in posizione Accessori)	17	IMMO - Config
+9216664	ja_JP	コンフィギュレーション & セットアップ（イグニッションをアクセサリ位置に回してください）	17	IMMO - Config
+9216664	ko_KR	구성 및 설정 (점화 스위치를 액세서리 위치로 돌림)	17	IMMO - Config
+9216664	nl_NL	Configuratie en instelling (draai het contact in de stand Accessoire)	17	IMMO - Config
+9216664	no_NO	Konfigurasjon og oppsett (vri tenningen til posisjonen Tilbehør (ACC))	17	IMMO - Config
+9216664	pl_PL	Konfiguracja i ustawienia (przekręcić kluczyk w położenie zasilania akcesoriów)	17	IMMO - Config
+9216664	pt_BR	Configuração e instalação (coloque a ignição na posição Acessório)	17	IMMO - Config
+9216664	pt_PT	Configuração & Definições (É favor ligar a ignição para Posicionar Acessório)	17	IMMO - Config
+9216664	ro_RO	Configurare şi instalare (Treceţi aprinderea pe poziţia accesoriilor)	17	IMMO - Config
+9216664	ru_RU	Конфигурирование и настройка (установить ключ зажигания в положение 'Аксессуары')	17	IMMO - Config
+9216664	sl_SI	Konfiguracija in nastavitev (vžig obrnite na položaj za napajanje dodatne opreme)	17	IMMO - Config
+9216664	sv_SE	Konfiguration & inställning (vrid tändningen till tillbehörsläget)	17	IMMO - Config
+9216664	th_TH	การกำหนดค่าและการตั้งค่า (โปรดปิดสวิตช์กุญแจสตาร์ทไปที่ตำแหน่ง Accessory)	17	IMMO - Config
+9216664	tr_TR	Konfigürasyon & Kurulum (Kontağı, Aksesuar Pozisyonu'na çeviriniz)	17	IMMO - Config
+9216664	vi_VN	Configuration & Setup (Please turn Ignition to Position Accessory)	17	IMMO - Config
+9216664	zh_CN	配置与设定(请将点火旋至Accessory位置)	17	IMMO - Config
+9216664	zh_TW	配置與設定（請將點火開關轉到配件檔位）	17	IMMO - Config
+9357564	bg_BG	Копиране на файлове в устройство с памет	1	IRC - Prepare
+9357564	cs_CZ	Zkopírovat soubory do paměťového zařízení	1	IRC - Prepare
+9357564	da_DK	Kopier filer til hukommelsesenhed	1	IRC - Prepare
+9357564	de_DE	Dateien in Speichergerät kopieren	1	IRC - Prepare
+9357564	el_GR	Αντιγραφή αρχείων στο αποθηκευτικό μέσο	1	IRC - Prepare
+9357564	en_GB	1. Copy Files to Memory Device	1	IRC - Prepare
+9357564	es_ES	Copiar archivos a dispositivo de memoria	1	IRC - Prepare
+9357564	fi_FI	Kopioi tiedostot muistilaitteeseen	1	IRC - Prepare
+9357564	fr_FR	Copier fichiers sur dispositif de mémorisation	1	IRC - Prepare
+9357564	hr_HR	Kopiranje datoteka na memorijski uređaj	1	IRC - Prepare
+9357564	hu_HU	Fájlok másolása a memóriaeszközre	1	IRC - Prepare
+9357564	it_IT	Copia dei file sul dispositivo di memoria	1	IRC - Prepare
+9357564	ja_JP	メモリデバイスにファイルをコピーしてください	1	IRC - Prepare
+9357564	ko_KR	메모리 장치로 파일 복사	1	IRC - Prepare
+9357564	nl_NL	Kopieer bestanden naar geheugenapparaat	1	IRC - Prepare
+9357564	no_NO	Kopiere filer til minneenhet	1	IRC - Prepare
+9357564	pl_PL	Kopiuj pliki do urządzenia pamięci	1	IRC - Prepare
+9357564	pt_BR	Copiar arquivos no dispositivo de memória	1	IRC - Prepare
+9357564	pt_PT	Copiar ficheiros para o Dispositivo de Memória	1	IRC - Prepare
+9357564	ro_RO	Copiere fişiere în dispozitivul de memorie	1	IRC - Prepare
+9357564	ru_RU	Копировать файлы на устройство памяти	1	IRC - Prepare
+9357564	sl_SI	Kopiraj datoteke na pomnilniško napravo	1	IRC - Prepare
+9357564	sv_SE	Kopiera filer till minne	1	IRC - Prepare
+9357564	th_TH	คัดลอกไฟล์ไปยังอุปกรณ์หน่วยความจำ	1	IRC - Prepare
+9357564	tr_TR	Dosyaları Bellek Cihazına kopyalayın	1	IRC - Prepare
+9357564	vi_VN	1. Copy Files to Memory Device	1	IRC - Prepare
+9357564	zh_CN	将文件拷贝至记忆装置	1	IRC - Prepare
+9357564	zh_TW	將文檔復制到記憶裝置上	1	IRC - Prepare
+9365380	bg_BG	3. Конфигурация и настройка	1	IRC - Config
+9365380	cs_CZ	3. Konfigurace a nastavení	1	IRC - Config
+9365380	da_DK	3. Konfiguration & opsætning	1	IRC - Config
+9365380	de_DE	3. Konfiguration & Setup	1	IRC - Config
+9365380	el_GR	3. Παραμετροποίηση & ρύθμιση	1	IRC - Config
+9365380	en_GB	3. Configuration & Setup	1	IRC - Config
+9365380	es_ES	3. Configuración e instalación	1	IRC - Config
+9365380	fi_FI	3. Konfigurointi ja asetukset	1	IRC - Config
+9365380	fr_FR	3. Configuration et réglage	1	IRC - Config
+9365380	hr_HR	3. Konfiguracija i postavka	1	IRC - Config
+9365380	hu_HU	3. Konfiguráció és telepítés	1	IRC - Config
+9365380	it_IT	3. Configurazione e programmazione	1	IRC - Config
+9365380	ja_JP	3. コンフィギュレーション及び設定	1	IRC - Config
+9365380	ko_KR	3. 구성 및 설정	1	IRC - Config
+9365380	nl_NL	3. Configuratie & instellingen	1	IRC - Config
+9365380	no_NO	3. Konfigurasjon & Oppsett	1	IRC - Config
+9365380	pl_PL	3. Konfiguracja i ustawienia	1	IRC - Config
+9365380	pt_BR	3. Configuração e instalação	1	IRC - Config
+9365380	pt_PT	3. Configuração e Definição	1	IRC - Config
+9365380	ro_RO	3. Configurare şi setare	1	IRC - Config
+9365380	ru_RU	3. Конфигурация и настройка	1	IRC - Config
+9365380	sl_SI	3. Konfiguracija in nastavitev	1	IRC - Config
+9365380	sv_SE	3. Konfiguration och inställning	1	IRC - Config
+9365380	th_TH	3. การกำหนดค่าและการติดตั้ง	1	IRC - Config
+9365380	tr_TR	3. Konfigürasyon & Kurulum	1	IRC - Config
+9365380	vi_VN	3. Configuration & Setup	1	IRC - Config
+9365380	zh_CN	3. 配置与设定	1	IRC - Config
+9365380	zh_TW	3. 配備與設定	1	IRC - Config
+9412395	bg_BG	2. Програмиране	1	IRC - Prog
+9412395	cs_CZ	2. Programování	1	IRC - Prog
+9412395	da_DK	2. Programmering	1	IRC - Prog
+9412395	de_DE	2. Programmierung	1	IRC - Prog
+9412395	el_GR	2. Προγραμματισμός	1	IRC - Prog
+9412395	en_GB	2. Programming	1	IRC - Prog
+9412395	es_ES	2. Programación	1	IRC - Prog
+9412395	fi_FI	2. Ohjelmointi	1	IRC - Prog
+9412395	fr_FR	2. Programmation	1	IRC - Prog
+9412395	hr_HR	2. programiranje	1	IRC - Prog
+9412395	hu_HU	2. programozás	1	IRC - Prog
+9412395	it_IT	2. Programmazione	1	IRC - Prog
+9412395	ja_JP	2. プログラミング	1	IRC - Prog
+9412395	ko_KR	2. 프로그래밍	1	IRC - Prog
+9412395	nl_NL	2. Programmering	1	IRC - Prog
+9412395	no_NO	2. programmering	1	IRC - Prog
+9412395	pl_PL	2. Programowanie	1	IRC - Prog
+9412395	pt_BR	2. Programação	1	IRC - Prog
+9412395	pt_PT	2. Programação	1	IRC - Prog
+9412395	ro_RO	2. Programare	1	IRC - Prog
+9412395	ru_RU	2. Программирование	1	IRC - Prog
+9412395	sl_SI	2. Programiranje	1	IRC - Prog
+9412395	sv_SE	2. Programmering	1	IRC - Prog
+9412395	th_TH	2. การตั้งโปรแกรม	1	IRC - Prog
+9412395	tr_TR	2. Programlaması	1	IRC - Prog
+9412395	vi_VN	2. Programming	1	IRC - Prog
+9412395	zh_CN	2. 编程	1	IRC - Prog
+9412395	zh_TW	2. 程式設定	1	IRC - Prog
+9563018	bg_BG	Подгответе управляващия модул за препрограмиране или демонтаж	30	TCM - Prepare
+9563018	cs_CZ	příprava řídicího modulu na opětovné programování nebo demontáž	30	TCM - Prepare
+9563018	da_DK	Forbered styremodul for omprogrammering eller afmontering	30	TCM - Prepare
+9563018	de_DE	Steuergerät für Reprogrammierung oder Demontage vorbereiten	30	TCM - Prepare
+9563018	el_GR	Προετοιμασία μονάδας ελέγχου για επαναπρογραμματισμό ή αφαίρεση	30	TCM - Prepare
+9563018	en_GB	Prepare Control Module for Reprogramming or Removal	30	TCM - Prepare
+9563018	es_ES	Preparar el módulo de control para su reprogramación o desmontaje	30	TCM - Prepare
+9563018	fi_FI	Valmistele ohjausmoduuli uudelleenohjelmointia tai irrotusta varten	30	TCM - Prepare
+9563018	fr_FR	préparer le module de commande en vue de sa reprogrammation ou dépose	30	TCM - Prepare
+9563018	hr_HR	priprema upravljačkog modula za reprogramiranje ili vađenje	30	TCM - Prepare
+9563018	hu_HU	Vezérlőegység előkészítése az újraprogramozásra vagy eltávolításra	30	TCM - Prepare
+9563018	it_IT	Preparare la centralina per la riprogrammazione o lo smontaggio	30	TCM - Prepare
+9563018	ja_JP	再プログラミングまたは取り外しのためにコントロールモジュールを準備	30	TCM - Prepare
+9563018	ko_KR	재프로그래밍 및 탈거용 제어 모듈 준비	30	TCM - Prepare
+9563018	nl_NL	regelmodule voorbereiden voor opnieuw programmeren of verwijdering	30	TCM - Prepare
+9563018	no_NO	Klargjør styreenhet for ny programmering eller demontering	30	TCM - Prepare
+9563018	pl_PL	przygotowanie Modułu sterującego do przeprogramowania lub demontażu	30	TCM - Prepare
+9563018	pt_BR	Preparação do módulo de controle para reprogramação ou remoção	30	TCM - Prepare
+9563018	pt_PT	Preparar o módulo de controlo para nova programação ou desmontagem	30	TCM - Prepare
+9563018	ro_RO	pregătiţi modulul de comandă pentru reprogramare sau demontare	30	TCM - Prepare
+9563018	ru_RU	Подготовить модуль управления к перепрограммированию или демонтажу	30	TCM - Prepare
+9563018	sl_SI	priprava krmilnega modula na ponovno programiranje ali demontažo	30	TCM - Prepare
+9563018	sv_SE	förbered styrenheten för omprogrammering eller demontering	30	TCM - Prepare
+9563018	th_TH	เตรียมโมดูลควบคุมสำหรับการตั้งโปรแกรมใหม่หรือการถอดออก	30	TCM - Prepare
+9563018	tr_TR	Tekrar Programlama veya Sökme işlemi için Kontrol Modülünün hazırlanması	30	TCM - Prepare
+9563018	vi_VN	Prepare Control Module for Reprogramming or Removal	30	TCM - Prepare
+9563018	zh_CN	为重新设定或拆卸控制组件做准备	30	TCM - Prepare
+9563018	zh_TW	準備好控制模組以便重新程式設定或拆卸	30	TCM - Prepare
+9652475	bg_BG	Конфигуриране и настройка	18	IPC - Config
+9652475	cs_CZ	Konfigurace a setup	18	IPC - Config
+9652475	da_DK	Konfiguration & opsætning	18	IPC - Config
+9652475	de_DE	Konfiguration & Setup	18	IPC - Config
+9652475	el_GR	Διαμόρφωση & Ρύθμιση	18	IPC - Config
+9652475	en_GB	Configuration & Setup	18	IPC - Config
+9652475	es_ES	Configuración e instalación	18	IPC - Config
+9652475	fi_FI	Konfigurointi & Asetukset	18	IPC - Config
+9652475	fr_FR	Configuration et paramétrage	18	IPC - Config
+9652475	hr_HR	Konfiguracija i postavka	18	IPC - Config
+9652475	hu_HU	Konfiguráció és beállítás	18	IPC - Config
+9652475	it_IT	Configurazione e impostazione	18	IPC - Config
+9652475	ja_JP	コンフィギュレーション及びセットアップ	18	IPC - Config
+9652475	ko_KR	구성 및 설정	18	IPC - Config
+9652475	nl_NL	Configuratie en instelling	18	IPC - Config
+9652475	no_NO	Konfigurasjon og innstilling	18	IPC - Config
+9652475	pl_PL	Konfiguracja i ustawienie	18	IPC - Config
+9652475	pt_BR	Configuração e ajuste	18	IPC - Config
+9652475	pt_PT	Configuração e instalação	18	IPC - Config
+9652475	ro_RO	Configurare şi instalare	18	IPC - Config
+9652475	ru_RU	конфигурация и установка	18	IPC - Config
+9652475	sl_SI	Konfiguracija in nastavitev	18	IPC - Config
+9652475	sv_SE	Konfiguration och inställning	18	IPC - Config
+9652475	th_TH	การกำหนดค่าและการติดตั้ง	18	IPC - Config
+9652475	tr_TR	Konfigürasyon & Kurulum	18	IPC - Config
+9652475	vi_VN	Configuration & Setup	18	IPC - Config
+9652475	zh_CN	配置与设定	18	IPC - Config
+9652475	zh_TW	配置與設定	18	IPC - Config
+9712085	bg_BG	Смяна на ECM или PK3	9712084	VTD1
+9712085	cs_CZ	Vyměněn ECM nebo PK3	9712084	VTD1
+9712085	da_DK	ECM eller PK3 udskiftet	9712084	VTD1
+9712085	de_DE	ECM oder PK3 ausgetauscht	9712084	VTD1
+9712085	el_GR	Με αντικατάσταση ECM ή PK3	9712084	VTD1
+9712085	en_GB	ECM or PK3 replaced	9712084	VTD1
+9712085	es_ES	ECM o PK3 sustituido	9712084	VTD1
+9712085	fi_FI	ECM tai PK3 vaihdettu	9712084	VTD1
+9712085	fr_FR	ECM ou PK3 remplacé	9712084	VTD1
+9712085	hr_HR	Zamijenjeni su ECM ili PK3	9712084	VTD1
+9712085	hu_HU	Cserélték a következőt: ECM vagy PK3	9712084	VTD1
+9712085	it_IT	Sostituzione ECM o PK3	9712084	VTD1
+9712085	ja_JP	ECMまたはPK3の交換	9712084	VTD1
+9712085	ko_KR	ECM 또는 PK3 교환됨	9712084	VTD1
+9712085	nl_NL	ECM of PK3 vervangen	9712084	VTD1
+9712085	no_NO	ECM eller PK3 erstattet	9712084	VTD1
+9712085	pl_PL	Wymienienie modułu ECM lub PK3	9712084	VTD1
+9712085	pt_BR	ECM ou PK3 substituído	9712084	VTD1
+9712085	pt_PT	ECM ou PK3 substituído	9712084	VTD1
+9712085	ro_RO	S-a înlocuit ECM sau PK3	9712084	VTD1
+9712085	ru_RU	Заменены ECM или PK3	9712084	VTD1
+9712085	sl_SI	Zamenjan ECM ali PK3	9712084	VTD1
+9712085	sv_SE	ECM eller PK3 utbytt	9712084	VTD1
+9712085	th_TH	เปลี่ยน ECM หรือ PK3	9712084	VTD1
+9712085	tr_TR	ECM veya PK3 değiştirildi	9712084	VTD1
+9712085	vi_VN	ECM or PK3 replaced	9712084	VTD1
+9712085	zh_CN	ECM 或 PK3 已更换	9712084	VTD1
+9712085	zh_TW	ECM 或 PK3 更換	9712084	VTD1
+9712086	bg_BG	Заучаване на ключове за смяна	9712084	VTD2
+9712086	cs_CZ	Naučení náhradních klíčů	9712084	VTD2
+9712086	da_DK	Læring af erstatningsnøgler	9712084	VTD2
+9712086	de_DE	Anlernen von Ersatzschlüsseln	9712084	VTD2
+9712086	el_GR	Εκμάθηση ανταλλακτικών κλειδιών	9712084	VTD2
+9712086	en_GB	Learning replacement keys	9712084	VTD2
+9712086	es_ES	Programación de llaves de repuesto	9712084	VTD2
+9712086	fi_FI	Korvausnäppäinten oppiminen	9712084	VTD2
+9712086	fr_FR	Apprentissage de clés de remplacement	9712084	VTD2
+9712086	hr_HR	Usvajanje zamjenskih ključeva	9712084	VTD2
+9712086	hu_HU	Cserekulcsok betanítása	9712084	VTD2
+9712086	it_IT	Programmazione delle chiavi sostitutive	9712084	VTD2
+9712086	ja_JP	交換キーの学習	9712084	VTD2
+9712086	ko_KR	교환 키 학습	9712084	VTD2
+9712086	nl_NL	Vervangende sleutels worden ingeleerd	9712084	VTD2
+9712086	no_NO	Innlæring utskiftingsknapper	9712084	VTD2
+9712086	pl_PL	Wuczanie wymienionych kluczyków	9712084	VTD2
+9712086	pt_BR	Reconhecendo chaves de substituição	9712084	VTD2
+9712086	pt_PT	Programação de chaves sobresselentes	9712084	VTD2
+9712086	ro_RO	Memorarea cheilor de schimb	9712084	VTD2
+9712086	ru_RU	Программирование ключей на замену	9712084	VTD2
+9712086	sl_SI	Pomnjenje nadomestnih ključev	9712084	VTD2
+9712086	sv_SE	Programmerar ersättningsnycklar	9712084	VTD2
+9712086	th_TH	การเรียนรู้กุญแจที่นำมาเปลี่ยนแทน	9712084	VTD2
+9712086	tr_TR	Değiştirme tuşlarının öğrenilmesi	9712084	VTD2
+9712086	vi_VN	Learning replacement keys	9712084	VTD2
+9712086	zh_CN	正在学习更换钥匙	9712084	VTD2
+9712086	zh_TW	讀取更換鎖	9712084	VTD2
+9712087	bg_BG	Изчистване на статус на TDM автопарк	9712084	VTD3
+9712087	cs_CZ	Vymazat stav flotily TDM	9712084	VTD3
+9712087	da_DK	Slet TDM vognparkstatus	9712084	VTD3
+9712087	de_DE	TDM-Flottenstatus löschen	9712084	VTD3
+9712087	el_GR	Διαγραφή κατάστασης στόλου TDM	9712084	VTD3
+9712087	en_GB	Clear TDM Fleet Status	9712084	VTD3
+9712087	es_ES	Borrar estado de flota del sistema TDM	9712084	VTD3
+9712087	fi_FI	Poista TDM-autokannan tila	9712084	VTD3
+9712087	fr_FR	Effacer l'état du parc TDM	9712084	VTD3
+9712087	hr_HR	Brisanje statusa TDM flote	9712084	VTD3
+9712087	hu_HU	TDM flottaállapot törlése	9712084	VTD3
+9712087	it_IT	Cancella Stato flotta TDM	9712084	VTD3
+9712087	ja_JP	TDMフリート状態のクリア	9712084	VTD3
+9712087	ko_KR	TDM 플리트 상태 소거	9712084	VTD3
+9712087	nl_NL	Wis TDM-wagenparkstatus	9712084	VTD3
+9712087	no_NO	Slette TDM flåtestatus	9712084	VTD3
+9712087	pl_PL	Usunąć stan floty TDM	9712084	VTD3
+9712087	pt_BR	Limpar status da frota TDM	9712084	VTD3
+9712087	pt_PT	Apagar Estado da Frota do TDM	9712084	VTD3
+9712087	ro_RO	Golire stare flotă TDM	9712084	VTD3
+9712087	ru_RU	Очистка состояния автопарка TDM	9712084	VTD3
+9712087	sl_SI	Brisanje stanja voznega parka TDM	9712084	VTD3
+9712087	sv_SE	Rensa TDM vagnsparksstatus	9712084	VTD3
+9712087	th_TH	ล้างสถานะการจัดทำเป็นชุดของ TDM	9712084	VTD3
+9712087	tr_TR	TDM Filo Durumunu silin	9712084	VTD3
+9712087	vi_VN	Clear TDM Fleet Status	9712084	VTD3
+9712087	zh_CN	清空 TDM 车队状态	9712084	VTD3
+9712087	zh_TW	清除 TDM 車隊狀態	9712084	VTD3
+9727038	bg_BG	Програмиране	9727037	FICM - Prog
+9727038	cs_CZ	Programování	9727037	FICM - Prog
+9727038	da_DK	Programmering	9727037	FICM - Prog
+9727038	de_DE	Programmierung	9727037	FICM - Prog
+9727038	el_GR	Προγραμματισμός	9727037	FICM - Prog
+9727038	en_GB	Programming	9727037	FICM - Prog
+9727038	es_ES	Programación	9727037	FICM - Prog
+9727038	fi_FI	Ohjelmointi	9727037	FICM - Prog
+9727038	fr_FR	Programmation	9727037	FICM - Prog
+9727038	hr_HR	Programiranje	9727037	FICM - Prog
+9727038	hu_HU	Programozás	9727037	FICM - Prog
+9727038	it_IT	Programmazione	9727037	FICM - Prog
+9727038	ja_JP	プログラミング	9727037	FICM - Prog
+9727038	ko_KR	프로그래밍	9727037	FICM - Prog
+9727038	nl_NL	Programmeren	9727037	FICM - Prog
+9727038	no_NO	Programmering	9727037	FICM - Prog
+9727038	pl_PL	Programowanie	9727037	FICM - Prog
+9727038	pt_BR	Programação	9727037	FICM - Prog
+9727038	pt_PT	Programação	9727037	FICM - Prog
+9727038	ro_RO	Programare	9727037	FICM - Prog
+9727038	ru_RU	программирование	9727037	FICM - Prog
+9727038	sl_SI	Programiranje	9727037	FICM - Prog
+9727038	sv_SE	Programmering	9727037	FICM - Prog
+9727038	th_TH	การตั้งโปรแกรม	9727037	FICM - Prog
+9727038	tr_TR	Programlama	9727037	FICM - Prog
+9727038	vi_VN	Programming	9727037	FICM - Prog
+9727038	zh_CN	编程	9727037	FICM - Prog
+9727038	zh_TW	程式設定	9727037	FICM - Prog
+9746855	bg_BG	Програмиране на одометър	18	IPC - Odo
+9746855	cs_CZ	Programování počítadla kilometrů	18	IPC - Odo
+9746855	da_DK	Programmering af kilometertæller	18	IPC - Odo
+9746855	de_DE	Kilometerzählerprogrammierung	18	IPC - Odo
+9746855	el_GR	Προγραμματισμός οδόμετρου	18	IPC - Odo
+9746855	en_GB	Odometer Programming	18	IPC - Odo
+9746855	es_ES	Programación del cuentakilómetros	18	IPC - Odo
+9746855	fi_FI	Matkamittarin ohjelmointi	18	IPC - Odo
+9746855	fr_FR	Programmation du compteur kilométrique	18	IPC - Odo
+9746855	hr_HR	, programiranje mjerača prijeđenih kilometara	18	IPC - Odo
+9746855	hu_HU	kilométer-számláló programozása	18	IPC - Odo
+9746855	it_IT	Programmazione contachilometri	18	IPC - Odo
+9746855	ja_JP	オドメータープログラミング	18	IPC - Odo
+9746855	ko_KR	오도미터 프로그래밍	18	IPC - Odo
+9746855	nl_NL	Kilometerteller programmeren	18	IPC - Odo
+9746855	no_NO	Programmering av kilometerteller	18	IPC - Odo
+9746855	pl_PL	Programowanie Hodometru	18	IPC - Odo
+9746855	pt_BR	Programação do odômetro do	18	IPC - Odo
+9746855	pt_PT	Programação do Odómetro	18	IPC - Odo
+9746855	ro_RO	Programare odometru	18	IPC - Odo
+9746855	ru_RU	Программирование одометра	18	IPC - Odo
+9746855	sl_SI	Programiranje števca prevoženih kilometrov	18	IPC - Odo
+9746855	sv_SE	Vägmätare programmering	18	IPC - Odo
+9746855	th_TH	การตั้งโปรแกรมมาตรวัดระยะทางของ	18	IPC - Odo
+9746855	tr_TR	Odometrenin Programlanması	18	IPC - Odo
+9746855	vi_VN	Odometer Programming	18	IPC - Odo
+9746855	zh_CN	里程表编程中	18	IPC - Odo
+9746855	zh_TW	速度錶重新編制程式	18	IPC - Odo
+9827213	bg_BG	Подгответе управляващия модул за демонтаж	18	IPC - Prepare
+9827213	cs_CZ	Příprava řídicího modulu na demontáž	18	IPC - Prepare
+9827213	da_DK	Forbered styremodul for afmontering	18	IPC - Prepare
+9827213	de_DE	Steuergerät für Demontage vorbereiten	18	IPC - Prepare
+9827213	el_GR	Προετοιμασία μονάδας ελέγχου για αφαίρεση	18	IPC - Prepare
+9827213	en_GB	Prepare Control Module for Removal	18	IPC - Prepare
+9827213	es_ES	Preparar el módulo de control para su desmontaje	18	IPC - Prepare
+9827213	fi_FI	Valmistele ohjausmoduuli irrottamista varten	18	IPC - Prepare
+9827213	fr_FR	Préparer le module de commande en vue de sa dépose	18	IPC - Prepare
+9827213	hr_HR	Priprema upravljačkog modula za skidanje	18	IPC - Prepare
+9827213	hu_HU	Vezérlőegység előkészítése az eltávolításra	18	IPC - Prepare
+9827213	it_IT	Preparazione centralina per la rimozione	18	IPC - Prepare
+9827213	ja_JP	取り外しのためコントロールモジュールを準備	18	IPC - Prepare
+9827213	ko_KR	탈거를 위해 제어 모듈 준비	18	IPC - Prepare
+9827213	nl_NL	Regelmodule voorbereiden voor uitbouw	18	IPC - Prepare
+9827213	no_NO	Klargjør kontrollmodul for demontering	18	IPC - Prepare
+9827213	pl_PL	Przygotowanie Modułu sterującego do Demontażu	18	IPC - Prepare
+9827213	pt_BR	Preparação do módulo de controle para remoção	18	IPC - Prepare
+9827213	pt_PT	Preparar o módulo de controlo para desmontagem	18	IPC - Prepare
+9827213	ro_RO	Pregătiţi modulul de comandă pentru demontare	18	IPC - Prepare
+9827213	ru_RU	Подготовьте модуль управления для демонтажа	18	IPC - Prepare
+9827213	sl_SI	Priprava krmilnega modula na demontažo	18	IPC - Prepare
+9827213	sv_SE	Förbered styrenheten för demontering	18	IPC - Prepare
+9827213	th_TH	เตรียมโมดูลควบคุมสำหรับถอดออก	18	IPC - Prepare
+9827213	tr_TR	Kontrol Modülünün Sökme işlemi için hazırlanması	18	IPC - Prepare
+9827213	vi_VN	Prepare Control Module for Removal	18	IPC - Prepare
+9827213	zh_CN	为拆卸控制组件做准备	18	IPC - Prepare
+9827213	zh_TW	準備好控制模組以便拆卸	18	IPC - Prepare
+9827214	bg_BG	Записване на времето на работа и празен ход	18	IPC - Idle
+9827214	cs_CZ	Zápis času chodu a volnoběhu	18	IPC - Idle
+9827214	da_DK	Drift&Tomgangs tidsregistrering	18	IPC - Idle
+9827214	de_DE	Lauf- und Leerlaufzeiterfassung	18	IPC - Idle
+9827214	el_GR	Εγγραφή χρόνου λειτουργίας & ρελαντί	18	IPC - Idle
+9827214	en_GB	Run&Idle Time Writing	18	IPC - Idle
+9827214	es_ES	Escritura del tiempo de funcionamiento y al ralentí	18	IPC - Idle
+9827214	fi_FI	Käyttö&joutoajan kirjoitus	18	IPC - Idle
+9827214	fr_FR	Écriture de la durée de marche/ralenti	18	IPC - Idle
+9827214	hr_HR	Upisivanje vremena rada i praznog hoda	18	IPC - Idle
+9827214	hu_HU	Futási és üresjárati idő, írás	18	IPC - Idle
+9827214	it_IT	Scrittura tempi di funzionamento e di regime di minimo	18	IPC - Idle
+9827214	ja_JP	ラン＆アイドルタイム書き込み	18	IPC - Idle
+9827214	ko_KR	작동 및 아이들 타임 쓰기	18	IPC - Idle
+9827214	nl_NL	Draai- en stationairtijd schrijven	18	IPC - Idle
+9827214	no_NO	Kjøre- og tomgangstid skriving	18	IPC - Idle
+9827214	pl_PL	Zapisywanie czas pracy/jałowego	18	IPC - Idle
+9827214	pt_BR	Gravação de tempo de funcionamento&ocioso	18	IPC - Idle
+9827214	pt_PT	Escrita de Tempo de Funcionamento/Ralenti	18	IPC - Idle
+9827214	ro_RO	Scrierea duratei de ralanti şi funcţionare	18	IPC - Idle
+9827214	ru_RU	Запись времени работы и простоя	18	IPC - Idle
+9827214	sl_SI	Zapis časa delovanja in časa delovanja v prostem teku	18	IPC - Idle
+9827214	sv_SE	Kör-&tomgångstid registrering	18	IPC - Idle
+9827214	th_TH	การเขียนเวลาทำงานและเดินเบา	18	IPC - Idle
+9827214	tr_TR	Çalışma&Atıl Zamanın Yazılması	18	IPC - Idle
+9827214	vi_VN	Run&Idle Time Writing	18	IPC - Idle
+9827214	zh_CN	运行&怠速时间写入	18	IPC - Idle
+9827214	zh_TW	運轉及怠速時間寫入	18	IPC - Idle

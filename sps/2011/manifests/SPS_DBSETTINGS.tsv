@@ -1,0 +1,12 @@
+SALESMAKECODE	ATTRIBUTE	VALUE
+1	SW Selection	no_equal
+1	UseVCI	enabled
+2	SW Selection	no_equal
+2	UseVCI	enabled
+5	SW Selection	no_equal
+5	UseVCI	enabled
+29	SW Selection	no_equal
+80	SW Selection	no_equal
+80	UseVCI	enabled
+127	SW Selection	no_equal
+127	UseVCI	enabled

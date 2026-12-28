@@ -1,0 +1,38 @@
+SALESMAKECODE	ATTRIBUTE	VALUE
+33	SW Selection	no_equal
+33	UnknSWV	ignore
+33	UseVCI	enabled
+33	WarrantyClaimCode_Display	enabled
+38	SW Selection	no_equal
+38	UnknSWV	ignore
+38	UseVCI	enabled
+38	WarrantyClaimCode_Display	enabled
+76	SW Selection	no_equal
+76	UnknSWV	ignore
+76	UseVCI	enabled
+76	WarrantyClaimCode_Display	enabled
+5775865	SW Selection	no_equal
+5775865	UseVCI	enabled
+5775865	WarrantyClaimCode_Display	enabled
+5834806	SW Selection	no_equal
+5834806	UseVCI	enabled
+5834806	WarrantyClaimCode_Display	enabled
+5984087	SW Selection	no_equal
+5984087	UnknSWV	ignore
+5984087	UseVCI	enabled
+6063229	SW Selection	no_equal
+6063229	UseVCI	enabled
+6063230	SW Selection	no_equal
+6063230	UnknSWV	ignore
+6063230	UseVCI	enabled
+6063230	WarrantyClaimCode_Display	enabled
+6063231	SW Selection	no_equal
+6063231	UseVCI	enabled
+6063240	SW Selection	no_equal
+6063240	UnknSWV	ignore
+6063240	UseVCI	enabled
+6063240	WarrantyClaimCode_Display	enabled
+6351456	SW Selection	no_equal
+6351456	UnknSWV	ignore
+6351456	UseVCI	enabled
+6351456	WarrantyClaimCode_Display	enabled

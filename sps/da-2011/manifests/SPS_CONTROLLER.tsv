@@ -1,0 +1,925 @@
+CONTROLLERID	LANGUAGEID	DESCRIPTION	GLOBALDESCRIPTION	SHORTDESCR	COMPCODE	DISPLAYORDER
+1	bg_BG	Модул на асистент за каросерия		BAM		2
+1	cs_CZ	Modul asistenta karosérie		BAM		2
+1	da_DK	Karrosserihjælpemodul		BAM		2
+1	de_DE	Steuergerät Karosserieassistanz		BAM		2
+1	el_GR	Βοηθητική μονάδα αμαξώματος		BAM		2
+1	en_GB	Body Assistant Module		BAM		2
+1	es_ES	Módulo asistente de la carrocería		BAM		2
+1	fi_FI	Korin lisämoduuli		BAM		2
+1	fr_FR	Module d'assistant de carrosserie		BAM		2
+1	hr_HR	Modul za asistenciju karoserije		BAM		2
+1	hu_HU	Karosszéria-segédmodul		BAM		2
+1	it_IT	Modulo assistente carrozzeria		BAM		2
+1	ja_JP	ボディアシスタントモジュール		BAM		2
+1	ko_KR	차체 보조 모듈		BAM		2
+1	nl_NL	Carrosserieondersteuningsmodule		BAM		2
+1	no_NO	Karosseriassistentmodul		BAM		2
+1	pl_PL	Moduł wspomagania nadwozia		BAM		2
+1	pt_BR	Módulo de assistência da carroceria		BAM		2
+1	pt_PT	Módulo de Assistência à Carroçaria		BAM		2
+1	ro_RO	Modul asistenţă caroserie		BAM		2
+1	ru_RU	Вспомогательный модуль кузова		BAM		2
+1	sl_SI	Pomožni modul karoserije		BAM		2
+1	sv_SE	Karossassistansmodul		BAM		2
+1	th_TH	โมดูลระบบช่วยตัวถัง		BAM		2
+1	tr_TR	KAroseri Yardımcı Modülü		BAM		2
+1	vi_VN	Body Assistant Module		BAM		2
+1	zh_CN	车身辅助模式		BAM		2
+1	zh_TW	車體輔助模組		BAM		2
+2	bg_BG	Body Control Module		BCM		3
+2	cs_CZ	Body Control Module		BCM		3
+2	da_DK	Body Control Module		BCM		3
+2	de_DE	Karosserieelektronikmodul		BCM		3
+2	el_GR	Body Control Module		BCM		3
+2	en_GB	Body Control Module		BCM		3
+2	es_ES	Módulo de control de la carrocería		BCM		3
+2	fi_FI	Body Control Module		BCM		3
+2	fr_FR	Module de commande de carrosserie		BCM		3
+2	hr_HR	Body Control Module		BCM		3
+2	hu_HU	Body Control Module		BCM		3
+2	it_IT	Centralina carrozzeria		BCM		3
+2	ja_JP	ボディ コントロール モジュール		BCM		3
+2	ko_KR	Body Control Module		BCM		3
+2	nl_NL	Regelmodule carrosserie		BCM		3
+2	no_NO	Body Control Module		BCM		3
+2	pl_PL	Body Control Module		BCM		3
+2	pt_BR	Body Control Module		BCM		3
+2	pt_PT	Body Control Module		BCM		3
+2	ro_RO	Body Control Module		BCM		3
+2	ru_RU	Body Control Module		BCM		3
+2	sl_SI	Body Control Module		BCM		3
+2	sv_SE	Body Control Module		BCM		3
+2	th_TH	Body Control Module		BCM		3
+2	tr_TR	Body Control Module		BCM		3
+2	vi_VN	Body Control Module		BCM		3
+2	zh_CN	车身控制模块		BCM		3
+2	zh_TW	Body Control Module		BCM		3
+3	bg_BG	Diesel Variant Coding		ECM-VC		4
+3	cs_CZ	Diesel Variant Coding		ECM-VC		4
+3	da_DK	Diesel Variant Coding		ECM-VC		4
+3	de_DE	Diesel Variante Codierung		ECM-VC		4
+3	el_GR	Diesel Variant Coding		ECM-VC		4
+3	en_GB	Diesel Variant Coding		ECM-VC		4
+3	es_ES	Codificación de variantes diésel		ECM-VC		4
+3	fi_FI	Diesel Variant Coding		ECM-VC		4
+3	fr_FR	Code de variante diesel		ECM-VC		4
+3	hr_HR	Diesel Variant Coding		ECM-VC		4
+3	hu_HU	Diesel Variant Coding		ECM-VC		4
+3	it_IT	Codifica variante diesel		ECM-VC		4
+3	ja_JP	ディーゼルモデルコーディング		ECM-VC		4
+3	ko_KR	Diesel Variant Coding		ECM-VC		4
+3	nl_NL	Dieselvariantcodering		ECM-VC		4
+3	no_NO	Diesel Variant Coding		ECM-VC		4
+3	pl_PL	Diesel Variant Coding		ECM-VC		4
+3	pt_BR	Diesel Variant Coding		ECM-VC		4
+3	pt_PT	Diesel Variant Coding		ECM-VC		4
+3	ro_RO	Diesel Variant Coding		ECM-VC		4
+3	ru_RU	Diesel Variant Coding		ECM-VC		4
+3	sl_SI	Diesel Variant Coding		ECM-VC		4
+3	sv_SE	Diesel Variant Coding		ECM-VC		4
+3	th_TH	Diesel Variant Coding		ECM-VC		4
+3	tr_TR	Diesel Variant Coding		ECM-VC		4
+3	vi_VN	Diesel Variant Coding		ECM-VC		4
+3	zh_CN	柴油型号设定		ECM-VC		4
+3	zh_TW	Diesel Variant Coding		ECM-VC		4
+4	bg_BG	Electronic Brake Control Module		EBCM		5
+4	cs_CZ	Electronic Brake Control Module		EBCM		5
+4	da_DK	Electronic Brake Control Module		EBCM		5
+4	de_DE	Elektronisches Bremskraftverteilermodul		EBCM		5
+4	el_GR	Electronic Brake Control Module		EBCM		5
+4	en_GB	Electronic Brake Control Module		EBCM		5
+4	es_ES	Módulo de control electrónico de frenos		EBCM		5
+4	fi_FI	Electronic Brake Control Module		EBCM		5
+4	fr_FR	Module de Contrôle de Freinage Electronique		EBCM		5
+4	hr_HR	Electronic Brake Control Module		EBCM		5
+4	hu_HU	Electronic Brake Control Module		EBCM		5
+4	it_IT	Centralina Freno Elettronico		EBCM		5
+4	ja_JP	エレクトリックブレーキコントロールモジュール		EBCM		5
+4	ko_KR	Electronic Brake Control Module		EBCM		5
+4	nl_NL	Elektronisch remstuurapparaat		EBCM		5
+4	no_NO	Electronic Brake Control Module		EBCM		5
+4	pl_PL	Electronic Brake Control Module		EBCM		5
+4	pt_BR	Electronic Brake Control Module		EBCM		5
+4	pt_PT	Electronic Brake Control Module		EBCM		5
+4	ro_RO	Electronic Brake Control Module		EBCM		5
+4	ru_RU	Electronic Brake Control Module		EBCM		5
+4	sl_SI	Electronic Brake Control Module		EBCM		5
+4	sv_SE	Electronic Brake Control Module		EBCM		5
+4	th_TH	Electronic Brake Control Module		EBCM		5
+4	tr_TR	Electronic Brake Control Module		EBCM		5
+4	vi_VN	Electronic Brake Control Module		EBCM		5
+4	zh_CN	电子煞车控制模组		EBCM		5
+4	zh_TW	Electronic Brake Control Module		EBCM		5
+5	bg_BG	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	cs_CZ	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	da_DK	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	de_DE	Elektronisches Bremsanlagensteuergerät (Variantenkodierung)		EBCM-VC		6
+5	el_GR	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	en_GB	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	es_ES	Módulo de control electrónico de frenos (codificación de variantes)		EBCM-VC		6
+5	fi_FI	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	fr_FR	Module de Contrôle de Freinage Electronique (Variante de codage)		EBCM-VC		6
+5	hr_HR	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	hu_HU	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	it_IT	Centralina freni elettronici (codifica variante)		EBCM-VC		6
+5	ja_JP	エレクトロニックブレーキコントロールモジュール (モデルコード化)		EBCM-VC		6
+5	ko_KR	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	nl_NL	Elektronische remregelmodule (variantcodering)		EBCM-VC		6
+5	no_NO	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	pl_PL	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	pt_BR	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	pt_PT	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	ro_RO	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	ru_RU	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	sl_SI	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	sv_SE	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	th_TH	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	tr_TR	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	vi_VN	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+5	zh_CN	电子制动控制模块（变量编码）		EBCM-VC		6
+5	zh_TW	Electronic Brake Control Module (Variant Coding)		EBCM-VC		6
+6	bg_BG	Electronic Climate Control		ECC		7
+6	cs_CZ	Electronic Climate Control		ECC		7
+6	da_DK	Electronic Climate Control		ECC		7
+6	de_DE	Elektronische Drosselklappensteuerung		ECC		7
+6	el_GR	Electronic Climate Control		ECC		7
+6	en_GB	Electronic Climate Control		ECC		7
+6	es_ES	Control electrónico de climatización		ECC		7
+6	fi_FI	Electronic Climate Control		ECC		7
+6	fr_FR	Réglage électronique de climatisation		ECC		7
+6	hr_HR	Electronic Climate Control		ECC		7
+6	hu_HU	Electronic Climate Control		ECC		7
+6	it_IT	Controllo elettronico del climatizzatore		ECC		7
+6	ja_JP	エレクトロニッククライメットコントロール		ECC		7
+6	ko_KR	Electronic Climate Control		ECC		7
+6	nl_NL	Elektronische klimaatregeling		ECC		7
+6	no_NO	Electronic Climate Control		ECC		7
+6	pl_PL	Electronic Climate Control		ECC		7
+6	pt_BR	Electronic Climate Control		ECC		7
+6	pt_PT	Electronic Climate Control		ECC		7
+6	ro_RO	Electronic Climate Control		ECC		7
+6	ru_RU	Electronic Climate Control		ECC		7
+6	sl_SI	Electronic Climate Control		ECC		7
+6	sv_SE	Electronic Climate Control		ECC		7
+6	th_TH	Electronic Climate Control		ECC		7
+6	tr_TR	Electronic Climate Control		ECC		7
+6	vi_VN	Electronic Climate Control		ECC		7
+6	zh_CN	电子恒温控制装置		ECC		7
+6	zh_TW	Electronic Climate Control		ECC		7
+7	bg_BG	Електронен контролен модул за управление на спирачка за паркиране		EPB		8
+7	cs_CZ	Řídicí modul elektronické parkovací brzdy		EPB		8
+7	da_DK	Styremodul for elektronisk parkeringsbremse		EPB		8
+7	de_DE	Steuergerät Feststellbremse		EPB		8
+7	el_GR	Μονάδα ελέγχου ηλεκτρονικού χειρόφρενου		EPB		8
+7	en_GB	Electronic Park Brake Control Module		EPB		8
+7	es_ES	Módulo de control electrónico de frenos de estacionamiento		EPB		8
+7	fi_FI	Elektroninen seisontajarrun ohjausmoduuli		EPB		8
+7	fr_FR	Module de commande de frein de stationnement électronique		EPB		8
+7	hr_HR	Upravljački modul elektroničke ručne kočnice		EPB		8
+7	hu_HU	Elektronikus rögzítőfék-vezérlő modul		EPB		8
+7	it_IT	Centralina freno stazionamento elettronico		EPB		8
+7	ja_JP	エレクトロニックパーキングブレーキ コントロールモジュール		EPB		8
+7	ko_KR	전자 주차 브레이크 제어 모듈		EPB		8
+7	nl_NL	Elektronische parkeerremregelmodule		EPB		8
+7	no_NO	Elektronisk parkeringsbrems kontrollmodul		EPB		8
+7	pl_PL	Moduł sterujący elektronicznego hamulca postojowego		EPB		8
+7	pt_BR	Módulo de controle eletrônico do freio de estacionamento		EPB		8
+7	pt_PT	Módulo Electrónico de Controlo dos Travões		EPB		8
+7	ro_RO	Modul electronic de control al frânei de parcare		EPB		8
+7	ru_RU	Электронный модуль управления стояночным тормозом		EPB		8
+7	sl_SI	Kontrolni modul elektronske ročne zavore		EPB		8
+7	sv_SE	Elektronisk parkeringsbromsstyrenhet		EPB		8
+7	th_TH	โมดูลควบคุมเบรกจอดอิเล็กทรอนิกส์		EPB		8
+7	tr_TR	Elektronik El Freni Kontrol Modülü		EPB		8
+7	vi_VN	Electronic Park Brake Control Module		EPB		8
+7	zh_CN	电子煞车控制模组		EPB		8
+7	zh_TW	電子駐車煞車控制模組		EPB		8
+8	bg_BG	Engine Control Module		ECM		9
+8	cs_CZ	Engine Control Module		ECM		9
+8	da_DK	Engine Control Module		ECM		9
+8	de_DE	Motorsteuergerät		ECM		9
+8	el_GR	Engine Control Module		ECM		9
+8	en_GB	Engine Control Module		ECM		9
+8	es_ES	Módulo de control del motor		ECM		9
+8	fi_FI	Engine Control Module		ECM		9
+8	fr_FR	Module de Contrôle Moteur		ECM		9
+8	hr_HR	Engine Control Module		ECM		9
+8	hu_HU	Engine Control Module		ECM		9
+8	it_IT	Centralina motore		ECM		9
+8	ja_JP	ボディ コントロールモジュール		ECM		9
+8	ko_KR	Engine Control Module		ECM		9
+8	nl_NL	Motorregelmodule		ECM		9
+8	no_NO	Engine Control Module		ECM		9
+8	pl_PL	Engine Control Module		ECM		9
+8	pt_BR	Engine Control Module		ECM		9
+8	pt_PT	Engine Control Module		ECM		9
+8	ro_RO	Engine Control Module		ECM		9
+8	ru_RU	Engine Control Module		ECM		9
+8	sl_SI	Engine Control Module		ECM		9
+8	sv_SE	Engine Control Module		ECM		9
+8	th_TH	Engine Control Module		ECM		9
+8	tr_TR	Engine Control Module		ECM		9
+8	vi_VN	Engine Control Module		ECM		9
+8	zh_CN	发动机控制模块		ECM		9
+8	zh_TW	Engine Control Module		ECM		9
+9	bg_BG	Заключване на двигателя		ECM-L		11
+9	cs_CZ	Blokování motoru		ECM-L		11
+9	da_DK	Motorlåsning		ECM-L		11
+9	de_DE	Sperrung Motor		ECM-L		11
+9	el_GR	Κλείδωμα κινητήρα		ECM-L		11
+9	en_GB	Engine Locking		ECM-L		11
+9	es_ES	Bloqueo del motor		ECM-L		11
+9	fi_FI	Moottorin lukitus		ECM-L		11
+9	fr_FR	Verrouillage de moteur		ECM-L		11
+9	hr_HR	Blokiranje motora		ECM-L		11
+9	hu_HU	Motorrögzítés		ECM-L		11
+9	it_IT	Bloccaggio motore		ECM-L		11
+9	ja_JP	エンジンロック		ECM-L		11
+9	ko_KR	엔진 잠금		ECM-L		11
+9	nl_NL	Motor vergrendelen		ECM-L		11
+9	no_NO	Motorlåsing		ECM-L		11
+9	pl_PL	Blokowanie silnika		ECM-L		11
+9	pt_BR	Travamento do motor		ECM-L		11
+9	pt_PT	Bloqueio do Motor		ECM-L		11
+9	ro_RO	Blocare motor		ECM-L		11
+9	ru_RU	Блокирование двигателя		ECM-L		11
+9	sl_SI	Zaklepanje motorja		ECM-L		11
+9	sv_SE	Motorlåsning		ECM-L		11
+9	th_TH	การล็อกเครื่องยนต์		ECM-L		11
+9	tr_TR	Motor Kilitlemesi		ECM-L		11
+9	vi_VN	Engine Locking		ECM-L		11
+9	zh_CN	发动机上锁		ECM-L		11
+9	zh_TW	引擎鎖定		ECM-L		11
+10	bg_BG	Extended Body Control Module		XBCM		12
+10	cs_CZ	Extended Body Control Module		XBCM		12
+10	da_DK	Extended Body Control Module		XBCM		12
+10	de_DE	Erweitertes Karosserieelektronikmodul		XBCM		12
+10	el_GR	Extended Body Control Module		XBCM		12
+10	en_GB	Extended Body Control Module		XBCM		12
+10	es_ES	Módulo de control de la carrocería ampliado		XBCM		12
+10	fi_FI	Extended Body Control Module		XBCM		12
+10	fr_FR	Module de commande de carrosserie étendu		XBCM		12
+10	hr_HR	Extended Body Control Module		XBCM		12
+10	hu_HU	Extended Body Control Module		XBCM		12
+10	it_IT	Centralina carrozzeria estesa		XBCM		12
+10	ja_JP	拡張ボディ コントロール モジュール		XBCM		12
+10	ko_KR	Extended Body Control Module		XBCM		12
+10	nl_NL	Uitgebreide regelmodule carrosserie		XBCM		12
+10	no_NO	Extended Body Control Module		XBCM		12
+10	pl_PL	Extended Body Control Module		XBCM		12
+10	pt_BR	Extended Body Control Module		XBCM		12
+10	pt_PT	Extended Body Control Module		XBCM		12
+10	ro_RO	Extended Body Control Module		XBCM		12
+10	ru_RU	Extended Body Control Module		XBCM		12
+10	sl_SI	Extended Body Control Module		XBCM		12
+10	sv_SE	Extended Body Control Module		XBCM		12
+10	th_TH	Extended Body Control Module		XBCM		12
+10	tr_TR	Extended Body Control Module		XBCM		12
+10	vi_VN	Extended Body Control Module		XBCM		12
+10	zh_CN	扩展的车身控制模块		XBCM		12
+10	zh_TW	Extended Body Control Module		XBCM		12
+11	bg_BG	Модул за регулиране на горивната система		FSCM		13
+11	cs_CZ	Řídicí modul palivového systému		FSCM		13
+11	da_DK	Brændstofsystemsstyremodul		FSCM		13
+11	de_DE	Steuergerät Kraftstoffanlage		FSCM		13
+11	el_GR	Μονάδα ελέγχου συστήματος καυσίμων		FSCM		13
+11	en_GB	Fuel System Control Module		FSCM		13
+11	es_ES	Módulo de control del sistema de combustible		FSCM		13
+11	fi_FI	Polttoainejärjestelmän ohjausmoduuli		FSCM		13
+11	fr_FR	Module de commande de système de carburant		FSCM		13
+11	hr_HR	Upravljački modul sustava za gorivo		FSCM		13
+11	hu_HU	Üzemanyagrendszer vezérlőmodul		FSCM		13
+11	it_IT	Modulo di comando impianto alimentazione carburante		FSCM		13
+11	ja_JP	フューエルシステムコントロールモジュール		FSCM		13
+11	ko_KR	연료 시스템 제어 모듈		FSCM		13
+11	nl_NL	Regelmodule brandstofsysteem		FSCM		13
+11	no_NO	Drivstoffsystem kontrollmodul		FSCM		13
+11	pl_PL	Moduł sterujący układu paliwowego		FSCM		13
+11	pt_BR	Módulo de controle do sistema de combustível		FSCM		13
+11	pt_PT	Módulo de Controlo do Sistema de combustível		FSCM		13
+11	ro_RO	Modul control instalaţie de combustibil		FSCM		13
+11	ru_RU	Модуль управления топливной системой		FSCM		13
+11	sl_SI	Kontrolni modul sistema goriva		FSCM		13
+11	sv_SE	Bränslesystemstyrenhet		FSCM		13
+11	th_TH	โมดูลควบคุมระบบน้ำมันเชื้อเพลิง		FSCM		13
+11	tr_TR	Yakıt Sistemi Kontrol Modülü		FSCM		13
+11	vi_VN	Fuel System Control Module		FSCM		13
+11	zh_CN	燃油系统控制模块		FSCM		13
+11	zh_TW	燃油系統控制模組		FSCM		13
+12	bg_BG	Instrument Panel Cluster		IPC		14
+12	cs_CZ	Instrument Panel Cluster		IPC		14
+12	da_DK	Instrument Panel Cluster		IPC		14
+12	de_DE	Kombiinstrument		IPC		14
+12	el_GR	Instrument Panel Cluster		IPC		14
+12	en_GB	Instrument Panel Cluster		IPC		14
+12	es_ES	Cuadro de instrumentos		IPC		14
+12	fi_FI	Instrument Panel Cluster		IPC		14
+12	fr_FR	Bloc du tableau de bord		IPC		14
+12	hr_HR	Instrument Panel Cluster		IPC		14
+12	hu_HU	Instrument Panel Cluster		IPC		14
+12	it_IT	Gruppo quadro strumenti		IPC		14
+12	ja_JP	インストルメントパネルクラスター		IPC		14
+12	ko_KR	Instrument Panel Cluster		IPC		14
+12	nl_NL	Instrumentenpaneelcluster		IPC		14
+12	no_NO	Instrument Panel Cluster		IPC		14
+12	pl_PL	Instrument Panel Cluster		IPC		14
+12	pt_BR	Instrument Panel Cluster		IPC		14
+12	pt_PT	Instrument Panel Cluster		IPC		14
+12	ro_RO	Instrument Panel Cluster		IPC		14
+12	ru_RU	Instrument Panel Cluster		IPC		14
+12	sl_SI	Instrument Panel Cluster		IPC		14
+12	sv_SE	Instrument Panel Cluster		IPC		14
+12	th_TH	Instrument Panel Cluster		IPC		14
+12	tr_TR	Instrument Panel Cluster		IPC		14
+12	vi_VN	Instrument Panel Cluster		IPC		14
+12	zh_CN	仪表板组		IPC		14
+12	zh_TW	Instrument Panel Cluster		IPC		14
+13	bg_BG	Отключване на система за присъствие на пътника		PPSU		15
+13	cs_CZ	Odemykání systému přítomnosti spolujezdce		PPSU		15
+13	da_DK	Oplåsning af passagersædefølersystem		PPSU		15
+13	de_DE	Sitzbelegungssystem Entriegelung		PPSU		15
+13	el_GR	Ξεκλείδωμα συστήματος παρουσίας συνοδηγού		PPSU		15
+13	en_GB	Passenger Presence System Unlocking		PPSU		15
+13	es_ES	Desbloqueo del sistema de detección del acompañante		PPSU		15
+13	fi_FI	Matkustajan läsnäolotunnistinjärjestelmän lukituksen avaaminen		PPSU		15
+13	fr_FR	Déverrouillage du système de présence de passager		PPSU		15
+13	hr_HR	Otključavanje sustava za prisustvo putnika		PPSU		15
+13	hu_HU	Utasjelenlét-érzékelő rendszer kioldása		PPSU		15
+13	it_IT	Sbloccaggio sistema di rilevamento presenza passeggero		PPSU		15
+13	ja_JP	乗員検知システムロック解除		PPSU		15
+13	ko_KR	승객 감지 시스템 잠금해제		PPSU		15
+13	nl_NL	Passagiersdetectiesysteem ontgrendelen		PPSU		15
+13	no_NO	Passasjerdeteksjonssystem utkobling		PPSU		15
+13	pl_PL	Odblokowywanie układu wykrywania pasażera		PPSU		15
+13	pt_BR	Destravamento do sistema de presença de passageiro		PPSU		15
+13	pt_PT	Destrancagem do Sistema de Presença de Passageiro		PPSU		15
+13	ro_RO	Deblocare sistem prezenţă pasager		PPSU		15
+13	ru_RU	Разблокирование системы регистрации присутствия пассажира		PPSU		15
+13	sl_SI	Odklepanje sistema za prisotnost sopotnika		PPSU		15
+13	sv_SE	Passageraravkänningssystem upplåsning		PPSU		15
+13	th_TH	การปลดล็อกระบบตรวจจับผู้โดยสาร		PPSU		15
+13	tr_TR	Yolcu Mevcudiyeti Sisteminin Kilidinin Açılması		PPSU		15
+13	vi_VN	Passenger Presence System Unlocking		PPSU		15
+13	zh_CN	乘客存在系统开锁		PPSU		15
+13	zh_TW	乘客在位系統開鎖		PPSU		15
+14	bg_BG	Program Tyre Circumference		PTC		16
+14	cs_CZ	Program Tyre Circumference		PTC		16
+14	da_DK	Program Tyre Circumference		PTC		16
+14	de_DE	Reifenumfang programmieren		PTC		16
+14	el_GR	Program Tyre Circumference		PTC		16
+14	en_GB	Program Tyre Circumference		PTC		16
+14	es_ES	Programar el diámetro de los neumáticos		PTC		16
+14	fi_FI	Program Tyre Circumference		PTC		16
+14	fr_FR	Programmer le diamètre des pneumatiques		PTC		16
+14	hr_HR	Program Tyre Circumference		PTC		16
+14	hu_HU	Program Tyre Circumference		PTC		16
+14	it_IT	Programmare circonferenza pneumatico		PTC		16
+14	ja_JP	タイヤ円周をプログラム		PTC		16
+14	ko_KR	Program Tyre Circumference		PTC		16
+14	nl_NL	Bandenomtrek programmeren		PTC		16
+14	no_NO	Program Tyre Circumference		PTC		16
+14	pl_PL	Program Tyre Circumference		PTC		16
+14	pt_BR	Program Tyre Circumference		PTC		16
+14	pt_PT	Program Tyre Circumference		PTC		16
+14	ro_RO	Program Tyre Circumference		PTC		16
+14	ru_RU	Program Tyre Circumference		PTC		16
+14	sl_SI	Program Tyre Circumference		PTC		16
+14	sv_SE	Program Tyre Circumference		PTC		16
+14	th_TH	Program Tyre Circumference		PTC		16
+14	tr_TR	Program Tyre Circumference		PTC		16
+14	vi_VN	Program Tyre Circumference		PTC		16
+14	zh_CN	编程轮胎圆周		PTC		16
+14	zh_TW	Program Tyre Circumference		PTC		16
+15	bg_BG	Rear Drive Module		RDM		17
+15	cs_CZ	Rear Drive Module		RDM		17
+15	da_DK	Rear Drive Module		RDM		17
+15	de_DE	Modul Hinterradantrieb		RDM		17
+15	el_GR	Rear Drive Module		RDM		17
+15	en_GB	Rear Drive Module		RDM		17
+15	es_ES	Módulo de tracción trasera		RDM		17
+15	fi_FI	Rear Drive Module		RDM		17
+15	fr_FR	Module Traction Arrière		RDM		17
+15	hr_HR	Rear Drive Module		RDM		17
+15	hu_HU	Rear Drive Module		RDM		17
+15	it_IT	Centralina trazione posteriore		RDM		17
+15	ja_JP	リアドライブモジュール		RDM		17
+15	ko_KR	Rear Drive Module		RDM		17
+15	nl_NL	Achterwielaandrijvingsmodule		RDM		17
+15	no_NO	Rear Drive Module		RDM		17
+15	pl_PL	Rear Drive Module		RDM		17
+15	pt_BR	Rear Drive Module		RDM		17
+15	pt_PT	Rear Drive Module		RDM		17
+15	ro_RO	Rear Drive Module		RDM		17
+15	ru_RU	Rear Drive Module		RDM		17
+15	sl_SI	Rear Drive Module		RDM		17
+15	sv_SE	Rear Drive Module		RDM		17
+15	th_TH	Rear Drive Module		RDM		17
+15	tr_TR	Rear Drive Module		RDM		17
+15	vi_VN	Rear Drive Module		RDM		17
+15	zh_CN	后驱动模块		RDM		17
+15	zh_TW	Rear Drive Module		RDM		17
+16	bg_BG	Remote Function Actuator		RFA		18
+16	cs_CZ	Remote Function Actuator		RFA		18
+16	da_DK	Remote Function Actuator		RFA		18
+16	de_DE	Stellglied Fernbedienung (RFA)		RFA		18
+16	el_GR	Remote Function Actuator		RFA		18
+16	en_GB	Remote Function Actuator		RFA		18
+16	es_ES	Actuador de la función de mando a distancia		RFA		18
+16	fi_FI	Remote Function Actuator		RFA		18
+16	fr_FR	Actionneur de la Fonction Commande à distance		RFA		18
+16	hr_HR	Remote Function Actuator		RFA		18
+16	hu_HU	Remote Function Actuator		RFA		18
+16	it_IT	Attuatore Funzione Remota		RFA		18
+16	ja_JP	リモート機能アクチュエーター		RFA		18
+16	ko_KR	Remote Function Actuator		RFA		18
+16	nl_NL	Externe functie-actuator		RFA		18
+16	no_NO	Remote Function Actuator		RFA		18
+16	pl_PL	Remote Function Actuator		RFA		18
+16	pt_BR	Remote Function Actuator		RFA		18
+16	pt_PT	Remote Function Actuator		RFA		18
+16	ro_RO	Remote Function Actuator		RFA		18
+16	ru_RU	Remote Function Actuator		RFA		18
+16	sl_SI	Remote Function Actuator		RFA		18
+16	sv_SE	Remote Function Actuator		RFA		18
+16	th_TH	Remote Function Actuator		RFA		18
+16	tr_TR	Remote Function Actuator		RFA		18
+16	vi_VN	Remote Function Actuator		RFA		18
+16	zh_CN	遥控功能作动器		RFA		18
+16	zh_TW	Remote Function Actuator		RFA		18
+17	bg_BG	Модул за диагностика на безопасност		SDM		19
+17	cs_CZ	Bezpečnostní diagnostický modul		SDM		19
+17	da_DK	Sikkerhedsdiagnosemodul		SDM		19
+17	de_DE	Sicherheits-Diagnosemodul		SDM		19
+17	el_GR	Ηλεκτρονική μονάδα διαγνωστικού ελέγχου ασφαλείας		SDM		19
+17	en_GB	Safety Diagnostics Module		SDM		19
+17	es_ES	Módulo de diagnosis de seguridad		SDM		19
+17	fi_FI	Turvajärjestelmien vianmääritysmoduuli		SDM		19
+17	fr_FR	Module de diagnostic de sécurité		SDM		19
+17	hr_HR	Dijagnostički modul za sigurnost		SDM		19
+17	hu_HU	Biztonsági diagnosztikai modul		SDM		19
+17	it_IT	Modulo diagnostico di sicurezza		SDM		19
+17	ja_JP	安全性診断モジュール		SDM		19
+17	ko_KR	안전성 진단 모듈		SDM		19
+17	nl_NL	Veiligheidsdiagnosemodule		SDM		19
+17	no_NO	Sikkerhetsdiagnosemodul		SDM		19
+17	pl_PL	Moduł diagnostyki bezpieczeństwa		SDM		19
+17	pt_BR	Módulo de diagnóstico de segurança		SDM		19
+17	pt_PT	Módulo de Diagnóstico de Segurança		SDM		19
+17	ro_RO	Modul diagnosticare securitate		SDM		19
+17	ru_RU	Модуль диагностики безопасности		SDM		19
+17	sl_SI	Varnostni diagnostični modul		SDM		19
+17	sv_SE	Säkerhetsdiagnosmodul		SDM		19
+17	th_TH	มอดูลการวินิจฉัยความปลอดภัย		SDM		19
+17	tr_TR	Emniyet Diyagnoz Modu		SDM		19
+17	vi_VN	Safety Diagnostics Module		SDM		19
+17	zh_CN	安全诊断模块		SDM		19
+17	zh_TW	安全診斷模組		SDM		19
+18	bg_BG	Special Functions		SF		21
+18	cs_CZ	Special Functions		SF		21
+18	da_DK	Special Functions		SF		21
+18	de_DE	Sonderfunktionen		SF		21
+18	el_GR	Special Functions		SF		21
+18	en_GB	Special Functions		SF		21
+18	es_ES	Funciones especiales		SF		21
+18	fi_FI	Special Functions		SF		21
+18	fr_FR	Fonctions spéciales		SF		21
+18	hr_HR	Special Functions		SF		21
+18	hu_HU	Special Functions		SF		21
+18	it_IT	Funzioni speciali		SF		21
+18	ja_JP	特別な機能		SF		21
+18	ko_KR	Special Functions		SF		21
+18	nl_NL	Speciale functies		SF		21
+18	no_NO	Special Functions		SF		21
+18	pl_PL	Special Functions		SF		21
+18	pt_BR	Special Functions		SF		21
+18	pt_PT	Special Functions		SF		21
+18	ro_RO	Special Functions		SF		21
+18	ru_RU	Special Functions		SF		21
+18	sl_SI	Special Functions		SF		21
+18	sv_SE	Special Functions		SF		21
+18	th_TH	Special Functions		SF		21
+18	tr_TR	Special Functions		SF		21
+18	vi_VN	Special Functions		SF		21
+18	zh_CN	特殊功能		SF		21
+18	zh_TW	Special Functions		SF		21
+19	bg_BG	Theft Deterrent Module		TDM		22
+19	cs_CZ	Theft Deterrent Module		TDM		22
+19	da_DK	Theft Deterrent Module		TDM		22
+19	de_DE	Steuergerät Diebstahlsicherungsanlage		TDM		22
+19	el_GR	Theft Deterrent Module		TDM		22
+19	en_GB	Theft Deterrent Module		TDM		22
+19	es_ES	Módulo antirrobo		TDM		22
+19	fi_FI	Theft Deterrent Module		TDM		22
+19	fr_FR	Module Dissuasif Antivol		TDM		22
+19	hr_HR	Theft Deterrent Module		TDM		22
+19	hu_HU	Theft Deterrent Module		TDM		22
+19	it_IT	Centralina Antifurto		TDM		22
+19	ja_JP	盗難防止モジュール		TDM		22
+19	ko_KR	Theft Deterrent Module		TDM		22
+19	nl_NL	Diefstalmodule		TDM		22
+19	no_NO	Theft Deterrent Module		TDM		22
+19	pl_PL	Theft Deterrent Module		TDM		22
+19	pt_BR	Theft Deterrent Module		TDM		22
+19	pt_PT	Theft Deterrent Module		TDM		22
+19	ro_RO	Theft Deterrent Module		TDM		22
+19	ru_RU	Theft Deterrent Module		TDM		22
+19	sl_SI	Theft Deterrent Module		TDM		22
+19	sv_SE	Theft Deterrent Module		TDM		22
+19	th_TH	Theft Deterrent Module		TDM		22
+19	tr_TR	Theft Deterrent Module		TDM		22
+19	vi_VN	Theft Deterrent Module		TDM		22
+19	zh_CN	防盗威慑模组		TDM		22
+19	zh_TW	Theft Deterrent Module		TDM		22
+20	bg_BG	Tire Pressure Monitoring System		TPMS		24
+20	cs_CZ	Tire Pressure Monitoring System		TPMS		24
+20	da_DK	Tire Pressure Monitoring System		TPMS		24
+20	de_DE	Reifendrucküberwachungssystem		TPMS		24
+20	el_GR	Tire Pressure Monitoring System		TPMS		24
+20	en_GB	Tire Pressure Monitoring System		TPMS		24
+20	es_ES	Sistema de control de presión de los neumáticos		TPMS		24
+20	fi_FI	Tire Pressure Monitoring System		TPMS		24
+20	fr_FR	Système de surveillance de la pression des pneumatiques		TPMS		24
+20	hr_HR	Tire Pressure Monitoring System		TPMS		24
+20	hu_HU	Tire Pressure Monitoring System		TPMS		24
+20	it_IT	Sistema di monitoraggio della pressione dei pneumatici		TPMS		24
+20	ja_JP	タイヤ圧力監視システム		TPMS		24
+20	ko_KR	Tire Pressure Monitoring System		TPMS		24
+20	nl_NL	Bandenspanningsbewakingssysteem		TPMS		24
+20	no_NO	Tire Pressure Monitoring System		TPMS		24
+20	pl_PL	Tire Pressure Monitoring System		TPMS		24
+20	pt_BR	Tire Pressure Monitoring System		TPMS		24
+20	pt_PT	Tire Pressure Monitoring System		TPMS		24
+20	ro_RO	Tire Pressure Monitoring System		TPMS		24
+20	ru_RU	Tire Pressure Monitoring System		TPMS		24
+20	sl_SI	Tire Pressure Monitoring System		TPMS		24
+20	sv_SE	Tire Pressure Monitoring System		TPMS		24
+20	th_TH	Tire Pressure Monitoring System		TPMS		24
+20	tr_TR	Tire Pressure Monitoring System		TPMS		24
+20	vi_VN	Tire Pressure Monitoring System		TPMS		24
+20	zh_CN	轮胎压力监测系统		TPMS		24
+20	zh_TW	Tire Pressure Monitoring System		TPMS		24
+21	bg_BG	Transmission Control Module		TCM		25
+21	cs_CZ	Transmission Control Module		TCM		25
+21	da_DK	Transmission Control Module		TCM		25
+21	de_DE	Getriebesteuergerät		TCM		25
+21	el_GR	Transmission Control Module		TCM		25
+21	en_GB	Transmission Control Module		TCM		25
+21	es_ES	Módulo de control del cambio		TCM		25
+21	fi_FI	Transmission Control Module		TCM		25
+21	fr_FR	Module de Contrôle Boîte de Vitesse		TCM		25
+21	hr_HR	Transmission Control Module		TCM		25
+21	hu_HU	Transmission Control Module		TCM		25
+21	it_IT	Centralina cambio		TCM		25
+21	ja_JP	トランスミッション コントロールモジュール		TCM		25
+21	ko_KR	Transmission Control Module		TCM		25
+21	nl_NL	Transmissieregelmodule		TCM		25
+21	no_NO	Transmission Control Module		TCM		25
+21	pl_PL	Transmission Control Module		TCM		25
+21	pt_BR	Transmission Control Module		TCM		25
+21	pt_PT	Transmission Control Module		TCM		25
+21	ro_RO	Transmission Control Module		TCM		25
+21	ru_RU	Transmission Control Module		TCM		25
+21	sl_SI	Transmission Control Module		TCM		25
+21	sv_SE	Transmission Control Module		TCM		25
+21	th_TH	Transmission Control Module		TCM		25
+21	tr_TR	Transmission Control Module		TCM		25
+21	vi_VN	Transmission Control Module		TCM		25
+21	zh_CN	变速箱控制模块		TCM		25
+21	zh_TW	Transmission Control Module		TCM		25
+22	bg_BG	Universal Park Assist		UPA		26
+22	cs_CZ	Universal Park Assist		UPA		26
+22	da_DK	Universal Park Assist		UPA		26
+22	de_DE	Universelle Einparkhilfe		UPA		26
+22	el_GR	Universal Park Assist		UPA		26
+22	en_GB	Universal Park Assist		UPA		26
+22	es_ES	Asistente de estacionamiento universal		UPA		26
+22	fi_FI	Universal Park Assist		UPA		26
+22	fr_FR	Aide au stationnement universel		UPA		26
+22	hr_HR	Universal Park Assist		UPA		26
+22	hu_HU	Universal Park Assist		UPA		26
+22	it_IT	Assistenza al parcheggio universale		UPA		26
+22	ja_JP	ユニバーサルパークアシスト		UPA		26
+22	ko_KR	Universal Park Assist		UPA		26
+22	nl_NL	Universele parkeerhulp		UPA		26
+22	no_NO	Universal Park Assist		UPA		26
+22	pl_PL	Universal Park Assist		UPA		26
+22	pt_BR	Universal Park Assist		UPA		26
+22	pt_PT	Universal Park Assist		UPA		26
+22	ro_RO	Universal Park Assist		UPA		26
+22	ru_RU	Universal Park Assist		UPA		26
+22	sl_SI	Universal Park Assist		UPA		26
+22	sv_SE	Universal Park Assist		UPA		26
+22	th_TH	Universal Park Assist		UPA		26
+22	tr_TR	Universal Park Assist		UPA		26
+22	vi_VN	Universal Park Assist		UPA		26
+22	zh_CN	通用驻车辅助装置		UPA		26
+22	zh_TW	Universal Park Assist		UPA		26
+23	bg_BG	Vehicle Communication Interface Module		VCIM		28
+23	cs_CZ	Vehicle Communication Interface Module		VCIM		28
+23	da_DK	Vehicle Communication Interface Module		VCIM		28
+23	de_DE	Schnittstellenmodul Fahrzeugkommunikation		VCIM		28
+23	el_GR	Vehicle Communication Interface Module		VCIM		28
+23	en_GB	Vehicle Communication Interface Module		VCIM		28
+23	es_ES	Módulo de interfaz de comunicaciones del vehículo		VCIM		28
+23	fi_FI	Vehicle Communication Interface Module		VCIM		28
+23	fr_FR	Module d'interface de communication du véhicule		VCIM		28
+23	hr_HR	Vehicle Communication Interface Module		VCIM		28
+23	hu_HU	Vehicle Communication Interface Module		VCIM		28
+23	it_IT	Modulo interfaccia comunicazione veicolo		VCIM		28
+23	ja_JP	車両コミュニケーションインターフェースモジュール		VCIM		28
+23	ko_KR	Vehicle Communication Interface Module		VCIM		28
+23	nl_NL	Voertuigcommunicatie-interfacemodule		VCIM		28
+23	no_NO	Vehicle Communication Interface Module		VCIM		28
+23	pl_PL	Vehicle Communication Interface Module		VCIM		28
+23	pt_BR	Vehicle Communication Interface Module		VCIM		28
+23	pt_PT	Vehicle Communication Interface Module		VCIM		28
+23	ro_RO	Vehicle Communication Interface Module		VCIM		28
+23	ru_RU	Vehicle Communication Interface Module		VCIM		28
+23	sl_SI	Vehicle Communication Interface Module		VCIM		28
+23	sv_SE	Vehicle Communication Interface Module		VCIM		28
+23	th_TH	Vehicle Communication Interface Module		VCIM		28
+23	tr_TR	Vehicle Communication Interface Module		VCIM		28
+23	vi_VN	Vehicle Communication Interface Module		VCIM		28
+23	zh_CN	车辆沟通界面模块		VCIM		28
+23	zh_TW	Vehicle Communication Interface Module		VCIM		28
+24	bg_BG	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	cs_CZ	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	da_DK	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	de_DE	Fahrzeug-Diebstahlschutz (Neu Einlernen & Verlinkung)		VTD		29
+24	el_GR	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	en_GB	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	es_ES	Sistema antirrobo del vehículo (reaprendizaje y enlace)		VTD		29
+24	fi_FI	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	fr_FR	Véhicule équipé de système anti-vol dissuasif (révision & lien)		VTD		29
+24	hr_HR	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	hu_HU	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	it_IT	Antifurto veicolo (riapprendimento e collegamento)		VTD		29
+24	ja_JP	車両盗難防止 (再学習 & リンク)		VTD		29
+24	ko_KR	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	nl_NL	Voertuigalarm (opnieuw leren en koppelen)		VTD		29
+24	no_NO	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	pl_PL	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	pt_BR	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	pt_PT	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	ro_RO	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	ru_RU	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	sl_SI	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	sv_SE	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	th_TH	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	tr_TR	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	vi_VN	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+24	zh_CN	车辆防盗威慑（重新读取和链接）		VTD		29
+24	zh_TW	Vehicle Theft Deterrent (Relearn & Link)		VTD		29
+25	bg_BG	Wheel Circumference Programming		ECM-WC		30
+25	cs_CZ	Wheel Circumference Programming		ECM-WC		30
+25	da_DK	Wheel Circumference Programming		ECM-WC		30
+25	de_DE	Programmierung Reifenabrollumfang		ECM-WC		30
+25	el_GR	Wheel Circumference Programming		ECM-WC		30
+25	en_GB	Wheel Circumference Programming		ECM-WC		30
+25	es_ES	Programación de la circunferencia de las ruedas		ECM-WC		30
+25	fi_FI	Wheel Circumference Programming		ECM-WC		30
+25	fr_FR	Programmation de la circonférence de roue		ECM-WC		30
+25	hr_HR	Wheel Circumference Programming		ECM-WC		30
+25	hu_HU	Wheel Circumference Programming		ECM-WC		30
+25	it_IT	Programmazione circonferenza ruota		ECM-WC		30
+25	ja_JP	ホイール円周プログラミング		ECM-WC		30
+25	ko_KR	Wheel Circumference Programming		ECM-WC		30
+25	nl_NL	Bandomtrekprogrammering		ECM-WC		30
+25	no_NO	Wheel Circumference Programming		ECM-WC		30
+25	pl_PL	Wheel Circumference Programming		ECM-WC		30
+25	pt_BR	Wheel Circumference Programming		ECM-WC		30
+25	pt_PT	Wheel Circumference Programming		ECM-WC		30
+25	ro_RO	Wheel Circumference Programming		ECM-WC		30
+25	ru_RU	Wheel Circumference Programming		ECM-WC		30
+25	sl_SI	Wheel Circumference Programming		ECM-WC		30
+25	sv_SE	Wheel Circumference Programming		ECM-WC		30
+25	th_TH	Wheel Circumference Programming		ECM-WC		30
+25	tr_TR	Wheel Circumference Programming		ECM-WC		30
+25	vi_VN	Wheel Circumference Programming		ECM-WC		30
+25	zh_CN	车轮圆周设定		ECM-WC		30
+25	zh_TW	Wheel Circumference Programming		ECM-WC		30
+26	bg_BG	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	cs_CZ	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	da_DK	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	de_DE	Fahrzeugweite Erfassung von ECU Kennungsdaten		VCAP		1
+26	el_GR	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	en_GB	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	es_ES	Captura de datos de identificación de ECU en todo el vehículo		VCAP		1
+26	fi_FI	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	fr_FR	Véhicule large, capture de données d´identification ECU		VCAP		1
+26	hr_HR	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	hu_HU	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	it_IT	Ampia acquisizione dati identificazione ECU		VCAP		1
+26	ja_JP	車両ECUIDデータのワイドキャプチャ		VCAP		1
+26	ko_KR	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	nl_NL	Voertuigbreed vastleggen van ECU-identificatiegegevens		VCAP		1
+26	no_NO	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	pl_PL	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	pt_BR	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	pt_PT	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	ro_RO	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	ru_RU	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	sl_SI	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	sv_SE	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	th_TH	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	tr_TR	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	vi_VN	Vehicle wide Capture of ECU Identification Data		VCAP		1
+26	zh_CN	车辆宽泛获取ECU识别数据		VCAP		1
+26	zh_TW	Vehicle wide Capture of ECU Identification Data		VCAP		1
+6147093	bg_BG	Заучаване на имобилайзер		IMMO		31
+6147093	cs_CZ	Učení imobilizéru		IMMO		31
+6147093	da_DK	Indlæring af startspærre		IMMO		31
+6147093	de_DE	Wegfahrsperre Lernvorgang		IMMO		31
+6147093	el_GR	Εκμάθηση συστήματος ακινητοποίησης		IMMO		31
+6147093	en_GB	Immobilizer Learn		IMMO		31
+6147093	es_ES	Aprendizaje de inmovilizador		IMMO		31
+6147093	fi_FI	Ajonestolaitteen ohjaustoiminto		IMMO		31
+6147093	fr_FR	Apprentissage de l'équipement d'immobilisation		IMMO		31
+6147093	hr_HR	Programiranje imobilizatora		IMMO		31
+6147093	hu_HU	Indításgátló tanulása		IMMO		31
+6147093	it_IT	Acquisizione immobilizzatore		IMMO		31
+6147093	ja_JP	イモビライザー学習		IMMO		31
+6147093	ko_KR	이모빌라이저 학습		IMMO		31
+6147093	nl_NL	Startonderbreker inleren		IMMO		31
+6147093	no_NO	Startsperre innlæring		IMMO		31
+6147093	pl_PL	Wuczanie immobilizera		IMMO		31
+6147093	pt_BR	Aprendizado do imobilizador		IMMO		31
+6147093	pt_PT	Programar o imobilizador		IMMO		31
+6147093	ro_RO	Memorare sistem de imobilizare		IMMO		31
+6147093	ru_RU	Обучение иммобилизатора		IMMO		31
+6147093	sl_SI	Odčitavanje imobilizatorja		IMMO		31
+6147093	sv_SE	Programmering av startspärr		IMMO		31
+6147093	th_TH	อ่านค่าอิมโมบิไลเซอร์		IMMO		31
+6147093	tr_TR	Durdurucu Alıştırması		IMMO		31
+6147093	vi_VN	Immobilizer Learn		IMMO		31
+6147093	zh_CN	锁禁器学习		IMMO		31
+6147093	zh_TW	制動器讀認		IMMO		31
+6217035	bg_BG	Immobiliser		IMMO		23
+6217035	cs_CZ	Immobiliser		IMMO		23
+6217035	da_DK	Immobiliser		IMMO		23
+6217035	de_DE	Wegfahrsperre		IMMO		23
+6217035	el_GR	Immobiliser		IMMO		23
+6217035	en_GB	Immobiliser		IMMO		23
+6217035	es_ES	Inmovilizador		IMMO		23
+6217035	fi_FI	Immobiliser		IMMO		23
+6217035	fr_FR	Système d'immobilisation		IMMO		23
+6217035	hr_HR	Immobiliser		IMMO		23
+6217035	hu_HU	Immobiliser		IMMO		23
+6217035	it_IT	Immobilizzatore		IMMO		23
+6217035	ja_JP	イモビライザー		IMMO		23
+6217035	ko_KR	Immobiliser		IMMO		23
+6217035	nl_NL	Startonderbreker		IMMO		23
+6217035	no_NO	Immobiliser		IMMO		23
+6217035	pl_PL	Immobiliser		IMMO		23
+6217035	pt_BR	Immobiliser		IMMO		23
+6217035	pt_PT	Immobiliser		IMMO		23
+6217035	ro_RO	Immobiliser		IMMO		23
+6217035	ru_RU	Immobiliser		IMMO		23
+6217035	sl_SI	Immobiliser		IMMO		23
+6217035	sv_SE	Immobiliser		IMMO		23
+6217035	th_TH	Immobiliser		IMMO		23
+6217035	tr_TR	Immobiliser		IMMO		23
+6217035	vi_VN	Immobiliser		IMMO		23
+6217035	zh_CN	发动机防盗锁止系统		IMMO		23
+6217035	zh_TW	Immobiliser		IMMO		23
+6217097	bg_BG	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	cs_CZ	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	da_DK	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	de_DE	Sensor- und Diagnosemodul Aufblasbare Rückhaltesysteme		SDM		20
+6217097	el_GR	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	en_GB	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	es_ES	Módulo de detección y diagnóstico del sistema de seguridad inflable		SDM		20
+6217097	fi_FI	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	fr_FR	Module de détection de retenue gonflable et de diagnostic		SDM		20
+6217097	hr_HR	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	hu_HU	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	it_IT	Centralina rilevamento e diagnostica dispositivi di sicurezza a trattenuta gonfiabili		SDM		20
+6217097	ja_JP	膨張式拘束装置感知および診断モジュール		SDM		20
+6217097	ko_KR	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	nl_NL	Sensor- en diagnosemodule airbags		SDM		20
+6217097	no_NO	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	pl_PL	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	pt_BR	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	pt_PT	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	ro_RO	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	ru_RU	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	sl_SI	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	sv_SE	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	th_TH	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	tr_TR	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	vi_VN	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217097	zh_CN	气囊保护传感和故障诊断控制模块		SDM		20
+6217097	zh_TW	Inflatable Restraint Sensing and Diagnostic Module		SDM		20
+6217098	bg_BG	Ultrasonic Park Assist		UPA		27
+6217098	cs_CZ	Ultrasonic Park Assist		UPA		27
+6217098	da_DK	Ultrasonic Park Assist		UPA		27
+6217098	de_DE	Ultraschall-Einparkhilfe		UPA		27
+6217098	el_GR	Ultrasonic Park Assist		UPA		27
+6217098	en_GB	Ultrasonic Park Assist		UPA		27
+6217098	es_ES	Sistema de aparcamiento asistido, con sensores de ultrasonido		UPA		27
+6217098	fi_FI	Ultrasonic Park Assist		UPA		27
+6217098	fr_FR	Aide au stationnement à ultrasons		UPA		27
+6217098	hr_HR	Ultrasonic Park Assist		UPA		27
+6217098	hu_HU	Ultrasonic Park Assist		UPA		27
+6217098	it_IT	Park Assist a ultrasuoni		UPA		27
+6217098	ja_JP	超音波パークアシスト		UPA		27
+6217098	ko_KR	Ultrasonic Park Assist		UPA		27
+6217098	nl_NL	Ultrasone parkeerhulp		UPA		27
+6217098	no_NO	Ultrasonic Park Assist		UPA		27
+6217098	pl_PL	Ultrasonic Park Assist		UPA		27
+6217098	pt_BR	Ultrasonic Park Assist		UPA		27
+6217098	pt_PT	Ultrasonic Park Assist		UPA		27
+6217098	ro_RO	Ultrasonic Park Assist		UPA		27
+6217098	ru_RU	Ultrasonic Park Assist		UPA		27
+6217098	sl_SI	Ultrasonic Park Assist		UPA		27
+6217098	sv_SE	Ultrasonic Park Assist		UPA		27
+6217098	th_TH	Ultrasonic Park Assist		UPA		27
+6217098	tr_TR	Ultrasonic Park Assist		UPA		27
+6217098	vi_VN	Ultrasonic Park Assist		UPA		27
+6217098	zh_CN	驻车辅助控制模块		UPA		27
+6217098	zh_TW	Ultrasonic Park Assist		UPA		27
+6240571	bg_BG	Радио		IRC		33
+6240571	cs_CZ	Rádio		IRC		33
+6240571	da_DK	Radio		IRC		33
+6240571	de_DE	Radio		IRC		33
+6240571	el_GR	Ραδιόφωνο		IRC		33
+6240571	en_GB	Radio		IRC		33
+6240571	es_ES	Radio		IRC		33
+6240571	fi_FI	Radio		IRC		33
+6240571	fr_FR	Radio		IRC		33
+6240571	hr_HR	Radio		IRC		33
+6240571	hu_HU	Rádió		IRC		33
+6240571	it_IT	Radio		IRC		33
+6240571	ja_JP	ラジオ		IRC		33
+6240571	ko_KR	라디오		IRC		33
+6240571	nl_NL	Radio		IRC		33
+6240571	no_NO	Radio		IRC		33
+6240571	pl_PL	Radio		IRC		33
+6240571	pt_BR	Rádio		IRC		33
+6240571	pt_PT	Rádio		IRC		33
+6240571	ro_RO	Radio		IRC		33
+6240571	ru_RU	Радио		IRC		33
+6240571	sl_SI	Radio		IRC		33
+6240571	sv_SE	Radio		IRC		33
+6240571	th_TH	วิทยุ		IRC		33
+6240571	tr_TR	Radyo		IRC		33
+6240571	vi_VN	Radio		IRC		33
+6240571	zh_CN	无线电		IRC		33
+6240571	zh_TW	無線電		IRC		33
+6253611	bg_BG	Информационен дисплей		CID/GID/BID		34
+6253611	cs_CZ	Informační displej		CID/GID/BID		34
+6253611	da_DK	Informationsdisplay		CID/GID/BID		34
+6253611	de_DE	Informationsanzeige		CID/GID/BID		34
+6253611	el_GR	Οθόνη πληροφοριών		CID/GID/BID		34
+6253611	en_GB	Information Display		CID/GID/BID		34
+6253611	es_ES	Pantalla de información		CID/GID/BID		34
+6253611	fi_FI	Infonäyttö		CID/GID/BID		34
+6253611	fr_FR	Panneau afficheur		CID/GID/BID		34
+6253611	hr_HR	Informacijski zaslon		CID/GID/BID		34
+6253611	hu_HU	Információs kijelző		CID/GID/BID		34
+6253611	it_IT	Display informativo		CID/GID/BID		34
+6253611	ja_JP	インフォメーションディスプレイ		CID/GID/BID		34
+6253611	ko_KR	정보 디스플레이		CID/GID/BID		34
+6253611	nl_NL	Informatiedisplay		CID/GID/BID		34
+6253611	no_NO	Informasjonsdisplay		CID/GID/BID		34
+6253611	pl_PL	Wyświetlacz informacyjny		CID/GID/BID		34
+6253611	pt_BR	Visor de informações		CID/GID/BID		34
+6253611	pt_PT	Ecrã de informações		CID/GID/BID		34
+6253611	ro_RO	Afişarea informaţiilor		CID/GID/BID		34
+6253611	ru_RU	Информационный дисплей		CID/GID/BID		34
+6253611	sl_SI	Informacijski zaslon		CID/GID/BID		34
+6253611	sv_SE	Informationsdisplay		CID/GID/BID		34
+6253611	th_TH	หน้าจอแสดงข้อมูล		CID/GID/BID		34
+6253611	tr_TR	Bilgi Ekranı		CID/GID/BID		34
+6253611	vi_VN	Information Display		CID/GID/BID		34
+6253611	zh_CN	信息显示屏		CID/GID/BID		34
+6253611	zh_TW	資訊顯示幕		CID/GID/BID		34
+6320234	bg_BG	Портал за мобилни телефони		UHP		35
+6320234	cs_CZ	Portál mobilního telefonu		UHP		35
+6320234	da_DK	Mobiltelefonportal		UHP		35
+6320234	de_DE	Mobiltelefonportal		UHP		35
+6320234	el_GR	Είσοδος κινητού τηλεφώνου		UHP		35
+6320234	en_GB	Mobile Phone Portal		UHP		35
+6320234	es_ES	Portal de teléfonos móviles		UHP		35
+6320234	fi_FI	Matkapuhelinportaali		UHP		35
+6320234	fr_FR	Prise téléphone portable		UHP		35
+6320234	hr_HR	Ulaz za mobilni telefon		UHP		35
+6320234	hu_HU	Mobiltelefonportál		UHP		35
+6320234	it_IT	Portale telefono cellulare		UHP		35
+6320234	ja_JP	携帯電話ポータル		UHP		35
+6320234	ko_KR	핸드폰 포탈		UHP		35
+6320234	nl_NL	Mobiel telefoon-portaal		UHP		35
+6320234	no_NO	Mobiltelefonportal		UHP		35
+6320234	pl_PL	Port telefonu komórkowego		UHP		35
+6320234	pt_BR	Portal para telefone móvel		UHP		35
+6320234	pt_PT	Portal de Telefone Móvel		UHP		35
+6320234	ro_RO	Portal pentru telefon mobil		UHP		35
+6320234	ru_RU	Портал мобильного телефона		UHP		35
+6320234	sl_SI	Portal mobilnega tel.		UHP		35
+6320234	sv_SE	Mobiltelefonportal		UHP		35
+6320234	th_TH	ช่องต่อโทรศัพท์เคลื่อนที่		UHP		35
+6320234	tr_TR	Cep Telefonu Girişi		UHP		35
+6320234	vi_VN	Mobile Phone Portal		UHP		35
+6320234	zh_CN	移动电话入口		UHP		35
+6320234	zh_TW	移動電話入口		UHP		35
