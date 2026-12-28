@@ -1,0 +1,22 @@
+folder	date	application	files	source_export	files_missing_in_database
+10.700	2001-11-26	Opel/Vauxhall	142	tech2-io-2010	
+10.700	2001-11-26	Opel/Vauxhall	142	tech2-io-2011	
+119.000	2010-07-22	Opel/Vauxhall	180	tech2-io-2010	
+120.000	2010-08-20	Opel/Vauxhall	180	tech2-io-2010	
+121.000	2010-09-20	Opel/Vauxhall	180	tech2-io-2010	
+135.002	2011-10-20	Opel/Vauxhall	181	tech2-io-2011	
+136.000	2011-11-04	Opel/Vauxhall	181	tech2-io-2011	
+137.000	2011-12-02	Opel/Vauxhall	181	tech2-io-2011	
+gt-hhr-30.001	2009-12-09	Opel GT/Chevrolet HHR	63	tech2-gt-2010a	
+gt-hhr-30.002	2010-02-25	Opel GT/Chevrolet HHR	63	tech2-gt-2010a	
+gt-hhr-30.002	2010-02-25	Opel GT/Chevrolet HHR	63	tech2-gt-2010b	
+gt-hhr-30.003	2010-04-23	Opel GT/Chevrolet HHR	63	tech2-gt-2010a	
+gt-hhr-30.003	2010-04-23	Opel GT/Chevrolet HHR	63	tech2-gt-2010b	
+gt-hhr-30.004	2010-10-12	Opel GT/Chevrolet HHR	63	tech2-gt-2010b	
+saab-esp-1.000	2008-11-21	Opel/Vx. & SAAB;  DTC C0131 08 (ESP)	156	tech2-io-2010	
+saab-esp-1.000	2008-11-21	Opel/Vx. & SAAB;  DTC C0131 08 (ESP)	156	tech2-io-2011	
+tech1/isuzu-87-99	1998-10-05	Isuzu Motors	7	tech1	
+tech1/nao-17.002	1997-04-04	North American Operations	12	tech1	
+tech1/nao-17.003	1997-10-02	North American Operations	12	tech1	
+tech1/opel-87-97	0096-07-01	Opel/Vauxhall	75	tech1	2000(EN) 2001(DE) 2002(IT) 2003(FR) 2004(NL) 2005(ES) 2006(DA) 2007(SV) 2008(NO) 2009(FI) 2010(PT) 2014(IN) 2015(TR) 2016(PL) 2017(HU)
+tech1/opel-apv-93-95	0095-08-15	Opel/Vauxhall	4	tech1	
